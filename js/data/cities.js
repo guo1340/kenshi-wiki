@@ -7,68 +7,105 @@
     {
       "id": "the-hub",
       "name": "The Hub",
-      "controlledBy": "Independent",
-      "summary": "A half-ruined free town in the Border Zone — the unofficial starting point for countless wasteland careers.",
-      "intro": "The Hub is not a city so much as the rubble of one, propped up by people too stubborn to leave.",
+      "controlledBy": "Holy Nation Outlaws",
+      "summary": "Find the bar, the Shinobi tower and a second food seller near The Hub. Check whether joining the thieves leaves enough Cats for the road.",
+      "seo": {
+        "title": "The Hub in Kenshi | Bar, Rebel Base and Shinobi Thieves",
+        "description": "Find the bar, the Shinobi tower and a second food seller near The Hub. Check whether joining the thieves leaves enough Cats for the road.",
+        "keywords": [
+          "Kenshi",
+          "The Hub",
+          "Trade Ninjas",
+          "Thief Boss",
+          "Rebel Base",
+          "Shinobi Thieves",
+          "Holy Nation Outlaws",
+          "Wanderer"
+        ]
+      },
+      "heroAlt": "Illustration of a walled canyon settlement in Kenshi.",
+      "fieldNote": "Set aside food and medicine money before you talk to the Thief Boss.",
       "sections": [
         {
-          "h": "Who Controls It",
-          "body": "<p>The Hub is an independent settlement with no faction overlord, sitting in copper-rich land in the Border Zone. That independence means no powerful protectors — and no powerful enemies.</p>"
+          "h": "Which building should I head for?",
+          "body": "<p>The <strong>Holy Nation Outlaws</strong> hold The Hub in the Border Zone. The Wanderer starts here. Two other groups run the places you’ll use most often.</p><p>For supplies, head to the <strong>Trade Ninjas’ bar</strong>. Look for food and a Basic First Aid Kit in the barman’s stock. For guild access, look for the <strong>Shinobi Thieves’ watchtower</strong> at the far end of town.</p>"
         },
         {
-          "h": "Shops & Services",
-          "body": "<p>Basic vendors for food, weapons and tools, plus bars for recruiting wandering mercenaries. Stock is modest; the value is location, not luxury.</p>"
+          "h": "Getting back from a copper run",
+          "body": "<p>Before you start mining outside the gates, trace a path back to the bar. The Trade Ninjas often fight bandits near their own building. You can still be caught between the gate and the bar. If a patrol cuts off the return route, <a href=\"/guides/anti-bandit-strategies/\">check whether your slowest miner can get around it</a>.</p><p>If the barman is out of food, check the nearby <strong>Rebel Base</strong>. It’s a single bar run by Trade Ninjas. Look for copper next to the building if you want a shorter haul. Check that the vendor is still there and the approach is clear before carrying a load over.</p>"
         },
         {
-          "h": "Defences & Dangers",
-          "body": "<p>There are no real town guards. Hungry Bandit packs raid the area constantly, and the Hub itself can be overrun. The copper nodes that make it useful also keep it dangerous.</p>"
-        },
-        {
-          "h": "Best Reasons To Visit",
-          "body": "<p>It is the classic first stop: cheap recruits, copper mining for starting cash, and a central position with roads to Squin and beyond.</p>"
+          "h": "Can I afford to join the Shinobi Thieves?",
+          "body": "<p>Talk to the <strong>Thief Boss</strong> by the tower. Community guides report a fee of <strong>10,000 Cats</strong> for membership, which gives access to beds, training equipment and a Shinobi Trader. Confirm the price in the conversation.</p><p>Say you have 10,600 Cats and want to keep 900 for supplies. Paying 10,000 leaves only 600. Sell another 300 Cats’ worth of goods first to keep the full reserve. If you only need food for the walk to <a href=\"/cities/squin/\">Squin</a>, start at the bar.</p>"
         }
       ],
-      "tip": "Mine copper just outside the Hub for your first 1,000 cats, then move your squad to Squin where guards actually exist.",
       "infobox": [
         [
-          "Region",
+          "Zone",
           "Border Zone"
         ],
         [
-          "Controlled by",
-          "Independent"
+          "Town faction",
+          "Holy Nation Outlaws"
         ],
         [
-          "Guards",
-          "None"
+          "Bar guards",
+          "Trade Ninjas"
         ],
         [
-          "Resources",
-          "Copper"
-        ],
-        [
-          "Best for",
-          "Early game start"
+          "Tower",
+          "Shinobi Thieves"
         ]
       ],
       "related": [
         {
-          "href": "/regions/border-zone",
-          "label": "The Border Zone"
+          "label": "Plan your first week",
+          "href": "/guides/surviving-first-week"
         },
         {
-          "href": "/cities/squin",
-          "label": "Squin"
+          "label": "Compare shops in Squin",
+          "href": "/cities/squin"
         },
         {
-          "href": "/guides/copper-mining",
-          "label": "Copper Mining"
+          "label": "Check the route north to Stack",
+          "href": "/cities/stack"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "PinDrop map and vendor data",
+          "url": "https://pindrop.gg/kenshi/towns/the-hub",
+          "note": "Map position, starting faction, Wanderer start and possible bar stock."
+        },
+        {
+          "label": "The Hub",
+          "url": "https://kenshi.wiki/the-hub",
+          "note": "Town occupants, copper near the gates and the tower."
+        },
+        {
+          "label": "Trade Ninjas",
+          "url": "https://kenshi.wiki/trade-ninjas",
+          "note": "Bar ownership and the limits of guard coverage."
+        },
+        {
+          "label": "Rebel Base",
+          "url": "https://kenshi.wiki/rebel-base",
+          "note": "Nearby bar, food, copper and risks to the vendor."
+        },
+        {
+          "label": "Shinobi Thieves",
+          "url": "https://kenshi.wiki/shinobi-thieves",
+          "note": "Joining through the Thief Boss and access to guild services."
+        },
+        {
+          "label": "Thief Boss notes",
+          "url": "https://kenshi.zone/en/thief-boss",
+          "note": "The joining fee comes from player reports."
+        }
+      ],
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 map data · Wanderer start",
+      "intro": "The canyon scene above is illustrative. Look northeast of Squin for The Hub."
     },
     {
       "id": "squin",
@@ -170,133 +207,231 @@
       "id": "stack",
       "name": "Stack",
       "controlledBy": "Holy Nation",
-      "summary": "A fortified Holy Nation city on the Shek border — a front-line town where the religious war is loudest.",
-      "intro": "Stack stands where the Holy Nation ends and the Shek begin. It has the architecture of a city and the mood of a barracks.",
+      "summary": "Stack is north of The Hub. Check which squadmates to bring through the gate, then search the three bars for Bard or Griffin.",
+      "seo": {
+        "title": "Stack in Kenshi | Gate Risks, Shops and Recruit Costs",
+        "description": "Stack is north of The Hub. Check which squadmates to bring through the gate, then search the three bars for Bard or Griffin.",
+        "keywords": [
+          "Kenshi",
+          "Stack",
+          "High Inquisitor Seta",
+          "Glorious Holy Map",
+          "Bard",
+          "Griffin",
+          "Okran’s Gulf",
+          "robot limbs"
+        ]
+      },
+      "heroAlt": "The Holy Flame highlighted on a shelf inside a building in Kenshi.",
+      "fieldNote": "Before paying a recruit, check how much remains for the journey out of Stack.",
       "sections": [
         {
-          "h": "Who Controls It",
-          "body": "<p>Stack is a major Holy Nation city near Shek territory, heavily garrisoned because of its front-line position.</p>"
+          "h": "Find Stack and check the gate",
+          "body": "<p>Stack sits in <strong>Okran’s Gulf</strong>, west of Bad Teeth. Reading the <strong>Glorious Holy Map</strong> marks both towns and <a href=\"/cities/blister-hill/\">Blister Hill</a>. High Inquisitor Seta is based in Stack under Holy Nation control.</p><p>For an ordinary shopping run with neutral relations, send a human with no robotic limbs. Holy Nation guards can attack Skeletons and people wearing prosthetics. A Shek or Hiver travelling without a human escort risks arrest, and even an escorted party may face questions. If the whole squad needs to travel together, consider <a href=\"/cities/the-hub/\">The Hub’s bar</a> for supplies instead.</p>"
         },
         {
-          "h": "Shops & Services",
-          "body": "<p>Good Holy Nation vendors, weapon and armour merchants, and recruitment — all gated behind Holy Nation tolerance of your squad.</p>"
+          "h": "Shop first or hire first?",
+          "body": "<p>Check the bakery for food and the armour, headgear and boot shops for equipment. If you need a recruit, look through all <strong>three bars</strong>. Bard and Griffin can appear in Stack, Bad Teeth or Blister Hill. Neither is guaranteed on this visit.</p><p><strong>Bard</strong> asks for 3,000 Cats to cover his tab. Choose him if you enjoy stories and songs. <strong>Griffin</strong> is a former Holy Nation soldier with melee experience. He asks for 9,000 Cats.</p><p>Suppose your squad has 11,000 Cats and you’re keeping 2,400 for the road. That leaves 8,600 to spend. Griffin would put you 400 below your reserve. Hiring Bard would leave 5,600 available for shopping after setting aside the reserve.</p>"
         },
         {
-          "h": "Defences & Dangers",
-          "body": "<p>Strong Paladin garrison; safe for tolerated characters, hostile ground for Shek, Hivers and Skeletons. Shek raids test the walls.</p>"
-        },
-        {
-          "h": "Best Reasons To Visit",
-          "body": "<p>Trade and recruitment for Greenlander squads, and a front-row seat to the Holy Nation–Shek conflict.</p>"
+          "h": "What if the guards have changed?",
+          "body": "<p>Check who holds the town before approaching. World events can put the Shek Kingdom or Kral’s Chosen in control, or leave Stack in ruins. In those cases, check the current occupants and open shops before planning around the original three bars.</p>"
         }
       ],
-      "warn": "Stack is a front-line Holy Nation city. Non-tolerated races are not just unwelcome here — they are targets.",
       "infobox": [
         [
-          "Region",
-          "Holy Nation Territory"
+          "Zone",
+          "Okran’s Gulf"
         ],
         [
-          "Controlled by",
+          "Starting faction",
           "Holy Nation"
         ],
         [
-          "Guards",
-          "Strong (Paladins)"
+          "Local leader",
+          "High Inquisitor Seta"
         ],
         [
-          "Tolerates",
-          "Greenlanders"
-        ],
-        [
-          "Best for",
-          "Greenlander trade"
+          "Bar recruits",
+          "Bard or Griffin possible"
         ]
       ],
       "related": [
         {
-          "href": "/factions/holy-nation",
-          "label": "Holy Nation"
+          "label": "Find the capital and the Traders Guild pacifier",
+          "href": "/cities/blister-hill"
         },
         {
-          "href": "/cities/blister-hill",
-          "label": "Blister Hill"
-        },
-        {
-          "href": "/regions/holy-nation-territory",
-          "label": "Holy Nation Territory"
+          "label": "Plan a retreat around bandits",
+          "href": "/guides/anti-bandit-strategies"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "PinDrop town record",
+          "url": "https://pindrop.gg/kenshi/towns/stack",
+          "note": "Location, Seta and the three possible changes to Stack."
+        },
+        {
+          "label": "Stack",
+          "url": "https://kenshi.wiki/stack",
+          "note": "Original shops, three bars, recruits and town changes."
+        },
+        {
+          "label": "Glorious Holy Map",
+          "url": "https://kenshi.wiki/glorious-holy-map",
+          "note": "Town markers revealed by reading the map."
+        },
+        {
+          "label": "The Holy Nation",
+          "url": "https://kenshi.wiki/the-holy-nation",
+          "note": "Escort demands, risk to Skeletons and exceptions for allies."
+        },
+        {
+          "label": "Robot Limbs",
+          "url": "https://kenshi.wiki/robot-limbs",
+          "note": "Holy Nation reactions to fitted prosthetics."
+        },
+        {
+          "label": "PinDrop recruit dialogue",
+          "url": "https://pindrop.gg/kenshi/recruits",
+          "note": "Hiring costs and possible towns from 1.0.68 records."
+        },
+        {
+          "label": "Bard",
+          "url": "https://kenshi.wiki/bard",
+          "note": "Tab and musical dialogue."
+        },
+        {
+          "label": "Griffin",
+          "url": "https://kenshi.wiki/griffin",
+          "note": "Soldier background, melee experience and fee."
+        }
+      ],
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 map data · original town control and neutral relations"
     },
     {
       "id": "blister-hill",
       "name": "Blister Hill",
       "controlledBy": "Holy Nation",
-      "summary": "The Holy Nation's fortress-capital seat — heavily walled, heavily garrisoned, and the heart of the theocracy.",
-      "intro": "Blister Hill is the Holy Nation showing you exactly how powerful it is, in stone and in soldiers.",
+      "summary": "For the Traders Guild pacifier, check the bars in Blister Hill. For Holy Nation relations, look in Shark. Check eligibility before making the trip.",
+      "seo": {
+        "title": "Blister Hill in Kenshi | Pacifiers and the Phoenix",
+        "description": "For the Traders Guild pacifier, check the bars in Blister Hill. For Holy Nation relations, look in Shark. Check eligibility before making the trip.",
+        "keywords": [
+          "Kenshi",
+          "Blister Hill",
+          "Traders Guild",
+          "pacifier",
+          "Holy Lord Phoenix",
+          "Okran’s Pride",
+          "Shark",
+          "Glorious Holy Map"
+        ]
+      },
+      "heroAlt": "Travellers with a pack animal at a campfire in the Kenshi wilderness.",
+      "fieldNote": "Check which faction you want to make peace with before you set out for Blister Hill.",
       "sections": [
         {
-          "h": "Who Controls It",
-          "body": "<p>Blister Hill is one of the Holy Nation's central fortress cities, a seat of religious and military power deep in safe theocracy territory.</p>"
+          "h": "Find the right side of the capital",
+          "body": "<p>Look northeast of <a href=\"/cities/stack/\">Stack</a> in northern <strong>Okran’s Pride</strong>, or read the Glorious Holy Map. A second wall separates the military buildings and throne room from the civilian area.</p><p><strong>Looking for the Holy Lord Phoenix?</strong> His throne room is in the inner district. High Paladins and the Protector of the Flame guard him. For the Traders Guild, skip the throne room and look for the pacifier in the bars.</p>"
         },
         {
-          "h": "Shops & Services",
-          "body": "<p>Deep markets, quality armour and weapons, and recruitment of Holy Nation soldiers for allied characters.</p>"
+          "h": "Check the faction before setting out",
+          "body": "<p><strong>Traders Guild.</strong> Check whether you’ve allied with the Anti-Slavers or killed or imprisoned Longen or Lady Kana. The community pacifier guide lists each of these as grounds for refusal. More Cats won’t solve a refusal over an alliance.</p><p><strong>Holy Nation.</strong> Their usual pacifier is in Shark. If the Holy Nation is already hostile to you, heading to its capital to fix that relationship puts your squad at risk. Even at neutral relations, avoid taking Skeletons or people wearing robotic limbs through Holy Nation gates.</p>"
         },
         {
-          "h": "Defences & Dangers",
-          "body": "<p>One of the most heavily defended cities in the game — massive walls and a strong Paladin garrison. Almost untouchable for tolerated visitors, lethal for the rest.</p>"
+          "h": "Can one payment cover the whole repair?",
+          "body": "<p>Ask for the fee and check relations again after paying. A large deficit can take more than one payment. For example, start at <strong>−93 relations</strong> with the Traders Guild. Using the documented dialogue tiers, paying 100,000 Cats adds 80 points and leaves you at −13. If you return for another payment, the 15,000 Cat tier adds 10 points, leaving you at −3.</p><p>That’s 115,000 Cats in total. With 120,000 on hand and 8,000 reserved for travel, you can spend 112,000. You can afford the first payment but need another 3,000 to cover both while preserving the reserve. Use the quotes in your own dialogue if they differ.</p>"
         },
         {
-          "h": "Best Reasons To Visit",
-          "body": "<p>Top-tier Holy Nation trade, soldier recruitment, and the lore centre of the religion.</p>"
+          "h": "When the contact is missing",
+          "body": "<p>Check the town’s current faction. Blister Hill can fall into ruin or change hands, including to the Flotsam Ninjas or United Cities. Those changes can alter who visits the bars. The Traders Guild pacifier can also appear at a Waystation, though you may need to check more than one.</p>"
         }
       ],
-      "warn": "Blister Hill is the safest place in the Holy Nation for Greenlanders and one of the most dangerous for everyone else.",
       "infobox": [
         [
-          "Region",
-          "Holy Nation Territory"
+          "Zone",
+          "Okran’s Pride"
         ],
         [
-          "Controlled by",
+          "Starting faction",
           "Holy Nation"
         ],
         [
-          "Guards",
-          "Very strong"
+          "Throne room",
+          "Holy Lord Phoenix"
         ],
         [
-          "Tolerates",
-          "Greenlanders"
-        ],
-        [
-          "Best for",
-          "Holy Nation play"
+          "Local pacifier",
+          "Traders Guild"
         ]
       ],
       "related": [
         {
-          "href": "/factions/holy-nation",
-          "label": "Holy Nation"
+          "label": "Check the shops and recruits in Stack",
+          "href": "/cities/stack"
         },
         {
-          "href": "/lore/holy-nation-lore",
-          "label": "Holy Nation Lore"
-        },
-        {
-          "href": "/guides/holy-nation-playthrough",
-          "label": "Holy Nation Playthrough"
+          "label": "Compare farmland near Blister Hill with Squin",
+          "href": "/base-building/best-base-locations"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "PinDrop map and town data",
+          "url": "https://pindrop.gg/kenshi/towns/blister-hill",
+          "note": "Approach from Stack, original ruler and alternate town states."
+        },
+        {
+          "label": "Blister Hill",
+          "url": "https://kenshi.wiki/blister-hill",
+          "note": "Two districts, bars, shops and throne room."
+        },
+        {
+          "label": "Holy Lord Phoenix",
+          "url": "https://kenshi.wiki/holy-lord-phoenix",
+          "note": "Residence and guards."
+        },
+        {
+          "label": "Kenshi.zone town records",
+          "url": "https://kenshi.zone/en/blister-hill",
+          "note": "Bar visitors under different rulers."
+        },
+        {
+          "label": "Pacifiers",
+          "url": "https://kenshi.wiki/pacifiers",
+          "note": "Faction contacts, other possible locations and refusal conditions."
+        },
+        {
+          "label": "Traders Guild Pacifier",
+          "url": "https://kenshi.zone/en/traders-guild-pacifier",
+          "note": "Dialogue payment tiers, points restored and eligibility."
+        },
+        {
+          "label": "Guide to Faction Relations",
+          "url": "https://kenshi.wiki/guide-to-faction-relations",
+          "note": "Second reference for the Guild fee amounts and repeat visits."
+        },
+        {
+          "label": "Glorious Holy Map",
+          "url": "https://kenshi.wiki/glorious-holy-map",
+          "note": "Town markers revealed by reading the map."
+        },
+        {
+          "label": "The Holy Nation",
+          "url": "https://kenshi.wiki/the-holy-nation",
+          "note": "Escort demands, risk to Skeletons and exceptions for allies."
+        },
+        {
+          "label": "Robot Limbs",
+          "url": "https://kenshi.wiki/robot-limbs",
+          "note": "Holy Nation reactions to fitted prosthetics."
+        }
+      ],
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 map data · original Holy Nation capital"
     },
     {
       "id": "heft",

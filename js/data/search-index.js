@@ -428,7 +428,16 @@
     {
       "title": "The Hub",
       "sub": "City",
-      "href": "/cities/the-hub"
+      "href": "/cities/the-hub",
+      "desc": "Find the bar, the Shinobi tower and a second food seller near The Hub. Check whether joining the thieves leaves enough Cats for the road.",
+      "keywords": [
+        "Trade Ninjas",
+        "Thief Boss",
+        "Rebel Base",
+        "Shinobi Thieves",
+        "Holy Nation Outlaws",
+        "Wanderer"
+      ]
     },
     {
       "title": "Squin",
@@ -446,12 +455,30 @@
     {
       "title": "Stack",
       "sub": "City",
-      "href": "/cities/stack"
+      "href": "/cities/stack",
+      "desc": "Stack is north of The Hub. Check which squadmates to bring through the gate, then search the three bars for Bard or Griffin.",
+      "keywords": [
+        "High Inquisitor Seta",
+        "Glorious Holy Map",
+        "Bard",
+        "Griffin",
+        "Okran’s Gulf",
+        "robot limbs"
+      ]
     },
     {
       "title": "Blister Hill",
       "sub": "City",
-      "href": "/cities/blister-hill"
+      "href": "/cities/blister-hill",
+      "desc": "For the Traders Guild pacifier, check the bars in Blister Hill. For Holy Nation relations, look in Shark. Check eligibility before making the trip.",
+      "keywords": [
+        "Traders Guild",
+        "pacifier",
+        "Holy Lord Phoenix",
+        "Okran’s Pride",
+        "Shark",
+        "Glorious Holy Map"
+      ]
     },
     {
       "title": "Heft",
