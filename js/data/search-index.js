@@ -742,12 +742,28 @@
     {
       "title": "Farming Systems",
       "sub": "Base Building",
-      "href": "/base-building/farming-systems"
+      "href": "/base-building/farming-systems",
+      "desc": "Choose a crop with Prospect, budget for a small cactus farm and work out how many Chewsticks you can cook from the harvest.",
+      "keywords": [
+        "Cactus Farming",
+        "Chewsticks",
+        "Desert Cooking",
+        "Riceweed",
+        "Fertility"
+      ]
     },
     {
       "title": "Power Systems",
       "sub": "Base Building",
-      "href": "/base-building/power-systems"
+      "href": "/base-building/power-systems",
+      "desc": "Read generation and demand, check if a powered well will fit and choose between a generator, battery output and extra storage.",
+      "keywords": [
+        "Battery Bank",
+        "Battery Capacity",
+        "Battery Power",
+        "Wind Generator",
+        "Small Generator"
+      ]
     },
     {
       "title": "Automated Production",
@@ -772,7 +788,15 @@
     {
       "title": "Water Problems",
       "sub": "Base Building",
-      "href": "/base-building/water-problems"
+      "href": "/base-building/water-problems",
+      "desc": "Find out why a farm is dry. Check well staffing, power, hauling jobs and rain collection before building another tank.",
+      "keywords": [
+        "Well II",
+        "Well III",
+        "Rain Collector",
+        "Water Tank",
+        "Auto-Haul"
+      ]
     },
     {
       "title": "Multi-Base Strategy",

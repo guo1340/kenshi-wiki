@@ -123,124 +123,232 @@
     {
       "id": "farming-systems",
       "name": "Farming Systems",
-      "summary": "Crops turn a base from a money pit into a self-sufficient settlement — if the ground and water cooperate.",
-      "intro": "Farming is what stops your squad starving the moment they stop adventuring. Get it running before you need it.",
+      "summary": "Choose a crop with Prospect, budget for a small cactus farm and work out how many Chewsticks you can cook from the harvest.",
+      "seo": {
+        "title": "Kenshi Farming Guide | Cactus Farm Costs and Chewsticks",
+        "description": "Choose a crop with Prospect, budget for a small cactus farm and work out how many Chewsticks you can cook from the harvest.",
+        "keywords": [
+          "Kenshi",
+          "Farming Systems",
+          "Cactus Farming",
+          "Chewsticks",
+          "Desert Cooking",
+          "Riceweed",
+          "Fertility"
+        ]
+      },
+      "heroAlt": "Two travellers and an animal by a campfire overlooking a dry plain and distant cliffs.",
+      "fieldNote": "Set aside the cactus for the next field before sending the rest to the stove.",
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Farms grow food and trade crops directly at your base. Wheat, rice, greenfruit, cactus and hemp each suit different ground and climates.</p>"
+          "h": "What will grow here?",
+          "body": "<p>Select a squad member and click <strong>Prospect</strong>. Start with Environment. For an outdoor food crop, look at cactus on Arid land, greenfruit on Green land and riceweed in Swamp conditions. A site can have more than one environment.</p><p>Compare Fertility where you want the field and Water where you want the well. A good climate can still leave you with a poor field or a long walk for water. Check the route before you unload your building supplies.</p>"
         },
         {
-          "h": "Fertility & Climate",
-          "body": "<p>Every crop has a fertility and climate requirement. Greenfruit wants green fertile ground; cactus tolerates arid land; hemp grows in the swamp. Check the ground before you plant.</p>"
+          "h": "Pack for a small cactus farm",
+          "body": "<p>If you are starting from scratch, research <strong>Wheatstraw Farming</strong> with 2 Wheatstraw and 2 Books, then <strong>Cactus Farming</strong> with 2 Cactus and 2 Books. Building a small field takes another 10 Cactus.</p><p>That makes <strong>12 Cactus, 2 Wheatstraw and 4 Books</strong> for those two studies and the field. This assumes you already have a suitable research bench and excludes the kitchen. If both studies are done, take just the 10 Cactus for construction.</p>"
         },
         {
-          "h": "Water & Irrigation",
-          "body": "<p>Most farms need water access or irrigation, which ties farming to your water supply. Arid sites can still farm cactus with minimal water.</p>"
+          "h": "Turn the harvest into food",
+          "body": "<p>Keep water available while the crop grows. Send a farmer when it is ready and count what they bring in. Farming skill affects harvesting speed and yield. Raw cactus is inedible.</p><p>For Chewsticks, research Cooking for the Cooking Stove and Desert Cooking for the recipe. Each serving takes <strong>8 Cactus and 0.25 Water</strong> at the stove. The water you spent growing the crop is separate.</p>"
         },
         {
-          "h": "Scaling Up",
-          "body": "<p>Start with enough food crops to feed the squad, then expand into trade crops or processing chains once survival is secured.</p>"
+          "h": "Cook now or plant a second field?",
+          "body": "<p>Suppose you have 34 Cactus in storage and 1 Water for cooking. You can make 4 servings, using 32 Cactus and all the water. You will have 2 Cactus left.</p><p>If you reserve 10 Cactus for another small field first, the remaining 24 make 3 servings. You use 0.75 Water and keep 0.25 for later. If you need that fourth serving today, delay expansion and <a href=\"/base-building/water-problems/\">check the water supply</a> before the next harvest.</p>"
         }
       ],
-      "tip": "Plant a small food farm first and confirm it feeds the squad before expanding into cash crops.",
       "infobox": [
         [
-          "Produces",
-          "Food & trade crops"
+          "Arid crop",
+          "Cactus"
         ],
         [
-          "Needs",
-          "Fertility, water, climate"
+          "Small field",
+          "10 Cactus"
         ],
         [
-          "Key crops",
-          "Wheat, rice, hemp, cactus"
+          "Recipe",
+          "Chewsticks"
         ],
         [
-          "Priority",
-          "High"
+          "Per serving",
+          "8 Cactus, 0.25 Water"
         ]
       ],
       "related": [
         {
-          "href": "/base-building/water-problems",
-          "label": "Water Problems"
+          "label": "Trace a water shortage",
+          "href": "/base-building/water-problems"
         },
         {
-          "href": "/base-building/automated-production",
-          "label": "Automated Production"
-        },
-        {
-          "href": "/guides/hashish-trading",
-          "label": "Hashish Trading"
+          "label": "Compare two outpost sites",
+          "href": "/base-building/best-base-locations"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "label": "Farming",
+          "url": "https://kenshi.wiki/farming",
+          "note": "Environment overlap, fertility and the effect of skill at harvest."
+        },
+        {
+          "label": "Kenshi.zone crop records",
+          "url": "https://kenshi.zone/en/crafting",
+          "note": "Crop suitability across dry, green and swamp land."
+        },
+        {
+          "label": "Prospecting",
+          "url": "https://kenshi.wiki/prospecting",
+          "note": "Where to find the survey and how to read resource fields."
+        },
+        {
+          "label": "Wheatstraw Farming",
+          "url": "https://kenshi.wiki/wheatstraw-farming-tech",
+          "note": "Prerequisite and materials for the first study."
+        },
+        {
+          "label": "Cactus Farming",
+          "url": "https://kenshi.wiki/cactus-farming-tech",
+          "note": "Research costs and field unlocks."
+        },
+        {
+          "label": "Cactus Farm",
+          "url": "https://kenshi.wiki/cactus-farm",
+          "note": "Small field cost, watering and harvest."
+        },
+        {
+          "label": "Cactus",
+          "url": "https://kenshi.wiki/cactus",
+          "note": "Raw ingredient and cooking uses."
+        },
+        {
+          "label": "Cooking Stove",
+          "url": "https://kenshi.wiki/cooking-stove",
+          "note": "Cooking unlock and recipe inputs."
+        },
+        {
+          "label": "Desert Cooking",
+          "url": "https://kenshi.wiki/desert-cooking-tech",
+          "note": "Research that unlocks Chewsticks."
+        },
+        {
+          "label": "Chewsticks",
+          "url": "https://kenshi.wiki/chewsticks",
+          "note": "Ingredient quantities per serving."
+        }
+      ],
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 research · outdoor farms and cooking"
     },
     {
       "id": "power-systems",
       "name": "Power Systems",
-      "summary": "Machines need power. Wind, generators and batteries keep production running through the night.",
-      "intro": "A base with no power plan is a base that stops working at sundown. Build the grid before the machines.",
+      "summary": "Read generation and demand, check if a powered well will fit and choose between a generator, battery output and extra storage.",
+      "seo": {
+        "title": "Kenshi Power Guide | Wind, Generators and Battery Banks",
+        "description": "Read generation and demand, check if a powered well will fit and choose between a generator, battery output and extra storage.",
+        "keywords": [
+          "Kenshi",
+          "Power Systems",
+          "Battery Bank",
+          "Battery Capacity",
+          "Battery Power",
+          "Wind Generator",
+          "Small Generator"
+        ]
+      },
+      "heroAlt": "A character beside shelves, storage barrels and a lit worktable in a dark room.",
+      "fieldNote": "Take a second power reading when the wind drops. That is the reading to use before you automate a well.",
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Power runs production machines, lights and defences. Your two main sources are wind turbines and fuel-burning generators, buffered by batteries.</p>"
+          "h": "Read both pairs of numbers",
+          "body": "<p>The <strong>Power</strong> display shows generation first and demand second. Subtract demand from generation to see how much you have to spare right now. A negative result tells you how much the generators alone fall short.</p><p><strong>Battery charge</strong> shows current charge and maximum charge. Check it again while the same machines are working. If charge keeps falling, the base is spending stored energy.</p>"
         },
         {
-          "h": "Wind vs Generators",
-          "body": "<p>Wind power is free but unreliable — it depends on the region's wind levels. Generators are consistent but consume fuel you must produce or buy. Most bases use a mix.</p>"
+          "h": "Will the new well fit?",
+          "body": "<p>Suppose a base with a manual well shows <strong>18 generated and 12 required</strong>. That leaves 6 spare. Well II replaces the manual job with a demand of 8. With everything else unchanged, demand rises to 20 and generation falls short by 2.</p><p>Choosing Well III instead adds 10 to the original 12. You would need 22 and have a gap of 4. If you already run Well II, upgrading to III adds only 2 more. <a href=\"/base-building/water-problems/\">Check the hauling jobs</a> first if your existing well is full.</p>"
         },
         {
-          "h": "Batteries",
-          "body": "<p>Small Battery and larger battery units store surplus power so machines keep running when wind drops or generators idle. Without storage, output stutters.</p>"
+          "h": "Wind or fuel for the shortfall?",
+          "body": "<p>Select a Wind Generator or check Wind Speed through Prospect. Weather changes the output, so compare the reading on a windy day with one during a lull. If generation regularly drops below demand, keep the manual well while you test a backup.</p><p>A Small Generator runs on Fuel. Before relying on it, check what you can buy from construction shops or produce at a Biofuel Distillery. A fueled generator can cover a gap when the wind dies down. Check the new power reading with the equipment in use.</p>"
         },
         {
-          "h": "Sizing The Grid",
-          "body": "<p>Total your machines' draw, then build generation and storage above it. An under-powered grid silently throttles every production chain in the base.</p>"
+          "h": "Which battery research helps?",
+          "body": "<p>Research <strong>Batteries</strong> to build a Battery Bank. It stores excess power for later. If it never gains charge, look for a period with spare generation before adding more banks.</p><p>If the bank fills and then runs dry too soon, look at <strong>Battery Capacity</strong>. Its first upgrade adds 60 capacity per bank. If the bank still has charge but cannot deliver enough at once, check <strong>Battery Power</strong>. Its first upgrade adds 10 to output per bank. Neither upgrade generates electricity.</p>"
         }
       ],
-      "tip": "Check a region's wind level before relying on turbines — low-wind regions need generators or a much larger turbine array.",
       "infobox": [
         [
-          "Sources",
-          "Wind, generators"
+          "Power",
+          "Generated / required"
         ],
         [
-          "Storage",
-          "Batteries"
+          "Charge",
+          "Current / maximum"
         ],
         [
-          "Needs",
-          "Output > machine draw"
+          "More stored",
+          "Battery Capacity"
         ],
         [
-          "Priority",
-          "High"
+          "More at once",
+          "Battery Power"
         ]
       ],
       "related": [
         {
-          "href": "/base-building/automated-production",
-          "label": "Automated Production"
+          "label": "Trace a water shortage",
+          "href": "/base-building/water-problems"
         },
         {
-          "href": "/base-building/best-base-locations",
-          "label": "Best Base Locations"
-        },
-        {
-          "href": "/skills/engineering",
-          "label": "Engineering"
+          "label": "Compare two outpost sites",
+          "href": "/base-building/best-base-locations"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "label": "Power",
+          "url": "https://kenshi.wiki/power",
+          "note": "Order of the generation, demand and charge readings."
+        },
+        {
+          "label": "Well",
+          "url": "https://kenshi.wiki/well",
+          "note": "Workers, electricity and water delivery jobs by tier."
+        },
+        {
+          "label": "Kenshi.zone building records",
+          "url": "https://kenshi.zone/en/buildings",
+          "note": "Independent table of workers and power use for wells and rain collectors."
+        },
+        {
+          "label": "Wind Generator",
+          "url": "https://kenshi.wiki/wind-generator",
+          "note": "Current wind and weather-dependent generation."
+        },
+        {
+          "label": "Small Generator",
+          "url": "https://kenshi.wiki/small-generator",
+          "note": "Fuel use, shop availability and biofuel production."
+        },
+        {
+          "label": "Batteries",
+          "url": "https://kenshi.wiki/batteries-tech",
+          "note": "Bank unlock and surplus storage."
+        },
+        {
+          "label": "Battery Capacity",
+          "url": "https://kenshi.wiki/battery-capacity-tech",
+          "note": "First storage increase per bank."
+        },
+        {
+          "label": "Battery Power",
+          "url": "https://kenshi.wiki/battery-power-tech",
+          "note": "First output increase per bank."
+        }
+      ],
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 research · outpost generation and storage"
     },
     {
       "id": "automated-production",
@@ -490,63 +598,121 @@
     {
       "id": "water-problems",
       "name": "Water Problems",
-      "summary": "Water feeds farms, drink and production. The wrong site makes it the chore that never ends.",
-      "intro": "Water is the quiet killer of ambitious bases. Solve it at the location stage, not after the walls are up.",
+      "summary": "Find out why a farm is dry. Check well staffing, power, hauling jobs and rain collection before building another tank.",
+      "seo": {
+        "title": "Kenshi Water Guide | Wells, Rain Collectors and Dry Farms",
+        "description": "Find out why a farm is dry. Check well staffing, power, hauling jobs and rain collection before building another tank.",
+        "keywords": [
+          "Kenshi",
+          "Water Problems",
+          "Well II",
+          "Well III",
+          "Rain Collector",
+          "Water Tank",
+          "Auto-Haul"
+        ]
+      },
+      "heroAlt": "A character on a ridge with the world map open and the Prospect button at lower right.",
+      "fieldNote": "Check the well and the field on the same trip. Water sitting at the well points you toward a delivery problem.",
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Bases need water for drinking, farming and some production. Water comes from wells over groundwater or from natural water sources, and availability varies enormously by region.</p>"
+          "h": "Who needs water?",
+          "body": "<p>In unmodded Kenshi, squad members have no thirst requirement. Water goes into crops and recipes. If the squad is hungry and the tank is full, check what is ready to harvest or cook.</p><p>For a new outpost, select a character and click <strong>Prospect</strong>. Choose Water to compare well sites. Switch to Fertility for the field, then walk between them. A long haul can tie up the person you need for harvesting.</p>"
         },
         {
-          "h": "Wells & Groundwater",
-          "body": "<p>Wells tap groundwater, and a site's groundwater level sets how much you can draw. A green, wet region supports easy wells; an arid one barely supports any.</p>"
+          "h": "If the well stays empty",
+          "body": "<p>The basic <strong>Well</strong> takes one worker and uses no power. Check that the operator is there and the job is enabled. For a quick test, assign someone who has no competing work and watch for water to appear.</p><p><strong>Well II</strong> and <strong>Well III</strong> pump without an operator. They need 8 and 10 power respectively. Check the relevant Wells research and <a href=\"/base-building/power-systems/\">compare demand with generation</a> before upgrading. A powered pump still leaves you with water to deliver.</p>"
         },
         {
-          "h": "Arid Sites",
-          "body": "<p>Desert bases can survive on minimal water by farming cactus and limiting water-hungry production — but they will always feel water-starved compared to green sites.</p>"
+          "h": "If the well is full but the field is dry",
+          "body": "<p>Try delivering water to the field once by hand. If that works, select the worker, enable Jobs and check the order of the tasks. Hold Shift and right-click a task to assign it as a job. Drag the farm task above routine work that keeps interrupting it.</p><p>If you use a Water Tank, follow the worker after they collect the water. An Auto-Haul job can put it in storage. Check the next trip from storage to the field before adding a second well.</p>"
         },
         {
-          "h": "Planning Ahead",
-          "body": "<p>Check groundwater before settling. A site with rich ore but no water forces a permanent supply problem onto the whole run.</p>"
+          "h": "When will another tank help?",
+          "body": "<p>A <strong>Rain Collector</strong> can supplement a well in wet weather without power or a worker. Research Wells II and then Rain Collector. Acid rain cannot supply it. A Water Tank holds up to 100 Water, but adding storage only helps if you can fill it.</p><p>Try a stock check over one shift. Suppose you start with 18 Water, collect 7 and use 12. That leaves 13. Another identical shift leaves 8. You need 5 more per shift to break even at that pace. Count the same stores each time so a transfer between them never looks like new supply.</p>"
         }
       ],
-      "tip": "Check groundwater level before you build. It is far easier to pick a wet site than to fix a dry one later.",
       "infobox": [
         [
-          "Feeds",
-          "Drink, farms, production"
+          "Manual Well",
+          "1 worker, 0 power"
         ],
         [
-          "Source",
-          "Wells, water bodies"
+          "Well II",
+          "8 power"
         ],
         [
-          "Varies by",
-          "Region groundwater"
+          "Well III",
+          "10 power"
         ],
         [
-          "Decide",
-          "At site selection"
+          "Water Tank",
+          "100 Water"
         ]
       ],
       "related": [
         {
-          "href": "/base-building/best-base-locations",
-          "label": "Best Base Locations"
+          "label": "Check your spare power",
+          "href": "/base-building/power-systems"
         },
         {
-          "href": "/base-building/farming-systems",
-          "label": "Farming Systems"
+          "label": "Budget for a first cactus farm",
+          "href": "/base-building/farming-systems"
         },
         {
-          "href": "/guides/desert-survival",
-          "label": "Desert Survival"
+          "label": "Compare two outpost sites",
+          "href": "/base-building/best-base-locations"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "label": "Water",
+          "url": "https://kenshi.wiki/water",
+          "note": "Production uses and the absence of a thirst requirement."
+        },
+        {
+          "label": "Prospecting",
+          "url": "https://kenshi.wiki/prospecting",
+          "note": "Where to find the survey and how to read resource fields."
+        },
+        {
+          "label": "Well",
+          "url": "https://kenshi.wiki/well",
+          "note": "Workers, electricity and water delivery jobs by tier."
+        },
+        {
+          "label": "Kenshi.zone building records",
+          "url": "https://kenshi.zone/en/buildings",
+          "note": "Independent table of workers and power use for wells and rain collectors."
+        },
+        {
+          "label": "Wells",
+          "url": "https://kenshi.wiki/wells-tech",
+          "note": "Research path for powered wells and rain collection."
+        },
+        {
+          "label": "Jobs",
+          "url": "https://kenshi.wiki/jobs",
+          "note": "Persistent work, task order and hauling to storage."
+        },
+        {
+          "label": "Rain Collector research",
+          "url": "https://kenshi.wiki/rain-collector-tech",
+          "note": "Wells II prerequisite and weather dependence."
+        },
+        {
+          "label": "Rain Collector",
+          "url": "https://kenshi.wiki/rain-collector",
+          "note": "Staffing, power and acid rain exclusion."
+        },
+        {
+          "label": "Water Tank",
+          "url": "https://kenshi.wiki/water-tank",
+          "note": "Capacity and storage function."
+        }
+      ],
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 research · wells, rain and farm supply"
     },
     {
       "id": "multi-base-strategy",
