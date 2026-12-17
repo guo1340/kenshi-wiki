@@ -8,15 +8,15 @@
       "title": "Surviving Your First Week",
       "sub": "Guide",
       "href": "/guides/surviving-first-week",
-      "desc": "Start at The Hub with food and a first aid kit. Test a short copper run before you spend your remaining Cats on gear or another mouth to feed.",
+      "desc": "Start at The Hub with 1,000 Cats. Price a first aid kit and food at the bar, then test a short copper run before hiring a companion.",
       "keywords": [
-        "first week",
         "Wanderer",
         "The Hub",
-        "copper",
+        "copper run",
         "mining",
         "Dried Meat",
-        "survival",
+        "Hobbs",
+        "Basic First Aid Kit",
         "Athletics"
       ]
     },
@@ -100,12 +100,30 @@
     {
       "title": "Avoiding Early Death",
       "sub": "Guide",
-      "href": "/guides/avoiding-early-death"
+      "href": "/guides/avoiding-early-death",
+      "desc": "Carry a First Aid Kit and treat cuts while you can still act. With two people, keep one out of the fight and give each a kit.",
+      "keywords": [
+        "recovery coma",
+        "First Aid Kit",
+        "Medical Supplies",
+        "knockout",
+        "bleeding",
+        "solo rescue"
+      ]
     },
     {
       "title": "Why Running Away Matters",
       "sub": "Guide",
-      "href": "/guides/why-running-away-matters"
+      "href": "/guides/why-running-away-matters",
+      "desc": "Start your retreat before a leg injury costs you speed. Check the slowest runner and use the two-figure movement setting to travel together.",
+      "keywords": [
+        "match speed",
+        "slowest runner",
+        "two running figures",
+        "Athletics",
+        "encumbrance",
+        "retreat"
+      ]
     },
     {
       "title": "Best Beginner Starts",

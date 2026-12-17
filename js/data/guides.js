@@ -9,101 +9,113 @@
       "category": "survival",
       "difficulty": "Beginner",
       "title": "Surviving Your First Week",
-      "tagline": "What can you afford to carry home?",
-      "summary": "Start at The Hub with food and a first aid kit. Test a short copper run before you spend your remaining Cats on gear or another mouth to feed.",
+      "tagline": "Will a copper run pay for the food you use on the way?",
+      "summary": "Start at The Hub with 1,000 Cats. Price a first aid kit and food at the bar, then test a short copper run before hiring a companion.",
       "sections": [
         {
-          "h": "Day one · Split the starting money",
-          "body": "<p>The Wanderer starts alone at <strong>The Hub</strong> with <strong>1,000 Cats</strong>. This plan assumes a Greenlander. Find the Trade Ninjas’ bar before you leave town. Look for Dried Meat there and check traders for a Basic First Aid Kit. If the kit is missing, keep its money aside and keep looking. A solo character who passes out cannot start bandaging a cut.</p><p>Here is a shopping list at the items’ base values. A kit at 200 Cats and two portions of meat at 150 each cost <strong>500 Cats</strong>. You have 500 left. Each portion provides 15 nutrition, so the pair provides 30. Your character eats from their inventory as hunger falls. Check the food left before setting out again. Shop prices and stock can differ.</p>"
+          "h": "Day one · Price the supplies you need",
+          "body": "<p>Choose <strong>Wanderer</strong>. This plan assumes one Greenlander and the usual starting balance of 1,000 Cats. Go to the Trade Ninjas’ bar in <a href=\"/cities/the-hub/\">The Hub</a>. Look for a Basic First Aid Kit and Dried Meat. If the kit is missing, save money for it and check another trader before taking risks.</p><p>Use the prices in your trade window. Suppose a kit costs 80 Cats and each piece of Dried Meat costs 78. Two pieces cost 156 Cats. With the kit, you spend <strong>236 Cats</strong> and have <strong>764 left</strong>. These are example quotes. Substitute your own prices for both items.</p><p>Two full portions hold 15 nutrition each, or 30 in total. Your character eats automatically from their inventory as hunger falls. Check what remains when you set out. If you get cut, <a href=\"/guides/avoiding-early-death/\">treat the wound while you can still act</a>.</p>"
         },
         {
-          "h": "Days two and three · Bring back one load",
-          "body": "<p>Look for a copper outcrop near the gates. Check the path back to the bar. Select your character and right-click the node to mine. Collect one piece, return to a trader and see what the trader will actually pay. Decide whether the next trip is worth making at that price.</p><p>One copper weighs <strong>4 kg</strong>. Suppose you want to add no more than 14 kg of ore, with no backpack discount. Three pieces add 12 kg. A fourth brings you to 16 kg, two over your limit. Take three only if you have room and can still move comfortably. Set this limit for your own route. Your actual speed depends on your character and equipment.</p><p>A light load helps you train Athletics while running. If a patrol cuts across your return path, abandon the mining plan and <a href=\"/guides/anti-bandit-strategies/\">check which bandits are approaching</a>.</p>"
+          "h": "Days two and three · Test a copper run",
+          "body": "<p>Find a copper outcrop near the gates and check your path back to the bar. Select your character and right-click the outcrop to mine. Once you have a piece, select the deposit and open your inventory to collect it. Return to a trader and check the offer for that piece.</p><p>Each piece weighs <strong>4 kg</strong> before backpack discounts. Suppose you set yourself a 14 kg limit for ore alone. Three pieces weigh 12 kg and leave 2 kg to spare. Four weigh 16 kg, which puts you 2 kg over. Take less if you run out of space or start slowing down.</p><p>A light load helps you train Athletics while running. If a patrol blocks the way, leave the remaining ore behind and <a href=\"/guides/anti-bandit-strategies/\">check which bandits are approaching</a>.</p>"
         },
         {
-          "h": "Through day seven · Decide whether to recruit",
-          "body": "<p>Once a return trip pays for the supplies you used, look for recruits in bars. Check the fee and allow for food for both people. If paying would use up your supply money, make another trip first.</p><p>With a second squad member, give each person a kit. Keep one clear of the fight so they can help if the other goes down. If you are still alone, stick to a route you can leave quickly.</p><p>Before scouting farther, try a complete round trip. Can you sell the load, replace what you ate and return with a working kit? If any step fails, fix that step first. A shorter run can be a better choice than a heavier pack.</p>"
+          "h": "By day seven · See what the route pays",
+          "body": "<p>Suppose you ate both portions and still have a working kit. At the example food price you need 156 Cats to replace the meat. If you sold three pieces of copper, each would need to bring in <strong>52 Cats</strong> to cover just that food. Check your actual takings and allow for any medicine you used too.</p><p>Once the route pays for supplies, check the bar for recruits. A hiring fee can leave you short of food for two. If Hobbs is there, show interest in his stories and he can join for free. If you are still alone, stay on a route you can leave quickly. With a companion, carry a kit each and keep one person clear of trouble.</p>"
         }
       ],
       "related": [
         {
           "label": "Treat a downed companion",
-          "href": "/guides/injury-recovery/"
+          "href": "/guides/injury-recovery"
         },
         {
-          "label": "Handle a bandit patrol",
-          "href": "/guides/anti-bandit-strategies/"
+          "label": "Move the squad together",
+          "href": "/guides/why-running-away-matters"
         },
         {
-          "href": "/cities/squin/",
-          "label": "Check the shops in Squin"
+          "label": "Check the shops in Squin",
+          "href": "/cities/squin"
         }
       ],
       "sources": [
         {
-          "label": "Kenshi.zone game starts",
-          "note": "The Wanderer’s starting town, squad size and money.",
-          "url": "https://kenshi.zone/en/game-starts"
+          "label": "Kenshi.zone · Game Starts",
+          "url": "https://kenshi.zone/en/game-starts",
+          "note": "Wanderer starting conditions, race choice and cash."
         },
         {
           "label": "The Hub",
-          "note": "Starting location, bar and nearby copper.",
-          "url": "https://kenshi.wiki/the-hub"
+          "url": "https://kenshi.wiki/the-hub",
+          "note": "The Trade Ninjas’ bar, possible recruits and nearby ore."
         },
         {
-          "label": "Bars",
-          "note": "Food and possible recruits.",
-          "url": "https://kenshi.wiki/bars"
+          "label": "Kenshi.zone · Basic First Aid Kit",
+          "url": "https://kenshi.zone/en/item-basic-first-aid-kit",
+          "note": "Use on wounds, possible sellers and how shop prices are calculated."
         },
         {
-          "label": "Basic First Aid Kit",
-          "note": "Base value and use on organic cuts.",
-          "url": "https://kenshi.wiki/basic-first-aid-kit"
+          "label": "Kenshi.zone · Dried Meat",
+          "url": "https://kenshi.zone/en/item-dried-meat",
+          "note": "Nutrition per piece, vendors and the difference between raw value and price."
         },
         {
-          "label": "Dried Meat",
-          "note": "Base value, nutrition and typical sellers.",
-          "url": "https://kenshi.wiki/dried-meat"
+          "label": "Food",
+          "url": "https://kenshi.wiki/food",
+          "note": "Automatic eating and nutrition."
+        },
+        {
+          "label": "PinDrop · Making money in Kenshi",
+          "url": "https://pindrop.gg/kenshi/guides/make-money",
+          "note": "Mining and selling copper with 1.0.68 data."
         },
         {
           "label": "Copper",
-          "note": "Weight of one piece of ore.",
-          "url": "https://kenshi.wiki/copper"
-        },
-        {
-          "label": "PinDrop mining guide",
-          "note": "Mining and selling copper, using 1.0.68 data.",
-          "url": "https://pindrop.gg/kenshi/guides/make-money"
+          "url": "https://kenshi.wiki/copper",
+          "note": "Ore weight per piece."
         },
         {
           "label": "Athletics",
-          "note": "Running speed and how weight affects training.",
-          "url": "https://kenshi.wiki/athletics"
+          "url": "https://kenshi.wiki/athletics",
+          "note": "Carried weight, training and running speed."
+        },
+        {
+          "label": "Getting Started",
+          "url": "https://kenshi.wiki/getting-started",
+          "note": "Collecting ore, selling it and recruiting in bars."
+        },
+        {
+          "label": "Hobbs",
+          "url": "https://kenshi.wiki/hobbs",
+          "note": "Possible locations and free recruitment through dialogue."
         },
         {
           "label": "Guide to Health",
-          "note": "First aid, bleeding, Medic orders and robotic repairs.",
-          "url": "https://kenshi.wiki/guide-to-health"
+          "url": "https://kenshi.wiki/guide-to-health",
+          "note": "Self-treatment and helping wounded companions."
         }
       ],
-      "fieldNote": "Make the first copper run light enough to turn back the moment the road gets busy.",
       "seo": {
-        "title": "Kenshi First Week at The Hub | Wanderer Start",
-        "description": "Start at The Hub with food and a first aid kit. Test a short copper run before you spend your remaining Cats on gear or another mouth to feed.",
+        "title": "Your First Week in Kenshi | Wanderer Budget and Copper Runs",
+        "description": "Start at The Hub with 1,000 Cats. Price a first aid kit and food at the bar, then test a short copper run before hiring a companion.",
         "keywords": [
           "Kenshi",
-          "first week",
+          "Surviving Your First Week",
           "Wanderer",
           "The Hub",
-          "copper",
+          "copper run",
           "mining",
           "Dried Meat",
-          "survival",
+          "Hobbs",
+          "Basic First Aid Kit",
           "Athletics"
         ]
       },
-      "buildStatus": "Unmodded Kenshi 1.0.x on PC · Wanderer start with one Greenlander · standard town ownership",
-      "lastUpdated": "2026-12-17"
+      "heroAlt": "Two travelers and an animal beside a small fire overlooking a rocky plain.",
+      "fieldNote": "Check your supplies before you leave the bar. A full purse is little help if you fall unconscious with an untreated cut.",
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 reference · Wanderer with one Greenlander, initial town ownership and example shop prices"
     },
     {
       "id": "escaping-slavery",
@@ -591,89 +603,175 @@
       "category": "survival",
       "difficulty": "Beginner",
       "title": "Avoiding Early Death",
-      "tagline": "Most early runs do not end in a heroic last stand. They end in a careless fight that never had to happen.",
-      "summary": "Stay near guards, never travel alone, route around your race's enemies, and accept that retreat is a win.",
+      "tagline": "If your scout falls, who can still use the first aid kit?",
+      "summary": "Carry a First Aid Kit and treat cuts while you can still act. With two people, keep one out of the fight and give each a kit.",
       "sections": [
         {
-          "h": "Stay Near Safety",
-          "body": "<p>For the early game, keep your squad within reach of a guarded town. Town guards turn most dangerous encounters into survivable ones.</p>"
+          "h": "Before you leave town",
+          "body": "<p>Check your inventory for a <strong>First Aid Kit</strong> with charges left. The trade good called <strong>Medical Supplies</strong> cannot bandage anyone. This plan assumes human characters with no robotic limbs.</p><p>If you travel alone, pick a landmark on the way out where you can still turn back. If a patrol starts closing off that route, <a href=\"/guides/why-running-away-matters/\">leave while you can still run</a>. A leg injury can slow you to a crawl.</p>"
         },
         {
-          "h": "Never Travel Alone",
-          "body": "<p>A solo character who goes down is finished — eaten, enslaved or bled out. A second character can fight on or drag them clear. Recruit early.</p>"
+          "h": "If you get hit while alone",
+          "body": "<p>Press <strong>Space</strong> to pause. Arrows on the blood bar mean you are bleeding. Check the head, chest and stomach for cuts even if the arrows disappear. Bleeding can stop while a deep cut continues to worsen.</p><p>As soon as you can break away, select your character, hold the right mouse button over their portrait and choose <strong>First Aid</strong>. Let treatment finish and check the wounds again. Once unconscious, you cannot start treating yourself.</p>"
         },
         {
-          "h": "Respect The Map",
-          "body": "<p>Regions and factions are not balanced for a fresh squad. Route around predator zones and your race's faction enemies until you are strong enough to cross them.</p>"
+          "h": "When a knockout is survivable",
+          "body": "<p>Suppose your scout goes down with only stun damage and no bleeding. Stun damage heals on its own, even while the scout is unconscious. Watch for new threats, but a knockout alone gives you no reason to abandon the run.</p><p>Now suppose the scout has a worsening chest cut. If it takes the chest below the character’s knockout threshold, a <strong>recovery coma</strong> can last until the vital parts are back above zero. Waiting out the timer leaves that cut untreated.</p>"
         },
         {
-          "h": "Retreat Is A Win",
-          "body": "<p>The single biggest cause of early death is fighting something you should have walked away from. If in doubt, leave. The run continuing is the only victory that matters.</p>"
+          "h": "Keep a rescuer in reserve",
+          "body": "<p>Imagine two travelers with two kits. If the scout carries both and falls, the other traveler has none on hand. Split the kits before scouting so the person who stays back can start treatment as soon as they reach the scout.</p><p>Check where the attackers went before sending in your helper. Select the helper and give the First Aid order on the scout. If both travelers fall unconscious, neither can give that order. Once the wounds are bandaged, <a href=\"/guides/injury-recovery/\">decide where to rest</a>.</p>"
         }
       ],
       "related": [
         {
-          "href": "/guides/surviving-first-week",
-          "label": "Surviving Your First Week"
+          "label": "Plan around a bandit patrol",
+          "href": "/guides/anti-bandit-strategies"
         },
         {
-          "href": "/guides/why-running-away-matters",
-          "label": "Why Running Away Matters"
+          "label": "Avoid a Beak Thing nest",
+          "href": "/guides/avoiding-beak-things"
         },
         {
-          "href": "/guides/anti-bandit-strategies",
-          "label": "Anti-Bandit Strategies"
+          "label": "Budget for medicine and food",
+          "href": "/guides/surviving-first-week"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity",
-        "steamGuides"
-      ]
+        {
+          "label": "Medical Items",
+          "url": "https://kenshi.wiki/medical-items",
+          "note": "First Aid Kits, charges and the trade good with a similar name."
+        },
+        {
+          "label": "Controls",
+          "url": "https://kenshi.wiki/controls",
+          "note": "Pause, portrait selection and the right-click menu."
+        },
+        {
+          "label": "Guide to Health",
+          "url": "https://kenshi.wiki/guide-to-health",
+          "note": "Blood bar, self-treatment and first aid on a companion."
+        },
+        {
+          "label": "Damage",
+          "url": "https://kenshi.wiki/damage",
+          "note": "Stun recovery, worsening cuts and the knockout threshold."
+        },
+        {
+          "label": "Kenshi.zone · Medical System",
+          "url": "https://kenshi.zone/en/medical",
+          "note": "Clotting, bandaging and vital injuries."
+        },
+        {
+          "label": "Lo-Fi Games · Kenshi on Steam",
+          "url": "https://store.steampowered.com/app/233860/Kenshi/",
+          "note": "Leg injuries and loss of consciousness from bleeding."
+        }
+      ],
+      "seo": {
+        "title": "Avoiding Early Death in Kenshi | Solo First Aid and Rescue",
+        "description": "Carry a First Aid Kit and treat cuts while you can still act. With two people, keep one out of the fight and give each a kit.",
+        "keywords": [
+          "Kenshi",
+          "Avoiding Early Death",
+          "recovery coma",
+          "First Aid Kit",
+          "Medical Supplies",
+          "knockout",
+          "bleeding",
+          "solo rescue"
+        ]
+      },
+      "heroAlt": "A squad fights long-necked creatures while the health panel shows Bleeding.",
+      "fieldNote": "Before a scouting trip, select the person staying behind and check their inventory. Can they treat a wound without borrowing anything?",
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 reference · Default controls and human characters without robotic limbs"
     },
     {
       "id": "why-running-away-matters",
       "category": "survival",
       "difficulty": "Beginner",
       "title": "Why Running Away Matters",
-      "tagline": "Kenshi does not reward courage. It rewards judgement — and judgement often says run.",
-      "summary": "Retreat preserves the run, trains Athletics, and turns losing fights into survivable ones. It is a skill, not a shame.",
+      "tagline": "Can the last person in line get away?",
+      "summary": "Start your retreat before a leg injury costs you speed. Check the slowest runner and use the two-figure movement setting to travel together.",
       "sections": [
         {
-          "h": "Running Is A Mechanic",
-          "body": "<p>Kenshi is designed around the option to retreat. Enemies you cannot beat today can be avoided, outrun, or fought later when your squad is stronger.</p>"
+          "h": "Test the return trip with a full pack",
+          "body": "<p>A scout who easily outruns trouble on the way out may struggle on the way back. Athletics affects maximum running speed, but a heavy load can slow you down. A bad leg wound can turn a sprint into a limp or a crawl.</p><p>Before taking another load, try a short run on clear ground with everyone carrying their share. If someone falls behind, check their legs and encumbrance. Leave some cargo behind and try again if weight is the problem.</p>"
         },
         {
-          "h": "Athletics Makes It Possible",
-          "body": "<p>Retreat only works if you are fast enough. Train Athletics early and keep encumbrance low so your squad can actually escape what it cannot beat.</p>"
+          "h": "Set the pace before contact",
+          "body": "<p>Select the travelers together. On the lower right, cycle the movement button until it shows <strong>two running figures</strong>. This asks the group to match the slowest member. Right-click clear ground to move them together.</p><p>Watch the rear of the group. Players report that a hit or a split around terrain can separate runners even with this setting. If that happens, pause with <strong>Space</strong>, find the straggler and give a fresh move order toward a clear meeting point.</p>"
         },
         {
-          "h": "When To Run",
-          "body": "<p>Run when you are outnumbered with no guards near, when a predator appears, or when a fight is going badly and a character is close to going down.</p>"
+          "h": "Can both runners pull ahead?",
+          "body": "<p>Imagine a straight chase at exact, constant speeds. Your scout can run at 21 mph, your hauler at 17 mph and the pursuer at 18 mph. The scout could pull ahead alone, but at the hauler’s pace the gap shrinks at <strong>1 mph</strong>.</p><p>At 18 mph the pair would keep the same lead. At 19 mph they would widen the gap at 1 mph. These are example speeds. A rounded display, a corner or a fresh injury can change what you see in play.</p><p>If the gap is shrinking, look for another way out before the enemy reaches you. If someone goes down, check <a href=\"/guides/avoiding-early-death/\">who can get back to help</a>.</p>"
         },
         {
-          "h": "Failing Forward",
-          "body": "<p>Even a lost fight is progress if everyone survives — Toughness rises, lessons are learned. The unrecoverable loss is the squad that should have run and did not.</p>"
+          "h": "Train between trips",
+          "body": "<p>Choose a familiar stretch of open ground and run it at full speed with a light inventory. Running trains Athletics, and encumbrance reduces the training benefit. Save the loaded run for checking whether the squad can travel together.</p>"
         }
       ],
       "related": [
         {
-          "href": "/skills/athletics",
-          "label": "Athletics"
+          "label": "Recognize a bandit encounter",
+          "href": "/guides/anti-bandit-strategies"
         },
         {
-          "href": "/skills/toughness",
-          "label": "Toughness"
+          "label": "Detour around fast predators",
+          "href": "/guides/avoiding-beak-things"
         },
         {
-          "href": "/guides/avoiding-early-death",
-          "label": "Avoiding Early Death"
+          "label": "Check visibility on a night route",
+          "href": "/guides/night-travel"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "Lo-Fi Games · Kenshi on Steam",
+          "url": "https://store.steampowered.com/app/233860/Kenshi/",
+          "note": "Leg injuries and their effect on travel."
+        },
+        {
+          "label": "Athletics",
+          "url": "https://kenshi.wiki/athletics",
+          "note": "Running speed, training, encumbrance and rounded speed readings."
+        },
+        {
+          "label": "Controls",
+          "url": "https://kenshi.wiki/controls",
+          "note": "Group selection, ground movement and pausing."
+        },
+        {
+          "label": "Steam players · Matching travel speed",
+          "url": "https://steamcommunity.com/app/233860/discussions/0/1795152172930637700/",
+          "note": "The two-figure setting and the slowest runner."
+        },
+        {
+          "label": "Steam players · Keeping a squad together",
+          "url": "https://steamcommunity.com/app/233860/discussions/0/3828666283444848918/",
+          "note": "Reports of separation after a hit or on different paths."
+        }
+      ],
+      "seo": {
+        "title": "Running Away in Kenshi | How to Match Squad Speed",
+        "description": "Start your retreat before a leg injury costs you speed. Check the slowest runner and use the two-figure movement setting to travel together.",
+        "keywords": [
+          "Kenshi",
+          "Why Running Away Matters",
+          "match speed",
+          "slowest runner",
+          "two running figures",
+          "Athletics",
+          "encumbrance",
+          "retreat"
+        ]
+      },
+      "heroAlt": "A traveler looks across rocky hills with the world map open on the left.",
+      "fieldNote": "A good test route ends where you can see the whole group. Check who arrives last before you add more cargo.",
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 reference · Default controls, group movement on foot and illustrative speeds"
     },
     {
       "id": "best-beginner-starts",
