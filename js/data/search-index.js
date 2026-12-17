@@ -8,17 +8,16 @@
       "title": "Surviving Your First Week",
       "sub": "Guide",
       "href": "/guides/surviving-first-week",
-      "desc": "First week survival plan covering safe towns, Athletics, copper income, food, first aid, recruits, early base-building mistakes, and when to leave town.",
+      "desc": "Start at The Hub with food and a first aid kit. Test a short copper run before you spend your remaining Cats on gear or another mouth to feed.",
       "keywords": [
         "first week",
-        "beginner survival",
-        "Athletics",
-        "Squin",
+        "Wanderer",
         "The Hub",
-        "copper mining",
-        "base building too early",
-        "food",
-        "first aid"
+        "copper",
+        "mining",
+        "Dried Meat",
+        "survival",
+        "Athletics"
       ]
     },
     {
@@ -34,7 +33,17 @@
     {
       "title": "Anti-Bandit Strategies",
       "sub": "Guide",
-      "href": "/guides/anti-bandit-strategies"
+      "href": "/guides/anti-bandit-strategies",
+      "desc": "For a patrol near The Hub, check the faction and your route back to the bar. A Dust Bandit road toll and an outpost demand are separate decisions.",
+      "keywords": [
+        "anti-bandit strategies",
+        "Dust Bandits",
+        "Starving Bandits",
+        "road toll",
+        "Bandit Demands",
+        "The Hub",
+        "outpost"
+      ]
     },
     {
       "title": "Night Travel Guide",
@@ -44,7 +53,18 @@
     {
       "title": "Injury Recovery Guide",
       "sub": "Guide",
-      "href": "/guides/injury-recovery"
+      "href": "/guides/injury-recovery",
+      "desc": "Check the blood bar first. Bandage organic cuts, repair damaged robotic parts and choose a bed based on what is still keeping the patient down.",
+      "keywords": [
+        "injury recovery",
+        "blood loss",
+        "bleeding",
+        "Medic",
+        "camp bed",
+        "Skeleton Repair Kit",
+        "First Aid",
+        "bandages"
+      ]
     },
     {
       "title": "How To Avoid Beak Things",

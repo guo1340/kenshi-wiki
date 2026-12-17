@@ -9,85 +9,101 @@
       "category": "survival",
       "difficulty": "Beginner",
       "title": "Surviving Your First Week",
-      "tagline": "Your first week is not about winning. It is about not dying for reasons you could have avoided.",
-      "summary": "Pick a safe town, earn starting cash, train Athletics, recruit a second body, and delay risky goals until the squad can survive being knocked down.",
+      "tagline": "What can you afford to carry home?",
+      "summary": "Start at The Hub with food and a first aid kit. Test a short copper run before you spend your remaining Cats on gear or another mouth to feed.",
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>The first week in Kenshi is not a heroic opening act. It is a survival test. Your real goal is to build a small safety net: a town you can retreat to, enough cats for food and first aid, enough Athletics to leave bad fights, and at least one backup character who can rescue the person who gets knocked out.</p><p>A strong first week usually looks boring on paper. You mine a little copper, loot bandits after guards finish them, buy food before you need it, sleep off injuries, and scout routes instead of charging into them. That is not wasted time. It is the foundation that lets the rest of the run become interesting instead of ending in a ditch outside The Hub.</p><p>Think of week one as building four kinds of insurance. Money insures you against hunger and missing medical supplies. Athletics insures you against bad fights. A second squad member insures you against unconsciousness. Familiar routes insure you against wandering into a biome that is technically nearby but functionally lethal. If all four are improving, the run is healthy even if nobody has won a glorious duel yet.</p><p>The best beginner mindset is conservative, not passive. You are not hiding forever. You are choosing fights and trips that teach something without gambling the entire save. Getting beaten by Hungry Bandits near guards is useful. Getting eaten by Beak Things in Vain because you wanted to see the map is just donating limbs to the ecosystem.</p>"
+          "h": "Day one · Split the starting money",
+          "body": "<p>The Wanderer starts alone at <strong>The Hub</strong> with <strong>1,000 Cats</strong>. This plan assumes a Greenlander. Find the Trade Ninjas’ bar before you leave town. Look for Dried Meat there and check traders for a Basic First Aid Kit. If the kit is missing, keep its money aside and keep looking. A solo character who passes out cannot start bandaging a cut.</p><p>Here is a shopping list at the items’ base values. A kit at 200 Cats and two portions of meat at 150 each cost <strong>500 Cats</strong>. You have 500 left. Each portion provides 15 nutrition, so the pair provides 30. Your character eats from their inventory as hunger falls. Check the food left before setting out again. Shop prices and stock can differ.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Kenshi teaches through consequences. A bad fight can become training, but only if someone survives long enough to heal. A starving squad can technically keep walking, but every fight becomes worse. A new base can technically be built on day two, but raids, taxes, food shortages and travel time can turn it into a slow disaster.</p><p>Most beginner frustration comes from treating Kenshi like a normal RPG. You do not need to clear enemies near the starter town. You do not need to build a base immediately. You do not need to win early fights. You need to stay alive, learn the map, and let small failures improve your characters instead of wiping them.</p><p>This is also why early goals should be modest. Kenshi has many exciting long-term plans: founding a city, hunting ancient labs, fighting major factions, running hashish, building a robot economy, or raising a squad of martial artists. All of those become easier once your squad can move quickly, heal reliably, and survive a defeat. If you skip that foundation, every ambitious plan becomes fragile.</p><p>The first week also sets your habits. Players who learn to scout, retreat, carry medicine, and recover properly tend to enjoy Kenshi much more than players who reload every loss. The game becomes richer when defeat is part of the story instead of something you treat as failure.</p>"
+          "h": "Days two and three · Bring back one load",
+          "body": "<p>Look for a copper outcrop near the gates. Check the path back to the bar. Select your character and right-click the node to mine. Collect one piece, return to a trader and see what the trader will actually pay. Decide whether the next trip is worth making at that price.</p><p>One copper weighs <strong>4 kg</strong>. Suppose you want to add no more than 14 kg of ore, with no backpack discount. Three pieces add 12 kg. A fourth brings you to 16 kg, two over your limit. Take three only if you have room and can still move comfortably. Set this limit for your own route. Your actual speed depends on your character and equipment.</p><p>A light load helps you train Athletics while running. If a patrol cuts across your return path, abandon the mining plan and <a href=\"/guides/anti-bandit-strategies/\">check which bandits are approaching</a>.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>For a safe first week, use a town as your anchor. The Hub works as a rough start, but Squin is often a better early base because guards, shops and nearby resources make recovery easier. Mine copper when you need money, but do not turn the whole game into a mining simulator. Use mining as a starter income, not as your identity.</p><p>Buy first aid kits early. Keep food on every organic character. Let Hungry Bandits or Dust Bandits chase you toward guards if you need training or loot. If a fight looks close, run before your squad is fully surrounded. If one character goes down, have another character pick them up and carry them to a bed. That rescue loop is one of the most important habits a new player can learn.</p><p>A good first-week route is simple: settle near a guarded town, earn starter cats, recruit one cheap companion, train Athletics through travel, loot safe battlefield leftovers, and only then start exploring nearby regions like the Border Zone or safer Shek territory.</p><p>On day one, check your food, nearby shops, and local guards before you start wandering. If you begin near The Hub, mine copper only long enough to buy food and a basic medkit, then consider moving toward Squin for better recovery options. If you start elsewhere, find the nearest settlement and learn which faction controls it before you assume it is safe.</p><p>Your first recruit does not need to be perfect. Their job is to rescue, carry supplies, heal wounds, and keep the run alive if your main character gets folded. A mediocre recruit with a medkit is often more valuable than a lone character with slightly better stats. Once you have two bodies, split risk carefully: one character can mine or loot while the other stays mobile enough to help.</p><p>When you travel, zoom out and watch the horizon. Pause often. Check patrol direction. Give predators and large squads a wide path. If enemies start chasing you, do not wait until they are on top of you to decide. Click toward guards, roads, or terrain that buys time. Most early disasters become survivable if you start running ten seconds earlier.</p>"
-        },
-        {
-          "h": "Strengths",
-          "body": "<p>The cautious first-week approach is reliable because it gives you multiple escape valves. Town guards cover fights you cannot win. Beds shorten recovery. Shops solve food and medicine problems. A second character prevents a single knockout from becoming a death spiral. Athletics training makes every later plan safer, from trading to smuggling to exploration.</p><p>This approach also teaches Kenshi's real rhythm. You learn that losing a fight is acceptable, that overconfidence kills more squads than weak stats, and that travel planning matters as much as combat planning.</p><p>Another strength of this opening is flexibility. It works for wanderer starts, roleplay starts, solo runs, and ordinary beginner playthroughs. You can pivot into trading, stealth, combat training, faction work, or base-building once the squad has enough stability. You are not locking yourself into copper mining or guard baiting forever. You are buying the freedom to choose later.</p><p>It also avoids the common trap of over-specialising too early. A squad that only mines is rich but helpless. A squad that only fights is often broke and starving. A squad that only sneaks may panic when a fight becomes unavoidable. A balanced first week gives you a little money, a little movement, a little toughness, and a little map knowledge.</p>"
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The downside is that safe play can feel slow. Copper mining near town is useful, but it is not the whole game. If you spend ten hours mining because it feels safe, you may end up bored before Kenshi opens up. The other weakness is false confidence: after a few guard-assisted wins, beginners often assume their squad is stronger than it is and walk straight into Beak Things, Skinner's Roam, the Swamp, or faction territory that does not tolerate them.</p><p>Use the safe start to prepare for risk, not to avoid risk forever.</p><p>The other weakness is that safe towns can create bad instincts. Guards are useful teachers, but they can also make you lazy. If every fight is solved by sprinting to the gate, you may not learn formation, retreat timing, medical triage, or how quickly a wounded character collapses under weight. Use guards as backup, then slowly test fights farther from town as your squad improves.</p><p>This approach also does not solve faction-specific danger. A human male may feel comfortable near the Holy Nation while a Skeleton or non-human squad has a very different experience. United Cities territory can be profitable, but slavery and poverty checks make mistakes expensive. Always adapt the first-week plan to who your squad is and whose land you are crossing.</p>"
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Community advice is fairly consistent on the first week: run often, train Athletics early, keep food and first aid on hand, and use towns as safety nets. Steam discussions often recommend copper mining near a town as the safest first income, while Reddit threads frequently warn that early base-building is where new players get punished hardest.</p><p>The debated part is how long to stay safe. Some players enjoy the slow copper-and-training opening. Others argue that Kenshi is best when you accept messy failures and start traveling earlier. My recommendation is to do enough safe work to avoid random death, then leave town before the opening becomes a chore.</p><p>There is also a long-running community split around mining. Many veterans recommend copper because it is predictable and easy to understand. Others warn that too much mining teaches new players to grind instead of explore. Both sides are right in context. Mine enough to stabilise. Stop once you can afford food, medicine, a bed, and maybe a recruit. After that, travel, loot, trade, train, and let the world teach you.</p><p>Base-building advice is even more unanimous: delay it unless you deliberately want pressure. Experienced players often suggest buying a town house first because it gives storage and research access without raids. A wilderness base is fun, but it turns Kenshi into logistics, farming, defense, power, water, and tax management all at once. That is a lot to learn while your squad still loses to local bandits.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>The biggest mistake is fighting fair. Kenshi is not fair, and you should not be either. Pull enemies to guards, retreat from bad terrain, use doors and gates, and let enemies bleed themselves out before looting them.</p><p>Another common mistake is building a base too early. A base creates raids, taxes, food pressure, logistics problems and defense obligations. For most new players, buying a house in town is a better first step than planting a settlement in the wilderness.</p><p>Other early mistakes include carrying too much weight before Athletics is trained, recruiting more mouths than you can feed, ignoring injuries, sending everyone into the same fight, and exploring predator regions before you can outrun the predators.</p><p>A subtler mistake is ignoring encumbrance. New players often carry every weapon, every piece of junk, and every stack of ore they can find. That trains Strength, but it also makes escaping much harder. Use weight deliberately. If you are traveling through danger, move light. If you are training Strength near safety, carry heavy loads where rescue is possible.</p><p>Another mistake is treating unconscious characters as helpless background scenery. They are urgent. Check whether they are bleeding, whether enemies are still nearby, and whether someone can carry them. Field medicine saves lives, but beds save time. If a character is badly wounded and you can afford a bed, use it.</p><p>Finally, do not recruit faster than your income. More squad members mean more food, more medical supplies, more gear, and more bodies to rescue. A small squad you can feed is stronger than a large hungry group with no plan.</p>"
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>If this is your first run, I recommend a small, disciplined opening. Keep your squad to one to three characters. Stay near Squin, The Hub or another guarded settlement. Train Athletics naturally by walking between safe locations. Make money through copper, battlefield loot and small trade runs. Buy food before hunger becomes urgent. Buy beds or rent them when wounds are serious.</p><p>Do not build a permanent base in week one unless you specifically want chaos. Do not chase high-value ruins until you understand the route. Do not measure progress by victories. Measure it by whether your squad is faster, tougher, better supplied and less dependent on luck than it was yesterday.</p><p>A practical first-week checklist looks like this: buy or loot food, buy at least one first aid kit, earn a few thousand cats, recruit one backup character, train Athletics through safe travel, learn one or two nearby towns, and avoid founding a base. If you can do that, you are ready to start choosing a direction.</p><p>For combat, start with controlled losses. Let weak enemies hurt you near safety. Heal properly. Repeat when recovered. Do not chase toughness by getting eaten, enslaved accidentally, or beaten somewhere nobody can rescue you. Toughness is powerful because surviving defeat makes future defeats less dangerous, but the key word is surviving.</p><p>For exploration, pick one nearby goal at a time. Visit Squin. Scout the Border Zone. Learn which roads have patrols. Watch Beak Things from a distance before pretending you can fight them. Kenshi rewards curiosity, but it rewards prepared curiosity much more than blind wandering.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>After this guide, read <a href=\"/guides/avoiding-early-death\">Avoiding Early Death</a> for survival habits, <a href=\"/guides/best-beginner-starts\">Best Beginner Starts</a> for safer openings, <a href=\"/guides/training-safely\">Training Safely</a> for early stat growth, <a href=\"/guides/best-money-making-methods\">Best Money Making Methods</a> for income options, <a href=\"/guides/why-running-away-matters\">Why Running Away Matters</a> for the most important Kenshi habit, and <a href=\"/base-building/best-base-locations\">Best Base Locations</a> once you are actually ready to settle.</p><p>If you are still in the first few hours, prioritise <a href=\"/guides/avoiding-early-death\">Avoiding Early Death</a> and <a href=\"/guides/why-running-away-matters\">Why Running Away Matters</a>. If you have a stable squad, move into <a href=\"/guides/training-safely\">Training Safely</a>, <a href=\"/guides/melee-combat-basics\">Melee Combat Basics</a>, and <a href=\"/guides/squad-formation\">Squad Formation Guide</a>. If money is the problem, use <a href=\"/guides/best-money-making-methods\">Best Money Making Methods</a> before committing to a base.</p>"
+          "h": "Through day seven · Decide whether to recruit",
+          "body": "<p>Once a return trip pays for the supplies you used, look for recruits in bars. Check the fee and allow for food for both people. If paying would use up your supply money, make another trip first.</p><p>With a second squad member, give each person a kit. Keep one clear of the fight so they can help if the other goes down. If you are still alone, stick to a route you can leave quickly.</p><p>Before scouting farther, try a complete round trip. Can you sell the load, replace what you ate and return with a working kit? If any step fails, fix that step first. A shorter run can be a better choice than a heavier pack.</p>"
         }
       ],
       "related": [
         {
-          "href": "/cities/squin",
-          "label": "Squin"
+          "label": "Treat a downed companion",
+          "href": "/guides/injury-recovery/"
         },
         {
-          "href": "/guides/avoiding-early-death",
-          "label": "Avoiding Early Death"
+          "label": "Handle a bandit patrol",
+          "href": "/guides/anti-bandit-strategies/"
         },
         {
-          "href": "/guides/best-beginner-starts",
-          "label": "Best Beginner Starts"
-        },
-        {
-          "href": "/guides/training-safely",
-          "label": "Training Safely"
-        },
-        {
-          "href": "/guides/best-money-making-methods",
-          "label": "Best Money Making Methods"
-        },
-        {
-          "href": "/guides/why-running-away-matters",
-          "label": "Why Running Away Matters"
-        },
-        {
-          "href": "/base-building/best-base-locations",
-          "label": "Best Base Locations"
-        },
-        {
-          "href": "/skills/athletics",
-          "label": "Athletics"
+          "href": "/cities/squin/",
+          "label": "Check the shops in Squin"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity",
-        "steamGuides"
-      ]
+        {
+          "label": "Kenshi.zone game starts",
+          "note": "The Wanderer’s starting town, squad size and money.",
+          "url": "https://kenshi.zone/en/game-starts"
+        },
+        {
+          "label": "The Hub",
+          "note": "Starting location, bar and nearby copper.",
+          "url": "https://kenshi.wiki/the-hub"
+        },
+        {
+          "label": "Bars",
+          "note": "Food and possible recruits.",
+          "url": "https://kenshi.wiki/bars"
+        },
+        {
+          "label": "Basic First Aid Kit",
+          "note": "Base value and use on organic cuts.",
+          "url": "https://kenshi.wiki/basic-first-aid-kit"
+        },
+        {
+          "label": "Dried Meat",
+          "note": "Base value, nutrition and typical sellers.",
+          "url": "https://kenshi.wiki/dried-meat"
+        },
+        {
+          "label": "Copper",
+          "note": "Weight of one piece of ore.",
+          "url": "https://kenshi.wiki/copper"
+        },
+        {
+          "label": "PinDrop mining guide",
+          "note": "Mining and selling copper, using 1.0.68 data.",
+          "url": "https://pindrop.gg/kenshi/guides/make-money"
+        },
+        {
+          "label": "Athletics",
+          "note": "Running speed and how weight affects training.",
+          "url": "https://kenshi.wiki/athletics"
+        },
+        {
+          "label": "Guide to Health",
+          "note": "First aid, bleeding, Medic orders and robotic repairs.",
+          "url": "https://kenshi.wiki/guide-to-health"
+        }
+      ],
+      "fieldNote": "Make the first copper run light enough to turn back the moment the road gets busy.",
+      "seo": {
+        "title": "Kenshi First Week at The Hub | Wanderer Start",
+        "description": "Start at The Hub with food and a first aid kit. Test a short copper run before you spend your remaining Cats on gear or another mouth to feed.",
+        "keywords": [
+          "Kenshi",
+          "first week",
+          "Wanderer",
+          "The Hub",
+          "copper",
+          "mining",
+          "Dried Meat",
+          "survival",
+          "Athletics"
+        ]
+      },
+      "buildStatus": "Unmodded Kenshi 1.0.x on PC · Wanderer start with one Greenlander · standard town ownership",
+      "lastUpdated": "2026-12-17"
     },
     {
       "id": "escaping-slavery",
@@ -182,45 +198,99 @@
       "category": "survival",
       "difficulty": "Beginner",
       "title": "Anti-Bandit Strategies",
-      "tagline": "Bandits are weak one at a time. They make sure it is never one at a time.",
-      "summary": "Use town guards, fight at chokepoints, never get surrounded, and let numbers — yours or the guards' — do the work.",
+      "tagline": "Can your slowest fighter make it back to the bar?",
+      "summary": "For a patrol near The Hub, check the faction and your route back to the bar. A Dust Bandit road toll and an outpost demand are separate decisions.",
       "sections": [
         {
-          "h": "Understand The Threat",
-          "body": "<p>Most bandits — Hungry Bandits, Dust Bandits — are individually weak but attack in packs. The danger is being surrounded, not being outmatched.</p>"
+          "h": "On the road · Can the whole squad get away?",
+          "body": "<p>Pause with <strong>Space</strong> and check your slowest character. A leg wound can turn a run into a crawl. A heavy load can also cut movement speed. If one miner is carrying all the ore, leave the next load behind and choose a route that the injured person can manage.</p><p>Near The Hub, aim for the Trade Ninjas’ bar if you have a clear path. The guards there often attack bandits near their property. Reaching the town gate alone is no guarantee of help. If the patrol already stands between you and the bar, detour before you close the gap.</p>"
         },
         {
-          "h": "Fight Near Guards",
-          "body": "<p>The simplest anti-bandit tactic is to lead them to a guarded town. Town guards will join the fight, turning a dangerous swarm into safe combat XP.</p>"
+          "h": "Starving Bandits · Protect the next meal",
+          "body": "<p>These groups can overwhelm a lone traveler. The community references describe both attacks and requests for money. Keep your retreat open instead of waiting for a conversation.</p><p>If you go down, Starving Bandits can take food from an unconscious character. Once you can move, <a href=\"/guides/injury-recovery/\">check your wounds</a> and reopen your inventory. If your rations are gone, shorten the trip and head for a food seller.</p>"
         },
         {
-          "h": "Use Chokepoints",
-          "body": "<p>Gates, doorways and narrow terrain force bandits to engage a few at a time. A single good blocker at a chokepoint can hold a whole pack.</p>"
+          "h": "Dust Bandits · Read the toll dialogue",
+          "body": "<p>A Dust Bandit patrol leader may demand money. In the documented road encounter, an offer of <strong>300 Cats</strong> can lead to another demand. An offer of <strong>500 Cats</strong> can end the encounter when the speaker has no backpack equipped. Wearing one can prompt the leader to demand more. Check the next line before sending the squad past.</p><p>Suppose you have 820 Cats and want to keep 350 for food and treatment. You can spend 470. Paying 500 would leave 320, which is 30 below your reserve. If you see the patrol early enough, take a different road. A smaller offer could still leave you facing the same group.</p>"
         },
         {
-          "h": "Know When To Run",
-          "body": "<p>If the pack is too large and no guards are near, leave. A fed, rested squad outruns most bandits — losing the fight you never had costs nothing.</p>"
+          "h": "At an outpost · Budget for a second visit",
+          "body": "<p>The <strong>Bandit Demands</strong> event can bring a Dust Bandit party to a nearby player outpost. Talk to the War Leader. The documented demand is 2,000 Cats. Refusing or ignoring it can bring an assault. Paying can lead to another visit.</p><p>If you plan to pay twice, set aside 4,000 Cats. With 3,500 available, you can cover the first visit but will be 500 short on the next unless you earn more. Use this budget only if a second demand arrives. Check the event in your own save for timing.</p>"
         }
       ],
       "related": [
         {
-          "href": "/regions/border-zone",
-          "label": "The Border Zone"
+          "label": "Rebuild your food and medicine budget",
+          "href": "/guides/surviving-first-week/"
         },
         {
-          "href": "/guides/squad-formation",
-          "label": "Squad Formation Guide"
+          "label": "Check wounds after a knockout",
+          "href": "/guides/injury-recovery/"
         },
         {
-          "href": "/cities/squin",
-          "label": "Squin"
+          "label": "Scout the route to an outpost",
+          "href": "/guides/best-base-locations/"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity",
-        "steamGuides"
-      ]
+        {
+          "label": "Starving Bandits",
+          "note": "Group attacks, requests for money and food looting.",
+          "url": "https://kenshi.wiki/starving-bandits"
+        },
+        {
+          "label": "Dust Bandits",
+          "note": "Road dialogue and the speaker’s backpack.",
+          "url": "https://kenshi.wiki/dust-bandits"
+        },
+        {
+          "label": "Kenshi.zone Dust Bandit notes",
+          "note": "Dialogue checks for the two offers and the separate base demand.",
+          "url": "https://kenshi.zone/en/dust-bandits"
+        },
+        {
+          "label": "Bandit Demands",
+          "note": "War Leader, payment, repeat visits and refusal.",
+          "url": "https://kenshi.wiki/bandit-demands"
+        },
+        {
+          "label": "Trade Ninjas",
+          "note": "The bar in The Hub and how its guards respond to bandits.",
+          "url": "https://kenshi.wiki/trade-ninjas"
+        },
+        {
+          "label": "Encumbrance",
+          "note": "How gear and carried loads affect speed. This community entry is unfinished.",
+          "url": "https://kenshi.wiki/encumbrance"
+        },
+        {
+          "label": "Controls",
+          "note": "Default pause key. Bindings can be changed.",
+          "url": "https://kenshi.wiki/controls"
+        },
+        {
+          "label": "Kenshi on Steam",
+          "note": "Lo-Fi Games on injuries, movement and blood loss.",
+          "url": "https://store.steampowered.com/app/233860/Kenshi/"
+        }
+      ],
+      "fieldNote": "After a knockout, check your food supply before picking up the next load of ore.",
+      "seo": {
+        "title": "Kenshi Bandit Guide | Road Tolls and Outpost Demands",
+        "description": "For a patrol near The Hub, check the faction and your route back to the bar. A Dust Bandit road toll and an outpost demand are separate decisions.",
+        "keywords": [
+          "Kenshi",
+          "anti-bandit strategies",
+          "Dust Bandits",
+          "Starving Bandits",
+          "road toll",
+          "Bandit Demands",
+          "The Hub",
+          "outpost"
+        ]
+      },
+      "buildStatus": "Unmodded Kenshi 1.0.x on PC · Border Zone · standard factions and default controls",
+      "lastUpdated": "2026-12-17"
     },
     {
       "id": "night-travel",
@@ -271,44 +341,91 @@
       "category": "survival",
       "difficulty": "Beginner",
       "title": "Injury Recovery Guide",
-      "tagline": "In Kenshi you do not die from the hit. You die from what you do in the hour after it.",
-      "summary": "Treat wounds fast, get downed characters to safety, manage blood loss, and use beds and medics to recover properly.",
+      "tagline": "Why is my character still unconscious?",
+      "summary": "Check the blood bar first. Bandage organic cuts, repair damaged robotic parts and choose a bed based on what is still keeping the patient down.",
       "sections": [
         {
-          "h": "Wounds & Blood Loss",
-          "body": "<p>Damage leaves wounds that bleed. Untreated bleeding can kill a character who survived the fight itself. Apply first aid quickly with bandages or a medic.</p>"
+          "h": "Who needs the medic first?",
+          "body": "<p>Look at the top line of each patient’s health panel. Arrows on the <strong>blood bar</strong> mean bleeding. More arrows mean faster loss. Also check the head, chest and stomach. A worsening wound to one of those vital parts can kill a character even if the blood bar looks steady.</p><p>Suppose one fighter has a bruised arm with no cut and the other is losing blood. Treat the bleeding fighter first. Stun damage from a blunt hit recovers on its own. Blood only starts to regenerate once bleeding stops.</p>"
         },
         {
-          "h": "Downed Characters",
-          "body": "<p>A knocked-out character is not dead — but they are vulnerable to predators and slavers. Get them to safety, ideally a bed in a town or base, before enemies return.</p>"
+          "h": "Give a direct order",
+          "body": "<p>Select a conscious helper carrying a First Aid Kit. Hold the right mouse button over the wounded character and choose <strong>First Aid</strong>. A conscious character can also treat their own cuts. If your only medic is unconscious, look for someone else with a kit.</p><p>Clicking <strong>Medic</strong> sends the selected character to treat nearby squadmates. Shift-clicking assigns a standing job. Be careful after a defeat. That job can make someone stop playing dead to help an ally while attackers are still nearby.</p><p>If a patient stays unconscious, check their vital parts and blood again. A recovery coma can outlast the bandaging. When you have a clear route, carry the patient to a bed and check for untreated cuts before leaving them to rest.</p>"
         },
         {
-          "h": "Healing Properly",
-          "body": "<p>Rest in beds speeds recovery, and a high-Field-Medic character heals the squad faster. Robotic characters need Repair Kits and the Robotics skill instead.</p>"
+          "h": "Is a town bed worth the trip?",
+          "body": "<p>For bandaged organic damage, a <strong>Bed</strong> gives eight times the normal healing rate. A <strong>Camp Bed</strong> gives four times. Blood regenerates at twice its normal rate in either once bleeding has stopped.</p><p>Imagine the remaining wound would take eight hours to heal at the normal rate. With uninterrupted rest, that part takes one hour in a Bed or two in a Camp Bed. If reaching the Bed costs more than an hour, camping may finish sooner. This comparison ignores healing on the road and assumes you can camp safely. It cannot predict when the character will wake up.</p><p>If blood is the only thing you need to restore, there is no speed advantage to moving between those two beds. A Sleeping Bag lets you build a Camp Bed outside town limits.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "body": "<p>Ignoring bleeding, leaving downed characters in the open, and pushing a half-healed squad straight back into danger. Recovery is part of the fight.</p>"
+          "h": "What if a robotic limb will not recover?",
+          "body": "<p>For a cut on a robotic limb or Skeleton, use a <strong>Skeleton Repair Kit</strong> and the <strong>Repairs</strong> order. If the maximum health of the part has fallen because of wear, look for a Skeleton Repair Bed. A field repair alone leaves that lost capacity in place.</p>"
         }
       ],
       "related": [
         {
-          "href": "/skills/toughness",
-          "label": "Toughness"
+          "label": "Restock after a first-week injury",
+          "href": "/guides/surviving-first-week/"
         },
         {
-          "href": "/guides/medic-builds",
-          "label": "Medic Builds"
-        },
-        {
-          "href": "/armor/robotic-limbs",
-          "label": "Robotic Limbs"
+          "label": "Plan a retreat from bandits",
+          "href": "/guides/anti-bandit-strategies/"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "Guide to Health",
+          "note": "First aid, bleeding, Medic orders and robotic repairs.",
+          "url": "https://kenshi.wiki/guide-to-health"
+        },
+        {
+          "label": "Bed",
+          "note": "Organic wound recovery and putting a carried patient to bed.",
+          "url": "https://kenshi.wiki/bed"
+        },
+        {
+          "label": "Camp Bed",
+          "note": "Sleeping Bag, placement and blood recovery.",
+          "url": "https://kenshi.wiki/camp-bed"
+        },
+        {
+          "label": "Kenshi.zone bed comparison",
+          "note": "Cross-check of the two organic healing rates.",
+          "url": "https://kenshi.zone/en/camp-bed"
+        },
+        {
+          "label": "Skeleton Repair Kit",
+          "note": "Treating cuts on robotic body parts.",
+          "url": "https://kenshi.wiki/skeleton-repair-kit"
+        },
+        {
+          "label": "Skeleton Repair Bed",
+          "note": "Restoring maximum health lost to wear.",
+          "url": "https://kenshi.wiki/skeleton-repair-bed"
+        },
+        {
+          "label": "Kenshi on Steam",
+          "note": "Lo-Fi Games on injuries, movement and blood loss.",
+          "url": "https://store.steampowered.com/app/233860/Kenshi/"
+        }
+      ],
+      "fieldNote": "A patient can have bandaged wounds and still be short of blood. Watch both readings.",
+      "seo": {
+        "title": "Kenshi Injury Recovery | First Aid, Beds and Repairs",
+        "description": "Check the blood bar first. Bandage organic cuts, repair damaged robotic parts and choose a bed based on what is still keeping the patient down.",
+        "keywords": [
+          "Kenshi",
+          "injury recovery",
+          "blood loss",
+          "bleeding",
+          "Medic",
+          "camp bed",
+          "Skeleton Repair Kit",
+          "First Aid",
+          "bandages"
+        ]
+      },
+      "buildStatus": "Unmodded Kenshi 1.0.x on PC · Default mouse controls · bed comparison for organic wounds",
+      "lastUpdated": "2026-12-17"
     },
     {
       "id": "avoiding-beak-things",
