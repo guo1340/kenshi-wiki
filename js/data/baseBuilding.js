@@ -414,186 +414,359 @@
     {
       "id": "raid-defense",
       "name": "Raid Defense",
-      "summary": "Every base gets raided. Defence is not optional — it is the rent you pay for owning ground.",
-      "intro": "The wasteland does not respect property. Build expecting raids, because they are coming whether you are ready or not.",
+      "summary": "Check the Factions timer, recognize a Dust Bandit demand and prepare for a Black Dragon Ninja raid. Work out what a repeat payment would cost.",
+      "seo": {
+        "title": "Kenshi Raid Defense | Bandit Demands and Black Dragon Ninjas",
+        "description": "Check the Factions timer, recognize a Dust Bandit demand and prepare for a Black Dragon Ninja raid. Work out what a repeat payment would cost.",
+        "keywords": [
+          "Kenshi",
+          "Raid Defense",
+          "Bandit Demands",
+          "Bandit Raid",
+          "Dust Bandits",
+          "Black Dragon Ninjas",
+          "Factions window"
+        ]
+      },
+      "heroAlt": "A gated entrance and round tower guard a walled settlement between canyon cliffs.",
+      "fieldNote": "Before you send your strongest fighters on a trading trip, check the Events list and count who will be home.",
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Owning a base attracts raids from the region's powers and local threats. Defence combines walls, gates, turrets and a squad able to win the fight at the wall.</p>"
+          "h": "Start with the name beside the timer",
+          "body": "<p>Open <strong>Factions</strong> and check Events on the right. Several visits can appear together. Read the faction and event name beside each timer. A bodyguard contract can appear here too, counting down the time left on the job.</p><p>For the two bandit events below, the location of your outpost matters. The town raid settings control frequency and size separately. A growing pile of Cats does not make the game send a larger squad.</p>"
         },
         {
-          "h": "Layered Defence",
-          "body": "<p>Strong defence is layered: outer walls funnel attackers, gates and chokepoints concentrate them, turrets thin them on approach, and your melee finishes them at a single controlled point.</p>"
+          "h": "Bandit Demands gives you a choice",
+          "body": "<p>The Dust Bandits can send this event if you settle near their territory. When their leader calls for someone to speak to, check your balance. The demand is <strong>2,000 Cats</strong>. Refusing or ignoring the leader can bring an attack. Paying can lead to another demand.</p><p>Suppose you have 5,200 Cats and want to keep 1,500 for supplies. One payment leaves 3,200. A second at the same price leaves 1,200, which is 300 short of your reserve. If you pay today, decide how to cover that gap before the next visit.</p>"
         },
         {
-          "h": "The Squad Still Matters",
-          "body": "<p>Walls buy time; they do not win fights. A base with great walls and a weak squad still falls. Keep training fighters alongside building.</p>"
+          "h": "Bandit Raid calls for a different response",
+          "body": "<p>The Black Dragon Ninjas can send <strong>Bandit Raid</strong> to an outpost near the Tower of Ninjas. Capturing or killing Dimak prevents this event from triggering. If the raiders are already at your gate, expect an attack after the leader’s speech. Keep the 2,000 Cats out of this calculation.</p><p>Bring workers inside while the entrance is clear. Close the gate and check whether your <a href=\"/base-building/turret-meta/\">turret operators</a> can reach their posts. Pick a place for the rest of the squad to regroup if the gate breaks. Keep the route out of the gunners’ line of fire.</p>"
         },
         {
-          "h": "Reading Raid Strength",
-          "body": "<p>Raid difficulty scales with your wealth, squad size and faction relations. A rich, hostile-to-everyone base draws raids a young squad cannot survive.</p>"
+          "h": "Check the outpost before resuming work",
+          "body": "<p>If you withdrew, send a scout to check the entrance and buildings before bringing workers back. Black Dragon raiders have been reported lingering inside after a victory. Look for them even if the gate is quiet.</p><p>If attackers got in while the gate was intact, <a href=\"/base-building/wall-design/\">test the perimeter</a> before spending more on the gate. Reopen Events to check for follow-up visits.</p>"
         }
       ],
-      "warn": "Raids scale with your wealth and notoriety. A base that grows rich faster than its squad grows strong will be overrun.",
       "infobox": [
         [
-          "Inevitable",
-          "Yes"
+          "Check first",
+          "Factions → Events"
         ],
         [
-          "Layers",
-          "Walls, gates, turrets, squad"
+          "Bandit Demands",
+          "Dust Bandits"
         ],
         [
-          "Scales with",
-          "Wealth, size, relations"
+          "Demand",
+          "2,000 Cats"
         ],
         [
-          "Priority",
-          "Critical"
+          "Bandit Raid",
+          "Black Dragon Ninjas"
         ]
       ],
       "related": [
         {
-          "href": "/base-building/wall-design",
-          "label": "Wall Design"
+          "label": "Check the gate and ramps",
+          "href": "/base-building/wall-design"
         },
         {
-          "href": "/base-building/turret-meta",
-          "label": "Turret Meta"
+          "label": "Choose a turret and operator",
+          "href": "/base-building/turret-meta"
         },
         {
-          "href": "/guides/defending-against-raids",
-          "label": "Defending Against Raids"
+          "label": "Compare outpost locations",
+          "href": "/base-building/best-base-locations"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides",
-        "redditCommunity"
-      ]
+        {
+          "label": "Events",
+          "url": "https://kenshi.wiki/events",
+          "note": "Faction timers, bodyguard contracts, follow-ups and raid settings."
+        },
+        {
+          "label": "Bandit Demands",
+          "url": "https://kenshi.wiki/bandit-demands",
+          "note": "Demand amount, refusal, ignoring the leader and repeat visits."
+        },
+        {
+          "label": "Dust Bandits",
+          "url": "https://kenshi.wiki/dust-bandits",
+          "note": "The war leader and the recurring payment choice."
+        },
+        {
+          "label": "Bandit Raid",
+          "url": "https://kenshi.wiki/bandit-raid",
+          "note": "Tower of Ninjas, Dimak, gate attacks and reports of raiders remaining."
+        },
+        {
+          "label": "Black Dragon Ninjas",
+          "url": "https://kenshi.wiki/black-dragon-ninjas",
+          "note": "Leadership and territory."
+        },
+        {
+          "label": "Defensive Walls",
+          "url": "https://kenshi.wiki/defensive-walls",
+          "note": "Checking the enclosure for gaps."
+        },
+        {
+          "label": "Ramps",
+          "url": "https://kenshi.wiki/ramps",
+          "note": "Wall access for turret crews."
+        },
+        {
+          "label": "Precision Shooting",
+          "url": "https://kenshi.wiki/precision-shooting",
+          "note": "Friendly fire risks in poor conditions."
+        }
+      ],
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 reference · outpost events and two bandit factions"
     },
     {
       "id": "wall-design",
       "name": "Wall Design",
-      "summary": "Walls do not just keep raiders out — they decide where and how the fight happens.",
-      "intro": "A wall is not a barrier. It is a tool for choosing the battlefield, and good wall design wins fights before they start.",
+      "summary": "Plan a tier II gate, wall and ramp in Kenshi. Count materials, check the blue arrows and test the enclosure for gaps before placing turrets.",
+      "seo": {
+        "title": "Kenshi Wall Design | Defensive Gate II, Ramps and Gap Tests",
+        "description": "Plan a tier II gate, wall and ramp in Kenshi. Count materials, check the blue arrows and test the enclosure for gaps before placing turrets.",
+        "keywords": [
+          "Kenshi",
+          "Wall Design",
+          "Defensive Gate II",
+          "Defensive Wall II",
+          "Makeshift Walls",
+          "Ramp",
+          "Building Materials"
+        ]
+      },
+      "heroAlt": "Two travellers and an animal at a campfire overlooking open ground and steep cliffs.",
+      "fieldNote": "Try walking from the workshop to each planned turret. A walkway only helps if the operator can reach it.",
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Walls and gates define your base's perimeter and shape how raiders approach. Their real purpose is to control, not merely block.</p>"
+          "h": "Choose the stretch of wall you need first",
+          "body": "<p>If your plan needs a walkway for turret crews, start with the entrance and work out where the ramp can fit on the inside. <strong>Defensive Wall II</strong> supports both walking and turret placement.</p><p>Research Makeshift Walls for 2 Books, then Defensive Walls at tech level 2 for 6 Books. That is <strong>8 Books</strong> for the two studies if you have neither. The second unlocks the tier II wall, gate and ramp. The actual <a href=\"/base-building/turret-meta/\">mounted weapons</a> require separate research.</p>"
         },
         {
-          "h": "Funnelling Attackers",
-          "body": "<p>Design walls so attackers are channelled toward a single gate or chokepoint where your turrets and melee are concentrated. A wall with one strong approach beats a wall with four weak ones.</p>"
+          "h": "Count pieces before hauling materials",
+          "body": "<p>For new tier II construction, count 2 Building Materials per wall section, 10 for a gate and 1 for a ramp. Count the sections in the planned wall, since a long stretch can contain several pieces.</p><p>For example, six sections cost 12 Building Materials. Add one gate and one ramp for <strong>23 Building Materials</strong>. If your crew brought 20, send for 3 more. A second ramp brings this example to 24. This covers the entrance you sketched, leaving the rest of the perimeter to count separately.</p>"
         },
         {
-          "h": "Gate Tactics",
-          "body": "<p>Gates can be opened and closed to admit attackers in manageable numbers rather than all at once. Used well, a gate turns a swarm into a queue.</p>"
+          "h": "Check the arrows and the view from above",
+          "body": "<p>Select the wall, click to start and drag out a section. Click to fix a bend and right-click to stop. The blue arrows on the wall and gate should face <strong>outward</strong>. To continue an existing run, start at its endpoint.</p><p>Try setting the gate back from the two flanking sections, forming a shallow V. From each planned turret position, check whether the operator could see the ground immediately outside the gate. Keep bulky buildings away from that view.</p>"
         },
         {
-          "h": "Build Order & Skill",
-          "body": "<p>Walls take time and the Engineering skill to raise. Build the perimeter before the base grows rich enough to attract serious raids.</p>"
+          "h": "Run two movement checks",
+          "body": "<p><strong>Gate open.</strong> Send a worker through the entrance. Then send them up the ramp and along each wall section you plan to use. If they stop short, inspect the ramp connection and any bends before placing a weapon.</p><p><strong>Gates closed.</strong> Order a character inside to move outside. If they find a way out while the gates stay shut, follow their route to the gap. Repeat from another side. Even if nobody gets out, inspect joins against rocks and cliffs. Terrain can conceal a gap that a single test misses.</p>"
         }
       ],
-      "tip": "Design walls with one strong gate, not four weak sides. Concentrate your turrets and melee where the wall forces attackers to go.",
       "infobox": [
         [
-          "Purpose",
-          "Control the fight"
+          "Wall II",
+          "2 materials per section"
         ],
         [
-          "Key idea",
-          "Funnel to one chokepoint"
+          "Gate II",
+          "10 materials"
         ],
         [
-          "Built with",
-          "Engineering"
+          "Ramp II",
+          "1 material"
         ],
         [
-          "Build",
-          "Before getting rich"
+          "Arrows",
+          "Face outward"
         ]
       ],
       "related": [
         {
-          "href": "/base-building/raid-defense",
-          "label": "Raid Defense"
+          "label": "Choose a turret and operator",
+          "href": "/base-building/turret-meta"
         },
         {
-          "href": "/base-building/turret-meta",
-          "label": "Turret Meta"
+          "label": "Identify the incoming raid",
+          "href": "/base-building/raid-defense"
         },
         {
-          "href": "/skills/engineering",
-          "label": "Engineering"
+          "label": "Compare outpost locations",
+          "href": "/base-building/best-base-locations"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "label": "Makeshift Walls",
+          "url": "https://kenshi.wiki/makeshift-walls-tech",
+          "note": "Two Books and the path to Defensive Walls."
+        },
+        {
+          "label": "Defensive Walls research",
+          "url": "https://kenshi.wiki/defensive-walls-tech",
+          "note": "Level, Books and unlocks. This entry is marked 0.98.36."
+        },
+        {
+          "label": "Defensive Walls",
+          "url": "https://kenshi.wiki/defensive-walls",
+          "note": "Placement controls, tier II access and testing for gaps."
+        },
+        {
+          "label": "Defensive Gates",
+          "url": "https://kenshi.wiki/defensive-gates",
+          "note": "Arrow direction and tier II gate cost."
+        },
+        {
+          "label": "Ramps",
+          "url": "https://kenshi.wiki/ramps",
+          "note": "Wall access for turret crews."
+        },
+        {
+          "label": "Kenshi.zone · Buildings",
+          "url": "https://kenshi.zone/en/buildings",
+          "note": "Construction costs for individual sections, gates and ramps."
+        },
+        {
+          "label": "Mounted Crossbows research",
+          "url": "https://kenshi.wiki/mounted-crossbows-tech",
+          "note": "Separate technology for the first mounted weapon."
+        },
+        {
+          "label": "Kenshi.zone · Base Building",
+          "url": "https://kenshi.zone/en/base-building",
+          "note": "Gate layouts, firing angles and turret power ratings."
+        }
+      ],
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 reference · new tier II construction"
     },
     {
       "id": "turret-meta",
       "name": "Turret Meta",
-      "summary": "Turrets thin raids before they reach your walls — when they are placed where they can actually shoot.",
-      "intro": "A well-sited turret is worth several fighters. A badly-sited one shoots your own squad in the back.",
+      "summary": "Choose a Mounted Crossbow or a Harpoon Turret, compare two research paths and see whether a pair of weapons fits your power budget.",
+      "seo": {
+        "title": "Kenshi Turrets | Mounted Crossbow or Harpoon Turret?",
+        "description": "Choose a Mounted Crossbow or a Harpoon Turret, compare two research paths and see whether a pair of weapons fits your power budget.",
+        "keywords": [
+          "Kenshi",
+          "Turret Meta",
+          "Mounted Crossbow",
+          "Harpoon Turret",
+          "Precision Shooting",
+          "Turrets skill",
+          "Ancient Science Book"
+        ]
+      },
+      "heroAlt": "A character beside shelves, supply barrels and a lit table in a dark room.",
+      "fieldNote": "Before buying parts for another turret, watch the operator walk to the first one and check the view down to the gate.",
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Mounted turrets give your base ranged firepower. Manned by characters on harpoon-style weapons, they devastate raids during the approach.</p>"
+          "h": "Start with the power you can spare",
+          "body": "<p>An ordinary <strong>Mounted Crossbow</strong> uses no power. It costs 6 Iron Plates to build. If your wind supply is unreliable, this is a useful first post to keep at the gate.</p><p>The first <strong>Harpoon Turret</strong> draws 3 power and takes 7 Iron Plates, 3 Copper and 3 Steel Bars. Use these figures for the basic models without lights. Check the specific building record before ordering a different version.</p>"
         },
         {
-          "h": "Placement",
-          "body": "<p>Turrets need clear lines of fire over the ground attackers must cross. Place them on walls and towers overlooking the chokepoint your wall design funnels raiders into.</p>"
+          "h": "Spend one Ancient Science Book",
+          "body": "<p>At tech level 2, research Mounted Crossbows for 4 Books. Once you reach tech level 3, that research opens two choices. Mounted Crossbows II and Prototype Harpoon Turrets each cost one Ancient Science Book.</p><p>If you have just one, consider the <strong>Mounted Crossbow mkII</strong> for a longer reach than the original while keeping the unlit weapon off the power grid. Pick Prototype Harpoon Turrets if you can cover the electrical load and want the basic harpoon model.</p>"
         },
         {
-          "h": "Friendly Fire",
-          "body": "<p>Turrets can hit your own characters. Keep melee out of turret firing lines, or stage them to engage only after the turrets have done their work.</p>"
+          "h": "Compare two posts at the same gate",
+          "body": "<p>Suppose your <a href=\"/base-building/power-systems/\">power display</a> shows 5 spare after the usual machinery is running. Two basic Harpoon Turrets call for 6, putting you 1 short. Together they need 14 Iron Plates, 6 Copper and 6 Steel Bars.</p><p>Pair one basic Harpoon Turret with one original Mounted Crossbow instead. The pair takes 13 Iron Plates, 3 Copper and 3 Steel Bars. You use 3 power and keep 2 spare at that reading. Check again when wind generation drops.</p>"
         },
         {
-          "h": "Crew & Skill",
-          "body": "<p>Turret effectiveness depends on the operator's Turrets skill. Keep dedicated, trained gunners rather than rotating untrained workers in.</p>"
+          "h": "Check the crew and the shot",
+          "body": "<p>Send the intended operator up the <a href=\"/base-building/wall-design/\">wall ramp</a>. Check the angle to the gate and look for buildings blocking the view. Firing from above can improve range and damage. A post that looks down on the road may still miss the ground right against the gate.</p><p>The Turrets skill affects aim and reload speed. Precision Shooting helps avoid hitting allies, but darkness and duststorms can make that harder. Give melee fighters a waiting spot clear of the shot and check where they will move if the gate breaks.</p>"
         }
       ],
-      "warn": "Turrets cause friendly fire. Plan firing lines so your own melee is never standing in them.",
       "infobox": [
         [
-          "Role",
-          "Ranged base defence"
+          "Mounted Crossbow",
+          "0 power"
         ],
         [
-          "Wants",
-          "Clear lines of fire"
+          "Harpoon Turret",
+          "3 power"
         ],
         [
-          "Risk",
-          "Friendly fire"
+          "Aim and reload",
+          "Turrets"
         ],
         [
-          "Crew",
-          "Trained gunners"
+          "Friendly fire",
+          "Precision Shooting"
         ]
       ],
       "related": [
         {
-          "href": "/base-building/wall-design",
-          "label": "Wall Design"
+          "label": "Check the gate and ramps",
+          "href": "/base-building/wall-design"
         },
         {
-          "href": "/base-building/raid-defense",
-          "label": "Raid Defense"
+          "label": "Read the outpost power display",
+          "href": "/base-building/power-systems"
         },
         {
-          "href": "/weapons/crossbows",
-          "label": "Crossbows"
+          "label": "Identify the incoming raid",
+          "href": "/base-building/raid-defense"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "label": "Mounted Crossbows",
+          "url": "https://kenshi.wiki/mounted-crossbows-tech",
+          "note": "Research costs and prerequisites for the two crossbows."
+        },
+        {
+          "label": "Harpoon Turrets research",
+          "url": "https://kenshi.wiki/harpoon-turrets-tech",
+          "note": "Prototype research requirements. Power figures come from the building records."
+        },
+        {
+          "label": "Mounted Crossbow",
+          "url": "https://kenshi.wiki/mounted-crossbow",
+          "note": "Basic costs, power, range and height effects."
+        },
+        {
+          "label": "Mounted Crossbow mkII",
+          "url": "https://kenshi.wiki/mounted-crossbow-mkii",
+          "note": "Range comparison for the unlit model."
+        },
+        {
+          "label": "Harpoon Turret",
+          "url": "https://kenshi.wiki/harpoon-turret",
+          "note": "Construction materials, power draw and height effects."
+        },
+        {
+          "label": "Kenshi.zone · Base Building",
+          "url": "https://kenshi.zone/en/base-building",
+          "note": "Gate layouts, firing angles and turret power ratings."
+        },
+        {
+          "label": "Turrets skill",
+          "url": "https://kenshi.wiki/turrets",
+          "note": "Accuracy, reload speed and friendly fire."
+        },
+        {
+          "label": "Precision Shooting",
+          "url": "https://kenshi.wiki/precision-shooting",
+          "note": "Friendly fire risks in poor conditions."
+        },
+        {
+          "label": "Ramps",
+          "url": "https://kenshi.wiki/ramps",
+          "note": "Wall access for turret crews."
+        },
+        {
+          "label": "Power",
+          "url": "https://kenshi.wiki/power",
+          "note": "Generation and demand on the power display."
+        },
+        {
+          "label": "Wind Generator",
+          "url": "https://kenshi.wiki/wind-generator",
+          "note": "Weather changes output."
+        }
+      ],
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 reference · basic unlit weapons and research choices"
     },
     {
       "id": "water-problems",

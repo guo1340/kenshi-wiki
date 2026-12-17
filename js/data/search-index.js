@@ -773,17 +773,41 @@
     {
       "title": "Raid Defense",
       "sub": "Base Building",
-      "href": "/base-building/raid-defense"
+      "href": "/base-building/raid-defense",
+      "desc": "Check the Factions timer, recognize a Dust Bandit demand and prepare for a Black Dragon Ninja raid. Work out what a repeat payment would cost.",
+      "keywords": [
+        "Bandit Demands",
+        "Bandit Raid",
+        "Dust Bandits",
+        "Black Dragon Ninjas",
+        "Factions window"
+      ]
     },
     {
       "title": "Wall Design",
       "sub": "Base Building",
-      "href": "/base-building/wall-design"
+      "href": "/base-building/wall-design",
+      "desc": "Plan a tier II gate, wall and ramp in Kenshi. Count materials, check the blue arrows and test the enclosure for gaps before placing turrets.",
+      "keywords": [
+        "Defensive Gate II",
+        "Defensive Wall II",
+        "Makeshift Walls",
+        "Ramp",
+        "Building Materials"
+      ]
     },
     {
       "title": "Turret Meta",
       "sub": "Base Building",
-      "href": "/base-building/turret-meta"
+      "href": "/base-building/turret-meta",
+      "desc": "Choose a Mounted Crossbow or a Harpoon Turret, compare two research paths and see whether a pair of weapons fits your power budget.",
+      "keywords": [
+        "Mounted Crossbow",
+        "Harpoon Turret",
+        "Precision Shooting",
+        "Turrets skill",
+        "Ancient Science Book"
+      ]
     },
     {
       "title": "Water Problems",
