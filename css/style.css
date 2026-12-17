@@ -2085,6 +2085,7 @@ nav.top a.network-home:hover {
 
 @media (max-width: 720px) {
   .layout {
+    grid-template-columns: minmax(0, 1fr);
     padding: 10px;
   }
 

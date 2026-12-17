@@ -122,7 +122,13 @@ function jsonLdBlock(route) {
 }
 
 function buildPage(template, route) {
-  let html = template;
+  let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
+  if (route === '/') {
+    html = html.replace('</body>', '  <script defer src="/js/hub-news.js"></script>\n  </body>');
+  }
+  if (['/about', '/privacy-policy', '/contact'].includes(route)) {
+    html = html.replace(/<script\s+async\s+src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/, '');
+  }
   const r = renderRoute(route);
   const leftSidebar = PARTIALS.leftSidebar.replace('<!-- kw:leftNav -->', r.leftNav);
   const rightSidebar = PARTIALS.rightSidebar.replace('<!-- kw:rightNav -->', r.rightNav);
@@ -145,7 +151,7 @@ function buildPage(template, route) {
     '<!-- kw:right-sidebar -->\n      ' + rightSidebar.replace(/\n/g, '\n      ') + '\n      <!-- /kw:right-sidebar -->');
   html = html.replace(/<!-- kw:footer -->[\s\S]*?<!-- \/kw:footer -->/,
     '<!-- kw:footer -->\n    ' + PARTIALS.footer.replace(/\n/g, '\n    ') + '\n    <!-- /kw:footer -->');
-  return html;
+  return html.replace(/[ \t]+$/gm, '');
 }
 
 const SECTION_MAP = {
@@ -180,10 +186,10 @@ function priorityFor(route) {
 
 function writeSitemap(routes) {
   const base = D.site.baseUrl;
-  const today = D.site.lastUpdated;
+  const updated = new Set(['/', '/patches', '/contact']);
   const urls = routes.map(function (r) {
     const loc = base + (r === '/' ? '/' : r);
-    return '  <url>\n    <loc>' + escText(loc) + '</loc>\n    <lastmod>' + today +
+    return '  <url>\n    <loc>' + escText(loc) + '</loc>\n    <lastmod>' + (updated.has(r) ? '2026-12-17' : D.site.lastUpdated) +
       '</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>' +
       priorityFor(r) + '</priority>\n  </url>';
   }).join('\n');

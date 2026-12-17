@@ -59,11 +59,12 @@
 
   /* -------------------- ad slot -------------------- */
   function adSlot(format) {
+    if (['/about', '/privacy-policy', '/contact', '/404.html'].includes(parseRoute())) return '';
     const f = format || 'rectangle';
     const isBanner = f === 'banner';
     return `
-      <div class="ad-slot ad-${esc(f)}" role="complementary" aria-label="Advertisement">
-        <span class="ad-label">Advertisement</span>
+      <div class="ad-slot ad-${esc(f)}" role="complementary" aria-label="Advertisements">
+        <span class="ad-label">Advertisements</span>
         <ins class="adsbygoogle"
           style="display:block;${isBanner ? 'width:100%;height:90px;' : ''}"
           data-ad-client="ca-pub-1319817671788428"
@@ -157,7 +158,7 @@
   }
 
   function wandererTip() {
-    const t = D.survivorTips[Math.floor(Math.random() * D.survivorTips.length)];
+    const t = D.survivorTips[Array.from(parseRoute()).reduce((total, char) => total + char.charCodeAt(0), 0) % D.survivorTips.length];
     return `<div class="survivor-tip"><span class="st-label">Wanderer's Note</span><p>&ldquo;${esc(t)}&rdquo;</p></div>`;
   }
 
@@ -280,7 +281,7 @@
         <li><a href="/creatures">Creatures</a></li>
       </ul>`;
     }
-    const tip = D.survivorTips[Math.floor(Math.random() * D.survivorTips.length)];
+    const tip = D.survivorTips[Array.from(parseRoute()).reduce((total, char) => total + char.charCodeAt(0), 0) % D.survivorTips.length];
     rightNav.innerHTML = `
       <h3>Most Searched</h3>
       <ul>
@@ -305,7 +306,7 @@
      ROUTER
      ============================================================ */
   function parseRoute() {
-    const pathRoute = location.pathname.replace(/\/$/, '') || '/';
+    const pathRoute = location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, '') || '/';
     return pathRoute === '/index.html' ? '/' : pathRoute;
   }
 
@@ -378,6 +379,7 @@
           <p class="hero-quote">&ldquo;Survive the wasteland. Lose limbs. Become stronger.&rdquo;</p>
           <p class="hero-sub">Kenshi is not about becoming the chosen hero. It is about surviving long enough to matter.</p>
           <div class="hero-buttons">
+            <a class="btn" href="https://gamewikihub.com/news/#kenshi" data-gwh-news="kenshi">Kenshi News &rarr;</a>
             <a class="btn" href="/getting-started">Start Here</a>
             <a class="btn" href="/guides/surviving-first-week">Beginner Guide</a>
             <a class="btn" href="/guides/best-beginner-starts">Best Starting Locations</a>
@@ -437,10 +439,10 @@
       </div>
 
       <div class="page">
-        <h2>Latest News &mdash; ${esc(D.patches[0].version)}</h2>
+        <h2>${esc(D.patches[0].version)}</h2>
         <div class="breadcrumb">${esc(D.patches[0].date)}</div>
         <ul>${D.patches[0].changes.slice(0, 4).map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
-        <p><a href="/patches">View full patch history &rarr;</a></p>
+        <p><a href="/patches">View development milestones &rarr;</a></p>
       </div>
     `;
   }
@@ -789,7 +791,8 @@
       <div class="page">
         <h1>Patch Notes</h1>
         <div class="breadcrumb">Home / Patch Notes</div>
-        <p style="color:var(--muted);font-size:13px;">Most recent first. Kenshi released in 2018; Kenshi 2 is in active development at Lo-Fi Games.</p>
+        <p><a class="btn" href="https://gamewikihub.com/news/#kenshi">Kenshi news &amp; updates &rarr;</a></p>
+        <p>These milestones cover the original game and the prequel. Check the developer post for the game name before changing your Kenshi mod list.</p>
         ${D.patches.map((p) => `
           <div class="patch">
             <div class="patch-meta"><span class="ver">${esc(p.version)}</span><span>${esc(p.date)}</span></div>
@@ -850,12 +853,11 @@
         crumb: 'Contact',
         body: `
           <p>Use this page to report incorrect wiki information, request removals, suggest new pages, or ask questions about Kenshi Wiki.</p>
-          <div class="callout tip"><span class="callout-label">Before publishing</span>Replace the placeholder email below with your real contact email, or link to your issue tracker.</div>
           <h3>Email</h3>
-          <p><a href="mailto:contact@gamewikihub.com">contact@gamewikihub.com</a></p>
+          <p><a href="mailto:contact@gamewikihub.com?subject=Kenshi%20wiki">contact@gamewikihub.com</a></p>
           <h3>What to include</h3>
           <ul>
-            <li>The page or entry name you are referring to.</li>
+            <li>The page URL and your Kenshi version. Mention any mods that affect the result.</li>
             <li>What information is wrong, missing or outdated.</li>
             <li>A source, screenshot, patch note or clear explanation when available.</li>
           </ul>
@@ -872,7 +874,6 @@
         <h1>${p.title}</h1>
         <div class="breadcrumb">Home / ${p.crumb}</div>
         ${p.body}
-        ${sourceNotes(null)}
       </div>
     `;
   }
