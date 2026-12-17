@@ -281,11 +281,12 @@
         <li><a href="/creatures">Creatures</a></li>
       </ul>`;
     }
-    const tip = D.survivorTips[Array.from(parseRoute()).reduce((total, char) => total + char.charCodeAt(0), 0) % D.survivorTips.length];
+    const fieldNote = M.routeInfo(route).entity?.fieldNote;
+    const tip = fieldNote || D.survivorTips[Array.from(parseRoute()).reduce((total, char) => total + char.charCodeAt(0), 0) % D.survivorTips.length];
     rightNav.innerHTML = `
-      <h3>Most Searched</h3>
+      <h3>${fieldNote ? 'More guides' : 'Most Searched'}</h3>
       <ul>
-        <li><a href="/guides/best-base-locations">Best Base Locations</a></li>
+        <li><a href="/guides/best-base-locations">${fieldNote ? 'Base scouting guide' : 'Best Base Locations'}</a></li>
         <li><a href="/guides/surviving-first-week">Beginner Guide</a></li>
         <li><a href="/factions">Faction Guide</a></li>
         <li><a href="/guides/toughness-training">Toughness Training</a></li>
@@ -736,7 +737,7 @@
             ${topCallout}
             ${sectionsHTML(e.sections)}
             ${modList}
-            ${wandererTip()}
+            ${e.fieldNote ? '' : wandererTip()}
             ${relatedBlock(e)}
             ${sourceNotes(e)}
           </div>
@@ -759,7 +760,7 @@
         <p class="lore">${esc(g.tagline)}</p>
         <p>${esc(g.summary)}</p>
         ${sectionsHTML(g.sections)}
-        ${wandererTip()}
+        ${g.fieldNote ? '' : wandererTip()}
         ${relatedBlock(g)}
         ${sourceNotes(g)}
       </div>

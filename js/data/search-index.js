@@ -147,9 +147,18 @@
       "href": "/guides/heavy-armor-guide"
     },
     {
-      "title": "Best Base Locations Guide",
+      "title": "How to Scout a Base Site",
       "sub": "Guide",
-      "href": "/guides/best-base-locations"
+      "href": "/guides/best-base-locations",
+      "desc": "Check ore, water, building space and travel time on two candidate plots. Take a loaded trip back to town before choosing one.",
+      "keywords": [
+        "best base locations",
+        "prospect",
+        "prospecting",
+        "loaded route",
+        "hauling",
+        "scouting"
+      ]
     },
     {
       "title": "Defending Against Raids",
@@ -404,7 +413,15 @@
     {
       "title": "Squin",
       "sub": "City",
-      "href": "/cities/squin"
+      "href": "/cities/squin",
+      "desc": "Find Squin southwest of The Hub. Check shops, scout the nearby ore and compare a collapsed longhouse with an intact one before you buy.",
+      "keywords": [
+        "Squin",
+        "longhouse",
+        "town house",
+        "repair",
+        "canyon"
+      ]
     },
     {
       "title": "Stack",
@@ -664,7 +681,16 @@
     {
       "title": "Best Base Locations",
       "sub": "Base Building",
-      "href": "/base-building/best-base-locations"
+      "href": "/base-building/best-base-locations",
+      "desc": "Scout outside Squin for a mining outpost. For a farm, try the river valley south of Blister Hill if your squad can deal with the Holy Nation.",
+      "keywords": [
+        "best base locations",
+        "Blister Hill",
+        "Okran’s Pride",
+        "Squin",
+        "mining outpost",
+        "farming"
+      ]
     },
     {
       "title": "Farming Systems",

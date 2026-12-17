@@ -74,67 +74,97 @@
       "id": "squin",
       "name": "Squin",
       "controlledBy": "Shek Kingdom",
-      "summary": "A walled Shek border town near the Hub. The single most recommended beginner base in the game.",
-      "intro": "Squin is where new players stop dying for no reason and start dying for good ones.",
+      "summary": "Find Squin southwest of The Hub. Check shops, scout the nearby ore and compare a collapsed longhouse with an intact one before you buy.",
+      "seo": {
+        "title": "Squin Shops, Mining and Longhouse Costs | Kenshi Survival Wiki"
+      },
+      "heroAlt": "The world map open beside a traveller in the Kenshi hills.",
+      "fieldNote": "Check both the price and the condition of a house. Reserve money for the supplies you still need after buying it.",
       "sections": [
         {
-          "h": "Who Controls It",
-          "body": "<p>Squin is a Shek Kingdom border town. The Shek tolerate all races, so almost any character can settle here without trouble.</p>"
+          "h": "Find the canyon and check who holds it",
+          "body": "<p>Squin lies east of Admag in the Border Zone. The town sits between steep rock walls. It starts under Shek Kingdom control, but events in the world can change its leadership or leave the town in ruins. If the gate belongs to a different faction in your save, check relations and shop access before using this route.</p>"
         },
         {
-          "h": "Shops & Services",
-          "body": "<p>Solid vendors for early gear, a bar for recruiting, and a smithy. Everything a starting squad needs to equip itself sits behind those walls.</p>"
+          "h": "Make a supply stop",
+          "body": "<p>Start at the general shop and check the travel gear shop before you leave town. For equipment, compare the weapon and armour shops. The two bars are worth checking if you want to recruit. Check the people and stock on this visit before counting on a particular recruit or purchase.</p><p>Outside the canyon, look for copper and iron. Dust Bandits and Hungry Bandits roam the area. Watch the walk back from the mine, especially with a load. If you cannot make that return safely, stay in town or choose another route. The guards at the gates cannot promise a safe mining trip.</p>"
         },
         {
-          "h": "Defences & Dangers",
-          "body": "<p>Tough Shek guards patrol the walls and crush most bandit raids. The main external danger is the Border Zone's bandit packs — and they break on Squin's defenders.</p>"
+          "h": "Compare longhouse costs",
+          "body": "<p>Click a longhouse and look for a sale price in the building panel. The two community listings below give <strong>7,200 cats for a collapsed longhouse</strong> and <strong>19,200 for an intact one</strong>. Use the offers shown in your save if they differ.</p><p>The collapsed house saves 12,000 cats up front. At exactly 12,000 cats in repair and hauling costs, the two options tie. For example, if you allow 3,000 cats for those extras, the collapsed option totals 10,200 and leaves 9,000 more in your pocket. The 3,000 is a sample allowance. Check actual material costs and decide how much your time is worth.</p>"
         },
         {
-          "h": "Best Reasons To Visit",
-          "body": "<p>Recruit cheap mercs in the bar, train Athletics and combat against bandits the guards help finish, and use Squin as a safe forward base.</p>"
+          "h": "Repair or keep looking",
+          "body": "<p>If you buy a ruin, hold right-click on the building and choose <strong>Repair</strong>. Select the building to see the Building Materials required. If you need a workshop immediately and cannot source the materials, the intact house may be worth the extra cost.</p><p>For indoor research, consider a town building first. If you want your own field or an outdoor industrial site, <a href=\"/guides/best-base-locations/\">scout beyond the town limits</a> before moving the squad.</p>"
         }
       ],
-      "tip": "Drag knocked-out bandits to Squin's gates and let the guards help. It is free, low-risk combat XP for a new squad.",
       "infobox": [
         [
           "Region",
           "Border Zone"
         ],
         [
-          "Controlled by",
+          "Starting faction",
           "Shek Kingdom"
         ],
         [
-          "Guards",
-          "Strong"
+          "Landmark",
+          "Narrow canyon"
         ],
         [
-          "Tolerates",
-          "All races"
-        ],
-        [
-          "Best for",
-          "Beginner base"
+          "Local ores",
+          "Iron and copper"
         ]
       ],
       "related": [
         {
-          "href": "/factions/shek-kingdom",
-          "label": "Shek Kingdom"
+          "label": "Compare Squin and Blister Hill",
+          "href": "/base-building/best-base-locations"
         },
         {
-          "href": "/cities/the-hub",
-          "label": "The Hub"
-        },
-        {
-          "href": "/guides/surviving-first-week",
-          "label": "Surviving Your First Week"
+          "label": "How to Scout a Base Site",
+          "href": "/guides/best-base-locations"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "Squin area map",
+          "url": "https://pindrop.gg/kenshi/towns/squin",
+          "note": "PinDrop town marker and nearby settlements from 1.0.68 data."
+        },
+        {
+          "label": "Squin",
+          "url": "https://kenshi.wiki/squin",
+          "note": "Ore, shops, longhouses, bandits and changes in control."
+        },
+        {
+          "label": "Kenshi.zone listing",
+          "url": "https://kenshi.zone/en/squin",
+          "note": "Longhouse asking prices, gate guards and changes of ownership."
+        },
+        {
+          "label": "Town property",
+          "url": "https://kenshi.wiki/player-owned-buildings-in-town",
+          "note": "Purchase and repair steps, research and crafting."
+        },
+        {
+          "label": "Buying a house",
+          "url": "https://pindrop.gg/kenshi/guides/how-to-buy-a-house",
+          "note": "How to check the actual price and repair a ruin."
+        },
+        {
+          "label": "Encumbrance",
+          "url": "https://kenshi.wiki/encumbrance",
+          "note": "The effect of weight on movement."
+        },
+        {
+          "label": "Guide to Building an Outpost",
+          "url": "https://kenshi.wiki/guide-to-building-an-outpost",
+          "note": "Placement preview, town limits and risks in Holy Nation territory."
+        }
+      ],
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Unmodded Kenshi 1.0.x on PC · 1.0.68 map data · default town control"
     },
     {
       "id": "stack",

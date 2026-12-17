@@ -1200,46 +1200,90 @@
       "id": "best-base-locations",
       "category": "base",
       "difficulty": "Intermediate",
-      "title": "Best Base Locations Guide",
-      "tagline": "Pick the location wrong and you will spend the whole run apologising for it.",
-      "summary": "The best sites balance resources, defensibility and a survivable raid profile — start safe before attempting an ambitious one.",
+      "title": "How to Scout a Base Site",
+      "tagline": "Walk the supply route before you bring the building materials.",
+      "summary": "Check ore, water, building space and travel time on two candidate plots. Take a loaded trip back to town before choosing one.",
+      "seo": {
+        "title": "How to Scout a Base Site in Kenshi | Prospecting and Hauling"
+      },
+      "heroAlt": "A traveller looking across the hills with the Kenshi world map open.",
+      "fieldNote": "Mark the safe way out first. Turn back if the route already needs an escort you cannot spare.",
       "sections": [
         {
-          "h": "What To Look For",
-          "body": "<p>A strong site has nearby ore and water, fertile-enough ground to farm, a defensible shape with natural chokepoints, and a raid profile your squad can beat.</p>"
+          "h": "1. Choose one job for the outpost",
+          "body": "<p>For a copper operation near <a href=\"/cities/squin/\">Squin</a>, pick a shop in town as your starting point. Choose plot A near an ore outcrop and plot B closer to the route back. Identify each by a landmark you can find again. If your real goal is farming, start with a field and a well instead. Compare the two <a href=\"/base-building/best-base-locations/\">candidate regions</a> if you have yet to choose a town.</p>"
         },
         {
-          "h": "Safe Starter Sites",
-          "body": "<p>Green, calmer regions near Shek or quiet borderlands make forgiving first bases. They raid lightly enough for a developing squad to survive learning.</p>"
+          "h": "2. Read the Prospect layers",
+          "body": "<p>Select a character and press <strong>Prospect</strong> at the lower right. Use the same character at both plots. Science affects the survey area, so check the displayed area size before drawing conclusions about a missing resource. Move and survey again if the ground you need falls outside the map.</p><ul><li><strong>Iron and copper.</strong> Select each resource box to see its layer. Find the actual outcrop and make sure your worker can reach it. A copper reading alone will not give you a mineable surface node.</li><li><strong>Water and fertility.</strong> Check water where you plan to dig the well. Check fertility on the field and compare the environment with the crop you intend to grow.</li><li><strong>Stone.</strong> If you plan to mine stone, check that spot separately. Include the walk from the mine in your layout.</li></ul>"
         },
         {
-          "h": "Ambitious Sites",
-          "body": "<p>Resource-rich or strategically placed sites near dangerous regions reward strong squads but raid hard. Earn them with a second base, not a first.</p>"
+          "h": "3. Preview a building without placing it",
+          "body": "<p>Open Build and move the preview of your intended outdoor building over the site. Green means it fits there. If it turns blue near town, move farther out. If it turns red, try a different position. Stop before placing or confirming anything. A valid position for one structure tells you little about the next, so repeat with the other structures you need.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "body": "<p>Settling for ore while ignoring water, choosing flat indefensible ground, and basing in a region whose raids outmatch the squad. Location decides the whole campaign.</p>"
+          "h": "4. Time the whole trip",
+          "body": "<p>Walk from the shop to the plot, follow the path to the outcrop and come back to the shop carrying a typical load. Encumbrance can slow movement. Keep the hauler, load and endpoints the same for each test. Record in-game time spent walking, including detours, and note any point where the hauler needed help.</p><p><strong>Illustrative timings.</strong> Suppose A takes 18 in-game minutes to reach the ore via the plot and 30 to get back loaded. B takes 24 out and 20 back. A totals 48 minutes and B totals 44. Over three identical trips B saves 12 minutes, before mining and trading time. If a patrol forces an extra 5 minutes of walking on each return from B, its total rises to 49 per trip. A then saves 3 minutes across the same three runs.</p>"
+        },
+        {
+          "h": "5. Keep a record you can use",
+          "body": "<p>Copy this line for each plot. Leave missing readings blank. A trip you could not finish has no valid return time.</p><p><strong>Landmark ____ · Resource reached ____ · Building fits ____ · Out ____ min · Loaded return ____ min · Escort needed ____ · Reason to reject ____</strong></p><p>Reject a plot that fails the mining, building or safety check, even if its measured time is shorter. If both pass, take the shorter repeatable route. For a tie, I would pick the site with room to expand.</p>"
         }
       ],
       "related": [
         {
-          "href": "/base-building/best-base-locations",
-          "label": "Best Base Locations"
+          "label": "Compare Squin and Blister Hill",
+          "href": "/base-building/best-base-locations"
         },
         {
-          "href": "/base-building/water-problems",
-          "label": "Water Problems"
-        },
-        {
-          "href": "/guides/defending-against-raids",
-          "label": "Defending Against Raids"
+          "label": "Squin shops and longhouses",
+          "href": "/cities/squin"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides",
-        "redditCommunity"
-      ]
+        {
+          "label": "Prospecting",
+          "url": "https://kenshi.wiki/prospecting",
+          "note": "Prospect controls and resource layers. This community page is marked as a work in progress."
+        },
+        {
+          "label": "Science",
+          "url": "https://kenshi.wiki/science",
+          "note": "Prospecting skill."
+        },
+        {
+          "label": "Copper",
+          "url": "https://kenshi.wiki/copper",
+          "note": "Surface outcrops in unmodded play."
+        },
+        {
+          "label": "Construction",
+          "url": "https://kenshi.wiki/construction",
+          "note": "Preview colours and placement restrictions."
+        },
+        {
+          "label": "Guide to Building an Outpost",
+          "url": "https://kenshi.wiki/guide-to-building-an-outpost",
+          "note": "Placement preview, town limits and risks in Holy Nation territory."
+        },
+        {
+          "label": "Encumbrance",
+          "url": "https://kenshi.wiki/encumbrance",
+          "note": "The effect of loads on movement speed."
+        },
+        {
+          "label": "Squin",
+          "url": "https://kenshi.wiki/squin",
+          "note": "Ore, shops, longhouses, bandits and changes in control."
+        },
+        {
+          "label": "Squin area map",
+          "url": "https://pindrop.gg/kenshi/towns/squin",
+          "note": "PinDrop town marker and nearby settlements from 1.0.68 data."
+        }
+      ],
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Unmodded Kenshi 1.0.x on PC · 1.0.68 map data · default town control"
     },
     {
       "id": "defending-against-raids",

@@ -7,64 +7,118 @@
     {
       "id": "best-base-locations",
       "name": "Best Base Locations",
-      "summary": "Where you settle decides which problems you fight forever. Choose the location before you choose the walls.",
-      "intro": "A bad base location is a slow defeat. You will fix water, raids and resources for the rest of the run.",
+      "summary": "Scout outside Squin for a mining outpost. For a farm, try the river valley south of Blister Hill if your squad can deal with the Holy Nation.",
+      "seo": {
+        "title": "Kenshi Base Locations Near Squin and Blister Hill | Kenshi Survival Wiki"
+      },
+      "heroAlt": "A walled settlement between steep canyon walls in Kenshi.",
+      "fieldNote": "Send the intended hauler on the test run. A scout travelling light can make a difficult route look easy.",
       "sections": [
         {
-          "h": "What Makes A Location Good",
-          "body": "<p>The best base sites combine usable resources (ore, water, fertile ground), a defensible shape, and a raid profile your squad can actually survive. No site has everything — you are choosing which compromise you can live with.</p>"
+          "h": "Squin for a mining outpost",
+          "body": "<p><strong>Find it.</strong> From The Hub, look southwest for <a href=\"/cities/squin/\">Squin</a>, a Shek town in a narrow canyon in the Border Zone. Use the gate by the travel shop as a landmark. A player report points to the cliff on the left as you leave. Look for copper and iron there, then walk farther from town until your planned building will fit. Check the outcrop yourself before committing a crew.</p><p><strong>Test the trade route.</strong> Walk from your proposed storehouse to the outcrop, then back through the gate to the general shop. Check the sale offer for a load of ore and the cost of what you need to bring back. Repeat the walk with the return load.</p><p><strong>Pass on the site</strong> if the route leaves your miners exposed to Dust Bandits or forces a long detour around the canyon. A settlement in Shek territory can also face a demand for food. If your squad cannot afford to lose that food, use a building in town while you build up a reserve.</p>"
         },
         {
-          "h": "Resources",
-          "body": "<p>You want stone and iron or copper nearby, plus ground green or wet enough to farm or water you can pump. A site rich in ore but barren of water trades one chore for another.</p>"
+          "h": "South of Blister Hill for a farm",
+          "body": "<p><strong>Find it.</strong> Look north of Bad Teeth for Blister Hill, the Holy Nation capital in Okran’s Pride. Scout south from the city along the river. The valley has fertile land and water, but you still need to check your chosen field and well sites. Look for iron nearby and verify copper separately before planning a workshop.</p><p><strong>Test the trade route.</strong> Trace a path north from the field back to the capital. Try the mechanical shop for supplies and check the bars before relying on them for food. Confirm your intended trader can reach the shops and leave again.</p><p><strong>Pass on the site</strong> if your regular hauler is a Skeleton and the Holy Nation controls the route. Patrols pose a serious threat. River Raptors can eat crops, and nearby outposts may receive Prayer Day visits. If nobody can protect the field while your trader is away, pick another site or postpone the farm.</p>"
         },
         {
-          "h": "Defensibility",
-          "body": "<p>Hills, narrow approaches and natural chokepoints let a small squad hold against larger raids. Open flat ground means longer walls and more turrets.</p>"
-        },
-        {
-          "h": "Raid Profile",
-          "body": "<p>Every region raids you with its local power — Holy Nation, dust bandits, Fogmen, Beak Things. Pick a region whose raids your squad can beat before you pick the exact tile.</p>"
+          "h": "Which cost would you pay every day?",
+          "body": "<p>Consider a squad that buys its food and sells copper. A fertile field adds little to that routine. Even a short walk from the mine to a buyer matters every time the squad sells a load. I would test Squin first. For a farming squad, I would start with the walk from the well to the crops, then check whether the trader can make the trip without taking the only field guard.</p><p>The maps below locate the towns. They cannot tell you where your building will fit. Use the <a href=\"/guides/best-base-locations/\">scouting checklist</a> to decide on a specific patch of ground. If ownership has changed in your save, check the current occupants before approaching.</p>"
         }
       ],
-      "tip": "Set up a first, disposable base in safe territory before attempting an ambitious site. Your first base teaches you what your second one needs.",
       "infobox": [
         [
-          "Decides",
-          "Water, raids, resources"
+          "Ore trade",
+          "Outside Squin"
         ],
         [
-          "Want",
-          "Ore + water + chokepoint"
+          "Farming",
+          "South of Blister Hill"
         ],
         [
-          "First base",
-          "Safe region"
+          "Deal breaker",
+          "An unsafe haul"
         ],
         [
-          "Priority",
-          "High"
+          "Before building",
+          "Preview the site"
         ]
       ],
       "related": [
         {
-          "href": "/base-building/water-problems",
-          "label": "Water Problems"
+          "label": "How to Scout a Base Site",
+          "href": "/guides/best-base-locations"
         },
         {
-          "href": "/base-building/raid-defense",
-          "label": "Raid Defense"
-        },
-        {
-          "href": "/guides/best-base-locations",
-          "label": "Best Base Locations Guide"
+          "label": "Squin shops and longhouses",
+          "href": "/cities/squin"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides",
-        "redditCommunity"
-      ]
+        {
+          "label": "Squin area map",
+          "url": "https://pindrop.gg/kenshi/towns/squin",
+          "note": "PinDrop town marker and nearby settlements from 1.0.68 data."
+        },
+        {
+          "label": "Blister Hill area map",
+          "url": "https://pindrop.gg/kenshi/towns/blister-hill",
+          "note": "PinDrop map of the capital and nearby farms from 1.0.68 data."
+        },
+        {
+          "label": "Squin",
+          "url": "https://kenshi.wiki/squin",
+          "note": "Ore, shops, longhouses, bandits and changes in control."
+        },
+        {
+          "label": "Squin gate landmark",
+          "url": "https://steamcommunity.com/app/233860/discussions/0/7260435610015009942/?l=english",
+          "note": "A player describes the travel shop gate and cliff. Recheck the nodes locally."
+        },
+        {
+          "label": "Tribute Round",
+          "url": "https://kenshi.wiki/tribute-round",
+          "note": "Shek demands for food in their territory."
+        },
+        {
+          "label": "Okran’s Pride",
+          "url": "https://kenshi.wiki/okrans-pride",
+          "note": "Valley, river, fertile ground and patrols."
+        },
+        {
+          "label": "Blister Hill",
+          "url": "https://kenshi.wiki/blister-hill",
+          "note": "Capital, mechanical shop, bars and changes in control."
+        },
+        {
+          "label": "River Raptor",
+          "url": "https://kenshi.wiki/river-raptor",
+          "note": "Crop losses in Okran’s Pride."
+        },
+        {
+          "label": "Prayer Day",
+          "url": "https://kenshi.wiki/prayer-day",
+          "note": "Conditional Holy Nation visits to outposts."
+        },
+        {
+          "label": "Encumbrance",
+          "url": "https://kenshi.wiki/encumbrance",
+          "note": "A heavy load can slow the return trip."
+        },
+        {
+          "label": "Prospecting",
+          "url": "https://kenshi.wiki/prospecting",
+          "note": "Prospect controls and resource layers. This community page is marked as a work in progress."
+        },
+        {
+          "label": "Guide to Building an Outpost",
+          "url": "https://kenshi.wiki/guide-to-building-an-outpost",
+          "note": "Placement preview, town limits and risks in Holy Nation territory."
+        }
+      ],
+      "lastUpdated": "2026-12-17",
+      "buildStatus": "Unmodded Kenshi 1.0.x on PC · 1.0.68 map data · default town control"
     },
     {
       "id": "farming-systems",
