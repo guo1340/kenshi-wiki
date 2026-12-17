@@ -185,10 +185,9 @@ function priorityFor(route) {
 }
 
 function writeSitemap(routes) {
-  const base = D.site.baseUrl;
   const updated = new Set(['/', '/patches', '/contact']);
   const urls = routes.map(function (r) {
-    const loc = base + (r === '/' ? '/' : r);
+    const loc = M.seoFor(r).canonical;
     return '  <url>\n    <loc>' + escText(loc) + '</loc>\n    <lastmod>' + (updated.has(r) ? '2026-12-17' : D.site.lastUpdated) +
       '</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>' +
       priorityFor(r) + '</priority>\n  </url>';
