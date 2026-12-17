@@ -28,7 +28,15 @@
     {
       "title": "Desert Survival",
       "sub": "Guide",
-      "href": "/guides/desert-survival"
+      "href": "/guides/desert-survival",
+      "desc": "Leave Water at the base unless you need it for production. Pack food for the return trip and check the dunes for buried Skimmers.",
+      "keywords": [
+        "Great Desert",
+        "Foodcube",
+        "Skimmer",
+        "Water",
+        "desert rations"
+      ]
     },
     {
       "title": "Anti-Bandit Strategies",
@@ -48,7 +56,16 @@
     {
       "title": "Night Travel Guide",
       "sub": "Guide",
-      "href": "/guides/night-travel"
+      "href": "/guides/night-travel",
+      "desc": "Turn on Sneak and check the sun and eye over your scout. A dark road helps until a lantern or a lit entrance gives you away.",
+      "keywords": [
+        "yellow eye",
+        "blue eye",
+        "red eye",
+        "Sneak",
+        "Lantern of Radiance",
+        "night stealth"
+      ]
     },
     {
       "title": "Injury Recovery Guide",
@@ -69,7 +86,16 @@
     {
       "title": "How To Avoid Beak Things",
       "sub": "Guide",
-      "href": "/guides/avoiding-beak-things"
+      "href": "/guides/avoiding-beak-things",
+      "desc": "Detour before a Beak Thing starts chasing you. If one catches up, move away from its head strike and keep a rescuer clear of the fight.",
+      "keywords": [
+        "Gutters",
+        "Vain",
+        "Gut",
+        "Beak Thing nest",
+        "head strike",
+        "rescue"
+      ]
     },
     {
       "title": "Avoiding Early Death",

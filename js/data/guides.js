@@ -154,44 +154,80 @@
       "category": "survival",
       "difficulty": "Beginner",
       "title": "Desert Survival",
-      "tagline": "The desert does not hunt you. It just waits for you to run out of water, shade and good sense.",
-      "summary": "Carry food and water, time your crossings, avoid acid-rain regions unprotected, and never march a hungry squad into open sand.",
+      "tagline": "Do I need drinking water to cross the Great Desert?",
+      "summary": "Leave Water at the base unless you need it for production. Pack food for the return trip and check the dunes for buried Skimmers.",
       "sections": [
         {
-          "h": "Water, Food & Hunger",
-          "body": "<p>Hunger drains steadily, and a starving character fights and moves poorly. Carry food, and keep a pack animal if you can — a garru turns a desperate crossing into a routine one.</p>"
+          "h": "What to leave behind",
+          "body": "<p>In the unmodded game, your squad needs no drinking water or water for cooling. One unit of <strong>Water weighs 10 kg</strong> before any backpack reduction. Take it if you are delivering supplies for farming or baking bread. For ordinary travel, leave that weight behind.</p><p>Put food in each traveler’s inventory before splitting up. Characters who need food eat automatically. Hunger rates vary by race, so there is no single number of days a ration will last everyone.</p>"
         },
         {
-          "h": "Environmental Hazards",
-          "body": "<p>Some regions carry acid rain that damages unprotected characters. Check the region before crossing and route around hazard zones, or carry proper coverage.</p>"
+          "h": "How many Foodcubes should you buy?",
+          "body": "<p>Suppose you want to carry <strong>200 nutrition units</strong> for your group, including a reserve. That is a packing target you choose. A full Foodcube holds 75 nutrition units and weighs 1 kg.</p><p>Two give you 150 units, leaving a gap of 50. Three give you 225 units at a total item weight of 3 kg. If you already have two full cubes and a partly eaten one with 25 units left, you have 175. Buy one more full cube to reach 250, or 50 above your target.</p>"
         },
         {
-          "h": "Timing Your Travel",
-          "body": "<p>Plan crossings town to town with a clear destination. A squad caught between settlements at low food or health has no fallback.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Marching an already-hungry, already-wounded squad into open desert, and ignoring weather. The desert punishes poor planning more than bad luck.</p>"
+          "h": "Check the sand between towns",
+          "body": "<p>Heft and Stoat are both in the Great Desert. If you plan to travel between them, check the ground ahead even when you see no moving patrols. Skimmers can sleep under the sand at a nest, with just their white faceplates showing.</p><p>If you spot one, stop the group and take a wide detour. More Skimmers may be buried nearby. After a fight, <a href=\"/guides/injury-recovery/\">check the wounded</a> before committing to the next stretch.</p>"
         }
       ],
       "related": [
         {
-          "href": "/regions/the-great-desert",
-          "label": "The Great Desert"
+          "label": "Check the Great Desert map entry",
+          "href": "/regions/the-great-desert"
         },
         {
-          "href": "/base-building/water-problems",
-          "label": "Water Problems"
+          "label": "Plan water for farms",
+          "href": "/base-building/water-problems"
         },
         {
-          "href": "/factions/nomads",
-          "label": "The Nomads"
+          "label": "Read the stealth indicators",
+          "href": "/guides/night-travel"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "Water",
+          "url": "https://kenshi.wiki/water",
+          "note": "Item weight, production uses and desert survival."
+        },
+        {
+          "label": "Food",
+          "url": "https://kenshi.wiki/food",
+          "note": "Automatic eating, nutrition and hunger rates."
+        },
+        {
+          "label": "Kenshi.zone · Foodcube",
+          "url": "https://kenshi.zone/en/item-foodcube",
+          "note": "Nutrition and weight of a full ration."
+        },
+        {
+          "label": "The Great Desert",
+          "url": "https://kenshi.wiki/the-great-desert",
+          "note": "Towns, nests and hidden threats."
+        },
+        {
+          "label": "Skimmer",
+          "url": "https://kenshi.wiki/skimmer",
+          "note": "The visible part of a buried Skimmer."
+        }
+      ],
+      "seo": {
+        "title": "Kenshi Desert Survival | Food, Water and Skimmer Ambushes",
+        "description": "Leave Water at the base unless you need it for production. Pack food for the return trip and check the dunes for buried Skimmers.",
+        "keywords": [
+          "Kenshi",
+          "Desert Survival",
+          "Great Desert",
+          "Foodcube",
+          "Skimmer",
+          "Water",
+          "desert rations"
+        ]
+      },
+      "heroAlt": "An open world map beside a traveler overlooking rocky hills at sunset.",
+      "fieldNote": "Look at the nutrition left in each ration. A half-eaten Foodcube counts for less than a fresh one.",
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 reference · Great Desert travel and base item weights"
     },
     {
       "id": "anti-bandit-strategies",
@@ -297,44 +333,76 @@
       "category": "survival",
       "difficulty": "Intermediate",
       "title": "Night Travel Guide",
-      "tagline": "Darkness hides you from some things and hides other things from you. Know which is which.",
-      "summary": "Night travel improves stealth and can avoid patrols, but reduces your sight and raises the risk of walking into predators.",
+      "tagline": "Why can a guard still spot my scout after dark?",
+      "summary": "Turn on Sneak and check the sun and eye over your scout. A dark road helps until a lantern or a lit entrance gives you away.",
       "sections": [
         {
-          "h": "Why Travel At Night",
-          "body": "<p>Darkness aids stealth and can let a squad slip past patrols and faction forces that would stop them by day. For stealth and outlaw play, night is an ally.</p>"
+          "h": "Read the light on your scout",
+          "body": "<p>Select the scout and switch on <strong>Sneak</strong>. The sun icon measures the light falling on that character. It dims in shade and goes dark in complete darkness. Artificial lights count too.</p><p>If the sun stays bright on an otherwise dark path, check for a <strong>Lantern of Radiance</strong> in the belt slot. It lights the area around the wearer and makes sneaking harder at night. Unequip it and compare the sun icon from the same spot.</p>"
         },
         {
-          "h": "The Risks",
-          "body": "<p>Reduced visibility cuts both ways — you see threats later, and can stumble into predator territory or a bandit camp before you notice it.</p>"
+          "h": "What the eye colors mean",
+          "body": "<p><strong>Blue.</strong> Nobody sees the scout right now. Look at the next stretch before you send the rest of the group.</p><p><strong>Yellow.</strong> The scout is in someone’s line of sight but has yet to be spotted. The yellow arrow points toward the observer. Use it to choose cover or put more distance between you.</p><p><strong>Red.</strong> Someone sees the scout. Back away from the exposed spot. If you lose sight of the observer, check the eye again before moving the others.</p>"
         },
         {
-          "h": "Doing It Safely",
-          "body": "<p>Travel known routes at night, keep the squad together, and avoid crossing predator regions like Vain or the Gut in the dark.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Night travel suits stealth runs, smuggling and slipping past hostile faction territory. For ordinary travel through predator country, daylight is safer.</p>"
+          "h": "Cross a lit entrance or go around?",
+          "body": "<p>Imagine the scout has a blue eye on a dark approach. Under a lamp the sun brightens, then the eye turns yellow with an arrow to the left. Keep the group back and move the scout away from the observer on the left. If the eye returns to blue, try a darker approach farther from the observer.</p><p>A wounded traveler can move more slowly and make more noise. Check that character separately before following the scout. If the detour leads toward a <a href=\"/guides/avoiding-beak-things/\">Beak Thing nest</a>, wait for a better opening.</p>"
         }
       ],
       "related": [
         {
-          "href": "/skills/stealth",
-          "label": "Stealth"
+          "label": "Review the Stealth skill",
+          "href": "/skills/stealth"
         },
         {
-          "href": "/guides/stealth-builds",
-          "label": "Stealth Builds"
+          "label": "Detour around Beak Things",
+          "href": "/guides/avoiding-beak-things"
         },
         {
-          "href": "/guides/smuggling",
-          "label": "Smuggling Guide"
+          "label": "Treat a wounded squadmate",
+          "href": "/guides/injury-recovery"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "Stealth",
+          "url": "https://kenshi.wiki/stealth",
+          "note": "Light, distance, wounds and the eye and sun indicators."
+        },
+        {
+          "label": "Lantern of Radiance",
+          "url": "https://kenshi.wiki/lantern-of-radiance",
+          "note": "Belt slot, light around the wearer and nighttime detection."
+        },
+        {
+          "label": "Kenshi.zone · Lantern of Radiance",
+          "url": "https://kenshi.zone/en/item-lantern-of-radiance",
+          "note": "Equipment slot and light effect."
+        },
+        {
+          "label": "Beak Thing",
+          "url": "https://kenshi.wiki/beak-thing",
+          "note": "Nest locations and the risk of detection."
+        }
+      ],
+      "seo": {
+        "title": "Kenshi Night Travel | Stealth Eyes and the Lantern of Radiance",
+        "description": "Turn on Sneak and check the sun and eye over your scout. A dark road helps until a lantern or a lit entrance gives you away.",
+        "keywords": [
+          "Kenshi",
+          "Night Travel Guide",
+          "yellow eye",
+          "blue eye",
+          "red eye",
+          "Sneak",
+          "Lantern of Radiance",
+          "night stealth"
+        ]
+      },
+      "heroAlt": "A gate and round tower stand at the entrance to a canyon settlement.",
+      "fieldNote": "Check the belt slot before blaming low Stealth. Your scout may be carrying the light with them.",
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 reference · Standard stealth indicators and lighting"
     },
     {
       "id": "injury-recovery",
@@ -432,44 +500,91 @@
       "category": "survival",
       "difficulty": "Intermediate",
       "title": "How To Avoid Beak Things",
-      "tagline": "The correct response to a Beak Thing is not a strategy. It is a head start.",
-      "summary": "Scout ahead, know which regions they den in, keep Athletics high, and treat any Beak Thing sighting as a signal to leave.",
+      "tagline": "What if a Beak Thing is between my squad and the way out?",
+      "summary": "Detour before a Beak Thing starts chasing you. If one catches up, move away from its head strike and keep a rescuer clear of the fight.",
       "sections": [
         {
-          "h": "Know Their Territory",
-          "body": "<p>Beak Things den in specific regions — Vain, the Gut and others. Knowing where they live lets you route around them entirely rather than discovering them by surprise.</p>"
+          "h": "Spot a nest before you commit",
+          "body": "<p>Beak Things, also called <strong>Gutters</strong>, roam and nest in both Gut and Vain. A clear view of the road does not rule out a group just beyond a rise. Pause with <strong>Space</strong> and pan the camera ahead to look for another route.</p><p>If a nest blocks a shortcut, send the squad back the way it came and choose a wider crossing. Leave the eggs alone on a travel run. Even a strong runner can struggle to outrun these animals, and a heavy load can slow your scout.</p>"
         },
         {
-          "h": "Scout Ahead",
-          "body": "<p>Keep the camera moving ahead of your squad while travelling. Spotting a Beak Thing early is the difference between a detour and a disaster.</p>"
+          "h": "If one starts chasing you",
+          "body": "<p>Look for a turn that breaks the animal’s line of sight. Try <a href=\"/guides/night-travel/\">sneaking once out of view</a> and check whether it keeps following. This can fail, so keep a second route open.</p><p>If it closes in and raises its head to strike, try moving directly away before the blow lands. A sidestep is risky because it can turn during the windup. Use the opening to create distance.</p>"
         },
         {
-          "h": "Keep Athletics High",
-          "body": "<p>Beak Things are fast. A squad with low Athletics cannot outrun them. Train Athletics so retreat is actually an option.</p>"
-        },
-        {
-          "h": "If You Must Fight",
-          "body": "<p>Never fight a den in the open. Pull single Beak Things to a chokepoint, support with crossbows and polearms, and keep an escape route open.</p>"
+          "h": "One down, two still standing",
+          "body": "<p>Suppose a Beak Thing knocks out a human scout. It can start eating the scout while they are still alive. With two companions left, keep the one with a First Aid Kit clear while the other tries to draw it away from the casualty.</p><p>Watch what the animal actually does. If it stays over the scout, hold the medic back. If it follows the decoy and the path clears, send the medic in to <a href=\"/guides/injury-recovery/\">bandage bleeding cuts</a>. A recovery coma can keep the scout unconscious even after treatment.</p>"
         }
       ],
       "related": [
         {
-          "href": "/creatures/beak-things",
-          "label": "Beak Things"
+          "label": "Treat a wounded squadmate",
+          "href": "/guides/injury-recovery"
         },
         {
-          "href": "/regions/vain",
-          "label": "Vain"
+          "label": "Check the terrain in Gut",
+          "href": "/regions/gut"
         },
         {
-          "href": "/skills/athletics",
-          "label": "Athletics"
+          "label": "Review wildlife in Vain",
+          "href": "/regions/vain"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "Beak Thing",
+          "url": "https://kenshi.wiki/beak-thing",
+          "note": "Nests, pursuit, head strikes and risk to unconscious prey."
+        },
+        {
+          "label": "Kenshi.zone · Beak Thing",
+          "url": "https://kenshi.zone/en/beak-thing",
+          "note": "Speed and feeding behavior. Evasion tactics are player advice."
+        },
+        {
+          "label": "Gut",
+          "url": "https://kenshi.wiki/gut",
+          "note": "Beak Thing habitat and nests."
+        },
+        {
+          "label": "Vain",
+          "url": "https://kenshi.wiki/vain",
+          "note": "Local predators and nests."
+        },
+        {
+          "label": "Athletics",
+          "url": "https://kenshi.wiki/athletics",
+          "note": "Running speed and the effect of carried weight."
+        },
+        {
+          "label": "Controls",
+          "url": "https://kenshi.wiki/controls",
+          "note": "Default pause, camera and movement controls."
+        },
+        {
+          "label": "Damage",
+          "url": "https://kenshi.wiki/damage",
+          "note": "Bleeding, organic cuts and recovery coma."
+        }
+      ],
+      "seo": {
+        "title": "How to Avoid Beak Things in Kenshi | Detours and Rescue",
+        "description": "Detour before a Beak Thing starts chasing you. If one catches up, move away from its head strike and keep a rescuer clear of the fight.",
+        "keywords": [
+          "Kenshi",
+          "How To Avoid Beak Things",
+          "Gutters",
+          "Vain",
+          "Gut",
+          "Beak Thing nest",
+          "head strike",
+          "rescue"
+        ]
+      },
+      "heroAlt": "Two travelers and an animal at a small campfire overlooking open ground.",
+      "fieldNote": "Pick somewhere to retreat before the scout moves closer. A second nest can cut off the first escape route.",
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 reference · Default controls and an organic casualty"
     },
     {
       "id": "avoiding-early-death",
