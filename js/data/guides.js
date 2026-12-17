@@ -778,89 +778,208 @@
       "category": "survival",
       "difficulty": "Beginner",
       "title": "Best Beginner Starts",
-      "tagline": "Your start scenario decides how hard the first hour is. Some are a tutorial. Some are a punishment.",
-      "summary": "For a first run pick a gentle start — a Greenlander, a couple of squadmates, and a safe region near Squin or the Hub.",
+      "tagline": "Would you rather learn to keep one person alive or give six people their first orders?",
+      "summary": "Pick Wanderer for one character at The Hub, The Freedom Seekers for a supplied squad, or Nobodies for a hungry group with no cash.",
       "sections": [
         {
-          "h": "What A Start Decides",
-          "body": "<p>Start scenarios set your initial characters, gear, money and location. A gentle start drops you safe and equipped; a hard start drops you alone, broke, or in danger.</p>"
+          "h": "Start with Wanderer to learn the controls",
+          "body": "<p>For a first game, choose <strong>Wanderer</strong> and make a Greenlander. You start alone at <strong>The Hub</strong> with 1,000 Cats. You can learn movement, shopping and inventory management with one person to feed. The examples below assume Greenlanders throughout, so everyone needs food.</p><p>Press <strong>Space</strong> to pause and find the bar before heading out. Make a <a href=\"/guides/surviving-first-week/\">first shopping list</a> while you still have that money. A lone character who passes out has no squadmate to bandage a cut. Take care of wounds while you can still act.</p>"
         },
         {
-          "h": "Recommended First Starts",
-          "body": "<p>The Wanderer-style starts — a single capable character free to choose their path — are the standard beginner pick. Starts that begin with a second squadmate are even safer.</p>"
+          "h": "Choose The Freedom Seekers to practice squad orders",
+          "body": "<p>You get <strong>six people and 4,000 Cats</strong>, plus supplies including building materials. One member is an experienced soldier with a Holy Nation bounty. Check who carries it before choosing a route through Holy Nation territory.</p><p>Try giving one person a movement order while the others stay put. Then hold <strong>Shift</strong> and left-click portraits to select several people. Practice <a href=\"/guides/why-running-away-matters/\">moving the group together</a> before committing everyone to a long trip.</p><p>To compare the cash with Wanderer, set aside 1,000 Cats for emergencies on paper. That leaves 3,000, or <strong>500 Cats per person</strong> across six people. This is a spending plan. Count the food and supplies you already have before buying more.</p>"
         },
         {
-          "h": "Starts To Avoid First",
-          "body": "<p>Avoid solo, enslaved or hostile-region starts for a first run. They are excellent challenges once you know the game, and miserable when you do not.</p>"
-        },
-        {
-          "h": "Race And Region",
-          "body": "<p>Pair a Greenlander with a central start near the Border Zone or Shek territory. It sidesteps the worst faction hostility while you learn.</p>"
+          "h": "Choose Nobodies for a food challenge",
+          "body": "<p><strong>Nobodies</strong> starts five people with zero Cats. Your Greenlanders begin malnourished, and the starting location can be The Hub or a ruined waystation. Pause and check where you actually landed before following directions written for The Hub.</p><p>If the part you want to learn is how to <a href=\"/guides/avoiding-early-death/\">keep a rescuer available</a>, try The Freedom Seekers first. Pick Nobodies when finding food for five hungry people is itself the challenge you want.</p>"
         }
       ],
       "related": [
         {
-          "href": "/races/greenlanders",
-          "label": "Greenlanders"
+          "label": "Plan your first week at The Hub",
+          "href": "/guides/surviving-first-week"
         },
         {
-          "href": "/cities/squin",
-          "label": "Squin"
+          "label": "Treat an injured squadmate",
+          "href": "/guides/injury-recovery"
         },
         {
-          "href": "/guides/surviving-first-week",
-          "label": "Surviving Your First Week"
+          "label": "Recognize bandit threats",
+          "href": "/guides/anti-bandit-strategies"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity",
-        "steamGuides"
-      ]
+        {
+          "label": "Kenshi.zone · Game Starts",
+          "url": "https://kenshi.zone/en/game-starts",
+          "note": "Starting cash, squad sizes, hunger and the soldier’s bounty."
+        },
+        {
+          "label": "Kenshi Wiki · Game Starts",
+          "url": "https://kenshi.wiki/game-starts",
+          "note": "Wanderer, The Freedom Seekers and Nobodies starting conditions."
+        },
+        {
+          "label": "Greenlanders",
+          "url": "https://kenshi.wiki/greenlander",
+          "note": "Eligible starts and hunger."
+        },
+        {
+          "label": "Default controls",
+          "url": "https://kenshi.wiki/controls",
+          "note": "Pausing and selecting characters by portrait."
+        },
+        {
+          "label": "The Hub",
+          "url": "https://kenshi.wiki/the-hub",
+          "note": "The bar and the surrounding area."
+        },
+        {
+          "label": "Bounties",
+          "url": "https://kenshi.wiki/bounty",
+          "note": "Why the faction that issued a bounty matters."
+        },
+        {
+          "label": "Guide to Health",
+          "url": "https://kenshi.wiki/guide-to-health",
+          "note": "First aid for cuts and help from companions."
+        }
+      ],
+      "seo": {
+        "title": "Best Beginner Starts in Kenshi | Wanderer or a Squad?",
+        "description": "Pick Wanderer for one character at The Hub, The Freedom Seekers for a supplied squad, or Nobodies for a hungry group with no cash.",
+        "keywords": [
+          "Kenshi",
+          "Best Beginner Starts",
+          "Wanderer",
+          "Nobodies",
+          "The Freedom Seekers",
+          "Greenlander",
+          "The Hub",
+          "starting cash",
+          "Holy Nation bounty"
+        ]
+      },
+      "heroAlt": "A traveler and a dark four-legged animal look across red dunes toward a rocky ridge.",
+      "fieldNote": "If you want to learn squad controls, pause before giving any orders and check which portraits you have selected.",
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 reference · New games with default settings and Greenlander characters"
     },
     {
       "id": "copper-mining",
       "category": "economy",
       "difficulty": "Beginner",
       "title": "Copper Mining",
-      "tagline": "Copper is the wasteland's starter wage — slow, dull, and exactly what a broke squad needs.",
-      "summary": "Mine copper near a safe town, sell it to local vendors, and use the income to recruit and equip your first squad.",
+      "tagline": "Your miner is swinging a pick. Why is the backpack still empty?",
+      "summary": "Check the copper deposit for finished ore, move it into your inventory and split a heavy load before walking back to town.",
       "sections": [
         {
-          "h": "Why Copper",
-          "body": "<p>Copper nodes are common, the work needs no skill or capital, and it is safe near towns. It is the reliable first income for almost every new squad.</p>"
+          "h": "Start a manual mining job",
+          "body": "<p>At <a href=\"/cities/the-hub/\">The Hub</a>, look for a copper outcrop within walking distance of the gates. Trace a clear route back and watch for <a href=\"/guides/anti-bandit-strategies/\">bandits</a>. If the road is busy, try another deposit or wait.</p><p>Left-click your character’s portrait and right-click the copper outcrop to start mining. The relevant skill is <strong>Labouring</strong>. You can try this before building a base or researching storage.</p>"
         },
         {
-          "h": "Where To Mine",
-          "body": "<p>Mine near guarded towns — the Hub and Squin both sit on workable copper. Staying close to guards keeps the work safe from bandits.</p>"
+          "h": "Open the deposit when the miner stops",
+          "body": "<p>The deposit has its own inventory. With the miner nearby, left-click the deposit and press <strong>I</strong> to open your character’s inventory. Look for finished copper on the deposit side and move a piece across. If you have trouble opening it, select the miner, hold the right mouse button on the deposit and choose <strong>Loot</strong>.</p><p>Players report that a copper deposit can show a full output of <strong>five pieces</strong>. If work stalls, make room in the miner’s inventory, collect the ore and issue the mining order again. Check the output after the next piece. This procedure assumes you are collecting by hand.</p>"
         },
         {
-          "h": "Selling It",
-          "body": "<p>Sell raw copper to town vendors. Prices are modest, so mine in bulk; a pack animal lets you haul far more per trip.</p>"
+          "h": "Decide how much to take",
+          "body": "<p>A piece weighs <strong>4 kg</strong> before backpack reductions. If you find five pieces, that is 20 kg of ore alone. Suppose you decide to take at most two pieces per trip. With no further mining, that batch takes three loads of <strong>8 kg, 8 kg and 4 kg</strong>.</p><p>Use the miner’s actual movement speed as a second check. Equipment adds weight too. If the first load slows you down too much to <a href=\"/guides/why-running-away-matters/\">get away from trouble</a>, take less or leave without the ore.</p>"
         },
         {
-          "h": "When To Move On",
-          "body": "<p>Copper mining is a starter job, not a career. Once you have a squad and gear, graduate to trade routes, production or bounties — the income scales far better.</p>"
+          "h": "Sell by hand or set up storage",
+          "body": "<p>At a trader, check <strong>Sell value</strong> for your copper and how many Cats the buyer has. If the buyer cannot afford the batch, sell part and decide whether the remaining load is worth another walk.</p><p>If you want a worker to haul copper for production, look into the <strong>Storage Boxes: Ore</strong> research and the <strong>Storage: Copper</strong> container. A permanent mining job with nearby storage serves a different purpose from a manual trip to a shop.</p>"
         }
       ],
       "related": [
         {
-          "href": "/cities/the-hub",
-          "label": "The Hub"
+          "label": "Compare mining, trading and bounties",
+          "href": "/guides/best-money-making-methods"
         },
         {
-          "href": "/guides/base-economy",
-          "label": "Base Economy"
+          "label": "Plan food and first aid",
+          "href": "/guides/surviving-first-week"
         },
         {
-          "href": "/guides/best-money-making-methods",
-          "label": "Best Money Methods"
+          "label": "Scout a possible base site",
+          "href": "/guides/best-base-locations"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "The Hub",
+          "url": "https://kenshi.wiki/the-hub",
+          "note": "Nearby ore and hauling to storage."
+        },
+        {
+          "label": "PinDrop · Earning Cats in Kenshi",
+          "url": "https://pindrop.gg/kenshi/guides/make-money",
+          "note": "Starting a copper job and taking the output to a trader."
+        },
+        {
+          "label": "Getting Started",
+          "url": "https://kenshi.wiki/getting-started",
+          "note": "Mining without research and taking ore from the deposit."
+        },
+        {
+          "label": "Default controls",
+          "url": "https://kenshi.wiki/controls",
+          "note": "Portrait selection and the inventory key."
+        },
+        {
+          "label": "Steam discussion · Finding the ore",
+          "url": "https://steamcommunity.com/app/233860/discussions/0/632292986466683741/",
+          "note": "Opening the deposit, the Loot command and the reported output limit."
+        },
+        {
+          "label": "Steam discussion · Mining jobs",
+          "url": "https://steamcommunity.com/app/233860/discussions/0/839500962846538395/",
+          "note": "Full deposits, manual collection and hauling jobs."
+        },
+        {
+          "label": "Copper",
+          "url": "https://kenshi.wiki/copper",
+          "note": "Labouring and the weight of one piece."
+        },
+        {
+          "label": "Encumbrance",
+          "url": "https://kenshi.wiki/encumbrance",
+          "note": "Equipment weight, carried loads and movement penalties."
+        },
+        {
+          "label": "Steam discussion · Item Info",
+          "url": "https://steamcommunity.com/app/233860/discussions/0/761806262586603661/",
+          "note": "Reading Sell value in the trade window."
+        },
+        {
+          "label": "Money Making Strategies",
+          "url": "https://kenshi.wiki/money-making-strategies",
+          "note": "Shopkeepers have limited funds."
+        },
+        {
+          "label": "Copper storage",
+          "url": "https://kenshi.wiki/storage-copper",
+          "note": "Dedicated container and its research requirement."
+        }
+      ],
+      "seo": {
+        "title": "Kenshi Copper Mining | Where the Ore Goes and How to Sell It",
+        "description": "Check the copper deposit for finished ore, move it into your inventory and split a heavy load before walking back to town.",
+        "keywords": [
+          "Kenshi",
+          "Copper Mining",
+          "copper deposit",
+          "Labouring",
+          "mine output",
+          "ore storage",
+          "five pieces",
+          "Sell value",
+          "The Hub"
+        ]
+      },
+      "heroAlt": "A tower and gate stand across the entrance to a town between steep canyon walls.",
+      "fieldNote": "When work stops, look inside the deposit before sending the miner back to town.",
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 reference · Default controls and manual ore collection near The Hub"
     },
     {
       "id": "smuggling",
@@ -1087,45 +1206,96 @@
       "category": "economy",
       "difficulty": "Intermediate",
       "title": "Best Money Making Methods",
-      "tagline": "Every cat you earn buys gear, recruits and walls. The wasteland respects a full purse.",
-      "summary": "From copper mining to bounties, trade routes, base production and Leviathan hunting — match the method to your game stage.",
+      "tagline": "A trader offers more than you paid. Will the trip still cover what you spent on the road?",
+      "summary": "Mine copper if you have little cash, trade when the prices cover the trip, and check the issuing faction before carrying a bounty to town.",
       "sections": [
         {
-          "h": "Early Game",
-          "body": "<p>Start with copper mining and bounty hunting near safe towns. Both are low-risk and need no capital — enough to recruit and equip a first squad.</p>"
+          "h": "When cash is tight, sell what you can gather",
+          "body": "<p>If you have a clear path from a copper outcrop to a shop, start with <a href=\"/guides/copper-mining/\">a small load of copper</a>. You can collect it without buying stock. The costs are time outside town and the supplies you use while working.</p><p>If a fight has just ended, spare equipment from a defeated hostile bandit is another option. Wait until the area is clear. Leave townspeople’s belongings alone and check for a stolen tag. Selling stolen goods back to their owners’ faction can get you in trouble.</p>"
         },
         {
-          "h": "Mid Game",
-          "body": "<p>Move to trade routes, hashish or weapon and armour crafting. Mid-game income should come from systems and circuits, not pickaxe work.</p>"
+          "h": "Trade only after checking both towns",
+          "body": "<p>For a legal trade run, compare the cost of buying an item at the first town with its <strong>Sell value</strong> at the destination. Town prices vary. On a route you already travel, note the offers at each stop before risking a large purchase. Check how many Cats the buyer can spend.</p><p>Start with a small batch of ordinary, legally purchased trade goods. Keep enough cash for supplies and a way home if the offer has changed. A heavy load can also <a href=\"/guides/why-running-away-matters/\">slow your escape</a>.</p>"
         },
         {
-          "h": "Late Game",
-          "body": "<p>A mature base economy, robotics salvage and high-value hunts — Leviathan Pearls especially — generate the cats for endgame expansion.</p>"
+          "h": "Find the minimum offer for a batch",
+          "body": "<p>Use your own receipts. In this hypothetical run, eight identical items cost <strong>800 Cats in total</strong>. Replacing the food and medicine used on the round trip costs another 125 Cats. To recover those expenses you need 925 Cats back, assuming no other costs.</p><p>With all eight sold at the same whole-Cat price, 115 each brings in 920, leaving you 5 short. At <strong>116 each</strong> you receive 928, leaving just 3 Cats. That is the lowest whole-Cat offer that covers this example.</p><p>If you can sell only seven at 116 each, you have taken in 812 Cats and are still 113 short in cash. You own the eighth item. Count its proceeds only when you sell it.</p>"
         },
         {
-          "h": "The Principle",
-          "body": "<p>Always be moving up the income ladder. The method that funded last week should be replaced by something that scales better this week.</p>"
+          "h": "Take a bounty when you can deliver it",
+          "body": "<p>For an ordinary police bounty, select the wanted person and hover over the bounty label to identify the issuing faction. Check that you can reach that faction’s police and that your relations allow a handover. You can turn in a target someone else defeated.</p><p>A living captive can earn the full reward. A dead one normally earns half. If you can safely do so, <a href=\"/guides/injury-recovery/\">bandage cuts</a> before carrying an injured human to town. Skip the pickup if it leaves your squad too slow to get clear.</p>"
         }
       ],
       "related": [
         {
-          "href": "/guides/copper-mining",
-          "label": "Copper Mining"
+          "label": "Collect and sell copper",
+          "href": "/guides/copper-mining"
         },
         {
-          "href": "/guides/base-economy",
-          "label": "Base Economy"
+          "label": "Keep a rescuer out of the fight",
+          "href": "/guides/avoiding-early-death"
         },
         {
-          "href": "/creatures/leviathans",
-          "label": "Leviathans"
+          "label": "Check for nearby bandits",
+          "href": "/guides/anti-bandit-strategies"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity",
-        "steamGuides"
-      ]
+        {
+          "label": "Getting Started",
+          "url": "https://kenshi.wiki/getting-started",
+          "note": "Mining, risks of looting, town prices and checking the bounty label."
+        },
+        {
+          "label": "PinDrop · Earning Cats in Kenshi",
+          "url": "https://pindrop.gg/kenshi/guides/make-money",
+          "note": "Copper sales and the limits of file values."
+        },
+        {
+          "label": "Money Making Strategies",
+          "url": "https://kenshi.wiki/money-making-strategies",
+          "note": "Buyer funds and the risks of transporting a wounded target."
+        },
+        {
+          "label": "Trade Goods",
+          "url": "https://kenshi.wiki/trade-goods",
+          "note": "Town differences and stolen goods."
+        },
+        {
+          "label": "Steam discussion · Item Info",
+          "url": "https://steamcommunity.com/app/233860/discussions/0/761806262586603661/",
+          "note": "Local purchase and sale values."
+        },
+        {
+          "label": "Encumbrance",
+          "url": "https://kenshi.wiki/encumbrance",
+          "note": "Carrying goods or another character can affect speed."
+        },
+        {
+          "label": "Bounties",
+          "url": "https://kenshi.wiki/bounty",
+          "note": "Police handover, living and dead targets and faction exceptions."
+        }
+      ],
+      "seo": {
+        "title": "Kenshi Money Guide | Compare Copper, Trade and Bounties",
+        "description": "Mine copper if you have little cash, trade when the prices cover the trip, and check the issuing faction before carrying a bounty to town.",
+        "keywords": [
+          "Kenshi",
+          "Best Money Making Methods",
+          "trade goods",
+          "bounty handover",
+          "mining",
+          "Sell value",
+          "stolen goods",
+          "minimum offer",
+          "buyer funds"
+        ]
+      },
+      "heroAlt": "Shaded buildings line a canyon behind a fortified gate and a round tower.",
+      "fieldNote": "Write down how many Cats actually changed hands. Keep any unsold stock on a separate line.",
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Unmodded Kenshi on PC · 1.0.68 reference · Legal trade, manual sales and ordinary police bounties. Example costs are hypothetical"
     },
     {
       "id": "melee-combat-basics",

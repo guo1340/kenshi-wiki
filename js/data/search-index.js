@@ -128,12 +128,32 @@
     {
       "title": "Best Beginner Starts",
       "sub": "Guide",
-      "href": "/guides/best-beginner-starts"
+      "href": "/guides/best-beginner-starts",
+      "desc": "Pick Wanderer for one character at The Hub, The Freedom Seekers for a supplied squad, or Nobodies for a hungry group with no cash.",
+      "keywords": [
+        "Wanderer",
+        "Nobodies",
+        "The Freedom Seekers",
+        "Greenlander",
+        "The Hub",
+        "starting cash",
+        "Holy Nation bounty"
+      ]
     },
     {
       "title": "Copper Mining",
       "sub": "Guide",
-      "href": "/guides/copper-mining"
+      "href": "/guides/copper-mining",
+      "desc": "Check the copper deposit for finished ore, move it into your inventory and split a heavy load before walking back to town.",
+      "keywords": [
+        "copper deposit",
+        "Labouring",
+        "mine output",
+        "ore storage",
+        "five pieces",
+        "Sell value",
+        "The Hub"
+      ]
     },
     {
       "title": "Smuggling Guide",
@@ -163,7 +183,17 @@
     {
       "title": "Best Money Making Methods",
       "sub": "Guide",
-      "href": "/guides/best-money-making-methods"
+      "href": "/guides/best-money-making-methods",
+      "desc": "Mine copper if you have little cash, trade when the prices cover the trip, and check the issuing faction before carrying a bounty to town.",
+      "keywords": [
+        "trade goods",
+        "bounty handover",
+        "mining",
+        "Sell value",
+        "stolen goods",
+        "minimum offer",
+        "buyer funds"
+      ]
     },
     {
       "title": "Melee Combat Basics",
