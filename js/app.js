@@ -417,7 +417,7 @@
           <div class="chip-list">
             ${popularFactions.map((id) => {
               const f = byId(D.factions, id);
-              return f ? `<a class="chip" href="/factions/${esc(f.id)}">${esc(f.name)}</a>` : '';
+              return f ? `<a class="chip" href="/factions/${esc(f.id)}/">${esc(f.name)}</a>` : '';
             }).join('')}
           </div>
           <p style="margin-top:14px;"><a href="/factions">Open the full Faction Guide &rarr;</a></p>
@@ -426,7 +426,7 @@
           <h2>Best Beginner Guides</h2>
           <div class="breadcrumb">The pages new wanderers come back to.</div>
           <ul class="link-list">
-            ${beginner.map((g) => `<li><a href="/guides/${esc(g.id)}">${esc(g.title)}</a></li>`).join('')}
+            ${beginner.map((g) => `<li><a href="/guides/${esc(g.id)}/">${esc(g.title)}</a></li>`).join('')}
           </ul>
         </div>
       </div>
@@ -531,7 +531,7 @@
       { key: 'advanced', label: 'Advanced Guides' }
     ];
     const cardFor = (g) => `
-      <a class="card" href="/guides/${esc(g.id)}">
+      <a class="card" href="/guides/${esc(g.id)}/">
         <h4>${esc(g.title)} ${tag(g.difficulty, g.difficulty === 'Beginner' ? 'good' : '')}</h4>
         <p>${esc(g.summary)}</p>
       </a>`;
@@ -617,7 +617,7 @@
       ? `<tr><td colspan="3"><div class="empty-result">No skills match.</div></td></tr>`
       : rows.map((s) => `
         <tr>
-          <td><a href="/skills/${esc(s.id)}" class="row-link">${esc(s.name)}</a></td>
+          <td><a href="/skills/${esc(s.id)}/" class="row-link">${esc(s.name)}</a></td>
           <td>${tag(s.category)}</td>
           <td>${esc(s.governs)}</td>
         </tr>`).join('');
@@ -687,7 +687,7 @@
       ? `<tr><td colspan="4"><div class="empty-result">No weapons match.</div></td></tr>`
       : rows.map((w) => `
         <tr>
-          <td><a href="/weapons/${esc(w.id)}" class="row-link">${esc(w.name)}</a></td>
+          <td><a href="/weapons/${esc(w.id)}/" class="row-link">${esc(w.name)}</a></td>
           <td>${tag(w.cat)}</td>
           <td>${tag(w.weaponType, w.weaponType === 'Ranged' ? 'bad' : '')}</td>
           <td>${esc(w.bestFor)}</td>
@@ -922,6 +922,11 @@
 
   const searchIndex = buildSearchIndex();
 
+  // Use directory URLs in live search and filter results as well as in static pages.
+  function pageHref(href) {
+    return href.replace(/^(\/[\w-]+(?:\/[\w-]+)*)(?=[?#]|$)/, '$1/');
+  }
+
   function runSearch(q) {
     if (!q) { searchResults.classList.remove('open'); return; }
     const ql = q.toLowerCase();
@@ -946,7 +951,7 @@
       })
       .slice(0, 12);
     searchResults.innerHTML = matches.length
-      ? matches.map((m) => `<a href="${esc(m.href)}">${esc(m.title)}<span class="cat">${esc(m.sub)}</span></a>`).join('')
+      ? matches.map((m) => `<a href="${esc(pageHref(m.href))}">${esc(m.title)}<span class="cat">${esc(m.sub)}</span></a>`).join('')
       : '<div class="empty">No survival records match.</div>';
     searchResults.classList.add('open');
   }

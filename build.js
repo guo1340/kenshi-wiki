@@ -121,6 +121,11 @@ function jsonLdBlock(route) {
   return '<script type="application/ld+json" id="kw-jsonld">' + JSON.stringify(M.jsonLdFor(route)) + '</script>';
 }
 
+// Directory pages are served at the trailing-slash URL. Leave files and fragments intact.
+function directPageLinks(html) {
+  return html.replace(/(<a\b[^>]*?\shref=["'])(\/[\w-]+(?:\/[\w-]+)*)(?=["'?#])/gi, '$1$2/');
+}
+
 function buildPage(template, route) {
   let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
   if (route === '/') {
@@ -151,7 +156,7 @@ function buildPage(template, route) {
     '<!-- kw:right-sidebar -->\n      ' + rightSidebar.replace(/\n/g, '\n      ') + '\n      <!-- /kw:right-sidebar -->');
   html = html.replace(/<!-- kw:footer -->[\s\S]*?<!-- \/kw:footer -->/,
     '<!-- kw:footer -->\n    ' + PARTIALS.footer.replace(/\n/g, '\n    ') + '\n    <!-- /kw:footer -->');
-  return html.replace(/[ \t]+$/gm, '');
+  return directPageLinks(html).replace(/[ \t]+$/gm, '');
 }
 
 const SECTION_MAP = {
