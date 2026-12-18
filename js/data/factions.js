@@ -79,72 +79,85 @@
       "id": "united-cities",
       "name": "The United Cities",
       "disposition": "Conditional",
-      "summary": "A sprawling, corrupt trade empire built on slavery and noble politics. Rich, dangerous and morally filthy.",
-      "intro": "The United Cities will sell you anything. Given the chance, it will also sell you.",
+      "summary": "Find Koin in Heft, the capital in the Great Desert. Check your alliances and compare donation offers before spending Cats.",
+      "intro": "For United Cities diplomacy, go to Heft in the Great Desert. Catun is a separate United Cities town in the Bonefields. Going there puts you in the wrong region for Koin.",
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>The United Cities is the largest faction by territory after the Holy Nation — a loose empire of city-states bound by trade, noble houses and the Traders Guild. It is wealthy, cosmopolitan and built on the backs of slaves.</p><p>Unlike the Holy Nation, the UC tolerates most races. What it does not tolerate is the poor, the troublesome, and anyone caught interfering with noble business.</p>"
+          "h": "Choose your destination",
+          "body": "<p>Look for Koin in Heft if you want to discuss an alliance. He handles diplomacy for Emperor Tengu. If your goal is to shop at Catun Scrapmasters instead, head for the Bonefields and check who controls Catun. Its shops can disappear after a Fishmen takeover.</p>"
         },
         {
-          "h": "Gameplay Impact",
-          "body": "<p>UC cities are economic powerhouses — the best vendors, the most lucrative bounties, the deepest markets. The eastern desert is also one of the richest mining regions in the game.</p><p>The catch is slavery. Get knocked out by UC forces while wanted and you can wake up in a slave camp. Noble characters wander with large escorts, and angering one drags an entire city's guard force onto you.</p>"
+          "h": "How much standing do you need?",
+          "body": "<p>The United Cities alliance threshold is 50 relations. Subtract your current standing from 50 before choosing a donation. The faction reference lists a gain of 10 for 20,000 Cats, 25 for 50,000 Cats and 50 for 100,000 Cats.</p><ul><li><strong>Starting at 40.</strong> A 20,000 Cat donation gets you to 50. If you brought 55,000 Cats, you can keep 35,000.</li><li><strong>Starting at 39.</strong> The same donation leaves you at 49. The 50,000 Cat option would reach 64 but leave just 5,000 Cats. If you need 10,000 for supplies, wait before paying.</li></ul><p>These examples assume Koin offers the listed terms and your relations change only through that payment. At 50 or higher, skip the donation if alliance status is your only goal.</p>"
         },
         {
-          "h": "Joining & Reputation",
-          "body": "<p>You raise UC reputation through bounties, trade and killing their enemies (the Anti-Slavers especially). Freeing slaves, attacking nobles or smuggling will sink it quickly.</p><p>Friendly status opens recruitment, safe trade and access to noble questlines. The Anti-Slavers will despise you for it.</p>"
-        },
-        {
-          "h": "Military Strength",
-          "body": "<p>UC Samurai are among the best-equipped human soldiers in the game — heavy armour, quality sabres and large patrols. Their Heavy Armoury sells some of the strongest non-craftable plate available.</p><p>Their weakness is corruption: guards are competent but the empire is overextended, and Reavers, the Holy Nation and rebels all chew at its edges.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Best for: trade, mid-game economy, bounty income, and buying top-tier armour. A cleared UC city is one of the strongest mid-game home bases on the map.</p>"
+          "h": "Already running an outpost?",
+          "body": "<p>Ask about influence before offering cash. A substantial outpost in United Cities territory may open another route. Check the actual offer before building anything for this purpose.</p>"
         }
       ],
-      "warn": "Freeing one slave inside a UC city feels heroic and instantly turns the whole town hostile. Decide if you want the Anti-Slaver path before you do it.",
+      "warn": "If you are allied with the Anti-Slavers, Koin can call the guards to arrest you. He dismisses allies of the Holy Nation or the Shek Kingdom.",
       "infobox": [
         [
-          "Type",
-          "Trade empire"
-        ],
-        [
           "Capital",
-          "Heft / Catun region"
+          "Heft"
         ],
         [
-          "Economy",
-          "Slavery, mining, trade"
+          "Capital region",
+          "Great Desert"
         ],
         [
-          "Tolerates",
-          "Most races"
+          "Diplomat",
+          "Koin"
         ],
         [
-          "Threat tier",
-          "High"
+          "Bonefields town",
+          "Catun"
+        ],
+        [
+          "Alliance threshold",
+          "50 relations"
         ]
       ],
       "related": [
         {
-          "href": "/factions/slave-traders",
-          "label": "Slave Traders"
+          "href": "/cities/heft",
+          "label": "Heft"
         },
         {
-          "href": "/factions/anti-slavers",
-          "label": "Anti-Slavers"
+          "href": "/cities/catun",
+          "label": "Catun"
         },
         {
-          "href": "/factions/traders-guild",
-          "label": "Traders Guild"
+          "href": "/contact",
+          "label": "Report a correction"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamStore",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/heft",
+          "label": "Heft",
+          "note": "Capital, region and diplomat."
+        },
+        {
+          "url": "https://kenshi.wiki/koin",
+          "label": "Koin",
+          "note": "Existing alliances and dialogue risks."
+        },
+        {
+          "url": "https://kenshi.wiki/united-cities",
+          "label": "United Cities",
+          "note": "Donation amounts, influence and alliance standing."
+        },
+        {
+          "url": "https://kenshi.wiki/catun",
+          "label": "Catun",
+          "note": "Bonefields shops and changes in town control."
+        }
+      ],
+      "fieldNote": "Check your existing allies before approaching Koin.",
+      "heroAlt": "Illustration for the United Cities faction guide.",
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Unmodded Kenshi on PC, original town control. Map records from 1.0.68. Confirm dialogue offers and current relations in your save."
     },
     {
       "id": "shek-kingdom",
