@@ -357,63 +357,81 @@
     {
       "id": "automated-production",
       "name": "Automated Production",
-      "summary": "Production chains turn raw ore and crops into goods and money while your squad does something else.",
-      "intro": "Automated production is how a base earns its keep. Set the chains, assign the workers, and the cats accumulate themselves.",
+      "summary": "Set up a Raw Iron supply, prioritize hauling and check how many plates your storage can still accept before you upgrade the refinery.",
+      "intro": "If your Iron Refinery III is idle, look inside it first. An empty input calls for an ore delivery. A pile of finished plates calls for a hauler with somewhere to put them.",
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Production chains link raw materials to finished goods — ore to iron plates, hemp to hashish, crops to food, iron and fabrics to armour and weapons.</p>"
+          "h": "Set up a short iron route",
+          "body": "<p>Mine Raw Iron at an iron resource node. If you want an ore reserve, use Storage: Ore. The powered Iron Refinery turns Raw Iron into Iron Plates. Give the finished plates their own destination, Storage: Iron Plates.</p><p>Start with ore on hand and an empty output box. Check the refinery has power. Iron Refinery II lists one operator. III and IV list zero, but the ore still needs loading. For a first test, leave a character nearby to deliver ore and watch what happens to the first finished plate.</p>"
         },
         {
-          "h": "Designing A Chain",
-          "body": "<p>A good chain places storage between each step so machines never idle waiting on input. Map raw input to final output and stock every link.</p>"
+          "h": "Put hauling ahead of mining",
+          "body": "<ol><li>Select the worker and enable Jobs. Hold Shift and right-click the plate storage to add an auto-haul order. Check that the destination is the plate box.</li><li>Use Shift and right-click on the iron node to add mining. Drag the plate haul above mining in this worker’s list.</li><li>Watch for the next available plate. Auto-haul can collect from the producing building. With nothing to deliver, the worker can move on to mining and usually returns to the higher job when it becomes possible.</li></ol><p>This order prioritizes clearing finished plates. It does not cover every job in the chain. Keep the ore delivery covered separately. Medic or turret duties can interrupt production, and workers far from the outpost may ignore these jobs.</p>"
         },
         {
-          "h": "Assigning Workers",
-          "body": "<p>Assign characters to machines and let them run jobs continuously. Higher relevant skills speed output and train the workers as a bonus.</p>"
-        },
-        {
-          "h": "Choosing What To Make",
-          "body": "<p>Pick products with strong margins and a reliable buyer — armour and weapons for high value, food for self-sufficiency, hashish for grey-market profit.</p>"
+          "h": "Is a faster machine worth it?",
+          "body": "<p>Suppose the plate box holds 46 of its 50 plates and you want room for the next 12. Only 4 spaces remain. Move at least 8 plates out first. The box then has 38 plates, leaving exactly 12 spaces.</p><p>If you see finished plates at the machine and a full box, expanding production cannot give that box more space. If the box has space and the refinery has no ore, follow the delivery route instead. Consider a faster machine only after you have seen inputs arrive and finished plates leave.</p>"
         }
       ],
-      "tip": "Place storage between every production step. Machines that wait on input quietly halve your output.",
+      "tip": "A refinery listing zero operators still needs someone to bring Raw Iron. Watch a complete delivery before sending the crew away.",
       "infobox": [
         [
-          "Converts",
-          "Raw goods to product"
+          "Input",
+          "Raw Iron"
         ],
         [
-          "Needs",
-          "Power, workers, storage"
+          "Output",
+          "Iron Plates"
         ],
         [
-          "Earns",
-          "Passive income"
+          "Plate storage",
+          "50 per box"
         ],
         [
-          "Pairs with",
-          "Farming, mining"
+          "Refinery II",
+          "1 operator"
+        ],
+        [
+          "Refinery III and IV",
+          "0 operators plus hauling"
         ]
       ],
       "related": [
         {
           "href": "/base-building/power-systems",
-          "label": "Power Systems"
+          "label": "Power systems"
         },
         {
-          "href": "/guides/base-economy",
-          "label": "Base Economy"
-        },
-        {
-          "href": "/skills/engineering",
-          "label": "Engineering"
+          "href": "/contact",
+          "label": "Report a correction"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/jobs",
+          "label": "Jobs",
+          "note": "Shift orders, priorities, hauling and exceptions."
+        },
+        {
+          "url": "https://kenshi.wiki/iron-ore",
+          "label": "Raw Iron",
+          "note": "Mining nodes, ore storage and refinery inputs."
+        },
+        {
+          "url": "https://kenshi.wiki/iron-refinery",
+          "label": "Iron Refinery",
+          "note": "Power, operators and ore delivery."
+        },
+        {
+          "url": "https://kenshi.wiki/storage-iron-plates",
+          "label": "Storage: Iron Plates",
+          "note": "Accepted item and box capacity."
+        }
+      ],
+      "fieldNote": "Check the input, the output and the destination separately.",
+      "heroAlt": "Illustration for an outpost production guide.",
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Unmodded Kenshi on PC, default mouse controls and standard storage. The example assumes one plate box and no other deliveries or withdrawals."
     },
     {
       "id": "raid-defense",
