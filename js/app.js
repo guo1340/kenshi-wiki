@@ -281,7 +281,7 @@
         <li><a href="/creatures">Creatures</a></li>
       </ul>`;
     }
-    const fieldNote = M.routeInfo(route).entity?.fieldNote;
+    const fieldNote = route === '/' ? 'Check your starting bounty before planning a trip to Holy Nation territory.' : M.routeInfo(route).entity?.fieldNote;
     const tip = fieldNote || D.survivorTips[Array.from(parseRoute()).reduce((total, char) => total + char.charCodeAt(0), 0) % D.survivorTips.length];
     rightNav.innerHTML = `
       <h3>${fieldNote ? 'More guides' : 'Most Searched'}</h3>
@@ -360,30 +360,30 @@
       { href: '/lore', icon: 'book', label: 'Lore' }
     ];
     const featured = [
-      { href: '/guides/best-beginner-starts', t: 'Best Beginner Starts', d: 'Pick a start that teaches the game instead of punishing you.' },
-      { href: '/factions', t: 'Faction Tier List', d: 'Who to befriend, who to avoid, and who will enslave you.' },
-      { href: '/guides/best-base-locations', t: 'Best Base Locations', d: 'Where to settle so the location is not a slow defeat.' },
-      { href: '/guides/avoiding-beak-things', t: 'How To Survive Beak Things', d: 'The apex predator that teaches you to check the horizon.' },
-      { href: '/guides/best-money-making-methods', t: 'Best Money Methods', d: 'From copper mining to Leviathan pearls — income by game stage.' },
-      { href: '/guides/toughness-training', t: 'Toughness Training', d: 'How to grow strong by losing fights on purpose.' }
+      { href: '/guides/surviving-first-week', t: 'Budget for the first week', d: 'Plan your first purchases and keep a reserve.' },
+      { href: '/guides/injury-recovery', t: 'Recover after a fight', d: 'Check wounds and choose a bed for recovery.' },
+      { href: '/base-building/best-base-locations', t: 'Compare outpost sites', d: 'Scout the approaches near Squin and Blister Hill.' },
+      { href: '/armor/heavy-armor', t: 'Choose body armour', d: 'Compare the tradeoffs of Samurai Armour and Crab Armour.' },
+      { href: '/factions/united-cities', t: 'Meet Koin in Heft', d: 'Check existing alliances before you offer a donation.' },
+      { href: '/base-building/automated-production', t: 'Restart an iron line', d: 'Check ore supply, jobs and space for finished plates.' }
     ];
     const beginner = D.guides.filter((g) => g.difficulty === 'Beginner').slice(0, 5);
     const popularFactions = ['holy-nation', 'shek-kingdom', 'united-cities', 'tech-hunters'];
 
     main.innerHTML = `
       <div class="hero">
-        <img class="hero-bg" src="/assets/images/hero/homepage-hero.jpg" alt="Kenshi wasteland gameplay scene" loading="eager">
+        <img class="hero-bg" src="/assets/images/hero/homepage-hero.jpg" alt="Kenshi wasteland illustration" loading="eager">
         <div class="hero-fog"></div>
         <div class="hero-inner">
           <span class="hero-kicker">Wasteland Survival Manual</span>
           <h1>Kenshi Wiki</h1>
-          <p class="hero-quote">&ldquo;Survive the wasteland. Lose limbs. Become stronger.&rdquo;</p>
-          <p class="hero-sub">Kenshi is not about becoming the chosen hero. It is about surviving long enough to matter.</p>
+          <p class="hero-quote">Two starts. One ruined town.</p>
+          <p class="hero-sub">Compare the Wanderer and the Holy Sword before you spend your first Cats at The Hub.</p>
           <div class="hero-buttons">
             <a class="btn" href="https://gamewikihub.com/news/#kenshi" data-gwh-news="kenshi">Kenshi News &rarr;</a>
             <a class="btn" href="/getting-started">Start Here</a>
             <a class="btn" href="/guides/surviving-first-week">Beginner Guide</a>
-            <a class="btn" href="/guides/best-beginner-starts">Best Starting Locations</a>
+            <a class="btn" href="/guides/best-beginner-starts">Compare Starts</a>
             <a class="btn" href="/factions">Faction Guide</a>
             <a class="btn" href="/base-building/best-base-locations/">Compare Outpost Sites</a>
           </div>
@@ -391,6 +391,15 @@
       </div>
 
       ${adSlot('banner')}
+
+      <section class="page">
+        <h2>Which start should you take at The Hub?</h2>
+        <p>For a first visit, choose <strong>Wanderer</strong>. You begin alone with 1,000 Cats, an iron club and no bounty. Look for the Trade Ninjas’ bar in the Border Zone town of <a href="/cities/the-hub/">The Hub</a>. Check what food is available before committing to a long walk.</p>
+        <p>Choose <strong>The Holy Sword</strong> if you want to start with a nodachi and a reason to change your route. You begin in the same town with 100 Cats, a 20,000 Cat bounty and −100 relations with the Holy Nation.</p>
+        <h3>Try the same shopping list</h3>
+        <p>Suppose your supplies cost 350 Cats in total. The Wanderer can pay and keep 650. The Holy Sword starts 250 short. Check your inventory before buying anything twice. The Holy Sword already carries a first aid kit.</p>
+        <p><a href="/guides/best-beginner-starts/">Compare other starts</a> &middot; <a href="/guides/best-money-making-methods/">Plan how to earn the shortfall</a></p>
+      </section>
 
       <h2 class="section-head">Field Categories</h2>
       <div class="cards cat-cards">
@@ -415,7 +424,7 @@
       <div class="home-grid">
         <div class="page">
           <h2>Major Factions</h2>
-          <div class="breadcrumb">Know who will help you — and who will sell you.</div>
+          <div class="breadcrumb">Check relations before crossing into another territory.</div>
           <div class="chip-list">
             ${popularFactions.map((id) => {
               const f = byId(D.factions, id);
@@ -425,8 +434,8 @@
           <p style="margin-top:14px;"><a href="/factions">Open the full Faction Guide &rarr;</a></p>
         </div>
         <div class="page">
-          <h2>Best Beginner Guides</h2>
-          <div class="breadcrumb">The pages new wanderers come back to.</div>
+          <h2>Beginner Guides</h2>
+          <div class="breadcrumb">Choose a problem to solve before leaving town.</div>
           <ul class="link-list">
             ${beginner.map((g) => `<li><a href="/guides/${esc(g.id)}/">${esc(g.title)}</a></li>`).join('')}
           </ul>
@@ -434,17 +443,16 @@
       </div>
 
       <div class="page">
-        <h2>Why Kenshi Is Different</h2>
-        <p>Most games hand you a destiny. Kenshi hands you a body, a harsh world, and complete indifference about whether you live. There is no chosen hero, no story railroad, no enemy scaling politely to your level.</p>
-        <p>Defeat is not a game over screen — it is how characters grow. A squad beaten unconscious by bandits wakes up, heals, and comes back tougher. You learn the map, the factions and your own limits the hard way, and that is exactly the point.</p>
-        <p><a href="/getting-started">Read the Getting Started guide &rarr;</a></p>
-      </div>
-
-      <div class="page">
-        <h2>${esc(D.patches[0].version)}</h2>
-        <div class="breadcrumb">${esc(D.patches[0].date)}</div>
-        <ul>${D.patches[0].changes.slice(0, 4).map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
-        <p><a href="/patches">View development milestones &rarr;</a></p>
+        <h2>What if you lost the first fight?</h2>
+        <p>Check blood loss and leg injuries before ordering a retreat. An injured character may limp or crawl. If a squad member falls behind, check whether the rest of the group can reach them before taking another fight.</p>
+        <p><a href="/guides/injury-recovery/">Check injury recovery</a> &middot; <a href="/guides/avoiding-beak-things/">Avoid Beak Things</a> &middot; <a href="/patches/">Development milestones</a></p>
+        ${sourceNotes({lastUpdated: '2026-12-18', buildStatus: 'Unmodded Kenshi on PC. Original town control. The shopping list is an example, not a vendor quote.', sources: [
+          {url: 'https://kenshi.wiki/game-starts', label: 'Game Starts', note: 'Starting money, equipment, relations and bounty.'},
+          {url: 'https://kenshi.zone/en/game-starts', label: 'Kenshi Zone', note: 'Comparison of starting towns and funds.'},
+          {url: 'https://kenshi.wiki/the-hub', label: 'The Hub', note: 'Location and Trade Ninjas bar.'},
+          {url: 'https://store.steampowered.com/app/233860/Kenshi/', label: 'Kenshi on Steam', note: 'Squad movement and wound effects.'}
+        ]})}
+        <p><a href="/contact/">Report a correction</a></p>
       </div>
     `;
   }

@@ -152,7 +152,7 @@
 
     if (info.kind === 'home') {
       title = S.shortName + ' — Wasteland Survival Manual';
-      description = S.defaultDescription;
+      description = 'Compare two Kenshi starts at The Hub, budget your first purchases, recover after fights and scout an outpost with this unofficial player guide.';
       ogImage = abs('/assets/images/hero/homepage-hero.jpg');
       keywords = ['kenshi wiki', 'kenshi guide', 'kenshi factions', 'kenshi map', 'kenshi survival'];
     } else if (info.kind === 'list') {
@@ -212,13 +212,9 @@
         '@type': 'WebSite',
         name: S.name,
         url: S.baseUrl,
-        description: S.defaultDescription,
-        publisher: publisher,
-        potentialAction: {
-          '@type': 'SearchAction',
-          target: S.baseUrl + '/?q={search_term_string}',
-          'query-input': 'required name=search_term_string'
-        }
+        description: seo.description,
+        dateModified: '2026-12-18',
+        publisher: publisher
       };
     }
     if (info.kind === 'list') {
