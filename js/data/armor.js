@@ -7,67 +7,77 @@
     {
       "id": "heavy-armor",
       "name": "Heavy Armor",
-      "summary": "Thick plate that turns lethal blows into bruises. Stronger than beginners expect — and the backbone of any front line.",
-      "intro": "New players avoid heavy armour because it \"slows you down\". Veterans build their whole front line out of it. The veterans are right.",
+      "summary": "Compare Standard Samurai Armour and Crab Armour by body part, resistance and skill modifiers before buying either for a front-line fighter.",
+      "intro": "For stomach coverage, pick Crab Armour. To keep more Dexterity and Dodge, favor Samurai Armour. A scout should check Stealth before taking either.",
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Heavy armour — plate jackets, samurai armour, masks and heavy boots — provides the highest damage reduction in the game. It is the gear that keeps front-line fighters standing.</p>"
+          "h": "Which hit are you trying to cover?",
+          "body": "<p>Both body pieces list 100% chest coverage. Samurai Armour covers the stomach and each arm at 85%. Crab Armour covers the stomach at 100% and each arm at 90%. Switching to Crab gains 15 percentage points of stomach coverage and 5 on each arm.</p><p>Coverage alone cannot tell you how much damage gets through. At Standard grade the listed cut resistance is 40% for Samurai and 44% for Crab. Blunt resistance is 26% and 28% respectively. These are item ratings, not a prediction for a particular hit.</p>"
         },
         {
-          "h": "Why It Is Stronger Than It Looks",
-          "body": "<p>Heavy armour does not just reduce damage; it converts dangerous cutting hits into survivable blunt ones, protecting limbs and preventing the wounds that lose characters. A heavily-armoured tank can hold a chokepoint almost indefinitely.</p>"
+          "h": "What the wearer gives up",
+          "body": "<ul><li><strong>Samurai Armour.</strong> The Standard entry lists Dodge ×0.60, combat speed ×0.88 and Stealth ×0.06. Its grade table lists no separate Dexterity reduction.</li><li><strong>Crab Armour.</strong> The Standard entry lists Dodge ×0.25, combat speed ×0.89, Dexterity ×0.50 and Stealth ×0.00.</li></ul>"
         },
         {
-          "h": "Penalties",
-          "body": "<p>Heavy armour reduces combat speed, hurts stealth, and cripples Martial Arts and Dodge. It also adds encumbrance. These are real costs — but on a dedicated tank they barely matter.</p>"
-        },
-        {
-          "h": "Who Should Wear It",
-          "body": "<p>Front-line blockers, heavy-weapon users and high-Strength fighters. Avoid it on assassins, martial artists and anyone built around speed.</p>"
+          "h": "Choose for the next job",
+          "body": "<p>The slightly higher combat speed multiplier on Crab can be misleading. Dexterity also affects attacking and blocking. If this fighter needs to block repeatedly, compare the displayed skills before committing. If the next job is sneaking, try a different body piece before cutting cargo. Both of these pieces impose steep Stealth penalties even when the wearer has room to carry more.</p>"
         }
       ],
-      "tip": "Put your highest-Defence character in full heavy armour and let them tank. The \"slowness\" is irrelevant when their job is to stand still and block.",
+      "tip": "Check the grade column first. The modifier near the top of an item reference can differ from the value on a Standard piece.",
       "infobox": [
         [
-          "Protection",
-          "Highest"
+          "Slot",
+          "Body armour"
         ],
         [
-          "Speed",
-          "Reduced"
+          "Grade compared",
+          "Standard"
         ],
         [
-          "Stealth",
-          "Poor"
+          "Chest coverage",
+          "100% each"
         ],
         [
-          "Best for",
-          "Front-line tanks"
-        ],
-        [
-          "Avoid on",
-          "Martial artists"
+          "Stomach coverage",
+          "Samurai 85%, Crab 100%"
         ]
       ],
       "related": [
         {
           "href": "/guides/heavy-armor-guide",
-          "label": "Heavy Armor Guide"
+          "label": "Diagnose a slowdown"
         },
         {
-          "href": "/guides/armor-penalties",
-          "label": "Armor Penalties Explained"
-        },
-        {
-          "href": "/guides/tank-builds",
-          "label": "Tank Builds"
+          "href": "/contact",
+          "label": "Report a correction"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/samurai-armour",
+          "label": "Samurai Armour",
+          "note": "Body coverage and grade table."
+        },
+        {
+          "url": "https://kenshi.wiki/crab-armour",
+          "label": "Crab Armour",
+          "note": "Body coverage and skill modifiers."
+        },
+        {
+          "url": "https://kenshi.wiki/stealth",
+          "label": "Stealth",
+          "note": "Weight, equipment, light and injury effects."
+        },
+        {
+          "url": "https://kenshi.wiki/combat-speed",
+          "label": "Combat Speed",
+          "note": "Worn multipliers and attack and block speed."
+        }
+      ],
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Vanilla Kenshi on PC. Examples use Standard grade unless specified. Check your item tooltip for other grades.",
+      "fieldNote": "Compare the same grade and slot.",
+      "heroAlt": "Illustration for comparing heavy body armour."
     },
     {
       "id": "medium-armor",

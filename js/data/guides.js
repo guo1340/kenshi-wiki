@@ -1657,44 +1657,72 @@
       "category": "combat",
       "difficulty": "Intermediate",
       "title": "Heavy Armor Guide",
-      "tagline": "Beginners think heavy armour is slow. Veterans know it is the reason their tank is still standing.",
-      "summary": "Heavy armour turns a strong character into an immovable front line — wear it on tanks, never on speed builds.",
+      "tagline": "If a fighter slows down after putting on plate, leave the armour on for the first check and hand the cargo to someone else.",
+      "summary": "Run three checks on the same character to separate carried weight, worn equipment and the conditions of a stealth attempt.",
       "sections": [
         {
-          "h": "Why Heavy Armour Is Strong",
-          "body": "<p>Heavy armour gives the best damage reduction in the game and converts lethal cutting hits into survivable blunt ones, protecting limbs and preventing the wounds that lose characters.</p>"
+          "h": "First check the load",
+          "body": "<p>Keep the same weapon, backpack and armour equipped. Record the encumbrance reading and transfer loose cargo to another squad member. Check it again. Strength affects carrying capacity, and item placement matters. If the reading falls, you have reduced the load while keeping the same equipment modifiers.</p>"
         },
         {
-          "h": "The Penalties",
-          "body": "<p>It reduces combat speed, cripples stealth, Dodge and Martial Arts, and adds encumbrance. These costs are real — but on a dedicated tank they barely register.</p>"
+          "h": "Then check the leg slot",
+          "body": "<p>If movement is still a concern, compare the same fighter with and without Standard Samurai Legplates. Hand the removed piece to a companion. Check encumbrance again because changing the load can affect the comparison. Look for three separate lines on the plate.</p><ul><li><strong>Athletics ×0.86.</strong> Start here for a running problem.</li><li><strong>Combat speed ×0.92.</strong> This affects attacks and blocks.</li><li><strong>Stealth ×0.03.</strong> Lightening the pack leaves this equipment modifier in place.</li></ul>"
         },
         {
-          "h": "Who Wears It",
-          "body": "<p>Put heavy armour on your highest-Defence, high-Strength front-line fighters. Their job is to stand and block, so slowness does not matter.</p>"
+          "h": "Work through two equipped pieces",
+          "body": "<p>Standard Samurai Armour lists combat speed ×0.88. Add the Standard legplates and the two displayed multipliers give 0.88 × 0.92 = 0.8096, about 81% of the starting factor. This comparison uses rounded item values and assumes no other equipment modifiers. It cannot predict the duration of an attack or how fast the fighter runs.</p>"
         },
         {
-          "h": "Where To Get It",
-          "body": "<p>Buy quality plate from United Cities armouries — Heft especially — or craft it once your base has the research and the skilled workers.</p>"
+          "h": "Repeat a stealth attempt fairly",
+          "body": "<p>Use the same route, observer, lighting and injury state. Record the Stealth display and encumbrance before and after each swap. If both change, you have tested a different outfit overall. To isolate the worn penalty, compare again with both loads unencumbered. A single successful sneak gives you no reliable detection rate.</p>"
         }
       ],
       "related": [
         {
           "href": "/armor/heavy-armor",
-          "label": "Heavy Armor"
+          "label": "Compare Samurai and Crab body armour"
         },
         {
-          "href": "/guides/tank-builds",
-          "label": "Tank Builds"
-        },
-        {
-          "href": "/guides/armor-penalties",
-          "label": "Armor Penalties Explained"
+          "href": "/contact",
+          "label": "Report a correction"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/samurai-armour",
+          "label": "Samurai Armour",
+          "note": "Body coverage and grade table."
+        },
+        {
+          "url": "https://kenshi.wiki/samurai-legplates",
+          "label": "Samurai Legplates",
+          "note": "Grade effects for the leg slot."
+        },
+        {
+          "url": "https://kenshi.wiki/combat-speed",
+          "label": "Combat Speed",
+          "note": "Worn multipliers and attack and block speed."
+        },
+        {
+          "url": "https://kenshi.wiki/stealth",
+          "label": "Stealth",
+          "note": "Weight, equipment, light and injury effects."
+        },
+        {
+          "url": "https://kenshi.wiki/strength",
+          "label": "Strength",
+          "note": "Carrying capacity."
+        },
+        {
+          "url": "https://kenshi.wiki/encumbrance",
+          "label": "Encumbrance",
+          "note": "Load and inventory placement. No exact speed formula assumed."
+        }
+      ],
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Vanilla Kenshi on PC. Examples use Standard grade unless specified. Check your item tooltip for other grades.",
+      "fieldNote": "Change one piece at a time.",
+      "heroAlt": "Illustration for diagnosing armour penalties."
     },
     {
       "id": "best-base-locations",
