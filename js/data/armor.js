@@ -289,63 +289,91 @@
     {
       "id": "robotic-limbs",
       "name": "Robotic Limbs",
-      "summary": "Replacement arms and legs that restore — and can exceed — what the wasteland took.",
-      "intro": "In Kenshi you can lose a limb and keep going. Robotic limbs are how a maimed character becomes a stronger one.",
+      "summary": "Fit a replacement in the Limbs panel, compare a Scout Leg with a Stealth Leg and decide when to find a Skeleton Repair Bed.",
+      "intro": "For a missing limb, open the inventory. For a damaged robotic part, check whether the damage has lowered its maximum health.",
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Robotic limbs replace arms and legs lost to combat or surgery. They come in quality tiers, from crude industrial models to advanced limbs that boost the character beyond their original capability.</p>"
+          "h": "Match the missing side",
+          "body": "<p>Select the character who lost the limb. Open the inventory and choose <strong>Limbs</strong>. The button becomes available when a natural limb is missing. Match left or right and arm or leg before equipping the replacement. A right leg cannot fill the left slot. Check the fitted part before you head out. An equipped replacement no longer adds to encumbrance.</p>"
         },
         {
-          "h": "Why They Matter",
-          "body": "<p>Losing a limb is not the end of a character. A fitted robotic arm restores combat function; a robotic leg restores movement. High-grade limbs can even raise Strength or speed above the original.</p>"
+          "h": "Which leg should a courier buy?",
+          "body": "<p>Suppose the shop has two Masterwork left legs. For a runner crossing open ground, start with the Scout Leg. For someone who needs to sneak past guards, start with the Stealth Leg.</p><ul><li><strong>Scout Leg.</strong> 145 maximum HP, +38% Athletics and −8% Stealth.</li><li><strong>Stealth Leg.</strong> 170 maximum HP, +4% Athletics and +25% Stealth.</li></ul><p>Choosing the Scout Leg gains 34 percentage points on the Athletics modifier. You give up 25 maximum HP and 33 percentage points on the Stealth modifier. Check the minus sign on the Scout Leg. The Stealth comparison crosses zero. These are item modifiers, so the Athletics difference alone cannot predict your travel time.</p>"
         },
         {
-          "h": "Fitting & Maintenance",
-          "body": "<p>Robotic limbs are fitted using the Robotics skill, and quality limbs are bought from Tech Hunters or recovered from ruins. They can be upgraded as better models are found.</p>"
-        },
-        {
-          "h": "Who Benefits",
-          "body": "<p>Any character who has lost a limb — and some players deliberately seek high-end limbs as upgrades. Skeletons and organics both use them.</p>"
+          "h": "A repair kit or a bed?",
+          "body": "<p>For cut damage on a robotic limb, use a Skeleton Repair Kit. Robotics is the skill used for those repairs. If the maximum HP has dropped through wear, look for a Skeleton Repair Bed. This also applies to a prosthetic worn by an organic character.</p><p>For example, a Masterwork Scout Leg with a maximum reduced to 135 has lost 10 points from its original ceiling of 145. If the maximum still reads 145 and only current HP is lower, that reading alone gives no evidence of wear. Check the damage type before paying for a bed.</p>"
         }
       ],
-      "tip": "Top-tier robotic limbs can outperform natural ones. A \"crippling\" injury can become a long-term upgrade.",
+      "tip": "Check the condition of a spare before swapping it in. A robotic limb keeps its own damage when removed.",
       "infobox": [
         [
-          "Replaces",
-          "Lost arms / legs"
+          "Fitting",
+          "Inventory, then Limbs"
         ],
         [
-          "Fitted with",
-          "Robotics skill"
+          "Comparison",
+          "Masterwork left legs"
         ],
         [
-          "Source",
-          "Tech Hunters, ruins"
+          "Robotic cuts",
+          "Skeleton Repair Kit"
         ],
         [
-          "Upside",
-          "Can exceed originals"
+          "Wear",
+          "Skeleton Repair Bed"
         ]
       ],
       "related": [
         {
-          "href": "/skills/robotics",
-          "label": "Robotics"
+          "href": "/armor/light-armor",
+          "label": "Compare arm coverage in light gear"
         },
         {
-          "href": "/factions/tech-hunters",
-          "label": "Tech Hunters"
+          "href": "/armor/medium-armor",
+          "label": "Compare jacket penalties"
         },
         {
-          "href": "/guides/injury-recovery",
-          "label": "Injury Recovery Guide"
+          "href": "/contact",
+          "label": "Report a correction"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/robot-limbs",
+          "label": "Robot Limbs",
+          "note": "Fitting, equipped weight and Masterwork comparison tables."
+        },
+        {
+          "url": "https://kenshi.wiki/scout-leg-left",
+          "label": "Scout Leg (left)",
+          "note": "HP and skill effects by grade."
+        },
+        {
+          "url": "https://kenshi.wiki/robotics",
+          "label": "Robotics",
+          "note": "Repair skill and kit use."
+        },
+        {
+          "url": "https://kenshi.wiki/skeleton-repair-kit",
+          "label": "Skeleton Repair Kit",
+          "note": "Cut damage on robotic parts."
+        },
+        {
+          "url": "https://kenshi.wiki/skeleton-repair-bed",
+          "label": "Skeleton Repair Bed",
+          "note": "Wear on prosthetics and Skeletons."
+        },
+        {
+          "url": "https://lofigames.com/patch-notes/",
+          "label": "Lo-Fi Games patch archive",
+          "note": "Robot limbs retain HP and damage when removed."
+        }
+      ],
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Unmodded Kenshi on PC. Left legs at Masterwork grade. Check the side and grade on your own item.",
+      "fieldNote": "Check the side before comparing the grade.",
+      "heroAlt": "Illustration for the Kenshi Robotic Limbs guide."
     }
   ]
 });

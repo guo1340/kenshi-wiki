@@ -41,7 +41,7 @@
     cities: 'Kenshi city and settlement guides — who controls each town, the best shops, guard strength, recruitment and nearby dangers.',
     skills: 'Kenshi skill and stat guides — what each skill does, hidden effects, the best training methods and common mistakes.',
     weapons: 'Kenshi weapon guides — damage types, armour penetration, speed, weight and the best and worst situations for every weapon class.',
-    armor: 'Kenshi armor guides — heavy, medium and light armor, helmets and robotic limbs, with protection, penalties and the right build for each.',
+    armor: 'Compare Kenshi armour by body coverage, weather protection and skill modifiers. Learn how to fit a robotic limb and check it for wear.',
     races: 'Kenshi race guides — Greenlanders, Scorchlanders, Shek, Hivers and Skeletons, with attribute modifiers, strengths, weaknesses and best playstyles.',
     'base-building': 'Kenshi base building guides — best base locations, farming, power, automated production, raid defence, walls, turrets and water.',
     mods: 'Kenshi mod guides — essential, QoL, graphics, combat, overhaul, performance and difficulty mods, with compatibility and load-order notes.',

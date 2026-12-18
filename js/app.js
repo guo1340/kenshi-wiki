@@ -281,7 +281,7 @@
         <li><a href="/creatures">Creatures</a></li>
       </ul>`;
     }
-    const fieldNote = route === '/' ? 'Check your starting bounty before planning a trip to Holy Nation territory.' : M.routeInfo(route).entity?.fieldNote;
+    const fieldNote = route === '/armor' ? 'Compare the same slot and grade before changing the rest of the outfit.' : route === '/' ? 'Check your starting bounty before planning a trip to Holy Nation territory.' : M.routeInfo(route).entity?.fieldNote;
     const tip = fieldNote || D.survivorTips[Array.from(parseRoute()).reduce((total, char) => total + char.charCodeAt(0), 0) % D.survivorTips.length];
     rightNav.innerHTML = `
       <h3>${fieldNote ? 'More guides' : 'Most Searched'}</h3>
@@ -492,7 +492,7 @@
       cities: 'Every settlement has an owner, a guard force and a reason to visit — or to stay away. Here is who controls what, and what each town is good for.',
       skills: 'Skills are how a squad stops depending on luck. Each page covers what the skill does, hidden effects, the fastest training and the common mistakes.',
       weapons: 'A weapon is a long-term relationship. The best one is rarely the hardest-hitting — it is the one that suits the fighter, the armour and the fight.',
-      armor: 'Armour is a trade between protection and speed. These guides explain what each tier costs and which build should wear it.',
+      armor: 'Start with the problem you saw on the last trip. For a missing arm or leg, go straight to Robotic Limbs. For a hit that got through, check the coverage line for that body part.',
       races: 'Your race decides who tolerates you, how you survive the environment, and which builds you are suited to. Choose before the wasteland chooses for you.',
       'base-building': 'A base turns a squad into a settlement. These guides cover location, farming, power, production, defence and the mistakes that get a base overrun.',
       mods: 'Kenshi has one of the strongest modding communities in survival gaming. These guides cover the mods wanderers reach for — and the load-order traps to avoid.',
@@ -524,7 +524,15 @@
       <div class="page">
         <h1>${esc(LABEL[section])}</h1>
         <div class="breadcrumb">Home / ${esc(LABEL[section])}</div>
-        <p>${esc(listIntro(section))}</p>
+        <p>${esc(listIntro(section))}</p>${section === 'armor' ? `
+          <h2>Which comparison helps?</h2>
+          <ul>
+            <li><strong>Stomach injuries.</strong> Two Standard heavy pieces can both cover the chest at 100%. Check the next line. Samurai Armour covers the stomach at 85% and Crab Armour at 100%.</li>
+            <li><strong>Lower Crossbows skill.</strong> Start with Medium Armor if you changed jackets. If you also changed headgear, put the old helmet back on for the comparison so only one item changes.</li>
+            <li><strong>Right arm injuries.</strong> Open Light Armor to compare the coverage of Ninja Rags and Assassin’s Rags. Check what you give up at the chest before switching.</li>
+          </ul>
+          <p>The armour comparisons use Standard grade. The replacement leg example uses Masterwork. Each guide links to its equipment tables.</p>
+          <h2>Equipment guides</h2>` : ''}
         <div class="cards">${cards}</div>
       </div>
       ${adSlot('in-article')}
