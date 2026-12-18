@@ -82,188 +82,209 @@
     {
       "id": "medium-armor",
       "name": "Medium Armor",
-      "summary": "The compromise tier — meaningful protection without the worst of the speed and stealth penalties.",
-      "intro": "Medium armour is the answer for the characters who must both survive a hit and still get things done.",
+      "summary": "Compare a plain Plate Jacket with Mercenary Leather Armour for a crossbow user. Check the arm and stomach coverage before trusting a shared cut rating.",
+      "intro": "A Standard Plate Jacket and Standard Mercenary Leather Armour both list 24% cut resistance. Look at the stomach line to break the tie.",
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Medium armour sits between heavy plate and light gear, offering solid protection with more moderate penalties to speed and skills.</p>"
+          "h": "A crossbow user needs a jacket",
+          "body": "<p>Suppose your shooter often stays behind the front line. Mercenary Leather Armour lists 0.90 multipliers for Crossbows and Precision Shooting. The plain Plate Jacket lists 0.80 for both. If shooting is the priority, try the leather piece first.</p>"
         },
         {
-          "h": "When To Choose It",
-          "body": "<p>Medium armour suits versatile fighters who need durability but cannot afford to be as slow as a full tank — second-rank melee, mobile sabre users, and mixed squads.</p>"
+          "h": "Compare the skill cost",
+          "body": "<p>Take a Crossbows skill of 50 and isolate the jacket modifier. With leather, 50 × 0.90 gives 45. With plate, 50 × 0.80 gives 40. That leaves a five point difference before any other effects. You cannot read a hit chance from those numbers.</p>"
         },
         {
-          "h": "Penalties",
-          "body": "<p>Its penalties are real but manageable: some speed and stealth loss, modest skill reduction. It rarely shines, but it rarely fails either.</p>"
-        },
-        {
-          "h": "Who Should Wear It",
-          "body": "<p>All-round fighters and most of a developing squad's mid-rank. A safe default before a character commits to a tank or speed build.</p>"
+          "h": "When the shooter keeps getting caught",
+          "body": "<p>Both pieces cover the chest at 100%. Mercenary Leather Armour covers the stomach at 70% and each arm at 80%. The plain Plate Jacket lists 100% for all three. Changing to plate gains 30 percentage points at the stomach and 20 on each arm. If those are the injuries interrupting your shooter, try the jacket and check the adjusted skills again.</p>"
         }
       ],
+      "tip": "Read the full item name. This comparison uses the plain Plate Jacket. The black and white variants have their own modifiers.",
       "infobox": [
         [
-          "Protection",
-          "Moderate"
+          "Body slot",
+          "Standard grade"
         ],
         [
-          "Speed",
-          "Mild penalty"
+          "Cut resistance",
+          "Both 24%"
         ],
         [
-          "Stealth",
-          "Mild penalty"
+          "Crossbows",
+          "Leather ×0.90, plate ×0.80"
         ],
         [
-          "Best for",
-          "Versatile fighters"
+          "Stomach",
+          "Leather 70%, plate 100%"
         ]
       ],
       "related": [
         {
-          "href": "/armor/heavy-armor",
-          "label": "Heavy Armor"
+          "href": "/armor/helmets",
+          "label": "Choose headgear for the weather"
         },
         {
           "href": "/armor/light-armor",
-          "label": "Light Armor"
+          "label": "Check which arm the rags cover"
         },
         {
-          "href": "/guides/best-squad-roles",
-          "label": "Best Squad Roles"
+          "href": "/contact",
+          "label": "Report a correction"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/plate-jacket",
+          "label": "Plate Jacket",
+          "note": "Plain jacket grade table and arm coverage."
+        },
+        {
+          "url": "https://kenshi.wiki/mercenary-leather-armour",
+          "label": "Mercenary Leather Armour",
+          "note": "Coverage, Standard resistance and shooting modifiers."
+        }
+      ],
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Unmodded Kenshi on PC. Standard grade comparisons. Check the tooltip if your gear differs.",
+      "fieldNote": "Compare the same grade before looking at the skill penalty.",
+      "heroAlt": "Illustration for the Kenshi Medium Armor guide."
     },
     {
       "id": "light-armor",
       "name": "Light Armor",
-      "summary": "Minimal protection, minimal penalty. Essential for speed builds — dangerous on anyone who plans to get hit.",
-      "intro": "Light armour is not weak gear. It is specialist gear, and worn by the wrong character early on it gets them killed.",
+      "summary": "Choose between Ninja Rags and Assassin’s Rags by checking right arm coverage, chest exposure and the difference between Stealth and Assassination.",
+      "intro": "For a scout who keeps taking chest hits, try Ninja Rags. For a fighter who needs right arm coverage, inspect Assassin’s Rags.",
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Light armour — leather, cloth and minimal plating — offers low protection but barely penalises speed, stealth, Martial Arts or Dodge.</p>"
+          "h": "Trace the last injury",
+          "body": "<p>Suppose you wore Assassin’s Rags and came home with chest and stomach injuries. The item lists 25% chest and 50% stomach coverage. Ninja Rags list 100% on both. The swap gains 75 percentage points at the chest and 50 at the stomach. Those gains describe where the garment covers you, without predicting damage.</p>"
         },
         {
-          "h": "Why It Can Be Dangerous Early",
-          "body": "<p>New players pick light armour because it \"looks fast\" and then take a fully-developed character into a fight they cannot block. Without high Dodge or Toughness, light armour means real wounds from every landed hit.</p>"
+          "h": "What happens to the arms?",
+          "body": "<p>The same swap drops right arm coverage from 100% to 60%. That costs 40 percentage points on that arm. Ninja Rags list 60% on each arm. If you are shopping for an injured left arm, avoid using the right arm figure as a shortcut.</p>"
         },
         {
-          "h": "When It Works",
-          "body": "<p>Light armour shines on assassins, martial artists, ranged characters and high-Dodge skirmishers — builds that avoid hits rather than absorb them.</p>"
-        },
-        {
-          "h": "Who Should Wear It",
-          "body": "<p>Stealth and speed specialists with the skills to back it up. Not a default for a fragile early squad.</p>"
+          "h": "Check the skill you plan to use",
+          "body": "<p>For sneaking, compare Stealth. Ninja Rags list a 1.30 multiplier and Assassin’s Rags list 1.10. For Assassination the numbers switch places. If your scout is only slipping past a guard, the higher Assassination modifier gives little reason to give up the chest coverage.</p>"
         }
       ],
-      "warn": "Light armour on a low-Toughness, low-Dodge character is a trap. Until those skills are high, more armour is simply safer.",
+      "tip": "Both items use the body slot. Compare the same character with the rest of the outfit unchanged.",
       "infobox": [
         [
-          "Protection",
-          "Low"
+          "Slot",
+          "Body armour"
         ],
         [
-          "Speed",
-          "Best"
+          "Grade",
+          "Standard"
         ],
         [
-          "Stealth",
-          "Best"
+          "Ninja Rags",
+          "60% on each arm"
         ],
         [
-          "Best for",
-          "Assassins, martial artists"
-        ],
-        [
-          "Risk",
-          "Fragile early game"
+          "Assassin’s Rags",
+          "100% on the right arm"
         ]
       ],
       "related": [
         {
-          "href": "/skills/martial-arts",
-          "label": "Martial Arts"
+          "href": "/armor/helmets",
+          "label": "Choose headgear for the weather"
         },
         {
-          "href": "/guides/stealth-builds",
-          "label": "Stealth Builds"
+          "href": "/armor/medium-armor",
+          "label": "Compare jackets for a crossbow user"
         },
         {
-          "href": "/guides/armor-penalties",
-          "label": "Armor Penalties Explained"
+          "href": "/contact",
+          "label": "Report a correction"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/ninja-rags",
+          "label": "Ninja Rags",
+          "note": "Body coverage and Stealth modifier."
+        },
+        {
+          "url": "https://kenshi.wiki/assassins-rags",
+          "label": "Assassin’s Rags",
+          "note": "Right arm, torso and Assassination modifier."
+        }
+      ],
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Unmodded Kenshi on PC. Standard grade comparisons. Check the tooltip if your gear differs.",
+      "fieldNote": "Read the left and right arm lines separately.",
+      "heroAlt": "Illustration for the Kenshi Light Armor guide."
     },
     {
       "id": "helmets",
       "name": "Helmets",
-      "summary": "Head protection that guards your most fragile and most important hit location.",
-      "intro": "The head is a small target and a catastrophic place to lose. A helmet is cheap insurance against an expensive death.",
+      "summary": "Compare the Samurai Helmet and Crab Helmet for duststorms, acid exposure and head hits. Check the wearer before buying for a Hive Worker Drone.",
+      "intro": "For a dusty crossing, take the Samurai Helmet. For a route with acid exposure, check the Crab Helmet first.",
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Helmets and masks protect the head — a location that, when badly damaged, knocks a character out or kills them quickly.</p>"
+          "h": "Can this character equip it?",
+          "body": "<p>Start with the intended wearer. A Hive Worker Drone cannot wear the Crab Helmet. For a character who can equip both, the two Standard helmets each list 100% head coverage and weigh 6.25 kg. Neither figure settles the choice.</p>"
         },
         {
-          "h": "Why They Matter",
-          "body": "<p>Head hits are dangerous out of proportion to their frequency. A solid helmet converts a potentially fatal head wound into something survivable.</p>"
+          "h": "Pack for the exposed stretch",
+          "body": "<p>Suppose you want full duststorm protection from the helmet alone. The Samurai Helmet lists 100%. The Crab Helmet lists 60%, leaving a gap of 40 percentage points. The Crab Helmet also lists 60% protection against acid and 60% against burning. Check the hazard by name before counting on that protection.</p>"
         },
         {
-          "h": "Trade-offs",
-          "body": "<p>Heavier helmets protect more but can reduce perception and combat skills slightly. Lighter masks protect less but barely penalise — match the helmet to the build.</p>"
-        },
-        {
-          "h": "Who Should Wear One",
-          "body": "<p>Everyone, ideally. Even speed builds benefit from a light helmet or mask. The head is never a location to leave bare.</p>"
+          "h": "What if the fight matters more?",
+          "body": "<p>At Standard grade, the Samurai Helmet lists 52% cut resistance against 43.75% for the Crab Helmet. That is an 8.25 percentage point advantage. For blunt resistance the choice reverses. Crab lists 31.5% against 29% for Samurai. This compares the listed ratings only. A covered head can still take damage.</p>"
         }
       ],
-      "tip": "Never field a character with no headgear. Even a cheap helmet meaningfully cuts the chance of a sudden knockout.",
+      "tip": "Both helmets list a 20 point Perception penalty. If you are changing helmets to recover Perception, compare a third option.",
       "infobox": [
         [
-          "Protects",
-          "Head"
+          "Slot",
+          "Headgear"
         ],
         [
-          "Importance",
-          "Very high"
+          "Grade",
+          "Standard"
         ],
         [
-          "Trade-off",
-          "Heavy helms cut perception"
+          "Duststorm",
+          "Samurai 100%, Crab 60%"
         ],
         [
-          "Best for",
-          "Every character"
+          "Head coverage",
+          "Both 100%"
         ]
       ],
       "related": [
         {
-          "href": "/armor/heavy-armor",
-          "label": "Heavy Armor"
+          "href": "/armor/medium-armor",
+          "label": "Compare jackets for a crossbow user"
         },
         {
-          "href": "/skills/toughness",
-          "label": "Toughness"
+          "href": "/armor/light-armor",
+          "label": "Check which arm the rags cover"
         },
         {
-          "href": "/guides/injury-recovery",
-          "label": "Injury Recovery Guide"
+          "href": "/contact",
+          "label": "Report a correction"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/samurai-helmet",
+          "label": "Samurai Helmet",
+          "note": "Duststorm protection, weight and Standard resistance."
+        },
+        {
+          "url": "https://kenshi.wiki/crab-helmet",
+          "label": "Crab Helmet",
+          "note": "Wearer restriction, weather protection and Standard resistance."
+        }
+      ],
+      "lastUpdated": "2026-12-18",
+      "buildStatus": "Unmodded Kenshi on PC. Standard grade comparisons. Check the tooltip if your gear differs.",
+      "fieldNote": "Read the hazard name beside the protection value.",
+      "heroAlt": "Illustration for the Kenshi Helmets guide."
     },
     {
       "id": "robotic-limbs",
