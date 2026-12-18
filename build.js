@@ -193,7 +193,7 @@ function writeSitemap(routes) {
   const updated = new Set(['/', '/patches', '/contact']);
   const urls = routes.map(function (r) {
     const loc = M.seoFor(r).canonical;
-    const lastModified = (r === '/' || r === '/armor') ? '2026-12-18' : M.routeInfo(r).entity?.lastUpdated || (updated.has(r) ? '2026-12-17' : D.site.lastUpdated);
+    const lastModified = (r === '/privacy-policy' || r === '/' || r === '/armor') ? '2026-12-18' : M.routeInfo(r).entity?.lastUpdated || (updated.has(r) ? '2026-12-17' : D.site.lastUpdated);
     return '  <url>\n    <loc>' + escText(loc) + '</loc>\n    <lastmod>' + lastModified +
       '</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>' +
       priorityFor(r) + '</priority>\n  </url>';
