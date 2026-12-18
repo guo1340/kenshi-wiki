@@ -832,66 +832,74 @@
       "id": "catun",
       "name": "Catun",
       "controlledBy": "United Cities",
-      "summary": "A United Cities mining and trade city in the eastern desert — gritty, productive and slaver-adjacent.",
-      "intro": "Catun runs on ore and obedience. The desert provides the first; the United Cities sees to the second.",
+      "summary": "Find Catun in the Bonefields, check the Scrapmasters for weapons and decide whether to buy a collapsed house before the town changes hands.",
+      "intro": "Look for the walled plateau in the Bonefields. The Map of the United Cities (Extended Territories) can reveal Catun if you haven’t explored the valley.",
+      "fieldNote": "Check who holds Catun before budgeting for a house.",
+      "heroAlt": "Illustration for the Catun settlement guide.",
+      "buildStatus": "Kenshi, unmodded PC game. Check local prices and town control in your save.",
+      "lastUpdated": "2026-12-18",
       "sections": [
         {
-          "h": "Who Controls It",
-          "body": "<p>Catun is a United Cities city in the eastern Great Desert, built around mining and regional trade.</p>"
+          "h": "Approaching the plateau",
+          "body": "<p>Scout the last stretch for Beak Things, Boneyard Wolves and Skin Spiders before bringing in a loaded squad. Samurai defend the town. If you see them fighting at the gate, wait for a clear approach instead of sending the slowest carrier through the fight.</p>"
         },
         {
-          "h": "Shops & Services",
-          "body": "<p>UC vendors, ore buyers and the usual recruitment options. A practical, working-town market rather than a luxury one.</p>"
+          "h": "Where to look for weapons",
+          "body": "<p>Visit <strong>Catun Scrapmasters</strong> during the day. A Desert Sabre is among the possible finds. If you need that exact blade, check the stock before selling your current weapon. For other errands, look for the General Shop, Mechanical Shop and Ranger Shop.</p>"
         },
         {
-          "h": "Defences & Dangers",
-          "body": "<p>UC Samurai garrison the town. As with all UC cities, a clean record keeps you safe and a bounty makes the guards a threat.</p>"
+          "h": "Is a collapsed Storm House worth the trip?",
+          "body": "<p>In United Cities territory, check both the building type and its condition. The Catun property list quotes <strong>4,800 Cats</strong> for a collapsed Storm House and <strong>12,800</strong> apiece for two others whose condition it leaves unspecified. Inspect each building before comparing prices.</p><p>Suppose you arrive with 6,000 Cats and want to keep 1,000 for the journey out. Paying 4,800 leaves 1,200, so you have just <strong>200 Cats</strong> for any repairs or extra purchases. If your estimated costs exceed that, wait. The cheaper building alone doesn’t settle the budget.</p>"
         },
         {
-          "h": "Best Reasons To Visit",
-          "body": "<p>Selling ore, mid-game trade, and a UC foothold in the resource-rich east.</p>"
+          "h": "Why is the town in ruins? (World state spoiler)",
+          "body": "<p>Check what happened to <strong>Lord Shiro</strong>. His death or imprisonment can trigger a Fishmen takeover that destroys the buildings. If the Fishmen already hold Catun, drop the shopping and property plans. If you intend to remove Shiro, count the risk of losing the house before spending anything.</p>"
         }
       ],
-      "warn": "Catun is UC territory — slavery is a real risk for the wanted. Clear your bounties before settling nearby.",
       "infobox": [
         [
-          "Region",
-          "The Great Desert (east)"
+          "Zone",
+          "Bonefields"
         ],
         [
-          "Controlled by",
+          "Initial control",
           "United Cities"
         ],
         [
-          "Guards",
-          "Strong (Samurai)"
+          "Local noble",
+          "Lord Shiro"
         ],
         [
-          "Economy",
-          "Mining, trade"
-        ],
-        [
-          "Best for",
-          "Ore selling"
+          "Weapon shop",
+          "Catun Scrapmasters"
         ]
       ],
       "related": [
         {
-          "href": "/factions/united-cities",
-          "label": "United Cities"
+          "href": "/cities",
+          "label": "Compare other settlements"
         },
         {
-          "href": "/guides/copper-mining",
-          "label": "Copper Mining"
-        },
-        {
-          "href": "/regions/the-great-desert",
-          "label": "The Great Desert"
+          "href": "/contact",
+          "label": "Report a correction"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
+        {
+          "url": "https://kenshi.wiki/catun",
+          "label": "Catun",
+          "note": "Map, defenses, shops, property listings and Fishmen takeover."
+        },
+        {
+          "url": "https://kenshi.wiki/bonefields",
+          "label": "Bonefields",
+          "note": "Town location and wildlife on the approach."
+        },
+        {
+          "url": "https://kenshi.wiki/catun-scrapmasters",
+          "label": "Catun Scrapmasters",
+          "note": "Public hours and possible weapons."
+        }
       ]
     },
     {
