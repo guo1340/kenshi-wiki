@@ -1,0 +1,45 @@
+#plate-planner { scroll-margin-top: 110px; }
+#plate-controls {
+  margin: 1rem 0;
+  padding: clamp(12px, 2vw, 22px);
+  background: var(--bg-3);
+  border: 1px solid var(--bronze);
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+#plate-controls .plate-inputs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+  gap: 14px;
+}
+#plate-controls label {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 6px;
+  color: var(--highlight);
+}
+#plate-controls input, #plate-controls button {
+  background: var(--bg);
+  border: 1px solid var(--sand);
+  border-radius: 5px;
+  font: inherit;
+  color: var(--text);
+  min-height: 44px;
+  min-width: 0;
+  padding: 8px 12px;
+  max-width: 100%;
+}
+#plate-controls button { cursor: pointer; margin-top: 14px; }
+#plate-controls :focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+#plate-controls input:invalid { border-color: var(--bad-text); }
+#plate-controls [role=status] {
+  margin-top: 18px;
+  border-left: 3px solid var(--sand);
+  padding: 14px;
+  background: var(--bg-2);
+}
+#plate-controls [role=status] strong { font-size: 1.1em; color: var(--highlight); }
+#plate-controls [role=status] p { margin: 8px 0; }
+#plate-controls [role=status] ul { margin: 0; padding-left: 1.25em; }
+#plate-controls [role=status] :is(p, ul, li) { color: var(--text); }

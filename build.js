@@ -134,6 +134,9 @@ function buildPage(template, route) {
   if (['/about', '/privacy-policy', '/contact'].includes(route)) {
     html = html.replace(/<script\s+async\s+src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/, '');
   }
+  if (route === '/base-building/automated-production') {
+    html = html.replace('</head>', '<link rel="stylesheet" href="/css/plate-planner.css" />\n    <script defer src="/js/plate-planner.js"></script>\n  </head>');
+  }
   const r = renderRoute(route);
   const leftSidebar = PARTIALS.leftSidebar.replace('<!-- kw:leftNav -->', r.leftNav);
   const rightSidebar = PARTIALS.rightSidebar.replace('<!-- kw:rightNav -->', r.rightNav);
