@@ -23,8 +23,12 @@
           "body": "<p><strong>Find it.</strong> Look north of Bad Teeth for Blister Hill, the Holy Nation capital in Okran’s Pride. Scout south from the city along the river. The valley has fertile land and water, but you still need to check your chosen field and well sites. Look for iron nearby and verify copper separately before planning a workshop.</p><p><strong>Test the trade route.</strong> Trace a path north from the field back to the capital. Try the mechanical shop for supplies and check the bars before relying on them for food. Confirm your intended trader can reach the shops and leave again.</p><p><strong>Pass on the site</strong> if your regular hauler is a Skeleton and the Holy Nation controls the route. Patrols pose a serious threat. River Raptors can eat crops, and nearby outposts may receive Prayer Day visits. If nobody can protect the field while your trader is away, pick another site or postpone the farm.</p>"
         },
         {
-          "h": "Which cost would you pay every day?",
-          "body": "<p>Consider a squad that buys its food and sells copper. A fertile field adds little to that routine. Even a short walk from the mine to a buyer matters every time the squad sells a load. I would test Squin first. For a farming squad, I would start with the walk from the well to the crops, then check whether the trader can make the trip without taking the only field guard.</p><p>The maps below locate the towns. They cannot tell you where your building will fit. Use the <a href=\"/guides/best-base-locations/\">scouting checklist</a> to decide on a specific patch of ground. If ownership has changed in your save, check the current occupants before approaching.</p>"
+          "h": "Squin or Blister Hill with three people?",
+          "body": "<p>Try assigning names to the jobs below before you build. Suppose you have one fighter, one trader and one worker. You want to keep producing while the trader is away. These are sample assignments, not minimum crew sizes.</p><ul><li><strong>Squin, solo trader.</strong> Send the trader to sell copper and bring back food. The worker mines and the fighter covers the outcrop. Before you settle, decide where the next meal comes from if the trader returns to find the food stores emptied by a tribute visit.</li><li><strong>Blister Hill, solo trader.</strong> Leave the fighter beside the crop and have the worker fetch water. If the fighter has to leave the field to protect the water run, try a closer well site before giving up the valley.</li><li><strong>Either route needs an escort.</strong> Sending the fighter with the trader leaves one worker alone. Near Squin you can stop mining and bring the worker into town. South of Blister Hill, bringing everyone along leaves a growing crop exposed to River Raptors. For this crew, I would sell copper from town until someone can stay behind.</li></ul>"
+        },
+        {
+          "h": "How much of the shift goes to hauling?",
+          "body": "<p>Suppose the Squin run takes 40 in-game minutes for a round trip and the Blister Hill run takes 25. If the trader can go alone to Squin but needs an escort to Blister Hill, the longer trip costs <strong>40 worker-minutes</strong> and the shorter one costs <strong>50 worker-minutes</strong> across two travelers. The escorted trip would have to take 20 minutes to tie.</p><p>Use your own round-trip times. Multiply each by the number of people traveling the whole way and by the number of trips you actually need. Count a part-time escort only for the minutes they travel. This compares time away from home. It leaves out the value of the cargo and the risk to anyone left behind.</p><p>The maps below locate the towns. They cannot tell you where your building will fit. Use the <a href=\"/guides/best-base-locations/\">scouting checklist</a> to decide on a specific patch of ground. If ownership has changed in your save, check the current occupants before approaching.</p>"
         }
       ],
       "infobox": [
@@ -117,7 +121,7 @@
           "note": "Placement preview, town limits and risks in Holy Nation territory."
         }
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-18",
       "buildStatus": "Unmodded Kenshi 1.0.x on PC · 1.0.68 map data · default town control"
     },
     {
