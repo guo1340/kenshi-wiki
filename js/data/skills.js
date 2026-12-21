@@ -1051,27 +1051,23 @@
       "name": "Engineering",
       "category": "Utility",
       "governs": "Constructing and the speed of building base structures.",
-      "intro": "Engineering turns a patch of dirt into a fortress. It is the difference between sheltering and settling.",
+      "intro": "Select the crew you want to train, hold Shift and right-click an unfinished construction project. Check that Engineer appears in each worker's job list and that Jobs is on.",
       "sections": [
         {
-          "h": "What It Does",
-          "body": "<p>Engineering governs how fast a character builds and repairs base structures — walls, buildings, production machines and defences.</p>"
+          "h": "Why is my engineer still mining?",
+          "body": "<p>Look at the jobs above Engineer. A worker with an available mining job first can stay at the mine while the building waits. For a construction shift, put Engineer above mining. When there is no building work the character can do, the next available job gives them something else to work on.</p>"
         },
         {
-          "h": "Hidden Effects",
-          "body": "<p>Higher Engineering dramatically cuts construction time, which matters most under raid pressure when walls need to go up before the next attack.</p>"
+          "h": "Separate a supply problem from a job problem",
+          "body": "<p>Pick one unfinished structure that calls for Building Materials. Give one builder some of those materials and watch that project. You can deliver them in batches. Once materials are added to the building, other workers can help even with empty packs.</p><ul><li><strong>Work starts, then stops.</strong> Look at what the project still needs. Check your own nearby storage for the missing supplies and leave room in the engineer's inventory for another trip.</li><li><strong>Work never starts.</strong> Check the assigned character, the Jobs toggle and the order of work. Try the same project with building first and supplies in hand before recruiting anyone else.</li></ul>"
         },
         {
-          "h": "How XP Works",
-          "body": "<p>Engineering trains through construction — the more building a character does, the faster they build.</p>"
+          "h": "Who should get the practice?",
+          "body": "<p>Construction trains Engineering, and skill affects build time. Suppose you want a backup builder while keeping the mine staffed. Give a trainee the building job first and leave the miner on their usual task. If finishing the structure matters more, send another worker to help on the stocked project. Choose based on where you need the labor.</p>"
         },
         {
-          "h": "Best Training Methods",
-          "body": "<p>Assign dedicated builders and keep them constructing. Early base projects double as Engineering training.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Spreading construction across many low-skill characters. A couple of dedicated, high-Engineering builders finish a base far faster.</p>"
+          "h": "When the building is damaged",
+          "body": "<p>Repairing structures also trains the skill. For a damaged building, check how many Building Materials the repair needs. The amount depends on the damage, so a repair is a poor way to compare build times between workers.</p>"
         }
       ],
       "infobox": [
@@ -1081,25 +1077,25 @@
         ],
         [
           "Trains via",
-          "Building structures"
+          "Building and repairs"
         ],
         [
           "Speeds up",
           "Base construction"
         ],
         [
-          "Pairs with",
-          "Labouring"
+          "Job",
+          "Engineer"
         ]
       ],
       "related": [
         {
-          "href": "/base-building/wall-design",
-          "label": "Wall Design"
+          "href": "/base-building/automated-production",
+          "label": "Check hauling and production jobs"
         },
         {
-          "href": "/skills/science",
-          "label": "Science"
+          "href": "/base-building/wall-design",
+          "label": "Wall Design"
         },
         {
           "href": "/base-building/raid-defense",
@@ -1107,9 +1103,39 @@
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "label": "Kenshi Wiki · Engineer",
+          "url": "https://kenshi.wiki/engineer",
+          "note": "Training, repairs and construction speed."
+        },
+        {
+          "label": "Kenshi Wiki · Jobs",
+          "url": "https://kenshi.wiki/jobs",
+          "note": "Shift and right-click, the Jobs toggle and priority order."
+        },
+        {
+          "label": "Kenshi Wiki · Construction",
+          "url": "https://kenshi.wiki/construction",
+          "note": "Shared materials, storage trips and repairs."
+        },
+        {
+          "label": "Kenshi Wiki · Training statistics",
+          "url": "https://kenshi.wiki/guide-to-training-statistics",
+          "note": "Assigning builders to practice on a project."
+        },
+        {
+          "label": "Kenshi Objective Guide on Steam",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1721071917&l=english",
+          "note": "Community walkthrough of the Engineer assignment and storage pickup."
+        }
+      ],
+      "seo": {
+        "title": "Kenshi Engineering Guide | Assign Builders and Fix Stalled Jobs",
+        "description": "Use Shift and right-click to assign an Engineer in Kenshi. Check job order, supplies and storage when construction stops, and choose who gets the practice."
+      },
+      "fieldNote": "Try a single stocked project before changing the whole crew's job order.",
+      "buildStatus": "Unmodded Kenshi on PC with default mouse controls. Community references. No timed speed comparison.",
+      "lastUpdated": "2026-12-21"
     },
     {
       "id": "robotics",
