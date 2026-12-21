@@ -569,198 +569,272 @@
       "id": "admag",
       "name": "Admag",
       "controlledBy": "Shek Kingdom",
-      "summary": "The capital of the Shek Kingdom and seat of Queen Esata — a warrior city of stone and scars.",
-      "intro": "Admag does not boast. It simply stands, and dares the Holy Nation to come and try.",
+      "summary": "Find Admag west of Squin, check the Shek headquarters for Esata and decide which bars to search next if Ruka is missing.",
+      "seo": {
+        "title": "Kenshi Admag | Where to Find Esata and Recruit Ruka",
+        "description": "Find Admag west of Squin, check the Shek headquarters for Esata and decide which bars to search next if Ruka is missing."
+      },
+      "intro": "Looking for Esata? Start at the faction headquarters. Looking for Ruka? Search the bars. The reasons to leave Admag and try another town are different for each character.",
+      "heroAlt": "Illustration for the Admag guide. Use the linked map for directions.",
+      "fieldNote": "If you already checked the bars in Squin, keep Last Stand on your list for Ruka.",
       "sections": [
         {
-          "h": "Who Controls It",
-          "body": "<p>Admag is the Shek Kingdom's capital, home to Queen Esata the Stone Golem and the heart of Shek martial culture.</p>"
+          "h": "How to find Admag from Squin",
+          "body": "<p>Head west from Squin into the <strong>Stenn Desert</strong>. The Shek capital sits on a hill with one entrance. If you have a <strong>Map of the Shek Kingdom</strong>, read it to reveal the town. Mark the gate on your approach so the rest of your squad can follow the same way in.</p>"
         },
         {
-          "h": "Shops & Services",
-          "body": "<p>Shek vendors specialising in heavy weapons and armour, and recruitment of strong Shek warriors for allied characters.</p>"
+          "h": "What if Esata is missing from headquarters?",
+          "body": "<p>Under the original town ownership, look for <strong>Esata the Stone Golem</strong> at the Shek faction HQ with Bayan and Seto. If your campaign has changed the border, check who controls <a href=\"/cities/stack/\">Stack</a> and Bad Teeth. A Shek takeover can move the headquarters to one of those towns.</p><p>For example, if Stack has fallen to the Shek, check its headquarters before sending another squad back to Admag. A change of ownership gives you a lead, not a guaranteed location.</p>"
         },
         {
-          "h": "Defences & Dangers",
-          "body": "<p>A powerful Shek garrison defends the capital. Safe for all races, but it sits in a region pressed by the Holy Nation war.</p>"
-        },
-        {
-          "h": "Best Reasons To Visit",
-          "body": "<p>Recruit elite Shek fighters, buy heavy weapons, and engage the Shek faction storyline.</p>"
+          "h": "Where else can Ruka appear?",
+          "body": "<p>Check both bars in Admag. Ruka is a hornless Shek who can join for free. Her other possible starting locations are <a href=\"/cities/squin/\">Squin</a> and Last Stand. If you came from Squin without visiting its bar, put that stop back on your search route.</p>"
         }
       ],
-      "tip": "Admag is one of the best places to recruit naturally strong Shek melee fighters once you have Shek reputation.",
       "infobox": [
         [
-          "Region",
-          "Shek territory"
+          "Zone",
+          "Stenn Desert"
         ],
         [
-          "Controlled by",
+          "Initial faction",
           "Shek Kingdom"
         ],
         [
-          "Ruler",
-          "Queen Esata"
+          "Map item",
+          "Map of the Shek Kingdom"
         ],
         [
-          "Tolerates",
-          "All races"
+          "Esata",
+          "Faction HQ"
         ],
         [
-          "Best for",
-          "Shek recruits"
+          "Ruka",
+          "Possible bar recruit"
         ]
       ],
       "related": [
         {
+          "href": "/cities/squin",
+          "label": "Check Squin for Ruka"
+        },
+        {
+          "href": "/cities/stack",
+          "label": "Check Stack after a takeover"
+        },
+        {
           "href": "/factions/shek-kingdom",
-          "label": "Shek Kingdom"
-        },
-        {
-          "href": "/races/shek",
-          "label": "Shek (Race)"
-        },
-        {
-          "href": "/weapons/heavy-weapons",
-          "label": "Heavy Weapons"
+          "label": "Shek Kingdom relations"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "Admag",
+          "url": "https://kenshi.wiki/admag",
+          "note": "Hill entrance, two bars, map, leadership and possible changes to headquarters."
+        },
+        {
+          "label": "Esata the Stone Golem",
+          "url": "https://kenshi.wiki/esata-the-stone-golem",
+          "note": "The leader’s companions and headquarters."
+        },
+        {
+          "label": "Ruka",
+          "url": "https://kenshi.wiki/ruka",
+          "note": "Appearance, possible towns and recruitment without a fee."
+        },
+        {
+          "label": "PinDrop town map",
+          "url": "https://pindrop.gg/kenshi/towns/admag",
+          "note": "Town position, faction and map item from Kenshi 1.0.68 game data."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Town locations use 1.0.68 map data. The image is illustrative."
     },
     {
       "id": "black-scratch",
       "name": "Black Scratch",
       "controlledBy": "Tech Hunters",
-      "summary": "A Tech Hunter town near the Deadlands — the last stop before the wasteland's most ruined country.",
-      "intro": "Black Scratch is where the maps stop being useful and the salvage starts being worth your life.",
+      "summary": "Locate Black Scratch in the Outlands, find the Great Library and check other sellers if you need a tent blueprint.",
+      "seo": {
+        "title": "Kenshi Black Scratch | Great Library and Blueprint Shopping",
+        "description": "Locate Black Scratch in the Outlands, find the Great Library and check other sellers if you need a tent blueprint."
+      },
+      "intro": "For blueprints, visit the Great Library during the day. The Tech Hunter Bar is the faction headquarters. If you went straight to the bar, you still have a bookshop to find.",
+      "heroAlt": "Illustration for the Black Scratch guide. Use the linked map for directions.",
+      "fieldNote": "Write down the exact blueprint name before leaving your research bench.",
       "sections": [
         {
-          "h": "Who Controls It",
-          "body": "<p>Black Scratch is a Tech Hunter settlement positioned near the Deadlands and the deep ruin regions, serving expeditions into Skeleton country.</p>"
+          "h": "Which map reveals Black Scratch?",
+          "body": "<p>Use the <strong>Map of the United Cities (Central Territories)</strong>. It marks Black Scratch even though the <strong>Tech Hunters</strong> control the town. If you are navigating by landmarks, look east of Brink for a settlement on a hill in the Outlands.</p>"
         },
         {
-          "h": "Shops & Services",
-          "body": "<p>Buyers for Ancient tech and robotics salvage, plus gear for ruin diving and a bar for recruiting.</p>"
+          "h": "What to ask the Bookshop Trader for",
+          "body": "<p>The Great Library carries blueprints and lore books. Check the name on the blueprint against the equipment you want to make. Some weapon and armour technologies require blueprints, so waiting at a research bench alone will never unlock those recipes.</p><p>If you arrive at night, wait for public daytime access before looking for the Bookshop Trader. Check the actual stock before budgeting for a particular item.</p>"
         },
         {
-          "h": "Defences & Dangers",
-          "body": "<p>Tech Hunter defenders hold the walls, but the surrounding regions crawl with Skeletons. Inside, secure; outside, endgame country.</p>"
-        },
-        {
-          "h": "Best Reasons To Visit",
-          "body": "<p>A staging base for Deadlands and Black Desert ruin runs and selling robotics components.</p>"
+          "h": "A shopping decision for a camp shelter",
+          "body": "<p>Suppose your only goal is the <strong>Camp Shelter</strong> blueprint. A Travel Supplies shop can carry tent plans too. Check one on your route first. If you already have the plan you came for, skip the detour. If your list also includes lore books, the library gives you a second reason to visit.</p>"
         }
       ],
       "infobox": [
         [
-          "Region",
-          "Near the Deadlands"
+          "Zone",
+          "The Outlands"
         ],
         [
-          "Controlled by",
+          "Town faction",
           "Tech Hunters"
         ],
         [
-          "Guards",
-          "Moderate"
+          "Blueprints",
+          "The Great Library"
         ],
         [
-          "Tolerates",
-          "All races"
+          "Public access",
+          "Daytime at the library"
         ],
         [
-          "Best for",
-          "Deadlands staging"
+          "Faction HQ",
+          "Tech Hunter Bar"
         ]
       ],
       "related": [
         {
           "href": "/factions/tech-hunters",
-          "label": "Tech Hunters"
+          "label": "Meet the Tech Hunters"
         },
         {
-          "href": "/regions/deadlands",
-          "label": "The Deadlands"
+          "href": "/cities/flats-lagoon",
+          "label": "Find research supplies at Flats Lagoon"
         },
         {
-          "href": "/guides/robotics-economy",
-          "label": "Robotics Economy"
+          "href": "/skills/science",
+          "label": "Check the Science skill"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "Black Scratch",
+          "url": "https://kenshi.wiki/black-scratch",
+          "note": "Town ownership, landmarks, headquarters and shops."
+        },
+        {
+          "label": "Central Territories map",
+          "url": "https://kenshi.wiki/map-of-the-united-cities-central-territories",
+          "note": "Black Scratch appears among the locations revealed."
+        },
+        {
+          "label": "The Great Library",
+          "url": "https://kenshi.wiki/the-great-library",
+          "note": "Bookshop Trader, public hours and book types."
+        },
+        {
+          "label": "Blueprints",
+          "url": "https://kenshi.wiki/blueprints",
+          "note": "Research restrictions, Camp Shelter and alternative tent sellers."
+        },
+        {
+          "label": "PinDrop town map",
+          "url": "https://pindrop.gg/kenshi/towns/black-scratch",
+          "note": "Town position, faction and map item from Kenshi 1.0.68 game data."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Town locations use 1.0.68 map data. The image is illustrative."
     },
     {
       "id": "flats-lagoon",
       "name": "Flats Lagoon",
-      "controlledBy": "Independent",
-      "summary": "An isolated independent trade town in the eastern desert — a grey-market oasis between the great powers.",
-      "intro": "Flats Lagoon answers to no flag, which is exactly why everyone with something to hide ends up trading there.",
+      "controlledBy": "Tech Hunters",
+      "summary": "Find the Tech Hunters town north of Mourn. Budget for Chad, check the travel shop and use the southern land bridge on your way out.",
+      "seo": {
+        "title": "Kenshi Flats Lagoon | Find Chad, Repair Supplies and the Route to Mourn",
+        "description": "Find the Tech Hunters town north of Mourn. Budget for Chad, check the travel shop and use the southern land bridge on your way out."
+      },
+      "intro": "Read the Tech Hunters Map to reveal Flats Lagoon. The town and its surrounding zone share a name. If you are coming from Mourn, look to the north.",
+      "heroAlt": "Illustration for the Flats Lagoon guide. Use the linked map for directions.",
+      "fieldNote": "Leave room in your hiring budget for the supplies you came to buy.",
       "sections": [
         {
-          "h": "Who Controls It",
-          "body": "<p>Flats Lagoon is an independent trade settlement deep in the eastern Great Desert, beholden to no major faction.</p>"
+          "h": "Where is Chad, and can you afford him?",
+          "body": "<p>Look for Chad in the bars. He is a unique recruit who starts unarmed. His listed fee is <strong>9,000 Cats</strong>. Confirm the offer in dialogue before committing.</p><p>Suppose you arrive with 10,500 Cats and want to keep 2,000 for supplies. Hiring Chad leaves 1,500, putting you 500 short of your reserve. With that shopping list, wait until you have at least 11,000 Cats or cut a purchase first.</p>"
         },
         {
-          "h": "Shops & Services",
-          "body": "<p>An unusually rich and varied market for an independent town — weapons, armour, research and goods, with fewer political strings attached.</p>"
+          "h": "Which shop should you check first?",
+          "body": "<p>Check <strong>Travel and Repairs</strong> for robot limbs and research supplies. For head protection, try the Headgear Shop. If you need a specific replacement limb, check its availability and price before deciding how much you can spare for Chad.</p>"
         },
         {
-          "h": "Defences & Dangers",
-          "body": "<p>It hires its own guards and stands far from protection, so the surrounding desert is dangerous. The town itself is a reasonably safe trade stop.</p>"
-        },
-        {
-          "h": "Best Reasons To Visit",
-          "body": "<p>Politically neutral trade, varied stock, and a base option that does not commit you to any faction.</p>"
+          "h": "How to head south without a long swim",
+          "body": "<p>For the trip to <strong>Mourn</strong>, look directly south of town for the land bridge. If the route sends your squad into the water, set a shorter destination at the crossing first. Check that the group reaches the bridge together before giving the next travel order.</p>"
         }
       ],
-      "tip": "Flats Lagoon is a strong neutral trade hub for squads who want to avoid faction entanglements.",
       "infobox": [
         [
-          "Region",
-          "The Great Desert (east)"
+          "Zone",
+          "Flats Lagoon"
         ],
         [
-          "Controlled by",
-          "Independent"
+          "Town faction",
+          "Tech Hunters"
         ],
         [
-          "Guards",
-          "Hired"
+          "Map item",
+          "Tech Hunters Map"
         ],
         [
-          "Economy",
-          "Trade"
+          "Chad",
+          "Bar recruit"
         ],
         [
-          "Best for",
-          "Neutral trade"
+          "Hiring fee",
+          "9,000 Cats"
         ]
       ],
       "related": [
         {
-          "href": "/regions/the-great-desert",
-          "label": "The Great Desert"
+          "href": "/cities/black-scratch",
+          "label": "Look for blueprints at Black Scratch"
         },
         {
-          "href": "/guides/trading-routes",
-          "label": "Trading Routes"
+          "href": "/factions/tech-hunters",
+          "label": "Check Tech Hunter territory"
         },
         {
-          "href": "/guides/smuggling",
-          "label": "Smuggling Guide"
+          "href": "/skills/robotics",
+          "label": "Review the Robotics skill"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "Flats Lagoon town",
+          "url": "https://kenshi.wiki/flats-lagoon",
+          "note": "Town control, map, bars and shop types."
+        },
+        {
+          "label": "Flats Lagoon zone",
+          "url": "https://kenshi.wiki/flats-lagoon-zone",
+          "note": "Travel shop stock categories and the land bridge toward Mourn."
+        },
+        {
+          "label": "Chad",
+          "url": "https://kenshi.wiki/chad",
+          "note": "Bar location, starting equipment and the hiring fee."
+        },
+        {
+          "label": "PinDrop town map",
+          "url": "https://pindrop.gg/kenshi/towns/flats-lagoon",
+          "note": "Town position, faction and map item from Kenshi 1.0.68 game data."
+        },
+        {
+          "label": "Chad research notes",
+          "url": "https://kenshi.zone/en/chad",
+          "note": "Cross-check of recruitment cost and weapons."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Town locations use 1.0.68 map data. The image is illustrative."
     },
     {
       "id": "shark",
