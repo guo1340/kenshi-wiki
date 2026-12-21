@@ -2580,71 +2580,104 @@
     },
     {
       "id": "ironman-challenge",
+      "title": "Ironman Challenge",
       "category": "advanced",
       "difficulty": "Expert",
-      "title": "Ironman Challenge",
-      "tagline": "One save. No reloads. Every mistake is permanent — and that is the entire point.",
-      "summary": "Play with no save-scumming — accept every loss, every lost character, and every consequence as final.",
+      "omitHero": true,
+      "articleReferences": true,
+      "seo": {
+        "title": "Kenshi Ironman Challenge | Saves, Captures and Last Survivors",
+        "description": "Set a no-reload rule for Kenshi, choose when a run ends and decide which save to use if the game crashes after a capture."
+      },
+      "tagline": "Keep the newest playable save, even when the previous one looks tempting.",
+      "summary": "This is a self-imposed challenge. Save freely, resume where you stopped and never go back to change a decision. For a squad run, keep playing as long as one member is alive, even in captivity.",
+      "fieldNote": "Before quitting, record the save name, the last outcome and your next decision. That makes it easier to resume after a long break.",
       "sections": [
         {
-          "h": "The Rules",
-          "body": "<p>An ironman run forbids reloading to undo outcomes. Every defeat, capture, lost limb and lost character is permanent and must be played through.</p>"
+          "h": "Choose the ending before you recruit",
+          "body": "<p>For a shorter challenge, name one founder and end the run when that character dies. Suppose your founder dies while a recruit is held captive. The founder challenge ends there. Under the squad rule the recruit becomes your last survivor, and the next objective is escape.</p>"
         },
         {
-          "h": "How It Changes The Game",
-          "body": "<p>Without reloads, caution becomes everything. Retreat, scouting and conservative play matter far more — there is no taking back a bad decision.</p>"
+          "h": "Save after the setback",
+          "body": "<p>Use a named save at the end of each session and keep an older backup for damaged files. Load Game lets you pick a file from the list. With the default controls, F5 saves quickly and F9 loads quickly. If you hit F9 by habit, return to your latest save before giving any orders.</p>"
         },
         {
-          "h": "Surviving It",
-          "body": "<p>Keep a squad rather than a solo character so a single loss is not fatal to the run. Build deep, play patient, and treat every fight as if it counts — because it does.</p>"
+          "h": "What if the game crashes?",
+          "body": "<p>Imagine a save outside town, then a capture, then a save in a cage. If the game crashes during an escape, resume in the cage. Use the earlier file only if the newer one cannot load. If the crash erased the whole capture, repeat your original approach and accept whatever follows. Record the interruption.</p>"
         },
         {
-          "h": "Why Play This Way",
-          "body": "<p>Ironman is how Kenshi was arguably designed to be played. Permanent consequences make the \"fail forward\" philosophy real — your story is whatever actually happened.</p>"
+          "h": "Play the escape",
+          "body": "<p>If a survivor is enslaved, look for the Obedient Slave job. Removing it can mark the character as escaped. Try picking the shackles first and leave them on while guards are watching. Wait for a distraction before removing them and running. Keeping the shackles on slows the escape.</p>"
+        },
+        {
+          "h": "Draw a line at imports",
+          "body": "<p>For this challenge, end the attempt if the only way to continue is to import the world. You can keep playing that campaign separately. An import can change what happened to unique NPCs, so it can undo more than the problem you meant to fix.</p>"
         }
       ],
       "related": [
         {
-          "href": "/guides/hardcore-settings",
-          "label": "Hardcore Survival Settings"
+          "href": "/guides/escaping-slavery",
+          "label": "Escaping Slavery"
         },
         {
           "href": "/guides/avoiding-early-death",
           "label": "Avoiding Early Death"
         },
         {
-          "href": "/guides/why-running-away-matters",
-          "label": "Why Running Away Matters"
+          "href": "/guides/hardcore-settings",
+          "label": "Hardcore Survival Settings"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/main-menu",
+          "label": "Main Menu",
+          "note": "Load Game, advanced import options and the effects of importing dead NPCs."
+        },
+        {
+          "url": "https://kenshi.wiki/controls",
+          "label": "Controls",
+          "note": "Default Quick Save and Quick Load keys."
+        },
+        {
+          "url": "https://kenshi.wiki/slavery",
+          "label": "Slavery",
+          "note": "Obedient Slave, escaped status, shackles and escape opportunities."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. The save policy, crash exceptions and endings are optional player rules."
     },
     {
       "id": "hardcore-settings",
+      "title": "Hardcore Survival Settings",
       "category": "advanced",
       "difficulty": "Expert",
-      "title": "Hardcore Survival Settings",
-      "tagline": "Kenshi lets you make it harder. The settings menu is its own difficulty mod.",
-      "summary": "Tune game settings — squad limits, permanent death, harsher economy — to build a punishing custom survival experience.",
+      "omitHero": true,
+      "articleReferences": true,
+      "seo": {
+        "title": "Kenshi Hardcore Settings | Hunger Time and Chance of Death",
+        "description": "Lower Hunger time for tighter food planning or raise Chance of death for harder rescues. Compare one change at a time on a short supply run."
+      },
+      "tagline": "For a harder trip, turn Hunger time down. For harder rescues, turn Chance of death up.",
+      "summary": "Open the advanced options when starting a new game. Choose one pressure to test and write down the original values. If you want to travel with just three people or refuse to reload after a defeat, set those limits yourself.",
+      "fieldNote": "Keep a note of who went on the trip, what they packed and how much came back. A new recruit changes the comparison.",
       "sections": [
         {
-          "h": "What You Can Tune",
-          "body": "<p>Kenshi's game settings adjust how punishing the world is — squad size limits, character permadeath behaviour, economic harshness and more.</p>"
+          "h": "When food is too easy to carry",
+          "body": "<p>Hunger time controls how long it takes to get hungry. Raising it gives you more time between meals. To make supplies matter sooner, lower it a little and leave Chance of death alone. Try a short return trip with the same crew and the same food before committing to a long crossing.</p>"
         },
         {
-          "h": "Building A Hardcore Run",
-          "body": "<p>A hardcore setup might cap squad size, enable harsher death rules, and combine with self-imposed rules like ironman for a deliberately brutal experience.</p>"
+          "h": "Would you still take the detour?",
+          "body": "<p>Suppose you pack eight identical portions and want two left on arrival. That gives you six to spend. On your first trip you eat five, leaving three. If a second trip takes seven, only one remains. You reached home but missed your reserve by one. Cut the detour or pack an extra portion before taking that route again. These are sample trip logs, not a fixed consumption rate.</p>"
         },
         {
-          "h": "Settings vs Mods",
-          "body": "<p>Difficulty mods raise the challenge further, but the base settings alone can create a hard run. Master the settings before layering mods on top.</p>"
+          "h": "When you want a harder rescue",
+          "body": "<p>Higher Chance of death makes bleeding and worsening wounds more dangerous for everyone, including opponents. Think about how soon someone can reach the injured. For a human squad, give First Aid Kits to two people and hold one back from the fight. A trade stack called Medical Supplies cannot do the job.</p>"
         },
         {
-          "h": "Who It Is For",
-          "body": "<p>Hardcore settings are for players who have beaten Kenshi the normal way and want the wasteland to push back harder.</p>"
+          "h": "Keep an existing world intact",
+          "body": "<p>Import Game also offers advanced settings, but the import choices can change your world. For example, clearing Import Dead NPCs can bring back a unique NPC you killed. Keep a separate save before importing. For a clean comparison, try a fresh start instead.</p>"
         }
       ],
       "related": [
@@ -2653,8 +2686,8 @@
           "label": "Ironman Challenge"
         },
         {
-          "href": "/mods/difficulty-mods",
-          "label": "Difficulty Mods"
+          "href": "/guides/medic-builds",
+          "label": "Medic Builds"
         },
         {
           "href": "/guides/solo-run",
@@ -2662,9 +2695,34 @@
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://lofigames.com/patch-notes/",
+          "label": "Lo-Fi Games patch archive",
+          "note": "Search for “hunger time” and “Amount of death” for the original difficulty controls and their direction."
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2790199109",
+          "label": "Steam community import guide",
+          "note": "Advanced Options shows the two sliders and explains whom they affect."
+        },
+        {
+          "url": "https://kenshi.wiki/main-menu",
+          "label": "Main Menu",
+          "note": "Load Game, advanced import options and the effects of importing dead NPCs."
+        },
+        {
+          "url": "https://kenshi.wiki/medical-items",
+          "label": "Medical Items",
+          "note": "First Aid Kits and the separate trade good Medical Supplies."
+        },
+        {
+          "url": "https://kenshi.wiki/field-medic",
+          "label": "Field Medic",
+          "note": "Treating bleeding wounds and using kits."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Food counts and squad limits are examples for this challenge."
     },
     {
       "id": "reactive-world-mod",
