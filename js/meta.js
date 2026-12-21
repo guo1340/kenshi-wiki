@@ -35,17 +35,17 @@
   ];
 
   const LIST_DESC = {
-    guides: 'Practical Kenshi survival guides — surviving your first week, escaping slavery, base building, combat, money-making and advanced playthroughs.',
+    guides: 'Choose the right kit for an injured scout in Kenshi and find guides to survival, trading, combat, settlements, squad roles and challenge runs.',
     factions: 'Check Kenshi faction alliances before meeting Grey in Spring, plan a supply stop with a Hiver and tell the Skeleton Bandits from the Skin Bandits.',
     regions: 'Kenshi region and map guides — climate, threats, loot, recommended levels and travel warnings for every part of the wasteland.',
     cities: 'Find Beep, budget for Green and locate the Great Library. Compare the starting factions and destinations of twelve Kenshi towns.',
     skills: 'Kenshi skill and stat guides — what each skill does, hidden effects, the best training methods and common mistakes.',
     weapons: 'Kenshi weapon guides — damage types, armour penetration, speed, weight and the best and worst situations for every weapon class.',
     armor: 'Compare Kenshi armour by body coverage, weather protection and skill modifiers. Learn how to fit a robotic limb and check it for wear.',
-    races: 'Kenshi race guides — Greenlanders, Scorchlanders, Shek, Hivers and Skeletons, with attribute modifiers, strengths, weaknesses and best playstyles.',
+    races: 'Compare Kenshi race choices for Farming, Cooking, smithing and repairs. Check which recruit can wear your spare Crab Helmet.',
     'base-building': 'Trace water from a Kenshi well to the farm, check job order and compare iron plate production with hauling before adding another refinery.',
     mods: 'Kenshi mod guides — essential, QoL, graphics, combat, overhaul, performance and difficulty mods, with compatibility and load-order notes.',
-    lore: 'Kenshi lore — the Ancient Empire, Skeleton history, Cat-Lon, the Second Empire, the Collapse and the deep history of the wasteland.',
+    lore: 'Follow the evidence for Stobe and the Behemoths at Obedience, then place Cat-Lon and the Exiles on a Kenshi timeline.',
     creatures: 'Plan a rescue in Kenshi when Blood Spiders, Security Spiders or Fogmen strike. Check what River Raptors eat and where to watch for wild packs.',
     tips: "Hard-won Kenshi wanderer's notes — the practical advice that keeps wasteland squads alive.",
     patches: 'Kenshi patch history and update notes, including Kenshi 2 development news from Lo-Fi Games.'

@@ -488,23 +488,23 @@
 
   function listIntro(section) {
     return ({
-      guides: 'Field manuals written from the perspective of wanderers who have been through it. Start with the beginner guides and work toward the advanced playthroughs.',
+      guides: 'If your scout is hurt, check the injured body part and the name on the kit. For other problems, pick a task below.',
       factions: 'An old alliance can turn a recruitment trip into a fight. Your newest recruit can also change who will sell you supplies.',
       regions: 'Where you travel matters as much as how. These guides rate every region by climate, threats, loot and the level you should be before entering.',
       cities: 'Looking for a recruit? Compare the fee with your travel budget. For a shopping trip, start with the item you need.',
       skills: 'Skills are how a squad stops depending on luck. Each page covers what the skill does, hidden effects, the fastest training and the common mistakes.',
       weapons: 'A weapon is a long-term relationship. The best one is rarely the hardest-hitting — it is the one that suits the fighter, the armour and the fight.',
       armor: 'Start with the problem you saw on the last trip. For a missing arm or leg, go straight to Robotic Limbs. For a hit that got through, check the coverage line for that body part.',
-      races: 'Your race decides who tolerates you, how you survive the environment, and which builds you are suited to. Choose before the wasteland chooses for you.',
+      races: 'Pick a race by the job you plan to train. If two recruits learn that job equally fast, compare their next assignment and the equipment you already own.',
       'base-building': 'If your outpost has stalled, check where supplies are piling up. Start with the last place you saw the missing item.',
       mods: 'Kenshi has one of the strongest modding communities in survival gaming. These guides cover the mods wanderers reach for — and the load-order traps to avoid.',
-      lore: 'Kenshi tells its history through ruins and silence. These pages piece together the Ancient Empire, the Skeletons, the Collapse and the dead world beneath the wasteland.',
+      lore: 'One fragment of dialogue can explain a ruin and still leave a mystery. Here are two ways to check a story against what survives.',
       creatures: 'Watch what happens when a scout falls. A predator may start feeding, a machine may stand nearby and a Fogman may carry your scout away.'
     })[section] || '';
   }
 
   function directoryGuide(section) {
-    return { cities: D.cityGuide, 'base-building': D.outpostGuide, creatures: D.creatureGuide, factions: D.factionGuide }[section];
+    return { cities: D.cityGuide, 'base-building': D.outpostGuide, creatures: D.creatureGuide, factions: D.factionGuide, races: D.raceGuide, lore: D.loreGuide, guides: D.survivalGuide }[section];
   }
 
   function cardTag(section, e) {
@@ -546,6 +546,7 @@
   }
 
   function renderGuidesList() {
+    const guide = D.survivalGuide;
     const cats = [
       { key: 'survival', label: 'Survival Guides' },
       { key: 'economy', label: 'Economy Guides' },
@@ -556,8 +557,8 @@
     ];
     const cardFor = (g) => `
       <a class="card" href="/guides/${esc(g.id)}/">
-        <h4>${esc(g.title)} ${tag(g.difficulty, g.difficulty === 'Beginner' ? 'good' : '')}</h4>
-        <p>${esc(g.summary)}</p>
+        <h4>${esc(g.title)}</h4>
+        <p>${esc(guide.cards[g.id])}</p>
       </a>`;
     const blocks = cats.map((c) => {
       const list = D.guides.filter((g) => g.category === c.key);
@@ -570,7 +571,9 @@
         <h1>Survival Guides</h1>
         <div class="breadcrumb">Home / Survival Guides</div>
         <p>${esc(listIntro('guides'))}</p>
+        ${guide.body}
         ${blocks}
+        ${sourceNotes(guide)}
       </div>
       ${adSlot('in-article')}
     `;
@@ -801,6 +804,7 @@
         <h1>Wanderer's Notes</h1>
         <div class="breadcrumb">Home / Wanderer's Notes</div>
         <p>Hard-won advice, repeated until it became common sense. Read it before the wasteland teaches it to you the expensive way.</p>
+        <p>Planning a trip? <a href="/guides/injury-recovery/">Pack for injuries</a> or <a href="/guides/why-running-away-matters/">test your retreat route</a>.</p>
         <div class="tip-grid">
           ${D.survivorTips.map((t) => `<div class="survivor-tip"><span class="st-label">Note</span><p>&ldquo;${esc(t)}&rdquo;</p></div>`).join('')}
         </div>
@@ -817,6 +821,7 @@
         <div class="breadcrumb">Home / Patch Notes</div>
         <p><a class="btn" href="https://gamewikihub.com/news/#kenshi">Kenshi news &amp; updates &rarr;</a></p>
         <p>These milestones cover the original game and the prequel. Check the developer post for the game name before changing your Kenshi mod list.</p>
+        <p>Returning to the original game? <a href="/getting-started/">Compare starts</a> or <a href="/guides/surviving-first-week/">plan your first week</a>.</p>
         ${D.patches.map((p) => `
           <div class="patch">
             <div class="patch-meta"><span class="ver">${esc(p.version)}</span><span>${esc(p.date)}</span></div>

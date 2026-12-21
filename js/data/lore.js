@@ -3,6 +3,60 @@
   const root = typeof window !== 'undefined' ? window : globalThis;
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
+  "loreGuide": {
+    "lastUpdated": "2026-12-21",
+    "buildStatus": "Kenshi on PC. Base game lore. Spoilers for the Second Empire and Stobe.",
+    "fieldNote": "Keep two entries for a ruin in your notes. Record what is visible there, then who explains it and what they actually say.",
+    "body": "<h2>Was Stobe one of the Behemoths at Obedience?</h2>\n<p>The evidence leaves that question open. Start with the account of <a href=\"/lore/behemoths/\">the Behemoths</a>. Skeleton dialogue at Obedience describes them walking into a pit after a war. That gives you a group and an event. The account does not name Stobe.</p>\n<p>Now look at <a href=\"/lore/stobe/\">Stobe</a>. His remains lie in Stobe’s Garden. His size raises the possibility that he was a Behemoth, but size alone cannot tell you where he stood during that event. Keep his identity and his presence at the pit as separate questions.</p>\n<h2>Which empire fell?</h2>\n<p>For a clearer sequence, start with the Old Empire. After its fall, Skeletons founded the Second Empire in what is now the Ashlands. Cat-Lon was among its founders. After the <em>Second</em> Empire fell, he led the Exiles.</p>\n<p>If a story mentions Cat-Lon and the Exiles together, place it after the later collapse. If all you have is an old ruin, leave the date open. The <a href=\"/lore/skeleton-history/\">Skeleton timeline</a> gives you people and factions to check against.</p>\n<h2>Follow a person, place or artifact</h2>",
+    "cards": {
+      "ancient-empire": "Start with the ruins left by the Old Empire.",
+      "skeleton-history": "Trace Cat-Lon from founder to leader of the Exiles.",
+      "cat-lon": "Follow the last ruler of the Second Empire.",
+      "second-empire": "Place the Ashlands and the Exiles on the same timeline.",
+      "holy-nation-lore": "Look at the beliefs surrounding the Phoenix.",
+      "the-collapse": "Check which fall a story is describing.",
+      "behemoths": "Explore the place of the Behemoths in the world.",
+      "stobe": "Follow the place names associated with Stobe.",
+      "ai-core-history": "Consider what a surviving research artifact can tell you."
+    },
+    "sources": [
+      {
+        "url": "https://kenshi.wiki/obedience",
+        "label": "Obedience",
+        "note": "Skeleton dialogue about the pit."
+      },
+      {
+        "url": "https://kenshi.wiki/stobe",
+        "label": "Stobe",
+        "note": "Location of the remains and uncertainty over identity."
+      },
+      {
+        "url": "https://kenshi.wiki/old-empire",
+        "label": "Old Empire",
+        "note": "Ruins from the earlier civilization."
+      },
+      {
+        "url": "https://kenshi.wiki/second-empire",
+        "label": "Second Empire",
+        "note": "Order of events, founders and Exiles."
+      },
+      {
+        "url": "https://kenshi.wiki/mad-cat-lon",
+        "label": "Mad Cat-Lon",
+        "note": "Final ruler of the Second Empire."
+      },
+      {
+        "url": "https://kenshi.wiki/holy-nation",
+        "label": "Holy Nation",
+        "note": "Phoenix and reincarnation belief."
+      },
+      {
+        "url": "https://kenshi.wiki/ai-core",
+        "label": "AI Core",
+        "note": "Research use."
+      }
+    ]
+  },
   "lore": [
     {
       "id": "ancient-empire",

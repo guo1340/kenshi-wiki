@@ -3,6 +3,85 @@
   const root = typeof window !== 'undefined' ? window : globalThis;
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
+  "survivalGuide": {
+    "lastUpdated": "2026-12-21",
+    "buildStatus": "Kenshi on PC. Unmodded treatment rules. The mod guide is listed separately under advanced play.",
+    "fieldNote": "Put a spare kit on the rescuer. A scout carrying the only kit might be the one who falls.",
+    "body": "<h2>Why won’t the medic treat my scout?</h2>\n<p>Suppose a scout comes back with cuts to the chest and damage to a replacement leg. You have Medical Supplies in your pack. Those are trade goods. You still need the right kit for each injury.</p>\n<ol><li><strong>Organic chest.</strong> Give a First Aid Kit to your medic. Field Medic is the skill for treating the wound. Follow <a href=\"/guides/injury-recovery/\">Injury Recovery</a> for the treatment order.</li>\n<li><strong>Robotic leg.</strong> For cut damage to the replacement, bring a Skeleton Repair Kit. This job uses Robotics. Check the <a href=\"/armor/robotic-limbs/\">robotic limb guide</a> before changing the leg.</li>\n<li><strong>Health limit still lower?</strong> Look for wear on the leg. Plan a stop at a Skeleton Repair Bed to restore the lost maximum.</li></ol>\n<p>If everyone can walk but the scout falls behind, try the <a href=\"/guides/why-running-away-matters/\">loaded retreat test</a> before setting off again.</p>\n<h2>Find a guide by task</h2>",
+    "cards": {
+      "surviving-first-week": "Can a copper run pay for food and medicine?",
+      "escaping-slavery": "Prepare an exit and decide where to go once you are out.",
+      "desert-survival": "Price food for the crossing and decide what to leave behind.",
+      "anti-bandit-strategies": "Check whether the slowest traveller can clear the road.",
+      "night-travel": "Read the stealth indicator before crossing a lit doorway.",
+      "injury-recovery": "Pick a patient, give the treatment order and plan a rest stop.",
+      "avoiding-beak-things": "Spot a nest and decide when to abandon a route.",
+      "avoiding-early-death": "Plan for a knockout when nobody can carry you home.",
+      "why-running-away-matters": "Test the return trip with a full pack.",
+      "best-beginner-starts": "Compare Wanderer and The Freedom Seekers for your first save.",
+      "copper-mining": "Check the deposit when a miner stops working.",
+      "smuggling": "Compare buyers before taking a risky delivery.",
+      "trading-routes": "Sketch a selling route and check the return journey.",
+      "hashish-trading": "Work through a sale before committing to the trip.",
+      "base-economy": "Choose a product and trace its supply chain.",
+      "robotics-economy": "Decide whether to sell salvage or keep it for crafting.",
+      "best-money-making-methods": "Compare gathering with buying goods for resale.",
+      "melee-combat-basics": "Give a new fighter room to move in a crowd.",
+      "ranged-combat": "Choose a firing position and plan the next one.",
+      "crossbow-guide": "Check bolt supplies and the risk to friendly troops.",
+      "martial-arts-guide": "Review gear before training an unarmed fighter.",
+      "armor-penalties": "Check which skills you give up for protection.",
+      "squad-formation": "Decide who should hold a narrow entrance.",
+      "training-safely": "Choose a practice fight with an escape route.",
+      "toughness-training": "Consider who will recover a fallen trainee.",
+      "heavy-armor-guide": "Is the load or the leg slot slowing you down?",
+      "best-base-locations": "Use Prospect before committing to a site.",
+      "defending-against-raids": "Plan a fallback if the outer defense fails.",
+      "endgame-city-building": "Compare your supply needs with your defense plans.",
+      "best-squad-roles": "Find the job nobody in your party can cover.",
+      "medic-builds": "Keep the rescuer supplied and within reach.",
+      "tank-builds": "Choose the equipment for a front-line fighter.",
+      "stealth-builds": "Compare sneaking skills and gear.",
+      "solo-vs-squad": "Weigh independence against having a rescuer.",
+      "animal-squad": "Compare companions for hauling and combat.",
+      "skeleton-squad": "Plan repair stops for a mechanical party.",
+      "solo-run": "Make the first trip without a backup fighter.",
+      "pacifist-run": "Define your rules for earning a living without fighting.",
+      "holy-nation-playthrough": "Weigh the costs of siding with the Holy Nation.",
+      "anti-slaver-run": "Decide when your party can afford to commit.",
+      "cannibal-hunter-run": "Consider the risks before taking the hunt.",
+      "ironman-challenge": "Set your rules for handling a defeat.",
+      "hardcore-settings": "Choose the difficulty changes you want in a new save.",
+      "reactive-world-mod": "Check installation and compatibility for this optional mod."
+    },
+    "sources": [
+      {
+        "url": "https://kenshi.wiki/medical-items",
+        "label": "Medical Items",
+        "note": "Trade goods, First Aid Kits and wear."
+      },
+      {
+        "url": "https://kenshi.wiki/field-medic",
+        "label": "Field Medic",
+        "note": "Treatment skill and kits."
+      },
+      {
+        "url": "https://kenshi.wiki/robotics",
+        "label": "Robotics",
+        "note": "Organic and robotic treatment skills."
+      },
+      {
+        "url": "https://kenshi.wiki/skeleton-repair-kit",
+        "label": "Skeleton Repair Kit",
+        "note": "Cut damage to robotic parts."
+      },
+      {
+        "url": "https://kenshi.wiki/skeleton-repair-bed",
+        "label": "Skeleton Repair Bed",
+        "note": "Wear on replacement limbs."
+      }
+    ]
+  },
   "guides": [
     {
       "id": "surviving-first-week",

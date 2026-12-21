@@ -3,6 +3,56 @@
   const root = typeof window !== 'undefined' ? window : globalThis;
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
+  "raceGuide": {
+    "lastUpdated": "2026-12-21",
+    "buildStatus": "Kenshi on PC. Unmodded character creation. Some starts restrict the choices.",
+    "fieldNote": "Write down the job you want to train and one item the recruit must wear. Check both before buying equipment.",
+    "body": "<h2>Who should tend the farm?</h2>\n<p>A Greenlander and a Hive Worker Drone both learn Farming faster than the standard rate. If your farm also needs a cook, give the Greenlander the kitchen shift. If the next job is hauling materials to a construction site and doing the building work, the Worker Drone has an Engineer training bonus.</p>\n<p>Check the equipment budget before you choose. Suppose you already have a Crab Helmet for the recruit. A Greenlander can wear it. A Worker Drone cannot. If you pick the drone, set that helmet aside for someone else and check compatible <a href=\"/armor/helmets/\">headgear</a>.</p>\n<h2>What if the farm is covered?</h2>\n<p>For a smith, compare the Scorchlander’s Armour Smith and Weapon Smith bonuses. For a fighter, consider the Shek bonus to Toughness. For a new repair specialist, a Skeleton learns Robotics faster than the standard rate. Experience bonuses affect training. Check current skill levels as well when assigning work today.</p>\n<h2>Which options share a guide?</h2>\n<p>Greenlanders and Scorchlanders are both human. The Hiver guide groups the Prince, Soldier Drone and Worker Drone. The farming and helmet example applies specifically to the Worker Drone.</p>",
+    "cards": {
+      "greenlanders": "Compare Cooking, Farming and Science training.",
+      "scorchlanders": "Consider smithing or Stealth training.",
+      "shek": "Compare Strength and Toughness growth.",
+      "hivers": "Check the drone type before choosing equipment.",
+      "skeletons": "Plan for Robotics training and repairs."
+    },
+    "sources": [
+      {
+        "url": "https://kenshi.wiki/races",
+        "label": "Races",
+        "note": "Starting options and restrictions."
+      },
+      {
+        "url": "https://kenshi.wiki/greenlander",
+        "label": "Greenlander",
+        "note": "Cooking, Farming, Science and unrestricted headgear."
+      },
+      {
+        "url": "https://kenshi.wiki/hive-worker-drone",
+        "label": "Hive Worker Drone",
+        "note": "Farming, Engineer and the Crab Helmet exclusion."
+      },
+      {
+        "url": "https://kenshi.wiki/scorchlander",
+        "label": "Scorchlander",
+        "note": "Smithing and Stealth experience."
+      },
+      {
+        "url": "https://kenshi.wiki/shek",
+        "label": "Shek",
+        "note": "Strength and Toughness experience."
+      },
+      {
+        "url": "https://kenshi.wiki/skeleton-race",
+        "label": "Skeleton",
+        "note": "Robotics experience."
+      },
+      {
+        "url": "https://kenshi.wiki/robotics",
+        "label": "Robotics",
+        "note": "Repairs to Skeletons and mechanical limbs."
+      }
+    ]
+  },
   "races": [
     {
       "id": "greenlanders",
