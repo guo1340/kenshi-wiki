@@ -116,7 +116,8 @@
     return (list || []).map((s) => (typeof s === 'string' ? D.sourceRegistry[s] : s)).filter(Boolean);
   }
 
-  function sourceNotes(entity) {
+  function sourceNotes(entity, articleReferences = false) {
+    const tagName = articleReferences ? 'section' : 'aside';
     const site = D.site;
     const last = (entity && entity.lastUpdated) || site.lastUpdated;
     const build = (entity && entity.buildStatus) || site.buildStatus;
@@ -125,7 +126,7 @@
     const links = `<ul class="src-list">${fallback.map((s) =>
       `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a><span> — ${esc(s.note)}</span></li>`
     ).join('')}</ul>`;
-    return `<aside class="source-notes" aria-label="Sources and update notes">
+    return `<${tagName} class="source-notes" aria-label="Sources and update notes">
       <div class="src-head">Sources &amp; Update Notes</div>
       <div class="src-meta">
         <span><strong>Last updated:</strong> ${esc(last)}</span>
@@ -134,7 +135,7 @@
       <div class="src-checked"><strong>Sources checked:</strong></div>
       ${links}
       <p class="src-uncertain">Note: Kenshi mechanics, balance and mod behaviour vary by version and load order. Treat exact numbers and requirements as patch-dependent.</p>
-    </aside>`;
+    </${tagName}>`;
   }
 
   function relatedBlock(entity) {
@@ -767,7 +768,7 @@
             ${modList}
             ${e.fieldNote ? '' : wandererTip()}
             ${relatedBlock(e)}
-            ${sourceNotes(e)}
+            ${sourceNotes(e, section === 'creatures' && e.sources?.some(s => s.url))}
           </div>
           <div>
             ${infoboxBlock(e, headClass)}
