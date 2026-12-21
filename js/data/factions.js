@@ -328,7 +328,7 @@
       "sections": [
         {
           "h": "Who owns the town?",
-          "body": "<p>If you need a town controlled by the Tech Hunters, choose Black Scratch, Flats Lagoon, Mourn or World’s End. The faction also runs waystations. In Mongrel, the faction named Mongrel controls the town even though Tech Hunters operate shops there.</p>"
+          "body": "<p>If you need a town controlled by the Tech Hunters, choose Black Scratch, Flats Lagoon, Mourn or <a href=\"/cities/worlds-end/\">World’s End</a>. The faction also runs waystations. In Mongrel, the faction named Mongrel controls the town even though Tech Hunters operate shops there.</p>"
         },
         {
           "h": "Where should you shop?",
