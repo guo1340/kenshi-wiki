@@ -370,7 +370,7 @@
       "href": "/factions/flotsam-ninjas"
     },
     {
-      "title": "Skeleton Bandits (The Broken)",
+      "title": "Skeleton Bandits",
       "sub": "Faction",
       "href": "/factions/skeleton-bandits"
     },

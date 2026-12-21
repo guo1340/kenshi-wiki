@@ -67,42 +67,42 @@
     {
       "id": "skeleton-history",
       "name": "Skeleton History",
-      "summary": "The story of the robotic Skeletons — built by the Ancients, and now the wasteland's longest memory.",
-      "intro": "The Skeletons did not survive the old world. They are the old world, still walking.",
+      "summary": "Trace Cat-Lon’s place in the Second Empire and tell a Broken Skeleton from a masked Skeleton Bandit.",
+      "intro": "Who built the Skeletons? The race description leaves that question open. The history of the empire they founded is easier to trace.",
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Skeletons are robotic beings created during the Ancient era. They have endured for centuries, making them living — or at least functioning — records of a history no organic remembers.</p>"
+          "h": "Start with the order of events",
+          "body": "<p>The Old Empire fell before Skeletons established the Second Empire in what is now the Ashlands. Cat-Lon was one of its founders. The Hydraulic Knights were a military order under General Jang. If you are following the names, put Jang under the knights and Cat-Lon under the empire.</p>"
         },
         {
-          "h": "Role In The Collapse",
-          "body": "<p>Skeleton lore is bound up with the fall of the Ancient civilisation. Some Skeletons were soldiers, some labourers, some something else — and their accounts hint at the catastrophe's shape.</p>"
+          "h": "Why Cat-Lon appears twice",
+          "body": "<p>After the Second Empire collapsed, its remnants became the Second Empire Exiles, led by Cat-Lon. His name connects the founding of the state to the group that survived it. The Exiles belong at the later end of the timeline.</p>"
         },
         {
-          "h": "The Broken",
-          "body": "<p>Many Skeletons degraded over the centuries into the Broken — the malfunctioning Skeleton Bandits — their minds corrupted by time and damage.</p>"
+          "h": "Read an encounter in the Floodlands",
+          "body": "<p>A lone Broken Skeleton in the Floodlands is a malfunctioning machine. The name tells you about its condition. On that evidence alone, you cannot assign it a former rank in the Second Empire or tell what damaged it.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Surviving Skeletons like those found across the map are key witnesses to Kenshi's deepest lore, and tie directly to Cat-Lon and the Second Empire.</p>"
+          "h": "What the masks tell you",
+          "body": "<p>The Skeleton Bandits follow Elder, a P4 Unit. Most of his followers are Greenlanders wearing Skeleton Masks. If a travelling companion tells you they found a band of ancient machines, ask whether they saw the faction name or checked the people under the masks. A report of a Skeleton Bandit patrol tells you very little about how many Skeletons survived the empire.</p>"
         }
       ],
       "infobox": [
         [
-          "Origin",
-          "Ancient Empire"
+          "Origins",
+          "Uncertain"
         ],
         [
-          "Lifespan",
-          "Centuries"
+          "Second Empire",
+          "Ashlands"
         ],
         [
-          "Degradation",
-          "The Broken"
+          "Military order",
+          "Hydraulic Knights"
         ],
         [
-          "Theme",
-          "Living memory"
+          "Later faction",
+          "Second Empire Exiles"
         ]
       ],
       "related": [
@@ -120,9 +120,35 @@
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "Skeleton",
+          "url": "https://kenshi.wiki/skeleton",
+          "note": "Race description, uncertainty about origins and the P4 Unit."
+        },
+        {
+          "label": "Second Empire",
+          "url": "https://kenshi.wiki/second-empire",
+          "note": "Founders, General Jang and the Exiles."
+        },
+        {
+          "label": "Broken Skeleton",
+          "url": "https://kenshi.wiki/broken-skeleton",
+          "note": "Condition and Floodlands encounters."
+        },
+        {
+          "label": "Skeleton Bandits",
+          "url": "https://kenshi.wiki/skeleton-bandits",
+          "note": "Elder, masks and Greenlanders."
+        }
+      ],
+      "fieldNote": "When taking lore notes, record race and faction separately. Elder is a useful test case. His own race and the makeup of his faction give different answers.",
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Lore spoilers for the Second Empire. The encounter examples illustrate how to interpret a name.",
+      "heroAlt": "A walled settlement between canyon cliffs in Kenshi, shown for scenery.",
+      "seo": {
+        "title": "Kenshi Skeleton History | Cat-Lon and the Second Empire",
+        "description": "Trace the rise and fall of the Second Empire, follow Cat-Lon into exile and distinguish Broken Skeletons from the masked Skeleton Bandits."
+      }
     },
     {
       "id": "cat-lon",

@@ -3,6 +3,69 @@
   const root = typeof window !== 'undefined' ? window : globalThis;
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
+  "creatureGuide": {
+    "lastUpdated": "2026-12-21",
+    "buildStatus": "Unmodded Kenshi on PC. Includes animals, machines and Fogmen.",
+    "fieldNote": "Pick a dry escape route before approaching water in the Swamp.",
+    "body": "<h2>Who needs help first?</h2>\n <p>Imagine two scouts are down at the edge of a lake in <a href=\"/regions/the-swamp/\">the Swamp</a>. One is lying clear of the fight. A Blood Spider is feeding on the other. Send help to the second scout first if the injuries are otherwise similar. Keep the rescue route on land. Blood Spiders can walk along the bottom and attack swimmers.</p>\n <p>Inside an Ancient Lab, watch the doorway before you send anyone in. A Security Spider can stay close to the fallen scout and there may be more inside. The machines won’t eat your scout, so check for a clear approach before risking another casualty.</p>\n <p>Near <a href=\"/cities/mongrel/\">Mongrel</a>, watch for a different problem. <a href=\"/factions/fogmen/\">Fogmen</a> are Hivers who can carry fallen non-Skeletons away to a pole in camp. If you see someone being carried, keep the captor in sight. Returning to the spot where your scout fell could cost you the trail.</p>\n <h2>What is eating the harvest?</h2>\n <p>If River Raptors approach a field near a corpse, check where they stop. They’ll eat either. Leave them room if they’re scavenging the body. If they move into the crops, decide whether saving the harvest warrants a fight before ordering an attack.</p>\n <h2>Encounter guides</h2>",
+    "cards": {
+      "beak-things": "Watch for Gutters in Gut or Vain. They can start eating a victim who is still alive.",
+      "leviathans": "Hunting pearls on the Leviathan Coast? Spread out before a single attack catches several fighters.",
+      "bonedogs": "Give wild packs a wide berth. Even walking close to a nest can provoke them.",
+      "blood-spiders": "In the Swamp, keep a route back over land. These predators can follow a swimmer underwater.",
+      "gorillos": "Spot a lone white ape in Vain or Greyshelf? A Gorillo can attack even when it travels alone.",
+      "river-raptors": "Check the fields in Okran’s Pride. These scavengers eat crops and will fight back if attacked.",
+      "security-spiders": "Scout Ancient Labs and Lost Armouries for more than one robot before sending a rescuer inside.",
+      "fogmen": "On the road to Mongrel, follow the captor if a squadmate disappears from the fight."
+    },
+    "sources": [
+      {
+        "label": "Beak Thing",
+        "url": "https://kenshi.wiki/beak-thing",
+        "note": "Gutter name, range and feeding."
+      },
+      {
+        "label": "Leviathan",
+        "url": "https://kenshi.wiki/leviathan",
+        "note": "Northwest range, pearl drops and area attacks."
+      },
+      {
+        "label": "Bonedog",
+        "url": "https://kenshi.wiki/bonedog",
+        "note": "Territorial behaviour around nests and patrols."
+      },
+      {
+        "label": "Blood Spider",
+        "url": "https://kenshi.wiki/blood-spider",
+        "note": "Habitat, attacks on swimmers and feeding on incapacitated victims."
+      },
+      {
+        "label": "Gorillo",
+        "url": "https://kenshi.wiki/gorillo",
+        "note": "Colour, territory, solitary travel and aggression."
+      },
+      {
+        "label": "River Raptor",
+        "url": "https://kenshi.wiki/river-raptor",
+        "note": "Region, crop and corpse scavenging, defensive behaviour."
+      },
+      {
+        "label": "Security Spider",
+        "url": "https://kenshi.wiki/security-spider",
+        "note": "Robot groups in ruins, proximity after a knockout and lack of feeding."
+      },
+      {
+        "label": "Fogmen",
+        "url": "https://kenshi.wiki/fogmen",
+        "note": "Fog Islands, abduction of fallen non-Skeletons and camp poles."
+      },
+      {
+        "label": "Mongrel",
+        "url": "https://kenshi.wiki/mongrel",
+        "note": "Fog Islands setting, local faction, shops and recruits."
+      }
+    ]
+  },
   "creatures": [
     {
       "id": "beak-things",

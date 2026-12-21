@@ -281,7 +281,7 @@
         <li><a href="/creatures">Creatures</a></li>
       </ul>`;
     }
-    const directory = route === '/cities' ? D.cityGuide : route === '/base-building' ? D.outpostGuide : route === '/getting-started' ? D.pages['getting-started'] : null;
+    const directory = route === '/getting-started' ? D.pages['getting-started'] : directoryGuide(route.slice(1));
     const fieldNote = directory ? directory.fieldNote : route === '/armor' ? 'Compare the same slot and grade before changing the rest of the outfit.' : route === '/' ? 'Check your starting bounty before planning a trip to Holy Nation territory.' : M.routeInfo(route).entity?.fieldNote;
     const tip = fieldNote || D.survivorTips[Array.from(parseRoute()).reduce((total, char) => total + char.charCodeAt(0), 0) % D.survivorTips.length];
     rightNav.innerHTML = `
@@ -489,7 +489,7 @@
   function listIntro(section) {
     return ({
       guides: 'Field manuals written from the perspective of wanderers who have been through it. Start with the beginner guides and work toward the advanced playthroughs.',
-      factions: 'The wasteland is carved up between powers that will shelter you, ignore you, or enslave you. Know each faction before you cross its land.',
+      factions: 'An old alliance can turn a recruitment trip into a fight. Your newest recruit can also change who will sell you supplies.',
       regions: 'Where you travel matters as much as how. These guides rate every region by climate, threats, loot and the level you should be before entering.',
       cities: 'Looking for a recruit? Compare the fee with your travel budget. For a shopping trip, start with the item you need.',
       skills: 'Skills are how a squad stops depending on luck. Each page covers what the skill does, hidden effects, the fastest training and the common mistakes.',
@@ -499,13 +499,16 @@
       'base-building': 'If your outpost has stalled, check where supplies are piling up. Start with the last place you saw the missing item.',
       mods: 'Kenshi has one of the strongest modding communities in survival gaming. These guides cover the mods wanderers reach for — and the load-order traps to avoid.',
       lore: 'Kenshi tells its history through ruins and silence. These pages piece together the Ancient Empire, the Skeletons, the Collapse and the dead world beneath the wasteland.',
-      creatures: 'The wasteland is full of things that hunt. These guides rate every creature by danger, behaviour, loot and how to counter — or avoid — it.'
+      creatures: 'Watch what happens when a scout falls. A predator may start feeding, a machine may stand nearby and a Fogman may carry your scout away.'
     })[section] || '';
   }
 
+  function directoryGuide(section) {
+    return { cities: D.cityGuide, 'base-building': D.outpostGuide, creatures: D.creatureGuide, factions: D.factionGuide }[section];
+  }
+
   function cardTag(section, e) {
-    if (section === 'factions') return ' ' + tag(e.disposition, dispoClass(e.disposition));
-    if (section === 'regions' || section === 'creatures') return ' ' + tag(e.danger, dangerClass(e.danger));
+    if (section === 'regions') return ' ' + tag(e.danger, dangerClass(e.danger));
     if (section === 'cities') return ' ' + tag(e.controlledBy);
     return '';
   }
@@ -516,7 +519,7 @@
     if (section === 'weapons') return renderWeaponsList();
 
     const arr = D[ARR[section]] || [];
-    const guide = section === 'cities' ? D.cityGuide : section === 'base-building' ? D.outpostGuide : null;
+    const guide = directoryGuide(section);
     const cards = arr.map((e) => `
       <a class="card" href="/${section}/${esc(e.id)}">
         <h4>${esc(e.name)}${cardTag(section, e)}</h4>

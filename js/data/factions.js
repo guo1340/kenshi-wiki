@@ -3,6 +3,138 @@
   const root = typeof window !== 'undefined' ? window : globalThis;
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
+  "factionGuide": {
+    "lastUpdated": "2026-12-21",
+    "buildStatus": "Unmodded Kenshi on PC. Locations refer to starting control.",
+    "fieldNote": "Check who runs the shop and who runs the town before you plan a supply trip.",
+    "body": "<h2>Will Grey talk to you in Spring?</h2>\n <p>Say you want to join the Anti-Slavers. Before crossing <a href=\"/regions/stobes-gamble/\">Stobe’s Gamble</a> to reach their mountain headquarters, check your existing alliances.</p>\n <ul><li><strong>Allied with the Holy Nation, United Cities, Traders Guild or Slave Traders?</strong> Grey can attack you on sight. Skip the trip if you were counting on a conversation.</li>\n <li><strong>Travelling with an escaped slave?</strong> If those alliances are clear, try having that character speak to Grey at headquarters. He can accept refugees.</li>\n <li><strong>Still relying on United Cities towns?</strong> Joining through Grey lowers your standing with the United Cities, Traders Guild and Slave Traders. Plan another supply stop before agreeing.</li></ul>\n <h2>Who will trade with your squad?</h2>\n <p>Suppose you want supplies on the way back from recruiting Beep in <a href=\"/cities/mongrel/\">Mongrel</a>. Some Western Hive traders turn away squads with a Hiver. Check the shops in town before leaving the gate.</p>\n <p>Tech Hunters have shops in Mongrel, but the Mongrel faction runs the town. If you’re looking for a town the Tech Hunters themselves control, try <a href=\"/cities/black-scratch/\">Black Scratch</a> or <a href=\"/cities/flats-lagoon/\">Flats Lagoon</a>.</p>\n <h2>Which bandits wear the masks?</h2>\n <p>The Skeleton Bandits wear masks that make humans look like machines. In <a href=\"/regions/sonorous-dark/\">Sonorous Dark</a>, the Skin Bandits do the reverse. They’re Skeletons who wear human skin. Check the faction name before approaching.</p>\n <h2>Faction guides</h2>",
+    "cards": {
+      "holy-nation": "Look for the Phoenix’s followers around Okran’s Pride. Check your alliances before heading to Spring.",
+      "united-cities": "Heading across the Great Desert? Expect towns belonging to this empire, where slavery is part of the economy.",
+      "shek-kingdom": "Find Admag, capital of the kingdom ruled by Esata the Stone Golem, in the Stenn Desert.",
+      "anti-slavers": "Look for Tinfist in Spring. Joining through Grey can cost you standing with the United Cities.",
+      "tech-hunters": "These ruin explorers run Black Scratch and Flats Lagoon. They also keep shops in other factions’ towns.",
+      "flotsam-ninjas": "Moll leads a band of rebels in Flotsam Village, where Holy Nation defectors have taken refuge.",
+      "skeleton-bandits": "Look closely at the masks. Most of Elder’s followers are human Greenlanders.",
+      "traders-guild": "Follow the commerce between towns. The Guild has a United Cities base and trades across faction lines.",
+      "slave-traders": "Watch for a faction that captures people and puts them to work on farms and in mines.",
+      "cannibals": "Plan a detour if you want to avoid painted tribes in Darkfinger and the Cannibal Plains.",
+      "fogmen": "The Deadhive threaten travellers in the Fog Islands, even on the approach to Mongrel.",
+      "hivers": "Have a second stop in mind if your squad includes a Hiver. Some Western Hive traders refuse service.",
+      "crab-raiders": "Look for the Crab Queen’s capital in The Pits East. Her faction also has villages in Greenbeach.",
+      "skin-bandits": "In Sonorous Dark, watch for Savant’s Skeletons. They hunt humans for their skin.",
+      "reavers": "A defeat against Valamon’s bandits can leave survivors forced to fight for their captors.",
+      "nomads": "Look for wandering herders with their animals in the southwest of the Stenn Desert.",
+      "shinobi-thieves": "Looking for a fence? Check bars and thieves’ towers in United Cities territory."
+    },
+    "sources": [
+      {
+        "label": "The Holy Nation",
+        "url": "https://kenshi.wiki/the-holy-nation",
+        "note": "Leadership and territory."
+      },
+      {
+        "label": "United Cities",
+        "url": "https://kenshi.wiki/united-cities",
+        "note": "Great Desert towns and slavery."
+      },
+      {
+        "label": "Shek Kingdom",
+        "url": "https://kenshi.wiki/shek-kingdom",
+        "note": "Ruler, capital and region."
+      },
+      {
+        "label": "Anti-Slavers",
+        "url": "https://kenshi.wiki/anti-slavers",
+        "note": "Tinfist, enemies and the three factions affected by an alliance through Grey."
+      },
+      {
+        "label": "Tech Hunters",
+        "url": "https://kenshi.wiki/tech-hunters",
+        "note": "Town ownership and shop locations, including Mongrel."
+      },
+      {
+        "label": "Flotsam Ninjas",
+        "url": "https://kenshi.wiki/flotsam-ninjas",
+        "note": "Leader, village and origins."
+      },
+      {
+        "label": "Skeleton Bandits",
+        "url": "https://kenshi.wiki/skeleton-bandits",
+        "note": "Elder, human membership and Skeleton Masks."
+      },
+      {
+        "label": "Traders Guild",
+        "url": "https://kenshi.wiki/traders-guild",
+        "note": "United Cities ties and intertown trade."
+      },
+      {
+        "label": "Slave Traders",
+        "url": "https://kenshi.wiki/slave-traders",
+        "note": "Capture, farms and mines."
+      },
+      {
+        "label": "Cannibals",
+        "url": "https://kenshi.wiki/cannibals",
+        "note": "Painted Tribe name and northern territories."
+      },
+      {
+        "label": "Fogmen",
+        "url": "https://kenshi.wiki/fogmen",
+        "note": "Hiver identity, territory and threat to travellers."
+      },
+      {
+        "label": "Western Hive",
+        "url": "https://kenshi.wiki/western-hive",
+        "note": "Hive villages and trader refusals."
+      },
+      {
+        "label": "Crab Raiders",
+        "url": "https://kenshi.wiki/crab-raiders",
+        "note": "Leadership, capital and villages."
+      },
+      {
+        "label": "Skin Bandits",
+        "url": "https://kenshi.wiki/skin-bandits",
+        "note": "Territory, leader, membership and attacks."
+      },
+      {
+        "label": "Reavers",
+        "url": "https://kenshi.wiki/reavers",
+        "note": "Leader and forced conscription."
+      },
+      {
+        "label": "Nomads",
+        "url": "https://kenshi.wiki/nomads",
+        "note": "Animal herders and southwestern Stenn Desert range."
+      },
+      {
+        "label": "Shinobi Thieves",
+        "url": "https://kenshi.wiki/shinobi-thieves",
+        "note": "Fencing, bars and watchtowers."
+      },
+      {
+        "label": "Mongrel",
+        "url": "https://kenshi.wiki/mongrel",
+        "note": "Fog Islands setting, local faction, shops and recruits."
+      },
+      {
+        "label": "Grey",
+        "url": "https://kenshi.wiki/grey",
+        "note": "Alliance conflicts and conditions for accepting refugees."
+      },
+      {
+        "label": "Spring",
+        "url": "https://kenshi.wiki/spring",
+        "note": "Mountain headquarters in Stobe’s Gamble."
+      },
+      {
+        "label": "Beep",
+        "url": "https://kenshi.wiki/beep",
+        "note": "Hiveless Western Worker Drone recruited in Mongrel."
+      }
+    ]
+  },
   "factions": [
     {
       "id": "holy-nation",
@@ -454,53 +586,42 @@
     },
     {
       "id": "skeleton-bandits",
-      "name": "Skeleton Bandits (The Broken)",
-      "disposition": "Hostile",
-      "summary": "Damaged, unstable Skeletons who raid the wasteland. Dangerous, tireless and immune to the things that stop human raiders.",
-      "intro": "A starving human bandit can be reasoned with by fear. A Broken Skeleton feels neither hunger nor fear.",
+      "name": "Skeleton Bandits",
+      "disposition": "Conditional",
+      "intro": "A Skeleton Mask tells you what the wearer believes. It can hide a very human face.",
+      "summary": "Most Skeleton Bandits are Greenlanders wearing masks. Their leader, Elder, is a P4 Unit based at Iron HQ in The Crags.",
+      "fieldNote": "Check your Crab Raider and Skin Bandit alliances before trying to meet Elder.",
+      "warn": "Humans can draw attacks inside Iron HQ even if they intend to negotiate. Keep the rest of the squad clear while you check the approach.",
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>The Skeleton Bandits — often called the Broken — are malfunctioning Ancient Skeletons whose minds have degraded over the centuries. They roam the wastes attacking travellers, driven by corrupted programming rather than survival.</p>"
+          "h": "Which group did you encounter?",
+          "body": "<p>A patrol in <a href=\"/regions/stobes-gamble/\">Stobe’s Gamble</a> led by an Upgraded Skeleton Bandit fits Elder’s faction. His soldiers also patrol The Crags, Stobe’s Garden and The Pits. Check the faction name before deciding who you’ve found.</p><p>A lone Broken Skeleton in the Floodlands is a malfunctioning machine. If you’re looking for Elder, leave the Floodlands and head for The Crags.</p>"
         },
         {
-          "h": "Gameplay Impact",
-          "body": "<p>They are far deadlier than human bandits of similar level. They do not get hungry, do not flee, and keep fighting on broken limbs. They patrol around ruins and the Deadlands.</p>"
+          "h": "Can a human join?",
+          "body": "<p>Yes. Elder can accept characters of any race through dialogue. Getting close enough to speak is the hard part. If you have a Skeleton in your party, consider sending them to the central lab first. They get a distinct conversation and can have an easier approach.</p><p>Before travelling, check your existing alliances. Siding with the <a href=\"/factions/crab-raiders/\">Crab Raiders</a> or the <a href=\"/factions/skin-bandits/\">Skin Bandits</a> makes enemies of the Skeleton Bandits. If you’ve already taken a side, plan for a hostile visit.</p>"
         },
         {
-          "h": "Joining & Reputation",
-          "body": "<p>You cannot ally with them. They are universally hostile. Killing them raises standing with most ordinary factions.</p>"
-        },
-        {
-          "h": "Military Strength",
-          "body": "<p>Skeleton bodies shrug off bleeding and cutting damage and are vulnerable mostly to blunt force. They favour heavy weapons. Their relentlessness is the real threat — they will chase a wounded squad to its death.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Best for: salvage. Their corpses yield Skeleton Repair Kits, robotics components and Ancient parts worth real money.</p>"
+          "h": "Why is someone else at Iron HQ?",
+          "body": "<p>Check what happened to Elder. If he died or went to prison, the Southern Hive can take control of Iron HQ. Once you see a new owner, abandon the plan to meet him in the lab. Check who controls the outpost before you send a scout back in.</p>"
         }
       ],
-      "warn": "Do not try to outlast Skeleton Bandits in a war of attrition. They do not tire. You do.",
       "infobox": [
         [
-          "Type",
-          "Bandit faction"
+          "Leader",
+          "Elder"
         ],
         [
-          "Composition",
-          "Malfunctioning Skeletons"
+          "Headquarters",
+          "Iron HQ"
         ],
         [
-          "Hostility",
-          "Universal"
+          "Region",
+          "The Crags"
         ],
         [
-          "Weakness",
-          "Blunt damage"
-        ],
-        [
-          "Threat tier",
-          "High"
+          "Patrol clue",
+          "Skeleton Masks"
         ]
       ],
       "related": [
@@ -515,12 +636,46 @@
         {
           "href": "/lore/skeleton-history",
           "label": "Skeleton History"
+        },
+        {
+          "href": "/factions/hivers",
+          "label": "Western and Southern Hive"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "Skeleton Bandits",
+          "note": "Greenlanders, masks, Elder and conflicting alliances.",
+          "url": "https://kenshi.wiki/skeleton-bandits"
+        },
+        {
+          "label": "Skeleton Bandit",
+          "note": "Patrol leadership and locations.",
+          "url": "https://kenshi.wiki/skeleton-bandit"
+        },
+        {
+          "label": "Broken Skeleton",
+          "note": "Malfunctioning machines in the Floodlands.",
+          "url": "https://kenshi.wiki/broken-skeleton"
+        },
+        {
+          "label": "Iron HQ",
+          "note": "Location, central lab, approach as a Skeleton or human and changes of control.",
+          "url": "https://kenshi.wiki/iron-hq"
+        },
+        {
+          "label": "Elder",
+          "note": "Joining through dialogue, eligible races and possible consequences of death or imprisonment.",
+          "url": "https://kenshi.wiki/elder"
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Iron HQ starts under Elder’s control.",
+      "heroAlt": "A walled canyon settlement in Kenshi, shown for scenery.",
+      "seo": {
+        "title": "Skeleton Bandits in Kenshi | Meeting Elder at Iron HQ",
+        "description": "Tell masked Skeleton Bandits from Broken Skeletons, check conflicts with rival factions and find Elder at Iron HQ in The Crags."
+      }
     },
     {
       "id": "traders-guild",
@@ -804,51 +959,36 @@
     {
       "id": "hivers",
       "name": "The Hive",
-      "disposition": "Friendly",
-      "summary": "Insectoid colonies in the eastern deserts, organised by Prince and worker castes. Peaceful traders if left alone.",
-      "intro": "A Hiver alone is curious and harmless. A Hive village defending its Prince is something else entirely.",
+      "disposition": "Varies by faction",
+      "intro": "Need a replacement limb near the Border Zone? Who you bring to the counter can matter as much as where you go.",
+      "summary": "Western Hive villagers can sell inexpensive prosthetics, but a trader who spots a Hiveless recruit may refuse the whole squad. The Southern Hive is hostile to intruders.",
+      "fieldNote": "Pack for the return trip before relying on a Western Hive shop.",
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>The Hive is the collective of Hiver colonies — insectoid people organised into castes around a Hive Prince. Western and Southern Hive villages dot the eastern deserts, trading and farming.</p>"
+          "h": "Pick the right village",
+          "body": "<p>Look for Western Hive villages in <a href=\"/regions/vain/\">Vain</a> or Dreg. In Vain, watch for <a href=\"/creatures/beak-things/\">Beak Things</a> and <a href=\"/creatures/gorillos/\">Gorillos</a> near the buildings. If one follows you in, leave yourself an escape route. A creature chasing you may have to attack a drone before the village joins in.</p>"
         },
         {
-          "h": "Gameplay Impact",
-          "body": "<p>Hive villages are generally peaceful and will trade with most travellers. They make quiet, low-traffic neighbours. The Holy Nation, however, hates Hivers, which colours where Hiver characters can safely go.</p>"
+          "h": "Why did the trader turn everyone away?",
+          "body": "<p>Suppose you recruited Beep in <a href=\"/cities/mongrel/\">Mongrel</a>. He’s a Hiveless Worker Drone. Sending him to buy a replacement limb from a Western Hive village puts him in front of a trader who can refuse him.</p><p>Choose a human, Shek or Skeleton as your buyer from the outset. Keep Beep away from the shop with another squadmate. Once the trader has spotted him, switching who starts the conversation may be too late. Leave if ordered out and use your backup stop.</p>"
         },
         {
-          "h": "Joining & Reputation",
-          "body": "<p>Trade fairly and Hive villages stay friendly. Hiver characters can recruit fellow Hivers and find a welcome the Holy Nation denies them.</p>"
-        },
-        {
-          "h": "Military Strength",
-          "body": "<p>Hive Soldier Drones are capable fighters and villages defend themselves, but the Hive is not an expansionist military power. They fight to hold, not to conquer.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Best for: Hiver-character recruitment, quiet eastern bases, and trade away from the major powers.</p>"
+          "h": "What if you’re south of Flats Lagoon?",
+          "body": "<p>In Royal Valley or Greyshelf, expect Southern Hive Droneguards. Turn back if shopping was the purpose of the trip. Changing the buyer is a precaution at a Western Hive counter. It offers no reason to expect a welcome in Southern Hive territory.</p>"
         }
       ],
       "infobox": [
         [
-          "Type",
-          "Insectoid colonies"
+          "Western villages",
+          "Vain and Dreg"
         ],
         [
-          "Structure",
-          "Caste / Prince"
+          "Trade risk",
+          "Hiveless party member"
         ],
         [
-          "Territory",
-          "Eastern deserts"
-        ],
-        [
-          "Enemy",
-          "Holy Nation"
-        ],
-        [
-          "Threat tier",
-          "Low"
+          "Southern territory",
+          "Royal Valley and Greyshelf"
         ]
       ],
       "related": [
@@ -863,12 +1003,41 @@
         {
           "href": "/regions/the-great-desert",
           "label": "The Great Desert"
+        },
+        {
+          "href": "/cities/flats-lagoon",
+          "label": "Flats Lagoon"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "Western Hive",
+          "note": "Trade near the Border Zone, prosthetics and risk of refusal or attack.",
+          "url": "https://kenshi.wiki/western-hive"
+        },
+        {
+          "label": "Hive Village",
+          "note": "Locations, wildlife, limits to protection and race restrictions on trade.",
+          "url": "https://kenshi.wiki/hive-village"
+        },
+        {
+          "label": "Beep",
+          "note": "Hiveless recruit in Mongrel.",
+          "url": "https://kenshi.wiki/beep"
+        },
+        {
+          "label": "Southern Hive",
+          "note": "Hostility, Droneguards and territory south of Flats Lagoon.",
+          "url": "https://kenshi.wiki/southern-hive"
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Western Hive shops and Southern Hive territory.",
+      "heroAlt": "A fortified gate in a canyon in Kenshi, shown for scenery.",
+      "seo": {
+        "title": "The Hive in Kenshi | Western Hive trade and Southern Hive risks",
+        "description": "Find Western Hive villages in Vain and Dreg, choose a buyer when travelling with Beep and recognize hostile Southern Hive territory."
+      }
     },
     {
       "id": "crab-raiders",
