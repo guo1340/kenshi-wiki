@@ -3,6 +3,65 @@
   const root = typeof window !== 'undefined' ? window : globalThis;
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
+  "outpostGuide": {
+    "lastUpdated": "2026-12-21",
+    "buildStatus": "Unmodded Kenshi on PC. The plate counts below are a planning example.",
+    "fieldNote": "Trace one delivery from its starting point to its destination before adding workers.",
+    "body": "<h2>Why is the farm dry?</h2>\n <p>Check the water supply first. For an empty well, check its site with Prospect and see which well you built. The basic Well needs a worker. For a powered upgrade, check the power supply.</p>\n <p>If the well has water but the farm does not, follow the worker. With Jobs enabled, characters try their jobs from the top down. A worker busy with a higher priority task may never get around to carrying water. Test a single delivery before building another well.</p>\n <h2>Do you need a second refinery?</h2>\n <p>Suppose your crew produces 24 iron plates per shift, but only 18 reach storage. If nothing else uses those plates, six are left behind each shift. After two such shifts, that is 12 plates waiting for pickup. Improving production would add to the pile.</p>\n <p>Check whether the destination has room and whether your hauler has time. Use the <a href=\"/base-building/automated-production/\">iron plate calculator</a> to test a different crew size, then measure another shift of the same length.</p>\n <h2>Choose the next check</h2>",
+    "cards": {
+      "best-base-locations": "Compare a site near Squin with another candidate before moving your crew.",
+      "farming-systems": "Check the crop environment and your farmer’s skill when harvests disappoint.",
+      "power-systems": "Compare power demand with supply before adding another machine.",
+      "automated-production": "Count ore, plates and storage space to locate the delay.",
+      "raid-defense": "Look up a scheduled visit and plan who will stay behind.",
+      "wall-design": "Walk the perimeter and check the gate approach for gaps.",
+      "turret-meta": "Choose a firing position and check what the gunner can cover.",
+      "water-problems": "Follow a water delivery from the well to the field.",
+      "multi-base-strategy": "Decide which jobs you can spare people for before opening another site."
+    },
+    "sources": [
+      {
+        "label": "Wells",
+        "url": "https://kenshi.wiki/well",
+        "note": "Siting, labour and power requirements."
+      },
+      {
+        "label": "Water",
+        "url": "https://kenshi.wiki/water",
+        "note": "Crops and water sources."
+      },
+      {
+        "label": "Jobs",
+        "url": "https://kenshi.wiki/jobs",
+        "note": "Order of work and hauling."
+      },
+      {
+        "label": "Farming",
+        "url": "https://kenshi.wiki/farming",
+        "note": "Skill and harvest success."
+      },
+      {
+        "label": "Iron refinery",
+        "url": "https://kenshi.wiki/iron-refinery",
+        "note": "From raw iron to plates."
+      },
+      {
+        "label": "Iron plate storage",
+        "url": "https://kenshi.wiki/storage-iron-plates",
+        "note": "Dedicated storage."
+      },
+      {
+        "label": "Events",
+        "url": "https://kenshi.wiki/events",
+        "note": "Scheduled faction visits."
+      },
+      {
+        "label": "Mounted crossbow",
+        "url": "https://kenshi.wiki/mounted-crossbow",
+        "note": "Firing arc and wall placement."
+      }
+    ]
+  },
   "baseBuilding": [
     {
       "id": "best-base-locations",

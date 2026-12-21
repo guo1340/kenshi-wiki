@@ -38,12 +38,12 @@
     guides: 'Practical Kenshi survival guides — surviving your first week, escaping slavery, base building, combat, money-making and advanced playthroughs.',
     factions: 'Every major Kenshi faction explained — the Holy Nation, United Cities, Shek Kingdom, Tech Hunters and more, with reputation, territory and survival implications.',
     regions: 'Kenshi region and map guides — climate, threats, loot, recommended levels and travel warnings for every part of the wasteland.',
-    cities: 'Kenshi city and settlement guides — who controls each town, the best shops, guard strength, recruitment and nearby dangers.',
+    cities: 'Find Beep, budget for Green and locate the Great Library. Compare the starting factions and destinations of twelve Kenshi towns.',
     skills: 'Kenshi skill and stat guides — what each skill does, hidden effects, the best training methods and common mistakes.',
     weapons: 'Kenshi weapon guides — damage types, armour penetration, speed, weight and the best and worst situations for every weapon class.',
     armor: 'Compare Kenshi armour by body coverage, weather protection and skill modifiers. Learn how to fit a robotic limb and check it for wear.',
     races: 'Kenshi race guides — Greenlanders, Scorchlanders, Shek, Hivers and Skeletons, with attribute modifiers, strengths, weaknesses and best playstyles.',
-    'base-building': 'Kenshi base building guides — best base locations, farming, power, automated production, raid defence, walls, turrets and water.',
+    'base-building': 'Trace water from a Kenshi well to the farm, check job order and compare iron plate production with hauling before adding another refinery.',
     mods: 'Kenshi mod guides — essential, QoL, graphics, combat, overhaul, performance and difficulty mods, with compatibility and load-order notes.',
     lore: 'Kenshi lore — the Ancient Empire, Skeleton history, Cat-Lon, the Second Empire, the Collapse and the deep history of the wasteland.',
     creatures: 'Kenshi creature guides — Beak Things, Leviathans, Bonedogs, Blood Spiders and more, with danger ratings, behaviour, loot and counters.',
@@ -54,7 +54,7 @@
   const STATIC_SEO = {
     'getting-started': {
       title: 'Getting Started | ' + S.titleSuffix,
-      description: 'New to Kenshi? Start here — the survival mindset, your first hour, understanding stats and the guides to read before the wasteland kills you.'
+      description: 'Start as a Wanderer in The Hub, check the bar for food and budget your first 1,000 Cats before travelling toward Squin.'
     },
     about: {
       title: 'About | ' + S.titleSuffix,

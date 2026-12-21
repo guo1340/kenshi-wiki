@@ -110,7 +110,52 @@
   "pages": {
     "getting-started": {
       "title": "Getting Started",
-      "body": "\n        <p class=\"lore\">Kenshi is not about becoming the chosen hero. It is about surviving long enough to matter.</p>\n        <p>Kenshi drops you into a harsh, indifferent wasteland with no quests, no destiny and no safety net. Nobody is coming to help you. This page is the orientation a veteran wanderer would give a newcomer before the desert teaches the same lessons the expensive way.</p>\n        <h3>The Survival Mindset</h3>\n        <p>Kenshi works differently from most games. You are not meant to win every fight — you are meant to <em>survive</em> them, and losing is how characters grow. A defeat that everyone walks away from trains Toughness and teaches a lesson. The unrecoverable mistake is the fight you should have run from and did not.</p>\n        <p>Internalise three things early: running away is a valid strategy, failure is progression, and the world does not scale to you. Regions and factions will happily kill a squad that wanders in unprepared.</p>\n        <h3>Your First Hour</h3>\n        <p>Pick a gentle start — ideally a Greenlander, who is tolerated almost everywhere. Head for a safe town; <a href=\"/cities/squin\">Squin</a> is the community's standard recommendation, close to the <a href=\"/cities/the-hub\">Hub</a> and defended by tough Shek guards who tolerate every race.</p>\n        <p>Earn your first money mining copper near a guarded town. Use it to recruit a second character from a bar — a squad of two survives what a lone wanderer cannot. Then train Athletics by travelling on foot, so retreat is always an option.</p>\n        <h3>Understanding Stats</h3>\n        <p>Combat is resolved by stats and positioning, not reflexes. <a href=\"/skills/attack\">Attack</a> lands hits, <a href=\"/skills/defense\">Defence</a> blocks them, and <a href=\"/skills/toughness\">Toughness</a> decides whether a beating is a lesson or a funeral. <a href=\"/skills/athletics\">Athletics</a> — raw run speed — is the most underrated stat in the game.</p>\n        <h3>How Combat Actually Works</h3>\n        <p>You direct positioning and targets; the stats do the swinging. The single biggest cause of defeat is being surrounded, which splits your Defence across every attacker. Fight at chokepoints, keep your squad in a line, and never let enemies reach your back rank. When in doubt, read the <a href=\"/guides/melee-combat-basics\">Melee Combat Basics</a> guide.</p>\n        <h3>Where To Go Next</h3>\n        <p>Start with <a href=\"/guides/surviving-first-week\">Surviving Your First Week</a> and <a href=\"/guides/best-beginner-starts\">Best Beginner Starts</a>. Learn the <a href=\"/factions\">factions</a> — especially which ones your race angers — and study the <a href=\"/regions\">regions</a> before you cross them. The wasteland rewards the wanderer who reads the map first.</p>\n      "
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Wanderer start with a human character.",
+      "fieldNote": "Check the price of food in your own save before you decide what to spend on equipment.",
+      "body": "<p class=\"lore\">For a first trip on foot, choose Wanderer and a human character. You start alone in <a href=\"/cities/the-hub/\">The Hub</a> with 1,000 Cats. Give yourself one goal before you leave town. Buy food and keep enough money for the next stop.</p>\n <h2>Find the bar and check the price</h2>\n <p>The Holy Nation Outlaws hold The Hub. The Trade Ninjas run its bar. Look there for Dried Meat. If it is available, check the price in the trade window and keep the food in your character’s inventory so they can eat when hungry.</p>\n <h2>How much can you spend?</h2>\n <p>Suppose you set aside 400 Cats for the next stop and a trader offers food at 140 Cats per piece. Your spending limit is 600. Four pieces cost 560 and leave you with 440 Cats. A fifth would leave 300, below your reserve.</p>\n <p>Those prices and the reserve are examples. To use your own figures, subtract your reserve from your current Cats, divide what remains by the price per piece and round down. If the reserve already takes up your balance, you have nothing left to spend under that plan.</p>\n <h2>Choose a short first outing</h2>\n <p>If you need a second place to check supplies, look for the <a href=\"/cities/the-hub/\">Rebel Base near The Hub</a>. The Trade Ninjas have a bar there too. For a longer outing, look southwest for <a href=\"/cities/squin/\">Squin</a>. Iron and copper are nearby, but Dust Bandits and Hungry Bandits also roam the area. Turn back if the route looks crowded.</p>\n <p>Once you have a destination, check the <a href=\"/cities/\">town and recruitment guide</a>. If you are considering settling near Squin, compare <a href=\"/base-building/best-base-locations/\">possible outpost sites</a> before committing your supplies.</p>",
+      "sources": [
+        {
+          "label": "Game starts",
+          "url": "https://kenshi.wiki/game-starts",
+          "note": "Wanderer starting location and cash."
+        },
+        {
+          "label": "Kenshi Zone",
+          "url": "https://kenshi.zone/en/game-starts",
+          "note": "Starting squad size and money."
+        },
+        {
+          "label": "The Hub",
+          "url": "https://kenshi.wiki/the-hub",
+          "note": "Bar ownership and Rebel Base."
+        },
+        {
+          "label": "Rebel Base",
+          "url": "https://kenshi.wiki/rebel-base",
+          "note": "Alternative Trade Ninja bar."
+        },
+        {
+          "label": "Dried Meat",
+          "url": "https://kenshi.wiki/dried-meat",
+          "note": "Where to look for food."
+        },
+        {
+          "label": "Food",
+          "url": "https://kenshi.wiki/food",
+          "note": "Eating from inventory."
+        },
+        {
+          "label": "Squin",
+          "url": "https://kenshi.wiki/squin",
+          "note": "Nearby resources and threats."
+        },
+        {
+          "label": "Squin map",
+          "url": "https://pindrop.gg/kenshi/towns/squin",
+          "note": "Direction from The Hub."
+        }
+      ]
     }
   }
 });

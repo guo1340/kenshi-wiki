@@ -3,6 +3,68 @@
   const root = typeof window !== 'undefined' ? window : globalThis;
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
+  "cityGuide": {
+    "lastUpdated": "2026-12-21",
+    "buildStatus": "Unmodded Kenshi on PC. Town tags show default factions. Check your current map for changes.",
+    "fieldNote": "Leave the money for the journey home out of your hiring budget.",
+    "body": "<h2>Can you afford the recruit?</h2>\n <p>Suppose you arrive with 3,000 Cats and want 900 left for food and supplies. That leaves 2,100 for a recruit. If you find <strong>Green</strong> at the Dancing Skeleton in <a href=\"/cities/shark/\">Shark</a>, his 2,300 Cat tab puts you 200 over budget. Wait until you have 3,200 or cut another expense.</p>\n <p><strong>Beep</strong> joins for free in <a href=\"/cities/mongrel/\">Mongrel</a>. If you are still outside the Fog Islands, plan how you will get him out again before you head in. A zero hiring fee tells you nothing about the journey.</p>\n <h2>Which town has the shop you want?</h2>\n <p>For blueprints, try the Great Library at <a href=\"/cities/black-scratch/\">Black Scratch</a>. For headgear, check <a href=\"/cities/flats-lagoon/\">Flats Lagoon</a>. The Tech Hunters control both towns. They also operate shops in Mongrel, where the town itself belongs to the Mongrel faction.</p>\n <h2>Town guides by destination</h2>\n <p>These tags show the starting factions. In Shark, the Swampers tag tells only part of the story. The Hounds also have influence there.</p>",
+    "cards": {
+      "the-hub": "Start in the Border Zone and find the bar run by the Trade Ninjas.",
+      "squin": "Look southwest of The Hub for the canyon town near iron and copper deposits.",
+      "stack": "Go north from The Hub to reach this town in Okran’s Gulf.",
+      "blister-hill": "Locate the Holy Nation capital in northern Okran’s Pride.",
+      "heft": "Find the United Cities capital east of Stoat in the Great Desert.",
+      "mongrel": "Look for Beep in the town at the centre of the Fog Islands.",
+      "admag": "Travel west from Squin to find the Shek capital in the Stenn Desert.",
+      "black-scratch": "Check the Great Library in the Outlands for blueprints.",
+      "flats-lagoon": "Visit the Headgear Shop or check the bars for Chad.",
+      "shark": "Find the Dancing Skeleton and check what it costs to recruit Green.",
+      "catun": "Locate this plateau town in the Bonefields, southwest of Mourn.",
+      "worlds-end": "Find the Machinists’ University in this mountain town in the Arm of Okran."
+    },
+    "sources": [
+      {
+        "label": "Green",
+        "url": "https://kenshi.wiki/green",
+        "note": "Bar locations and recruitment cost."
+      },
+      {
+        "label": "Beep",
+        "url": "https://kenshi.wiki/beep",
+        "note": "Location and hiring fee."
+      },
+      {
+        "label": "Mongrel",
+        "url": "https://kenshi.wiki/mongrel",
+        "note": "Town control and travel risks."
+      },
+      {
+        "label": "Tech Hunters",
+        "url": "https://kenshi.wiki/tech-hunters",
+        "note": "Town holdings and shops."
+      },
+      {
+        "label": "Black Scratch",
+        "url": "https://kenshi.wiki/black-scratch",
+        "note": "The Great Library."
+      },
+      {
+        "label": "Flats Lagoon",
+        "url": "https://kenshi.wiki/flats-lagoon",
+        "note": "Shop list and Chad."
+      },
+      {
+        "label": "Shark",
+        "url": "https://kenshi.wiki/shark",
+        "note": "Swampers, the Hounds and the Dancing Skeleton."
+      },
+      {
+        "label": "Town map",
+        "url": "https://pindrop.gg/kenshi/towns/squin",
+        "note": "Start with Squin and follow the nearby towns to compare locations."
+      }
+    ]
+  },
   "cities": [
     {
       "id": "the-hub",

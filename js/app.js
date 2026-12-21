@@ -281,7 +281,8 @@
         <li><a href="/creatures">Creatures</a></li>
       </ul>`;
     }
-    const fieldNote = route === '/armor' ? 'Compare the same slot and grade before changing the rest of the outfit.' : route === '/' ? 'Check your starting bounty before planning a trip to Holy Nation territory.' : M.routeInfo(route).entity?.fieldNote;
+    const directory = route === '/cities' ? D.cityGuide : route === '/base-building' ? D.outpostGuide : route === '/getting-started' ? D.pages['getting-started'] : null;
+    const fieldNote = directory ? directory.fieldNote : route === '/armor' ? 'Compare the same slot and grade before changing the rest of the outfit.' : route === '/' ? 'Check your starting bounty before planning a trip to Holy Nation territory.' : M.routeInfo(route).entity?.fieldNote;
     const tip = fieldNote || D.survivorTips[Array.from(parseRoute()).reduce((total, char) => total + char.charCodeAt(0), 0) % D.survivorTips.length];
     rightNav.innerHTML = `
       <h3>${fieldNote ? 'More guides' : 'Most Searched'}</h3>
@@ -469,6 +470,7 @@
         <h1>${esc(p.title)}</h1>
         <div class="breadcrumb">Home / ${esc(p.title)}</div>
         ${p.body}
+        ${sourceNotes(p)}
       </div>
       ${adSlot('in-article')}
     `;
@@ -489,12 +491,12 @@
       guides: 'Field manuals written from the perspective of wanderers who have been through it. Start with the beginner guides and work toward the advanced playthroughs.',
       factions: 'The wasteland is carved up between powers that will shelter you, ignore you, or enslave you. Know each faction before you cross its land.',
       regions: 'Where you travel matters as much as how. These guides rate every region by climate, threats, loot and the level you should be before entering.',
-      cities: 'Every settlement has an owner, a guard force and a reason to visit — or to stay away. Here is who controls what, and what each town is good for.',
+      cities: 'Looking for a recruit? Compare the fee with your travel budget. For a shopping trip, start with the item you need.',
       skills: 'Skills are how a squad stops depending on luck. Each page covers what the skill does, hidden effects, the fastest training and the common mistakes.',
       weapons: 'A weapon is a long-term relationship. The best one is rarely the hardest-hitting — it is the one that suits the fighter, the armour and the fight.',
       armor: 'Start with the problem you saw on the last trip. For a missing arm or leg, go straight to Robotic Limbs. For a hit that got through, check the coverage line for that body part.',
       races: 'Your race decides who tolerates you, how you survive the environment, and which builds you are suited to. Choose before the wasteland chooses for you.',
-      'base-building': 'A base turns a squad into a settlement. These guides cover location, farming, power, production, defence and the mistakes that get a base overrun.',
+      'base-building': 'If your outpost has stalled, check where supplies are piling up. Start with the last place you saw the missing item.',
       mods: 'Kenshi has one of the strongest modding communities in survival gaming. These guides cover the mods wanderers reach for — and the load-order traps to avoid.',
       lore: 'Kenshi tells its history through ruins and silence. These pages piece together the Ancient Empire, the Skeletons, the Collapse and the dead world beneath the wasteland.',
       creatures: 'The wasteland is full of things that hunt. These guides rate every creature by danger, behaviour, loot and how to counter — or avoid — it.'
@@ -514,17 +516,18 @@
     if (section === 'weapons') return renderWeaponsList();
 
     const arr = D[ARR[section]] || [];
+    const guide = section === 'cities' ? D.cityGuide : section === 'base-building' ? D.outpostGuide : null;
     const cards = arr.map((e) => `
       <a class="card" href="/${section}/${esc(e.id)}">
         <h4>${esc(e.name)}${cardTag(section, e)}</h4>
-        <p>${esc(e.summary || e.intro || '')}</p>
+        <p>${esc(guide?.cards[e.id] || e.summary || e.intro || '')}</p>
       </a>`).join('');
     main.innerHTML = `
       ${adSlot('banner')}
       <div class="page">
         <h1>${esc(LABEL[section])}</h1>
         <div class="breadcrumb">Home / ${esc(LABEL[section])}</div>
-        <p>${esc(listIntro(section))}</p>${section === 'armor' ? `
+        <p>${esc(listIntro(section))}</p>${guide ? guide.body : ''}${section === 'armor' ? `
           <h2>Which comparison helps?</h2>
           <ul>
             <li><strong>Stomach injuries.</strong> Two Standard heavy pieces can both cover the chest at 100%. Check the next line. Samurai Armour covers the stomach at 85% and Crab Armour at 100%.</li>
@@ -533,7 +536,7 @@
           </ul>
           <p>The armour comparisons use Standard grade. The replacement leg example uses Masterwork. Each guide links to its equipment tables.</p>
           <h2>Equipment guides</h2>` : ''}
-        <div class="cards">${cards}</div>
+        <div class="cards">${cards}</div>${guide ? sourceNotes(guide) : ''}
       </div>
       ${adSlot('in-article')}
     `;
