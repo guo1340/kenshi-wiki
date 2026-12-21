@@ -985,45 +985,52 @@
       "id": "smuggling",
       "category": "economy",
       "difficulty": "Intermediate",
-      "title": "Smuggling Guide",
-      "tagline": "Smuggling pays because someone made the goods illegal. That someone also runs the guards.",
-      "summary": "Move contraband past faction inspections using stealth, hidden inventory pockets and routes that avoid patrols.",
+      "title": "Smuggling in Kenshi",
+      "tagline": "A high price means little if the only buyer you can find is a bar fence.",
+      "summary": "Compare a Flats Lagoon shop with a Shinobi Trader in Kenshi. Check the buyer, the offer per unit and how many units you can actually sell.",
       "sections": [
         {
-          "h": "What Counts As Contraband",
-          "body": "<p>Some goods — drugs especially — are illegal in certain factions' territory. Carrying them through inspections risks fines, bounties or worse.</p>"
+          "h": "Who buys hashish in Kenshi?",
+          "body": "<p>Try a shop in <a href=\"/cities/flats-lagoon/\">Flats Lagoon</a> first. The Tech Hunters control this town, and local merchants buy hashish. In a town with a Shinobi tower, look for the <strong>Shinobi Trader</strong> inside. The Thief Fence in a bar will refuse this item.</p><p>Hashish is illegal in much of Kenshi. An available buyer does not make the trip safe. If you want to avoid an arrest over this cargo, leave it behind when you travel into a town where it is banned.</p>"
         },
         {
-          "h": "Beating Inspections",
-          "body": "<p>Higher Stealth and Thievery skills, smuggler's gear with hidden pockets, and travelling at night all reduce the chance contraband is found during a search.</p>"
+          "h": "Which offer should you compare?",
+          "body": "<p>The Shinobi Thieves pay half price. For a hypothetical price of 3,000 Cats before that cut, the offer is 1,500 Cats per unit. A shop offering 1,600 Cats in Flats Lagoon would pay 100 more per unit. Use the actual offer in the trade window. Applying the half-price rule again to a displayed offer would count the discount twice.</p>"
         },
         {
-          "h": "Route Planning",
-          "body": "<p>Plan routes that minimise faction inspections — skirt patrols, use night travel, and sell into independent or grey-market towns like Shark and Flats Lagoon.</p>"
-        },
-        {
-          "h": "Risks",
-          "body": "<p>Getting caught damages faction reputation and can land a bounty. Smuggling is profitable but it is an outlaw's income — treat the risk as part of the price.</p>"
+          "h": "When the better price leaves you short",
+          "body": "<p>Suppose you have four units and the Flats Lagoon merchant has 5,000 Cats. At 1,600 each you can sell three for 4,800. A fourth would bring the total to 6,400. You still have one unit and the shop has 200 Cats left.</p><p>With a buyer who has enough money, four at 1,500 bring in 6,000 Cats. If you need 5,500 now, that lower offer covers it in one sale. For the higher total, check a second local shop for the last unit. These examples compare receipts before any expenses.</p>"
         }
       ],
       "related": [
         {
-          "href": "/guides/hashish-trading",
-          "label": "Hashish Trading"
+          "href": "/cities/flats-lagoon",
+          "label": "Find shops and recruits in Flats Lagoon"
         },
         {
-          "href": "/skills/stealth",
-          "label": "Stealth"
-        },
-        {
-          "href": "/cities/shark",
-          "label": "Shark"
+          "href": "/cities/black-scratch",
+          "label": "Plan a blueprint stop in Black Scratch"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "Kenshi Wiki · Hashish",
+          "url": "https://kenshi.wiki/hashish",
+          "note": "Legality, shop buyers, bar fences and the Shinobi purchase rate."
+        },
+        {
+          "label": "Kenshi Wiki · Flats Lagoon",
+          "url": "https://kenshi.wiki/flats-lagoon",
+          "note": "Town location and Tech Hunters control."
+        }
+      ],
+      "seo": {
+        "title": "Kenshi smuggling guide | Flats Lagoon or a Shinobi Trader?",
+        "description": "Compare a Flats Lagoon shop with a Shinobi Trader in Kenshi. Check the buyer, the offer per unit and how many units you can actually sell."
+      },
+      "fieldNote": "Divide the buyer’s available Cats by the offer per unit and round down before planning the sale.",
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Prices and available funds in the examples are hypothetical."
     },
     {
       "id": "trading-routes",

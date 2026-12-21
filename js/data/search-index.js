@@ -156,7 +156,7 @@
       ]
     },
     {
-      "title": "Smuggling Guide",
+      "title": "Smuggling in Kenshi",
       "sub": "Guide",
       "href": "/guides/smuggling"
     },
