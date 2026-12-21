@@ -282,7 +282,9 @@
       </ul>`;
     }
     const directory = route === '/getting-started' ? D.pages['getting-started'] : directoryGuide(route.slice(1));
-    const fieldNote = directory ? directory.fieldNote : route === '/armor' ? 'Compare the same slot and grade before changing the rest of the outfit.' : route === '/' ? 'Check your starting bounty before planning a trip to Holy Nation territory.' : M.routeInfo(route).entity?.fieldNote;
+    const fieldNote = route === '/tips' ? 'Check which squad member can still move quickly while carrying a friend.' :
+      route === '/patches' ? 'Write down the name of the program alongside its version before searching the notes.' :
+      directory ? directory.fieldNote : route === '/armor' ? 'Compare the same slot and grade before changing the rest of the outfit.' : route === '/' ? 'Check your starting bounty before planning a trip to Holy Nation territory.' : M.routeInfo(route).entity?.fieldNote;
     const tip = fieldNote || D.survivorTips[Array.from(parseRoute()).reduce((total, char) => total + char.charCodeAt(0), 0) % D.survivorTips.length];
     rightNav.innerHTML = `
       <h3>${fieldNote ? 'More guides' : 'Most Searched'}</h3>
@@ -734,7 +736,7 @@
     let headClass = '';
     let titleTag = '';
     if (section === 'factions') { headClass = dispoClass(e.disposition) === 'good' ? 'pos' : (dispoClass(e.disposition) === 'bad' ? 'neg' : ''); titleTag = ' ' + tag(e.disposition, dispoClass(e.disposition)); }
-    if (section === 'regions' || section === 'creatures') { headClass = dangerClass(e.danger) === 'bad' ? 'neg' : 'pos'; titleTag = ' ' + tag(e.danger, dangerClass(e.danger)); }
+    if ((section === 'regions' || section === 'creatures') && e.danger) { headClass = dangerClass(e.danger) === 'bad' ? 'neg' : 'pos'; titleTag = ' ' + tag(e.danger, dangerClass(e.danger)); }
 
     const modList = (section === 'mods' && e.modList && e.modList.length) ? `
       <h3>Recommended Mods</h3>
@@ -803,11 +805,37 @@
       <div class="page">
         <h1>Wanderer's Notes</h1>
         <div class="breadcrumb">Home / Wanderer's Notes</div>
-        <p>Hard-won advice, repeated until it became common sense. Read it before the wasteland teaches it to you the expensive way.</p>
-        <p>Planning a trip? <a href="/guides/injury-recovery/">Pack for injuries</a> or <a href="/guides/why-running-away-matters/">test your retreat route</a>.</p>
-        <div class="tip-grid">
-          ${D.survivorTips.map((t) => `<div class="survivor-tip"><span class="st-label">Note</span><p>&ldquo;${esc(t)}&rdquo;</p></div>`).join('')}
-        </div>
+        <p>If an injured scout falls behind after a fight, check the wound before moving the loot. A bad leg and a heavy pack can both slow a character. They need different fixes.</p>
+        <h2>Should the medic get up?</h2>
+        <p>Suppose your medic is playing dead beside a wounded scout. Check the area before giving an order. An ongoing Medic job can make a character stand up to help a nearby ally while enemies are still close.</p>
+        <p>Once you decide it is safe to move, select the medic and click <strong>Medic</strong> for nearby casualties. Shift-click assigns an ongoing job. If you want to decide when the medic moves again, use the single click.</p>
+        <h2>Can the scout walk out?</h2>
+        <p>Use a First Aid Kit on organic cuts. Check the leg after bandaging. A Splint Kit can temporarily support a badly injured organic limb with bandaged damage. It cannot fix a leg that only has stun damage.</p>
+        <p>Try a short walk back along the cleared path. If the scout still lags, give the heavy goods to another traveller and repeat the same walk. If that changes the pace, keep the load split. A splint does not guarantee full running speed.</p>
+        <h2>Who carries the scout?</h2>
+        <p>If the scout cannot walk, try a lightly loaded companion as the carrier. Picking someone up adds weight. Check how fast the carrier can move with the scout before you give them the scout’s pack as well. If the carrier now falls behind, move the goods to a third squad member or leave them for another trip.</p>
+        <p>For the next outing, <a href="/guides/injury-recovery/">pack for injuries</a> and <a href="/guides/why-running-away-matters/">test your retreat route</a> before committing the whole squad.</p>
+        ${sourceNotes({
+          "lastUpdated": "2026-12-21",
+          "buildStatus": "Unmodded Kenshi on PC. Example with organic squad members. The route test is a suggestion.",
+          "sources": [
+            {
+              "label": "Kenshi Wiki · Guide to Health",
+              "url": "https://kenshi.wiki/guide-to-health",
+              "note": "Medic orders, playing dead, bandaging and leg splints."
+            },
+            {
+              "label": "Kenshi Wiki · Medical Items",
+              "url": "https://kenshi.wiki/medical-items",
+              "note": "Organic first aid, temporary splints and the bandaging requirement."
+            },
+            {
+              "label": "Kenshi Wiki · Encumbrance",
+              "url": "https://kenshi.wiki/encumbrance",
+              "note": "Carrying a body adds weight. Overloading a character reduces movement speed."
+            }
+          ]
+        })}
       </div>
       ${adSlot('in-article')}
     `;
@@ -820,13 +848,43 @@
         <h1>Patch Notes</h1>
         <div class="breadcrumb">Home / Patch Notes</div>
         <p><a class="btn" href="https://gamewikihub.com/news/#kenshi">Kenshi news &amp; updates &rarr;</a></p>
-        <p>These milestones cover the original game and the prequel. Check the developer post for the game name before changing your Kenshi mod list.</p>
+        <p>For a camera shortcut, check the Kenshi version. For a change to a mod, check the Forgotten Construction Set (FCS) version. Lo-Fi Games sometimes covers both in a single announcement.</p>
+        <h2>April 1, 2024 · Kenshi 1.0.68</h2>
+        <p>Press the <strong>semicolon key</strong> to toggle Free Camera Mode. For a portrait, try framing a squad member against the skyline with the rule-of-thirds grid. If the face is in shadow, try a different angle. The camera update did not add a time-of-day control.</p>
+        <p>The announcement also includes a look at Kenshi 2. The camera feature is for the original game. Follow the prequel separately through the developer links below.</p>
+        <h2>February 6, 2024 · Kenshi 1.0.64 and FCS 2.14</h2>
+        <p>Lo-Fi moved both releases onto the main branch. Here is how to find the relevant change in the combined notes.</p>
+        <ul>
+          <li><strong>The new game window looks wrong with large text.</strong> Check the game changes under 1.0.62. That fix is part of the combined 1.0.64 release. Try the same text size when comparing builds.</li>
+          <li><strong>A mod changed an item value.</strong> Check the FCS 2.14 section. Its detective feature shows which mods changed a value. Pick a single unexpected value and list the mods that touched it before changing your setup.</li>
+        </ul>
         <p>Returning to the original game? <a href="/getting-started/">Compare starts</a> or <a href="/guides/surviving-first-week/">plan your first week</a>.</p>
-        ${D.patches.map((p) => `
-          <div class="patch">
-            <div class="patch-meta"><span class="ver">${esc(p.version)}</span><span>${esc(p.date)}</span></div>
-            <ul>${p.changes.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
-          </div>`).join('')}
+        ${sourceNotes({
+          "lastUpdated": "2026-12-21",
+          "buildStatus": "Kenshi for PC. Selected historical releases and editor changes. Check the version you have installed.",
+          "sources": [
+            {
+              "label": "Lo-Fi Games · Free Camera Mode",
+              "url": "https://lofigames.com/kenshi-free-camera-mode-unreal-kenshi-2-news-qa-plus-a-brand-new-screenshot/",
+              "note": "April 1, 2024. Framing grid, camera limits and separate Kenshi 2 news."
+            },
+            {
+              "label": "Kenshi Wiki · Changelog",
+              "url": "https://kenshi.wiki/changelog",
+              "note": "Free camera toggle in 1.0.68."
+            },
+            {
+              "label": "Lo-Fi Games · Kenshi 1.0.64 and FCS 2.14",
+              "url": "https://lofigames.com/kenshi-1-0-64-fcs-2-14-patch-notes/",
+              "note": "February 6, 2024. Main branch, start window fix and mod inspection tool."
+            },
+            {
+              "label": "Lo-Fi Games · Kenshi 2",
+              "url": "https://kenshi2when.com/",
+              "note": "Prequel updates from the developer."
+            }
+          ]
+        })}
       </div>
       ${adSlot('in-article')}
     `;

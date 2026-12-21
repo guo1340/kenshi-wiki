@@ -256,44 +256,45 @@
     {
       "id": "blood-spiders",
       "name": "Blood Spiders",
-      "danger": "High",
-      "summary": "Fast pack hunters of the swamp — dangerous in numbers, and a hard lesson for unprepared travellers.",
-      "intro": "Blood Spiders do not announce themselves. By the time you have counted them, they are already on your squad.",
+      "omitHero": true,
+      "summary": "Stay on the bank if Blood Spiders are chasing you. In the Swamp they can walk along the bottom and keep attacking a swimmer.",
+      "intro": "A lake can cut off your retreat while leaving the pack free to follow.",
+      "warn": "Watch the waterline even after you lose sight of the spiders.",
+      "fieldNote": "Set a rally point back along the bank before scouting a narrow stretch. Make sure the slowest traveller can reach it without swimming.",
       "sections": [
         {
-          "h": "Danger Level",
-          "body": "<p>Blood Spiders are a serious threat in the Swamp, especially to small or weak squads. Their danger scales sharply with pack size.</p>"
+          "h": "A shortcut across the lake",
+          "body": "<p>Your lead scout reaches a narrow crossing. The rest of the squad is still coming along the bank when a pack appears behind them. A straight line to the opposite shore looks shorter, but it commits the rear guard to a swim under attack. Move along the bank toward open ground where you can see who is falling behind.</p>"
         },
         {
-          "h": "Behaviour & Speed",
-          "body": "<p>They hunt in fast-moving packs through the swamp's poor visibility, swarming prey before it can react or retreat.</p>"
+          "h": "If the scout is already swimming",
+          "body": "<p>Check which shore offers a clear landing. If the near bank is clear, bring the scout back and regroup. If the pack has closed that route, choose another landing and move the people on land toward it. Sending the whole squad into the lake gives you fewer people ready to help at the exit.</p>"
         },
         {
-          "h": "Loot",
-          "body": "<p>Blood Spiders yield meat and materials, but most travellers fight them out of necessity rather than profit.</p>"
+          "h": "A companion goes down",
+          "body": "<p>Blood Spiders can feed on incapacitated organic characters and drain their hunger. Watch where the pack stops. If a spider is feeding, interrupt it and get the casualty away from the pack. Pick a carrier with room for the extra weight. Check for bleeding and have a medic treat wounds as soon as the route is clear.</p>"
         },
         {
-          "h": "Weaknesses & Counters",
-          "body": "<p>Fight Blood Spiders in formation at a chokepoint so the pack cannot surround you, and bring numbers — a lone traveller in the swamp is exactly their prey.</p>"
+          "h": "When to collect the teeth",
+          "body": "<p>A downed Blood Spider can recover lost blood quickly. Taking Animal Teeth from its inventory kills it. If your medic is exposed, protect the rescue first. Once another character can reach the downed spider safely, remove the teeth before stopping to sort supplies.</p>"
         }
       ],
-      "warn": "Never cross the Swamp solo or with a weak squad. Blood Spider packs are built to overwhelm small groups.",
       "infobox": [
         [
-          "Danger",
-          "High"
-        ],
-        [
-          "Tactic",
-          "Pack swarm"
-        ],
-        [
-          "Found in",
+          "Region",
           "The Swamp"
         ],
         [
-          "Counter",
-          "Formation, chokepoint"
+          "Pursuit",
+          "Land and water"
+        ],
+        [
+          "Feeding target",
+          "Incapacitated organic characters"
+        ],
+        [
+          "Loot",
+          "Animal Teeth"
         ]
       ],
       "related": [
@@ -303,17 +304,45 @@
         },
         {
           "href": "/guides/squad-formation",
-          "label": "Squad Formation Guide"
+          "label": "Squad formation"
         },
         {
-          "href": "/guides/anti-bandit-strategies",
-          "label": "Anti-Bandit Strategies"
+          "href": "/guides/injury-recovery",
+          "label": "Treat an injury"
+        },
+        {
+          "href": "/creatures",
+          "label": "Compare rescue risks"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/blood-spider",
+          "label": "Blood Spider",
+          "note": "Underwater pursuit, feeding, blood recovery and Animal Teeth."
+        },
+        {
+          "url": "https://kenshi.wiki/the-swamp",
+          "label": "The Swamp",
+          "note": "Pack encounters and attacks in shallow water."
+        },
+        {
+          "url": "https://kenshi.wiki/strength",
+          "label": "Strength",
+          "note": "Carrying capacity and wounded squadmates."
+        },
+        {
+          "url": "https://kenshi.wiki/field-medic",
+          "label": "Field Medic",
+          "note": "Stopping bleeding and treating injuries."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Ordinary Blood Spiders. The lake crossing is a suggested squad exercise.",
+      "seo": {
+        "title": "Kenshi Blood Spiders | Escape a chase in the Swamp",
+        "description": "Choose a landing when Blood Spiders follow a swimmer, rescue a fallen companion and learn when to take Animal Teeth from a downed spider."
+      }
     },
     {
       "id": "gorillos",
@@ -502,50 +531,51 @@
     {
       "id": "fogmen",
       "name": "Fogmen",
-      "danger": "Extreme",
-      "summary": "Feral Hivers of the Fog Islands who attack in endless waves and devour the downed. A creature-threat as much as a faction.",
-      "intro": "Fogmen are not an ambush. They are a tide, and the only way to beat a tide is to not be standing in it.",
+      "omitHero": true,
+      "summary": "Fogmen can pick up an unconscious non-Skeleton and run back to camp. If the body is gone, look for the carrier heading away from the fight.",
+      "intro": "On the way to Mongrel, a missing squadmate may already be on the move.",
+      "warn": "A prisoner pole leaves a chance to escape, but feeding can start while you are still fighting nearby.",
+      "fieldNote": "Before you enter the fog, pick someone to watch the backs of the fighters. The first sign of an abduction may be a Fogman running away.",
       "sections": [
         {
-          "h": "Danger Level",
-          "body": "<p>Fogmen are an extreme threat — not through individual strength but through relentless, endless numbers in the Fog Islands.</p>"
+          "h": "Which runner should you follow?",
+          "body": "<p>Imagine two Fogmen breaking away from a fight in the Fog Islands. One is empty-handed. The other has your scout over a shoulder. Send a mobile rescuer after the carrier while another squadmate covers anyone still down. More groups can join the fight, so chasing the empty-handed runner can leave a second recruit exposed.</p>"
         },
         {
-          "h": "Behaviour",
-          "body": "<p>They attack without fear or pause, swarming any squad in the fog and dragging the unconscious back to be eaten. There is no recovering an eaten character.</p>"
+          "h": "When you lose sight of the carrier",
+          "body": "<p>Look along the last direction of travel for a Fog Deathyard. These camps can appear in different places. Torch posts, bone decorations and prisoner poles are useful landmarks. Check the poles for your own recruit before committing the rest of the squad.</p>"
         },
         {
-          "h": "Loot",
-          "body": "<p>Individually they carry little, but the Fog Islands' ruins — accessible only by getting past the Fogmen — hold valuable Ancient tech.</p>"
+          "h": "At the prisoner pole",
+          "body": "<p>Check whether the captive is conscious and can attempt to pick the lock. If the option is available, try it while help is approaching. Keep a rescuer close enough to carry the survivor out if their legs are badly hurt. A Fog Prince may come to feed, and Fog Heavies can feed when no Prince is nearby. An empty approach can change quickly.</p>"
         },
         {
-          "h": "Weaknesses & Counters",
-          "body": "<p>Fogmen are individually weak — fight them at a wall or chokepoint so only a few engage at once, with ranged support thinning the rest. Never get surrounded in open fog.</p>"
+          "h": "Who needs the carrier?",
+          "body": "<p>Suppose a Skeleton and a human are both down. Fogmen target the human for abduction. If their injuries are otherwise similar, move the human first. Check the Skeleton for damage too. The difference in capture risk tells you nothing about which wound is more urgent.</p>"
         }
       ],
-      "warn": "Fogmen eat the downed. A character lost in the Fog Islands is usually lost permanently. Fight only from a controlled chokepoint.",
       "infobox": [
         [
-          "Danger",
-          "Extreme"
+          "Group",
+          "Deadhive"
         ],
         [
-          "Threat",
-          "Endless waves"
-        ],
-        [
-          "Found in",
+          "Region",
           "Fog Islands"
         ],
         [
-          "Counter",
-          "Chokepoint + ranged"
+          "Camp",
+          "Fog Deathyard"
+        ],
+        [
+          "Rescue landmark",
+          "Prisoner pole"
         ]
       ],
       "related": [
         {
           "href": "/factions/fogmen",
-          "label": "The Fogmen (Faction)"
+          "label": "Fogmen faction"
         },
         {
           "href": "/regions/fog-islands",
@@ -554,12 +584,45 @@
         {
           "href": "/cities/mongrel",
           "label": "Mongrel"
+        },
+        {
+          "href": "/guides/injury-recovery",
+          "label": "After the rescue"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/fogmen",
+          "label": "Fogmen",
+          "note": "Deadhive, abduction targets, carriers and feeding by Princes or Heavies."
+        },
+        {
+          "url": "https://kenshi.wiki/fog-deathyard",
+          "label": "Fog Deathyard",
+          "note": "Camp placement, torches, stakes and poles."
+        },
+        {
+          "url": "https://kenshi.wiki/prisoner-pole",
+          "label": "Prisoner Pole",
+          "note": "Capture, escape and injuries."
+        },
+        {
+          "url": "https://kenshi.wiki/lockpicking",
+          "label": "Lockpicking",
+          "note": "Escaping restraints and using locks on Fog Deathyard poles."
+        },
+        {
+          "url": "https://kenshi.wiki/strength",
+          "label": "Strength",
+          "note": "Carrying a wounded companion."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Fog Islands encounters. Rescue priorities are suggestions for the situations described.",
+      "seo": {
+        "title": "Kenshi Fogmen | Rescue a captive in the Fog Islands",
+        "description": "Find the Fogman carrying your scout, recognize a Fog Deathyard and plan a rescue at a prisoner pole. Compare risks for Skeletons and humans."
+      }
     }
   ]
 });

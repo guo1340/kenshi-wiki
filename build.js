@@ -197,7 +197,7 @@ function writeSitemap(routes) {
   const urls = routes.map(function (r) {
     const loc = M.seoFor(r).canonical;
     const directory = { '/cities': D.cityGuide, '/base-building': D.outpostGuide, '/getting-started': D.pages['getting-started'], '/factions': D.factionGuide, '/creatures': D.creatureGuide, '/lore': D.loreGuide, '/races': D.raceGuide, '/guides': D.survivalGuide }[r];
-    const lastModified = directory ? directory.lastUpdated : (r === '/privacy-policy' || r === '/' || r === '/armor') ? '2026-12-18' : M.routeInfo(r).entity?.lastUpdated || (updated.has(r) ? '2026-12-17' : D.site.lastUpdated);
+    const lastModified = (r === '/tips' || r === '/patches') ? '2026-12-21' : directory ? directory.lastUpdated : (r === '/privacy-policy' || r === '/' || r === '/armor') ? '2026-12-18' : M.routeInfo(r).entity?.lastUpdated || (updated.has(r) ? '2026-12-17' : D.site.lastUpdated);
     return '  <url>\n    <loc>' + escText(loc) + '</loc>\n    <lastmod>' + lastModified +
       '</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>' +
       priorityFor(r) + '</priority>\n  </url>';

@@ -47,8 +47,8 @@
     mods: 'Kenshi mod guides — essential, QoL, graphics, combat, overhaul, performance and difficulty mods, with compatibility and load-order notes.',
     lore: 'Follow the evidence for Stobe and the Behemoths at Obedience, then place Cat-Lon and the Exiles on a Kenshi timeline.',
     creatures: 'Plan a rescue in Kenshi when Blood Spiders, Security Spiders or Fogmen strike. Check what River Raptors eat and where to watch for wild packs.',
-    tips: "Hard-won Kenshi wanderer's notes — the practical advice that keeps wasteland squads alive.",
-    patches: 'Kenshi patch history and update notes, including Kenshi 2 development news from Lo-Fi Games.'
+    tips: "Choose a Medic order, check whether a leg can take a splint and test which Kenshi squad member can carry an injured scout home.",
+    patches: 'Find the Kenshi 1.0.68 free camera key, the large text fix in the 1.0.64 release and the mod detective feature in FCS 2.14.'
   };
 
   const STATIC_SEO = {
@@ -116,7 +116,7 @@
 
   /* hero image {src, alt} for a detail entity, or null */
   function heroFor(section, entity) {
-    if (!entity || HERO_SECTIONS.indexOf(section) === -1) return null;
+    if (!entity || entity.omitHero || HERO_SECTIONS.indexOf(section) === -1) return null;
     const name = entityName(entity);
     return {
       src: '/assets/images/' + section + '/' + entity.id + '.jpg',
