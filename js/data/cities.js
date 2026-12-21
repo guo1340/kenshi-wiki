@@ -437,133 +437,180 @@
       "id": "heft",
       "name": "Heft",
       "controlledBy": "United Cities",
-      "summary": "A major United Cities metropolis — wealthy, noble-run, and one of the best markets on the map.",
-      "intro": "Heft has everything money can buy, and a great deal of what it should not be allowed to.",
+      "summary": "Find Heft east of Stoat. Decide whether to visit Koin, shop for armor or repair wear damage at the Robotics Workshop.",
+      "seo": {
+        "title": "Heft in Kenshi | Find Koin, the Armory and the Robotics Workshop",
+        "description": "Find Heft east of Stoat. Decide whether to visit Koin, shop for armor or repair wear damage at the Robotics Workshop."
+      },
+      "intro": "For United Cities diplomacy, look for Koin. For a damaged robotic limb, take the squad member to the Robotics Workshop before spending your Cats on armor.",
+      "heroAlt": "Illustration for the Heft guide. Use the linked map for directions.",
+      "fieldNote": "Check the maximum condition of an installed robotic limb before buying a replacement.",
       "sections": [
         {
-          "h": "Who Controls It",
-          "body": "<p>Heft is one of the largest United Cities metropolises, governed by nobles and policed by UC Samurai. A centre of trade, politics and slavery.</p>"
+          "h": "How to find Heft",
+          "body": "<p>Heft is the United Cities capital in the Great Desert. From Sho-Battai, head southeast. From Stoat, look directly east. Reading the <strong>Map of the United Cities (Central Territories)</strong> reveals the town.</p>"
         },
         {
-          "h": "Shops & Services",
-          "body": "<p>Among the deepest markets in the game — weapons, armour, goods and bulk buyers. The Heavy Armoury here sells some of the strongest plate available.</p>"
+          "h": "Does your squad need a workshop or the Armory?",
+          "body": "<p>Suppose your scout has a robotic leg with reduced maximum condition and your guard needs a new helmet. Start at the <strong>Robotics Workshop</strong>. The robotic bed can restore maximum condition lost to wear. If the limb is missing altogether, check the shop for a replacement instead.</p><p>Once you know what the scout needs, take your remaining budget to the <strong>Heft Armory</strong>. Compare the available armor with the piece your guard wears. Check the penalties before you buy.</p>"
         },
         {
-          "h": "Defences & Dangers",
-          "body": "<p>Strong UC Samurai garrison. Safe to trade in if you keep a clean record; get wanted and the same guards may enslave you.</p>"
-        },
-        {
-          "h": "Best Reasons To Visit",
-          "body": "<p>Mid-game trade, top-tier armour shopping, and bounty turn-ins. Keep your nose clean and Heft is a goldmine.</p>"
+          "h": "When will Koin turn you away?",
+          "body": "<p>Check your alliances before making a special trip to speak with the United Cities diplomat. Koin dismisses allies of the Holy Nation or the Shek Kingdom. If you are allied with the Anti-Slavers, he calls the guards to arrest you.</p><p>These directions assume the United Cities still hold Heft. World events can change the town.</p>"
         }
       ],
-      "tip": "Heft's Heavy Armoury is one of the best places to buy high-grade plate without crafting it yourself.",
       "infobox": [
         [
           "Region",
-          "The Great Desert"
+          "Great Desert"
         ],
         [
-          "Controlled by",
+          "Initial faction",
           "United Cities"
         ],
         [
-          "Guards",
-          "Strong (Samurai)"
+          "Diplomat",
+          "Koin"
         ],
         [
-          "Economy",
-          "Trade, slavery"
+          "Armor",
+          "Heft Armory"
         ],
         [
-          "Best for",
-          "Mid-game trade"
+          "Limb wear",
+          "Robotics Workshop"
         ]
       ],
       "related": [
         {
           "href": "/factions/united-cities",
-          "label": "United Cities"
+          "label": "Plan a meeting with Koin"
         },
         {
-          "href": "/armor/heavy-armor",
-          "label": "Heavy Armor"
+          "href": "/armor/robotic-limbs",
+          "label": "Check a robotic limb for wear"
         },
         {
-          "href": "/guides/trading-routes",
-          "label": "Trading Routes"
+          "href": "/guides/armor-penalties",
+          "label": "Compare armor penalties"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "Heft",
+          "url": "https://kenshi.wiki/heft",
+          "note": "Capital, map item, approaches, shops and diplomat."
+        },
+        {
+          "label": "Heft Armory",
+          "url": "https://kenshi.wiki/heft-armory",
+          "note": "Armor vendor and location."
+        },
+        {
+          "label": "Robotics Workshop",
+          "url": "https://kenshi.wiki/robotics-workshop",
+          "note": "Robotic bed, wear damage and replacement limbs."
+        },
+        {
+          "label": "Koin",
+          "url": "https://kenshi.wiki/koin",
+          "note": "Diplomatic restrictions and guard response."
+        },
+        {
+          "label": "PinDrop town map",
+          "url": "https://pindrop.gg/kenshi/towns/heft",
+          "note": "Town position, faction and map item from Kenshi 1.0.68 game data."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Town locations use 1.0.68 map data. The image is illustrative."
     },
     {
       "id": "mongrel",
       "name": "Mongrel",
-      "controlledBy": "Tech Hunters",
-      "summary": "A fortified Tech Hunter town on the edge of the Fog Islands — a brave outpost holding back the fog.",
-      "intro": "Mongrel survives on the Fog Islands' doorstep through sheer, grim discipline. Every wall there has been tested.",
+      "controlledBy": "Mongrel",
+      "summary": "Look for Beep on the streets of Mongrel. He joins for free. Plan the return through the Fog Islands before bringing a new recruit outside.",
+      "seo": {
+        "title": "Mongrel in Kenshi | Find Beep and get back through the fog",
+        "description": "Look for Beep on the streets of Mongrel. He joins for free. Plan the return through the Fog Islands before bringing a new recruit outside."
+      },
+      "intro": "Mongrel lies in the middle of the Fog Islands, northwest of Stack. The town belongs to the Mongrel faction. Its guards fight the Fogmen, but some attackers can get past the gates.",
+      "heroAlt": "Illustration for the Mongrel guide. Use the linked map for directions.",
+      "fieldNote": "Before you leave, check that your new recruit is moving with the rest of the squad.",
       "sections": [
         {
-          "h": "Who Controls It",
-          "body": "<p>Mongrel is a Tech Hunter stronghold built right on the edge of the Fog Islands, in constant low-grade war with the Fogmen.</p>"
+          "h": "Where to look for Beep",
+          "body": "<p>Read the <strong>Map to Mongrel</strong> to mark your destination. Once inside, walk through the streets and watch for a Hive Worker Drone following your squad. Speak to <strong>Beep</strong> to recruit him without a fee. An empty bar tells you little about whether he is in town.</p>"
         },
         {
-          "h": "Shops & Services",
-          "body": "<p>Tech Hunter vendors who buy Ancient salvage at good prices and sell exploration gear. A bar for recruiting hardened fighters.</p>"
+          "h": "Other recruits to check for",
+          "body": "<p>Look in the bars and around town for <strong>Crumblejon</strong>, <strong>Shryke</strong> and <strong>Infinite Wingwang</strong>. If you spent your last Cats getting here, check for Crumblejon or Shryke. Both can join for free.</p>"
         },
         {
-          "h": "Defences & Dangers",
-          "body": "<p>Strong Tech Hunter defenders and walls hold off frequent Fogman assaults. Inside is safe; the surrounding region absolutely is not.</p>"
-        },
-        {
-          "h": "Best Reasons To Visit",
-          "body": "<p>The ideal forward base for Fog Island ruin diving — sell salvage, heal up, recruit, and head back out.</p>"
+          "h": "A head count at the gate",
+          "body": "<p>Imagine Beep has just joined and the rest of the squad has already passed the guards. Stop the group and check his position before issuing another long travel order. If he is still in town, bring the group back together at the gate.</p><p>Fogmen can carry an unconscious non-Skeleton away to their camp. If a squadmate falls, keep sight of that character and watch for anyone picking them up. Chasing a retreating group can leave the casualty unattended.</p>"
         }
       ],
-      "tip": "Use Mongrel as a staging base for Fog Island ruin runs. Short trips out, sell, repair, repeat.",
       "infobox": [
         [
-          "Region",
+          "Zone",
           "Fog Islands"
         ],
         [
-          "Controlled by",
-          "Tech Hunters"
+          "Town faction",
+          "Mongrel"
         ],
         [
-          "Guards",
-          "Strong"
+          "Map item",
+          "Map to Mongrel"
         ],
         [
-          "Tolerates",
-          "All races"
+          "Beep",
+          "No fee"
         ],
         [
-          "Best for",
-          "Ruin staging"
+          "Local threat",
+          "Fogmen"
         ]
       ],
       "related": [
         {
-          "href": "/factions/tech-hunters",
-          "label": "Tech Hunters"
+          "href": "/cities/stack",
+          "label": "Check entry to Stack"
         },
         {
-          "href": "/regions/fog-islands",
-          "label": "Fog Islands"
+          "href": "/guides/why-running-away-matters",
+          "label": "Plan a group retreat"
         },
         {
-          "href": "/factions/fogmen",
-          "label": "The Fogmen"
+          "href": "/guides/injury-recovery",
+          "label": "Check an unconscious squadmate"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "Mongrel",
+          "url": "https://kenshi.wiki/mongrel",
+          "note": "Town faction, location, recruits and gate attacks."
+        },
+        {
+          "label": "Beep",
+          "url": "https://kenshi.wiki/beep",
+          "note": "Appearance, following behavior and free recruitment."
+        },
+        {
+          "label": "Fogmen",
+          "url": "https://kenshi.wiki/fogmen",
+          "note": "Risk to incapacitated travelers."
+        },
+        {
+          "label": "PinDrop town map",
+          "url": "https://pindrop.gg/kenshi/towns/mongrel",
+          "note": "Town position, faction and map item from Kenshi 1.0.68 game data."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Town locations use 1.0.68 map data. The image is illustrative."
     },
     {
       "id": "admag",
@@ -839,68 +886,99 @@
     {
       "id": "shark",
       "name": "Shark",
-      "controlledBy": "Independent",
-      "summary": "A lawless swamp city built on stilts and crime — the unofficial capital of the hashish trade.",
-      "intro": "Shark does not have laws. It has prices, and a long memory for who paid them.",
+      "controlledBy": "Swampers",
+      "summary": "Look for Green at the Dancing Skeleton and other bars in Shark. Pay his bar tab of 2,300 Cats to recruit him.",
+      "seo": {
+        "title": "Shark in Kenshi | Find Green and budget for his bar tab",
+        "description": "Look for Green at the Dancing Skeleton and other bars in Shark. Pay his bar tab of 2,300 Cats to recruit him."
+      },
+      "intro": "Shark is a Swampers town southeast of Squin, in the middle of the Swamp. Read the Map of the Swamps to mark it before leaving.",
+      "heroAlt": "Illustration for the Shark guide. Use the linked map for directions.",
+      "fieldNote": "Check your remaining Cats after paying the tab. Green may cost less than the supplies you want to keep in reserve.",
       "sections": [
         {
-          "h": "Who Controls It",
-          "body": "<p>Shark is a large independent city in the Swamp, effectively run by criminal interests and the drug economy. No major faction holds it.</p>"
+          "h": "Find the right bar",
+          "body": "<p>Start at <strong>the Dancing Skeleton</strong> if you want to recruit Green. Look for a Worker Drone with a bar tab. If you miss him there, check the other bars. The Blackshifters also run a casino bar in Shark. If you find the casino first, keep the Dancing Skeleton on your list.</p>"
         },
         {
-          "h": "Shops & Services",
-          "body": "<p>Grey-market vendors, drug buyers, and bars thick with mercenaries and outlaws. A natural home for smuggling and hashish trade.</p>"
+          "h": "Can you afford Green?",
+          "body": "<p>Recruiting Green costs <strong>2,300 Cats</strong> to pay off his tab. Suppose you arrive with 3,500 Cats and need to set aside 1,500 for the trip out. Paying now leaves 1,200 Cats. You are 300 short of your reserve.</p><p>With that travel budget, wait until you have 3,800 Cats. If you buy supplies first, subtract what you spent from your balance and recalculate what you still need for the road.</p>"
         },
         {
-          "h": "Defences & Dangers",
-          "body": "<p>Town guards keep order loosely; the swamp around it brings Blood Spiders and acid rain. Crime is tolerated inside in a way it never is in UC or Holy Nation cities.</p>"
-        },
-        {
-          "h": "Best Reasons To Visit",
-          "body": "<p>Hashish selling, recruiting outlaw mercenaries, and an outlaw-economy base free of faction politics.</p>"
+          "h": "Where to look for a medic",
+          "body": "<p>If you came for a medic, check the bar in <strong>Mud Town</strong>, northeast of Shark, for Doctor Chung. Leave room in your plans for a search. A particular recruit may be absent.</p><p>If Shark looks different in an older save, check which gang is in charge. The Hounds have their headquarters here initially, but the Blackshifters or Grayflayers can take over as the world changes.</p>"
         }
       ],
-      "tip": "Shark is the natural hub for a hashish-trading run — process hemp nearby and sell into a market that does not ask questions.",
       "infobox": [
         [
-          "Region",
+          "Zone",
           "The Swamp"
         ],
         [
-          "Controlled by",
-          "Independent"
+          "Town faction",
+          "Swampers"
         ],
         [
-          "Guards",
-          "Loose"
+          "Map item",
+          "Map of the Swamps"
         ],
         [
-          "Economy",
-          "Hashish, crime"
+          "Recruit",
+          "Green"
         ],
         [
-          "Best for",
-          "Outlaw economy"
+          "Bar tab",
+          "2,300 Cats"
         ]
       ],
       "related": [
         {
-          "href": "/regions/the-swamp",
-          "label": "The Swamp"
+          "href": "/cities/squin",
+          "label": "Plan your departure from Squin"
         },
         {
-          "href": "/guides/hashish-trading",
-          "label": "Hashish Trading"
+          "href": "/guides/smuggling",
+          "label": "Compare buyers and shop funds"
         },
         {
-          "href": "/factions/flotsam-ninjas",
-          "label": "Flotsam Ninjas"
+          "href": "/guides/injury-recovery",
+          "label": "Prepare for injuries on the way back"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "Shark",
+          "url": "https://kenshi.wiki/shark",
+          "note": "The Dancing Skeleton, casino, Swampers and gang changes."
+        },
+        {
+          "label": "Green",
+          "url": "https://kenshi.wiki/green",
+          "note": "Worker Drone, bar search and hiring cost."
+        },
+        {
+          "label": "Doctor Chung",
+          "url": "https://kenshi.wiki/doctor-chung",
+          "note": "Medic recruitment in Mud Town."
+        },
+        {
+          "label": "PinDrop town map",
+          "url": "https://pindrop.gg/kenshi/towns/shark",
+          "note": "Town position, faction and map item from Kenshi 1.0.68 game data."
+        },
+        {
+          "label": "Green recruitment cost",
+          "url": "https://kenshi.zone/en/green",
+          "note": "Independent listing for the bar tab."
+        },
+        {
+          "label": "Mud Town map",
+          "url": "https://pindrop.gg/kenshi/towns/mud-town",
+          "note": "Route from Shark and possible recruits."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Town locations use 1.0.68 map data. The image is illustrative."
     },
     {
       "id": "catun",
