@@ -1078,47 +1078,63 @@
     },
     {
       "id": "hashish-trading",
+      "title": "Hashish Trading",
       "category": "economy",
       "difficulty": "Intermediate",
-      "title": "Hashish Trading",
-      "tagline": "Hashish is the wasteland's most reliable bad idea — and one of its most profitable.",
-      "summary": "Grow hemp in the swamp, process it into hashish, and sell into grey-market towns — accepting the legal risk for high margins.",
+      "tagline": "Compare what you spend before departure with what you actually collect on arrival.",
+      "summary": "Check the purchase price in Shark and the shop offer in Flats Lagoon. Include supply costs before deciding whether the trip paid off.",
+      "seo": {
+        "title": "Kenshi hashish trading | Compare Shark and Flats Lagoon prices",
+        "description": "Check the purchase price in Shark and the shop offer in Flats Lagoon. Include supply costs before deciding whether the trip paid off."
+      },
+      "fieldNote": "Write down the price paid per unit. A large sale total can still leave you short after expenses.",
       "sections": [
         {
-          "h": "The Hemp-To-Hashish Chain",
-          "body": "<p>Hemp grows well in the swamp; processed into hashish, it becomes a high-value trade good. The full chain — farm, process, sell — is one of the strongest base economies.</p>"
+          "h": "Which towns are you comparing?",
+          "body": "<p>In the Swamp, look for traders in Shark. Swampers live there and the Hounds have local influence. For a buyer, look at Flats Lagoon, a Tech Hunter town where merchants buy hashish. The item is illegal in much of Kenshi and can lead to arrest. Check the in-game restrictions before travelling.</p>"
         },
         {
-          "h": "Where To Sell",
-          "body": "<p>Hashish is illegal in some territories, so sell into independent and grey-market towns like Shark. Selling openly in UC or Holy Nation land invites trouble.</p>"
+          "h": "What does a profitable trip look like?",
+          "body": "<p>Use hypothetical offers of 500 Cats to buy a unit and 800 Cats to sell it. For six units, you spend 3,000 Cats and receive 4,800. Subtract 600 Cats for trip supplies and you have 1,200 Cats in profit if you sell the entire load.</p>"
         },
         {
-          "h": "The Legal Risk",
-          "body": "<p>Carrying or selling hashish in the wrong territory risks fines and bounties. Plan routes around inspections, or pair this with the Smuggling guide.</p>"
-        },
-        {
-          "h": "Why It Works",
-          "body": "<p>The legal risk is exactly why margins are high. A swamp base running a hemp-to-hashish chain can fund an entire squad's expansion.</p>"
+          "h": "When should you pass?",
+          "body": "<p>With those same costs, you need 3,600 Cats back across six units to break even. That is 600 Cats per unit. A buyer offering 550 each would leave you 300 Cats short. If the shop can only take part of the load, record what is left separately from the money you received.</p>"
         }
       ],
       "related": [
         {
-          "href": "/regions/the-swamp",
-          "label": "The Swamp"
+          "href": "/cities/shark",
+          "label": "Find the bars and traders in Shark"
         },
         {
-          "href": "/cities/shark",
-          "label": "Shark"
+          "href": "/cities/flats-lagoon",
+          "label": "Plan your stop in Flats Lagoon"
         },
         {
           "href": "/guides/smuggling",
-          "label": "Smuggling Guide"
+          "label": "Compare buyers with limited funds"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/shark",
+          "label": "Shark",
+          "note": "Local gangs, Swampers and merchants."
+        },
+        {
+          "url": "https://kenshi.wiki/hashish",
+          "label": "Hashish",
+          "note": "Trade restrictions, purchase locations and buyers."
+        },
+        {
+          "url": "https://kenshi.wiki/flats-lagoon",
+          "label": "Flats Lagoon",
+          "note": "Town control."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Check your current town and faction state before travelling."
     },
     {
       "id": "base-economy",

@@ -206,67 +206,87 @@
       "id": "fog-islands",
       "name": "The Fog Islands",
       "danger": "Extreme",
-      "summary": "A fog-drowned region of Hiver ruins crawling with Fogmen. High reward, very high chance of being eaten.",
-      "intro": "The Fog Islands hide some of the best ruins on the map behind some of the worst odds of leaving.",
-      "sections": [
-        {
-          "h": "Environment",
-          "body": "<p>A perpetually fog-shrouded region of dense terrain, broken ground and overgrown Ancient ruins. Visibility is low, which favours the things that live here.</p>"
-        },
-        {
-          "h": "Threats",
-          "body": "<p>Fogmen — feral Hivers — in endless waves, led by the Fog Prince. They eat the downed; a lost character is usually lost for good.</p>"
-        },
-        {
-          "h": "Loot & Resources",
-          "body": "<p>Excellent ruins with Ancient tech and engineering research. Mongrel, on the region's edge, is a Tech Hunter haven for selling it.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Ruin diving and Toughness training for prepared squads. Mongrel makes a viable forward base for repeated raids.</p>"
-        }
-      ],
-      "warn": "Fogmen devour unconscious characters. There is no \"go back for the body\". Do not enter without a squad that can win, not just survive.",
+      "intro": "Treat the journey home as a separate trip, especially if you plan to recruit in town.",
       "infobox": [
         [
-          "Climate",
-          "Fog, low visibility"
+          "Terrain",
+          "Foggy valleys"
         ],
         [
-          "Controlled by",
+          "Threat",
           "Fogmen"
         ],
         [
-          "Key town",
+          "Town",
           "Mongrel"
         ],
         [
-          "Resources",
-          "Ancient ruins"
+          "Town faction",
+          "Mongrel"
         ],
         [
-          "Recommended",
-          "Mid–late game"
+          "Travel risk",
+          "Extreme (editorial rating)"
         ]
+      ],
+      "summary": "Mongrel sits in the middle of the Fog Islands. Plan both legs of the journey before taking a recruit through the valleys.",
+      "seo": {
+        "title": "Kenshi Fog Islands | Finding Mongrel and planning the return",
+        "description": "Mongrel sits in the middle of the Fog Islands. Plan both legs of the journey before taking a recruit through the valleys."
+      },
+      "fieldNote": "Plan the route out of town for the group you will actually bring home.",
+      "sections": [
+        {
+          "h": "Before entering the valleys",
+          "body": "<p>Look for a map to Mongrel before you enter the Fog Islands. The regional fog hangs low in the valleys. Fogmen can capture and devour travellers, so choose a point where you will regroup if the party spreads out.</p>"
+        },
+        {
+          "h": "At the gates",
+          "body": "<p>Head for Mongrel in the middle of the region. The town has its own guards and belongs to the Mongrel faction. If you see a Tech Hunter shop, use the town name when checking your route back.</p>"
+        },
+        {
+          "h": "Leaving with a recruit",
+          "body": "<p>Suppose your scout arrived alone and recruited Beep. Before crossing the valleys, move both characters a short distance together. If the scout pulls ahead, shorten the next move and watch the slower character. Turn back to the guards if the group cannot stay together near town.</p>"
+        }
       ],
       "related": [
         {
-          "href": "/factions/fogmen",
-          "label": "The Fogmen"
-        },
-        {
           "href": "/cities/mongrel",
-          "label": "Mongrel"
+          "label": "Find Beep in Mongrel"
         },
         {
-          "href": "/creatures/fogmen",
-          "label": "Fogmen (Creature)"
+          "href": "/factions/tech-hunters",
+          "label": "Identify Tech Hunter towns"
+        },
+        {
+          "href": "/regions/border-zone",
+          "label": "Compare the Border Zone"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/fog-islands",
+          "label": "Fog Islands",
+          "note": "Valley terrain, visibility and risks from Fogmen."
+        },
+        {
+          "url": "https://kenshi.wiki/mongrel",
+          "label": "Mongrel",
+          "note": "Location, guards and map."
+        },
+        {
+          "url": "https://kenshi.wiki/tech-hunters",
+          "label": "Tech Hunters",
+          "note": "Shops in Mongrel."
+        },
+        {
+          "url": "https://kenshi.wiki/beep",
+          "label": "Beep",
+          "note": "Recruitment in Mongrel."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Check your current town and faction state before travelling."
     },
     {
       "id": "vain",

@@ -303,73 +303,85 @@
     {
       "id": "tech-hunters",
       "name": "The Tech Hunters",
-      "disposition": "Friendly",
-      "summary": "Independent scavengers and traders obsessed with Ancient technology. Neutral, useful and refreshingly free of politics.",
-      "intro": "The Tech Hunters do not want your land or your soul. They want what you dug out of the ruins, and they will pay well for it.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>The Tech Hunters are a decentralised faction of explorers, ruin-divers and traders united by one obsession: recovering and selling the technology of the Ancient civilisation. They run trade hubs at the edges of dangerous regions.</p><p>They have no racism, no slavery and no religion — just business.</p>"
-        },
-        {
-          "h": "Gameplay Impact",
-          "body": "<p>Tech Hunter towns like World's End and Mongrel are vital staging posts for exploring the deadliest regions. They sell research artifacts, buy your salvage, and tolerate every race.</p><p>Because they are neutral with almost everyone, basing near them rarely drags you into a war.</p>"
-        },
-        {
-          "h": "Joining & Reputation",
-          "body": "<p>Trade and exploration keep you in their good graces; theft and attacking their caravans sink you. They are easy to stay friendly with because they ask so little.</p>"
-        },
-        {
-          "h": "Military Strength",
-          "body": "<p>Tech Hunter guards and soldiers are well-equipped — they have to be, basing on the edge of the Fog Islands and the Deadlands. They are competent defenders but not an offensive power.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Best for: selling Ancient loot, staging ruin expeditions, and a politically clean base location. Mongrel and World's End are superb forward operating bases.</p>"
-        }
-      ],
-      "tip": "Sell Ancient Science Books and engineering research to Tech Hunters — they pay far better than generic traders.",
+      "disposition": "Explorers",
+      "intro": "A shop sign answers who runs the shop. The town marker answers who runs the town.",
       "infobox": [
         [
-          "Type",
-          "Trader / explorer guild"
+          "Activity",
+          "Exploration and trade"
         ],
         [
-          "Hubs",
-          "World's End, Mongrel"
+          "Towns",
+          "Black Scratch, Flats Lagoon, Mourn, World’s End"
         ],
         [
-          "Politics",
-          "Neutral"
-        ],
-        [
-          "Tolerates",
-          "All races"
-        ],
-        [
-          "Threat tier",
-          "Low"
+          "Mongrel",
+          "Shop presence"
         ]
+      ],
+      "summary": "Look for Tech Hunter towns at Black Scratch, Flats Lagoon, Mourn and World’s End. A Tech Hunter shop in Mongrel does not make it their town.",
+      "seo": {
+        "title": "Kenshi Tech Hunters | Towns, waystations and shops",
+        "description": "Look for Tech Hunter towns at Black Scratch, Flats Lagoon, Mourn and World’s End. A Tech Hunter shop in Mongrel does not make it their town."
+      },
+      "fieldNote": "Check the town marker and the shop owner separately before choosing a destination.",
+      "sections": [
+        {
+          "h": "Who owns the town?",
+          "body": "<p>If you need a town controlled by the Tech Hunters, choose Black Scratch, Flats Lagoon, Mourn or World’s End. The faction also runs waystations. In Mongrel, the faction named Mongrel controls the town even though Tech Hunters operate shops there.</p>"
+        },
+        {
+          "h": "Where should you shop?",
+          "body": "<p>For a blueprint search, check the Great Library in Black Scratch. If a damaged squad member needs a replacement limb, try Travel and Repairs in Flats Lagoon. Make a shopping list before you set out and check the shop inventory when you arrive.</p>"
+        },
+        {
+          "h": "What if you meet them on the road?",
+          "body": "<p>Tech Hunters explore ruins for old technology. You can encounter them as adventurers, mercenaries or shopkeepers. For a trade, compare the actual offer with the cost of returning to town. Leave research materials out of that sale if you still need them.</p>"
+        }
       ],
       "related": [
         {
-          "href": "/cities/worlds-end",
-          "label": "World's End"
+          "href": "/cities/black-scratch",
+          "label": "Look for blueprints at Black Scratch"
+        },
+        {
+          "href": "/cities/flats-lagoon",
+          "label": "Shop in Flats Lagoon"
         },
         {
           "href": "/cities/mongrel",
-          "label": "Mongrel"
-        },
-        {
-          "href": "/lore/ai-core-history",
-          "label": "AI Core History"
+          "label": "Find your way around Mongrel"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/tech-hunters",
+          "label": "Tech Hunters",
+          "note": "Town control, shops, waystations and explorers."
+        },
+        {
+          "url": "https://kenshi.wiki/mongrel",
+          "label": "Mongrel",
+          "note": "The town and faction share a name."
+        },
+        {
+          "url": "https://kenshi.wiki/black-scratch",
+          "label": "Black Scratch",
+          "note": "Great Library and blueprints."
+        },
+        {
+          "url": "https://kenshi.wiki/flats-lagoon",
+          "label": "Flats Lagoon",
+          "note": "Travel and Repairs shop."
+        },
+        {
+          "url": "https://kenshi.wiki/flats-lagoon-zone",
+          "label": "Flats Lagoon region",
+          "note": "Travel and Repairs inventory."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Check your current town and faction state before travelling."
     },
     {
       "id": "flotsam-ninjas",
