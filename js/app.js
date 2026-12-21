@@ -791,7 +791,7 @@
         ${sectionsHTML(g.sections)}
         ${g.fieldNote ? '' : wandererTip()}
         ${relatedBlock(g)}
-        ${sourceNotes(g)}
+        ${sourceNotes(g, g.articleReferences)}
       </div>
       ${adSlot('in-article')}
     `;

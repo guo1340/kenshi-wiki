@@ -2447,27 +2447,38 @@
     },
     {
       "id": "anti-slaver-run",
+      "title": "Anti-Slaver Run",
       "category": "advanced",
       "difficulty": "Advanced",
-      "title": "Anti-Slaver Run",
-      "tagline": "Declare war on slavery and you declare war on the richest faction in the world. Be ready for the bill.",
-      "summary": "Side with the Anti-Slavers — free slaves, raid slave camps, and accept losing the United Cities as the price.",
+      "omitHero": true,
+      "articleReferences": true,
+      "seo": {
+        "title": "Kenshi Anti-Slaver Run | Joining Grey at Spring",
+        "description": "Check alliances before approaching Grey in Spring. Work out how joining the Anti-Slavers affects United Cities, Slave Traders and Traders Guild relations."
+      },
+      "summary": "To join through Grey, head for the Anti-Slavers’ headquarters in Spring. Before you travel, check your alliances. Before you accept, check which towns and traders you still depend on.",
+      "tagline": "A caravan can reach Spring and still have trouble on the way home.",
+      "fieldNote": "Write down your three trade standings before the conversation. Compare them again before sending a second squad to buy supplies.",
       "sections": [
         {
-          "h": "The Cause",
-          "body": "<p>An anti-slaver run commits to destroying the slave trade — freeing slaves, killing slavers, and supporting Tinfist's Anti-Slavers against the United Cities.</p>"
+          "h": "Can you approach Grey?",
+          "body": "<p>Spring sits on a mountain in southwestern Stobe’s Gamble. Grey is at faction headquarters with Tinfist. If you are allied with the Holy Nation, United Cities, Traders Guild or Slave Traders, Grey can attack on sight. Check the whole group for enemy faction armour too. Even a very high reputation with the United Cities can cause trouble with Spring’s guards.</p>"
         },
         {
-          "h": "The Price",
-          "body": "<p>Siding against slavery turns the United Cities hostile over time, costing access to the richest trade region on the map. This is a deliberate, expensive choice.</p>"
+          "h": "Who should speak?",
+          "body": "<p>If the approach is clear and a squad member has Ex-slave or Escaped slave status, try talking to Grey with that character. He can admit a refugee. Another route is to show that you oppose the faction’s enemies. Simply reaching Tinfist does not establish an alliance.</p>"
         },
         {
-          "h": "When To Commit",
-          "body": "<p>Do not start this run — grow into it. Commit only once your squad can survive UC hostility and stand on its own economy.</p>"
+          "h": "Price the alliance before accepting",
+          "body": "<p>In the standard alliance dialogue with Grey, Anti-Slavers relations rise by 75 points. United Cities, Slave Traders and Traders Guild relations each fall by 30. Use the standings immediately before that conversation. Combat or other dealings may already have changed them.</p>"
         },
         {
-          "h": "The Payoff",
-          "body": "<p>A successful anti-slaver run can trigger the world-state shift where the Anti-Slavers move against the UC outright — one of Kenshi's great dynamic outcomes.</p>"
+          "h": "Which supply stop could you lose?",
+          "body": "<p>Suppose the Anti-Slavers and United Cities both start at 0, the Slave Traders at −5 and the Traders Guild at +10. After joining through Grey, the Anti-Slavers reach +75. The United Cities fall to −30, the Slave Traders to −35 and the Traders Guild to −20.</p>"
+        },
+        {
+          "h": "Plan the return trip",
+          "body": "<p>The usual enemy threshold is −30 or lower. In this example the United Cities and Slave Traders reach it, while the Traders Guild stays above it. The usual alliance threshold is +50, so the Anti-Slavers are now allies. If a guild merchant is inside a United Cities town, the guild score alone cannot get you safely past the guards. Buy supplies beforehand and choose a fallback stop outside that town.</p>"
         }
       ],
       "related": [
@@ -2482,12 +2493,46 @@
         {
           "href": "/guides/escaping-slavery",
           "label": "Escaping Slavery"
+        },
+        {
+          "href": "/factions/united-cities",
+          "label": "United Cities"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/grey",
+          "label": "Grey",
+          "note": "Recruitment, refugee dialogue and conflicting alliances."
+        },
+        {
+          "url": "https://kenshi.wiki/anti-slavers",
+          "label": "Anti-Slavers",
+          "note": "Tinfist, Spring and all four relation changes for Grey’s alliance."
+        },
+        {
+          "url": "https://kenshi.wiki/spring",
+          "label": "Spring",
+          "note": "Location, faction headquarters, armour and reputation warnings."
+        },
+        {
+          "url": "https://kenshi.wiki/factions",
+          "label": "Factions",
+          "note": "Enemy and alliance thresholds and the penalties for joining through Grey."
+        },
+        {
+          "url": "https://kenshi.wiki/traders-guild",
+          "label": "Traders Guild",
+          "note": "Trade in United Cities territory and Grey’s penalty."
+        },
+        {
+          "url": "https://kenshi.wiki/slave-traders",
+          "label": "Slave Traders",
+          "note": "Independent check on the Slave Traders penalty."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Example standings for Grey’s standard alliance only. Other recruitment paths and prior actions can change the result."
     },
     {
       "id": "cannibal-hunter-run",

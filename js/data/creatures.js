@@ -132,44 +132,49 @@
     {
       "id": "leviathans",
       "name": "Leviathans",
-      "danger": "High",
-      "summary": "Colossal creatures of the Leviathan Coast — slow, peaceful, and catastrophic if you pick a fight.",
-      "intro": "A Leviathan will not chase you. It does not have to. Anything that gets close enough to matter is already too close.",
+      "omitHero": true,
+      "seo": {
+        "title": "Kenshi Leviathans | Avoid a charge or plan a pearl hunt",
+        "description": "Find out why a lone scout can draw a Leviathan charge. Check squad size, family groups and crossbow lines before a hunt on the Leviathan Coast."
+      },
+      "summary": "A lone Leviathan can turn territorial when it spots a member of a squad of three or more. Sending one scout ahead still leaves that scout in the larger squad.",
+      "intro": "Count the people on the scout’s squad list before judging the gap between the animals.",
+      "warn": "If the beast roars and turns toward the scout, pull away from the rest of the squad. Leading it back to a tight group puts several people within reach of one attack.",
+      "fieldNote": "Pick a retreat point for the scout and a different one for the pack carriers. Check that neither route crosses a firing lane.",
       "sections": [
         {
-          "h": "Danger Level",
-          "body": "<p>Leviathans are not aggressive, but they are enormous and hit with devastating force. A squad that provokes one and lingers in melee will be flattened.</p>"
+          "h": "One scout, four names on the roster",
+          "body": "<p>Imagine a scout walking the Leviathan Coast while three companions wait out of sight. The scout belongs to a squad of four. A lone Leviathan can still react to that squad size. If you only need to pass through, turn away early and keep the carriers on the detour.</p>"
         },
         {
-          "h": "Behaviour & Speed",
-          "body": "<p>Leviathans are slow and largely passive, roaming the forested Leviathan Coast. They become dangerous only when attacked or crowded.</p>"
+          "h": "When another Leviathan gets involved",
+          "body": "<p>Look for young travelling with adults. Attacking one member can bring its family into the fight. Other roaming groups do not automatically join when you attack a lone animal. If you lose track of which adults were with the young, wait for the groups to separate.</p>"
         },
         {
-          "h": "Loot",
-          "body": "<p>Leviathans drop Leviathan Pearls — among the single most valuable items in the game — making a successful hunt extremely profitable.</p>"
+          "h": "A crossbow line needs an exit",
+          "body": "<p>For a hunt, check each shooter for matching bolts and enable Ranged under Jobs. Start with the shooters apart on the same side of the target. A companion on the far side can be hit by friendly fire. Keep the retreat path clear of both lines of fire.</p>"
         },
         {
-          "h": "Weaknesses & Counters",
-          "body": "<p>Their slowness is the key. Hunt them with ranged fire and hit-and-retreat tactics, never standing in melee. Whittle them down from range with an escape route open.</p>"
+          "h": "When to give up the pearl",
+          "body": "<p>Suppose one shooter runs dry while the other still has bolts. Check the animal’s condition before moving anyone closer. Leviathans have high health and can bandage themselves while conscious. If the remaining shots look unlikely to bring it down, draw both shooters away while they still have room. A kill offers a Leviathan Pearl, but a wounded animal can cost another trip for ammunition.</p>"
         }
       ],
-      "tip": "Hunt Leviathans with crossbows and kiting. Their slowness lets a careful squad win without ever standing still.",
       "infobox": [
         [
-          "Danger",
-          "High"
-        ],
-        [
-          "Speed",
-          "Slow"
-        ],
-        [
-          "Found in",
+          "Hunting ground",
           "Leviathan Coast"
         ],
         [
+          "Group check",
+          "Lone or family"
+        ],
+        [
+          "Ranged supplies",
+          "Matching bolts"
+        ],
+        [
           "Loot",
-          "Leviathan Pearls"
+          "Leviathan Pearl"
         ]
       ],
       "related": [
@@ -178,18 +183,33 @@
           "label": "Leviathan Coast"
         },
         {
-          "href": "/factions/crab-raiders",
-          "label": "Crab Raiders"
-        },
-        {
           "href": "/guides/ranged-combat",
           "label": "Ranged Combat Guide"
+        },
+        {
+          "href": "/guides/injury-recovery",
+          "label": "Recover from an injury"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/leviathan",
+          "label": "Leviathan",
+          "note": "Squad size, territorial roar, families, reach, self-healing and pearl loot."
+        },
+        {
+          "url": "https://kenshi.wiki/crossbows",
+          "label": "Crossbows",
+          "note": "Matching ammunition, Ranged under Jobs and friendly fire."
+        },
+        {
+          "url": "https://kenshi.wiki/leviathan-coast",
+          "label": "Leviathan Coast",
+          "note": "Northwestern habitat and roaming animals."
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "buildStatus": "Unmodded Kenshi on PC. Squad and firing positions are examples. No fixed bolt count or guaranteed escape."
     },
     {
       "id": "bonedogs",
