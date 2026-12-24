@@ -335,116 +335,147 @@
       "name": "Heavy Weapons",
       "category": "Weapon",
       "governs": "Effectiveness with the largest, hardest-hitting weapon class.",
-      "intro": "Heavy weapons do not duel. They demolish. One good swing can end an enemy — and several at once.",
-      "sections": [
-        {
-          "h": "What It Does",
-          "body": "<p>The Heavy Weapons skill governs your use of the heaviest weapon class — massive damage, strong armour penetration, and the ability to hit multiple enemies in an arc.</p>"
-        },
-        {
-          "h": "Hidden Effects",
-          "body": "<p>Heavy weapons demand high Strength to swing without penalty. Below the strength requirement, attack speed and effectiveness drop sharply.</p>"
-        },
-        {
-          "h": "How XP Works",
-          "body": "<p>It trains like any weapon skill — by fighting capable enemies with a heavy weapon equipped.</p>"
-        },
-        {
-          "h": "Best Training Methods",
-          "body": "<p>Build Strength first, then fight bandit groups where the wide swing arc lets you hit several enemies at once.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Handing a heavy weapon to a low-Strength character. They will swing slowly, miss, and get punished. Strength is the prerequisite, not an option.</p>"
-        }
-      ],
+      "headline": "Heavy Weapons training and Strength checks",
+      "seo": {
+        "title": "Heavy Weapons training and Strength checks | Kenshi Wiki",
+        "description": "Check the Strength needed for a heavy weapon, allow for injuries and identify which skill gains experience if your fighter switches to a sidearm."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If a new axe makes a veteran swing and block slowly, check current Strength before spending another day on Heavy Weapons practice.",
+      "summary": "Heavy Weapons skill contributes to damage and grows through combat with the class. Strength determines whether the fighter can handle the weapon at normal speed. A high score in one leaves room for a shortfall in the other.",
       "infobox": [
         [
-          "Type",
-          "Weapon"
+          "Start with",
+          "Unmodified weapon weight"
         ],
         [
-          "Needs",
-          "High Strength"
+          "Compare with",
+          "40 × blunt damage"
         ],
         [
-          "Strength",
-          "Multi-hit, armour pen"
-        ],
-        [
-          "Weakness",
-          "Indoors, low speed"
+          "Strength needed",
+          "Higher of the two"
         ]
       ],
+      "sections": [
+        {
+          "h": "Check the exact weapon",
+          "body": "<p>Use the blunt damage on the weapon you plan to equip. Multiply by 40 and compare that result with the weapon’s weight before weight modifiers. Use the higher number. Two weapons of the same type can call for different Strength levels.</p>"
+        },
+        {
+          "h": "Budget for a drop in Strength",
+          "body": "<p>Take an example with an unmodified weight of 10 and exactly 1.20 blunt damage. Multiplying 1.20 by 40 gives 48, which exceeds 10. A fighter with 52 Strength has 4 points to spare. If an injury brings Strength down to 45, the fighter is now 3 points short.</p>"
+        },
+        {
+          "h": "What to train next",
+          "body": "<p>For more Heavy Weapons practice, choose a weapon in this class that the fighter can handle now. If the fighter already meets the requirement, extra Strength provides a buffer against injury. Check Dexterity for another influence on both attack and block speed.</p>"
+        },
+        {
+          "h": "When an arm goes down",
+          "body": "<p>Heavy weapons need two hands. A disabled arm can force a switch to a secondary weapon. If the fighter draws a Short-Cleaver, those attacks now train Hackers. Check the active weapon before counting the rest of the battle as axe practice.</p>"
+        }
+      ],
+      "fieldNote": "Repeat the Strength calculation after changing weapon grade, even if the name stays the same.",
       "related": [
         {
           "href": "/weapons/heavy-weapons",
-          "label": "Heavy Weapons (Class)"
+          "label": "Compare three heavy weapons"
         },
         {
           "href": "/skills/strength",
-          "label": "Strength"
+          "label": "Strength training"
         },
         {
           "href": "/guides/tank-builds",
-          "label": "Tank Builds"
+          "label": "Tank builds"
+        },
+        {
+          "href": "/skills/hackers",
+          "label": "Short-Cleaver practice"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/statistics",
+          "label": "Statistics",
+          "note": "Weapon class skills govern damage and improve through combat."
+        },
+        {
+          "url": "https://kenshi.wiki/strength",
+          "label": "Strength",
+          "note": "Compare unmodified weight with 40 times blunt damage to check for a combat speed penalty."
+        },
+        {
+          "url": "https://kenshi.wiki/heavy-weapons",
+          "label": "Heavy Weapons",
+          "note": "Two hands, injury fallback, skill effects, attack and block speed."
+        },
+        {
+          "url": "https://kenshi.wiki/fragment-axe",
+          "label": "Fragment Axe",
+          "note": "Strength demands at higher grades."
+        },
+        {
+          "url": "https://kenshi.wiki/short-cleaver",
+          "label": "Short-Cleaver",
+          "note": "Hacker usable in the secondary slot."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The weight, damage and injury values are hypothetical inputs."
     },
     {
       "id": "katanas",
       "name": "Katanas",
       "category": "Weapon",
       "governs": "Effectiveness with katana-class weapons — fast, sharp cutting blades.",
-      "intro": "The katana is the duellist's answer: quick, vicious against unarmoured flesh, and merciless once your skill outpaces theirs.",
-      "sections": [
-        {
-          "h": "What It Does",
-          "body": "<p>The Katanas skill governs fast cutting weapons that excel at carving through unarmoured or lightly-armoured targets.</p>"
-        },
-        {
-          "h": "Hidden Effects",
-          "body": "<p>Katanas struggle against heavy armour — their cutting damage is blunted by plate. They shine against flesh, not steel.</p>"
-        },
-        {
-          "h": "How XP Works",
-          "body": "<p>Trains through combat with a katana equipped against worthwhile opponents.</p>"
-        },
-        {
-          "h": "Best Training Methods",
-          "body": "<p>Hunt lightly-armoured bandits and animals where the katana's speed and cutting damage are at their best.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Charging heavily-armoured Holy Nation Paladins with a katana. Bring a hacker or heavy weapon for armour; save the katana for soft targets.</p>"
-        }
-      ],
+      "headline": "Katanas training and Dexterity gains",
+      "seo": {
+        "title": "Katanas training and Dexterity gains | Kenshi Wiki",
+        "description": "Work out the cutting share used in Dexterity practice, spot a Topper’s blunt component and check why a Naginata Katana trains Polearms instead."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "To train Katanas and keep the full cutting share for Dexterity practice, use a regular Katana or Wakizashi. Both deal cutting damage with no blunt component.",
+      "summary": "Two questions matter when you change blades. Which weapon skill gets the practice? How much of the weapon’s damage is cutting?",
       "infobox": [
         [
-          "Type",
-          "Weapon"
+          "Weapon skill",
+          "Check the class"
         ],
         [
-          "Strength",
-          "Fast, anti-flesh"
+          "Dexterity factor",
+          "Cut ÷ (cut + blunt)"
         ],
         [
-          "Weakness",
-          "Heavy armour"
-        ],
-        [
-          "Speed",
-          "Very fast"
+          "Mixed damage",
+          "Topper"
         ]
       ],
+      "sections": [
+        {
+          "h": "Pick the right practice blade",
+          "body": "<p>A Katana, Wakizashi and Topper all train Katanas through combat. A Naginata Katana trains Polearms. If the Katanas bar stops moving after a new purchase, check that class first.</p>"
+        },
+        {
+          "h": "Read the two damage values",
+          "body": "<p>Dexterity affects attack and block speed as well as cutting damage. For the weapon part of Dexterity experience, divide the cut value by the sum of cut and blunt. Use the values for the particular weapon you plan to carry.</p>"
+        },
+        {
+          "h": "Try two sample blades",
+          "body": "<p>A blade with 0.60 cut and zero blunt gives 0.60 ÷ 0.60 = 1. Add 0.20 blunt while keeping cut at 0.60 and the fraction becomes 0.60 ÷ 0.80 = 0.75. The second blade has more total damage on paper but keeps only three quarters of this training factor.</p>"
+        },
+        {
+          "h": "When practice slows down",
+          "body": "<p>A Topper can introduce blunt damage even though you stayed within Katanas. If the cutting share stayed the same, check your opponent. Dexterity practice also depends on the attack matchup, while Katanas experience uses the weapon skill for its own comparison.</p>"
+        }
+      ],
+      "fieldNote": "The class tells you which weapon skill improves. Read the cut and blunt values separately for Dexterity.",
       "related": [
         {
           "href": "/weapons/katanas",
-          "label": "Katanas (Class)"
+          "label": "Pick blades for each slot"
         },
         {
           "href": "/weapons/nodachi",
@@ -452,13 +483,42 @@
         },
         {
           "href": "/skills/attack",
-          "label": "Attack"
+          "label": "Melee Attack"
+        },
+        {
+          "href": "/skills/polearms",
+          "label": "Naginata Katana training"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/statistics",
+          "label": "Statistics",
+          "note": "Weapon class skills govern damage and improve through combat."
+        },
+        {
+          "url": "https://kenshi.wiki/katanas",
+          "label": "Katanas",
+          "note": "Cut and blunt multipliers for the Katana, Wakizashi and Topper."
+        },
+        {
+          "url": "https://kenshi.wiki/polearms",
+          "label": "Polearms",
+          "note": "Naginata Katana classification."
+        },
+        {
+          "url": "https://kenshi.wiki/dexterity",
+          "label": "Dexterity",
+          "note": "Cutting share calculation and opponent adjustment."
+        },
+        {
+          "url": "https://kenshi.wiki/stronger-opponent-logic",
+          "label": "Stronger Opponent Logic",
+          "note": "Modified levels, armed and unarmed opponents, and XP for blocked strikes."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The two damage profiles are calculation examples."
     },
     {
       "id": "sabres",
@@ -530,116 +590,138 @@
       "name": "Polearms",
       "category": "Weapon",
       "governs": "Effectiveness with long-reach polearm weapons.",
-      "intro": "The polearm fights the battle a step before it reaches you. Reach is its whole philosophy — and reach wins crowds.",
-      "sections": [
-        {
-          "h": "What It Does",
-          "body": "<p>The Polearms skill governs long weapons with exceptional reach, letting you strike enemies before they close and hit several in a line.</p>"
-        },
-        {
-          "h": "Hidden Effects",
-          "body": "<p>Polearms are outstanding against large creatures and in formation fighting, but their long reach is penalised heavily indoors and in tight spaces.</p>"
-        },
-        {
-          "h": "How XP Works",
-          "body": "<p>Trains through combat with a polearm equipped.</p>"
-        },
-        {
-          "h": "Best Training Methods",
-          "body": "<p>Fight in open ground against groups and large beasts where reach and multi-hit pay off — Beak Things and animal hunts suit polearms well.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Bringing a polearm into a building. The indoor penalty is severe — switch to a shorter weapon for ruin interiors.</p>"
-        }
-      ],
+      "headline": "Polearms training and opponent choice",
+      "seo": {
+        "title": "Polearms training and opponent choice | Kenshi Wiki",
+        "description": "Find out why a Naginata Katana trains Polearms, how opponent defence changes practice and why Melee Attack can progress at a different pace."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "You can put down a Staff and pick up a Naginata Katana without starting a new weapon skill. Both train Polearms in combat.",
+      "summary": "Use the weapon’s class to decide which damage skill to watch. Then look at the opponent to understand why that skill and Melee Attack can advance at different rates.",
       "infobox": [
         [
-          "Type",
-          "Weapon"
+          "Track",
+          "Polearms"
         ],
         [
-          "Strength",
-          "Reach, anti-creature"
+          "Armed opponent",
+          "Melee Defence"
         ],
         [
-          "Weakness",
-          "Indoor penalty"
-        ],
-        [
-          "Best for",
-          "Open-field combat"
+          "Unarmed opponent",
+          "Martial Arts"
         ]
       ],
+      "sections": [
+        {
+          "h": "Which skill follows the switch?",
+          "body": "<p>A recruit who has fought with a Staff already has a head start with a Heavy Polearm. Both belong to the same family. A recruit coming from a regular Katana should check Polearms before taking a Naginata Katana into a hard fight. The familiar word at the end of the name can hide a change of class.</p>"
+        },
+        {
+          "h": "Compare two gaps in one fight",
+          "body": "<p>Suppose the fighter’s current Polearms level is 10 and Melee Attack is 28. An armed opponent has 20 Melee Defence. That opponent is 10 levels above the weapon skill and 8 below the attack skill. The opponent comparison favours Polearms practice here. Each skill uses its own level for this check.</p>"
+        },
+        {
+          "h": "When the opponent puts the sword away",
+          "body": "<p>If the same opponent fights unarmed, compare against Martial Arts instead. A strong sword defender may have very little unarmed training. Recheck the matchup before using a second bout to judge the weapon.</p>"
+        },
+        {
+          "h": "Keep one practice note",
+          "body": "<p>Record the modified levels before the fight and mark which strikes landed and which were blocked. A blocked strike earns less weapon experience than a hit. If progress changes after a swap, repeat the comparison against a similar opponent before you blame the new weapon.</p>"
+        }
+      ],
+      "fieldNote": "Look up Naginata Katana under Polearms when checking a recruit’s experience.",
       "related": [
         {
           "href": "/weapons/polearms",
-          "label": "Polearms (Class)"
+          "label": "Choose a polearm for the route"
+        },
+        {
+          "href": "/skills/attack",
+          "label": "Melee Attack"
         },
         {
           "href": "/creatures/beak-things",
           "label": "Beak Things"
-        },
-        {
-          "href": "/skills/attack",
-          "label": "Attack"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/statistics",
+          "label": "Statistics",
+          "note": "Weapon class skills govern damage and improve through combat."
+        },
+        {
+          "url": "https://kenshi.wiki/polearms",
+          "label": "Polearms",
+          "note": "Class list including Staff, Heavy Polearm and Naginata Katana."
+        },
+        {
+          "url": "https://kenshi.wiki/katanas",
+          "label": "Katanas",
+          "note": "The ordinary Katana belongs to the Katanas class."
+        },
+        {
+          "url": "https://kenshi.wiki/stronger-opponent-logic",
+          "label": "Stronger Opponent Logic",
+          "note": "Modified levels, armed and unarmed opponents, and XP for blocked strikes."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The levels are an example of the opponent comparison."
     },
     {
       "id": "hackers",
       "name": "Hackers",
       "category": "Weapon",
       "governs": "Effectiveness with hacker-class weapons — heavy cleaving blades built to dismember.",
-      "intro": "Hackers are not subtle. They are designed to take limbs, and against armoured enemies that is exactly the point.",
-      "sections": [
-        {
-          "h": "What It Does",
-          "body": "<p>The Hackers skill governs heavy cleaving blades with high cutting damage and a strong tendency to sever limbs.</p>"
-        },
-        {
-          "h": "Hidden Effects",
-          "body": "<p>Hackers have notably high limb-damage, so they cripple enemies fast — but a dismembered foe can no longer be sold to slavers or healed for recruitment.</p>"
-        },
-        {
-          "h": "How XP Works",
-          "body": "<p>Trains through combat with a hacker equipped.</p>"
-        },
-        {
-          "h": "Best Training Methods",
-          "body": "<p>Use them against tougher, armoured enemies where their cutting power matters most.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Using hackers when you want prisoners. They maim too readily — switch to blunt or a gentler blade if you are taking enemies alive.</p>"
-        }
-      ],
+      "headline": "Hackers skill and sidearm training",
+      "seo": {
+        "title": "Hackers skill and sidearm training | Kenshi Wiki",
+        "description": "Keep Hackers experience on the same skill when swapping to a sidearm. Learn why the Fragment Axe trains a different class and how blocked strikes count."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "A Fragment Axe trains Heavy Weapons. For Hackers practice, start with a cleaver and check which weapon your fighter actually draws when the fight changes.",
+      "summary": "If you want to keep training Hackers after a switch to the secondary slot, pack a Short-Cleaver. It is the only Hacker that fits there.",
       "infobox": [
         [
-          "Type",
-          "Weapon"
+          "Main example",
+          "Long Cleaver"
         ],
         [
-          "Strength",
-          "High limb damage"
+          "Secondary",
+          "Short-Cleaver"
         ],
         [
-          "Trade-off",
-          "Dismembers (no prisoners)"
-        ],
-        [
-          "Speed",
-          "Slow–moderate"
+          "Different skill",
+          "Fragment Axe"
         ]
       ],
+      "sections": [
+        {
+          "h": "Track both weapons",
+          "body": "<p>Give the trainee a Long Cleaver and a Short-Cleaver. Strikes with either can improve the same weapon skill, which contributes to damage with Hackers. Replace the backup with a Wakizashi and those backup strikes will train Katanas instead.</p>"
+        },
+        {
+          "h": "Count what made contact",
+          "body": "<p>For one short exchange, mark a hit each time your attack lands and a block when the enemy stops it with a weapon. Leave out your own defensive actions. Those use different experience rules.</p>"
+        },
+        {
+          "h": "What three blocked swings are worth",
+          "body": "<p>Hold the opponent and skill levels fixed for this example. An enemy block gives 40% of the weapon experience of a hit. Two hits and three blocked swings give the equivalent of 2 + 3 × 0.4 = 3.2 hits for Hackers.</p>"
+        },
+        {
+          "h": "Why the attack bar tells a different story",
+          "body": "<p>For Melee Attack a blocked swing gives half credit, so those same attacks count as 3.5 hits on its own scale. The two skills also check different levels against the opponent. Use the Hackers bar itself to judge your progress.</p>"
+        }
+      ],
+      "fieldNote": "Before replacing the backup, decide whether you want one weapon skill or practice in two.",
       "related": [
         {
           "href": "/weapons/hackers",
-          "label": "Hackers (Class)"
+          "label": "Choose a Hacker for robots or humans"
         },
         {
           "href": "/weapons/fragment-axe",
@@ -647,13 +729,43 @@
         },
         {
           "href": "/skills/heavy-weapons",
-          "label": "Heavy Weapons"
+          "label": "Heavy Weapons training"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/statistics",
+          "label": "Statistics",
+          "note": "Weapon class skills govern damage and improve through combat."
+        },
+        {
+          "url": "https://kenshi.wiki/hackers",
+          "label": "Hackers",
+          "note": "Class members and the exception for the secondary slot."
+        },
+        {
+          "url": "https://kenshi.wiki/short-cleaver",
+          "label": "Short-Cleaver",
+          "note": "Fits either weapon slot."
+        },
+        {
+          "url": "https://kenshi.wiki/heavy-weapons",
+          "label": "Heavy Weapons",
+          "note": "Fragment Axe classification."
+        },
+        {
+          "url": "https://kenshi.wiki/wakizashi",
+          "label": "Wakizashi",
+          "note": "Katana class and secondary slot eligibility."
+        },
+        {
+          "url": "https://kenshi.wiki/stronger-opponent-logic",
+          "label": "Stronger Opponent Logic",
+          "note": "Modified levels, armed and unarmed opponents, and XP for blocked strikes."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The exercise compares equivalent hits for each skill separately."
     },
     {
       "id": "athletics",

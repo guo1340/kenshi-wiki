@@ -620,12 +620,12 @@
       "href": "/skills/dodge"
     },
     {
-      "title": "Heavy Weapons",
+      "title": "Heavy Weapons training and Strength checks",
       "sub": "Skill",
       "href": "/skills/heavy-weapons"
     },
     {
-      "title": "Katanas",
+      "title": "Katanas training and Dexterity gains",
       "sub": "Skill",
       "href": "/skills/katanas"
     },
@@ -635,12 +635,12 @@
       "href": "/skills/sabres"
     },
     {
-      "title": "Polearms",
+      "title": "Polearms training and opponent choice",
       "sub": "Skill",
       "href": "/skills/polearms"
     },
     {
-      "title": "Hackers",
+      "title": "Hackers skill and sidearm training",
       "sub": "Skill",
       "href": "/skills/hackers"
     },
@@ -685,17 +685,17 @@
       "href": "/skills/robotics"
     },
     {
-      "title": "Katanas",
+      "title": "Katanas for main and secondary slots",
       "sub": "Weapon",
       "href": "/weapons/katanas"
     },
     {
-      "title": "Heavy Weapons",
+      "title": "Heavy Weapons by reach and hunting target",
       "sub": "Weapon",
       "href": "/weapons/heavy-weapons"
     },
     {
-      "title": "Polearms",
+      "title": "Polearms for hunting and indoor fights",
       "sub": "Weapon",
       "href": "/weapons/polearms"
     },
@@ -705,7 +705,7 @@
       "href": "/weapons/sabres"
     },
     {
-      "title": "Hackers",
+      "title": "Hackers against robots and humans",
       "sub": "Weapon",
       "href": "/weapons/hackers"
     },

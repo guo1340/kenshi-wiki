@@ -759,7 +759,7 @@
         <div class="breadcrumb"><a href="/${section}">${esc(LABEL[section])}</a> / ${esc(e.name)}</div>
         <div class="detail-grid">
           <div class="article">
-            <h1>${esc(e.name)}${titleTag}</h1>
+            <h1>${esc(e.headline || e.name)}${titleTag}</h1>
             ${heroBlock(section, e)}
             ${e.intro ? `<p class="lore">${esc(e.intro)}</p>` : ''}
             ${e.summary ? `<p>${esc(e.summary)}</p>` : ''}
@@ -768,7 +768,7 @@
             ${modList}
             ${e.fieldNote ? '' : wandererTip()}
             ${relatedBlock(e)}
-            ${sourceNotes(e, section === 'creatures' && e.sources?.some(s => s.url))}
+            ${sourceNotes(e, e.articleReferences || (section === 'creatures' && e.sources?.some(s => s.url)))}
           </div>
           <div>
             ${infoboxBlock(e, headClass)}
@@ -983,7 +983,7 @@
     const index = [];
     const add = (arr, section, sub, nameKey) => {
       (D[arr] || []).forEach((e) => index.push({
-        title: e[nameKey || 'name'], sub: sub, href: '/' + section + '/' + e.id
+        title: e.headline || e[nameKey || 'name'], sub: sub, href: '/' + section + '/' + e.id
       }));
     };
     add('guides', 'guides', 'Guide', 'title');

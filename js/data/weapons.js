@@ -11,55 +11,52 @@
       "cat": "Katana",
       "weaponType": "Melee",
       "bestFor": "Fast strikes against unarmoured foes",
-      "intro": "Katanas reward skill and punish armour. Carve through bandits with them — and switch weapons before you meet a Paladin.",
-      "sections": [
-        {
-          "h": "Class Overview",
-          "body": "<p>Katanas are fast cutting weapons with high attack speed and strong damage against flesh. They are the duellist's class — quick, precise, and brutal against soft targets.</p>"
-        },
-        {
-          "h": "Damage & Penetration",
-          "body": "<p>Katanas deal cutting damage and have weak armour penetration. Against unarmoured enemies they are devastating; against heavy plate, their damage is largely absorbed.</p>"
-        },
-        {
-          "h": "Speed, Weight & Indoors",
-          "body": "<p>Light and fast, with no major indoor penalty, katanas are comfortable everywhere from open desert to cramped ruins.</p>"
-        },
-        {
-          "h": "Best & Worst Situations",
-          "body": "<p>Best against bandits, animals and lightly-armoured foes. Worst against Holy Nation heavy infantry and armoured Skeletons, where a hacker or heavy weapon serves better.</p>"
-        },
-        {
-          "h": "Quality Tiers",
-          "body": "<p>Like all weapons, katanas range from crude crafted grades up through Edge types to legendary Meitou — the masterwork tier forged by the smith Cross. A Meitou katana is a build-defining find.</p>"
-        }
-      ],
+      "headline": "Katanas for main and secondary slots",
+      "seo": {
+        "title": "Katanas for main and secondary slots | Kenshi Wiki",
+        "description": "Choose a Nodachi, Katana or Wakizashi for your loadout. Compare their slot limits, outdoor reach, indoor attack and defence, and penalties against robots."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "A Nodachi in the main slot and a Wakizashi in the secondary slot give a swordsman two very different options. For a single blade that fits either slot, consider the regular Katana.",
+      "summary": "Choose a blade for open ground first. Then work out whether the indoor change is big enough to justify bringing a second one.",
       "infobox": [
         [
-          "Type",
-          "Melee"
+          "Nodachi",
+          "25 reach · main only"
         ],
         [
-          "Damage",
-          "Cutting"
+          "Katana",
+          "21 reach · either slot"
         ],
         [
-          "Armour pen.",
-          "Low"
-        ],
-        [
-          "Speed",
-          "Very fast"
-        ],
-        [
-          "Indoors",
-          "Good"
+          "Wakizashi",
+          "16 reach · either slot"
         ]
       ],
+      "sections": [
+        {
+          "h": "Open ground",
+          "body": "<p>The Nodachi and regular Katana each give +4 attack and −4 defence outdoors. The longer Nodachi gains 4 reach at the cost of slot flexibility. Keep the Katana if you need the main slot for another weapon.</p>"
+        },
+        {
+          "h": "Inside a building",
+          "body": "<p>The Nodachi’s −4 indoor modifier cancels its attack bonus and takes defence down to −8. The regular Katana has no indoor change, leaving +4 attack and −4 defence. All adjustments here are relative to the same fighter before weapon modifiers.</p>"
+        },
+        {
+          "h": "When the short blade earns its slot",
+          "body": "<p>A Wakizashi starts with +2 attack and −2 defence. Its +4 indoor modifier brings the totals to +6 attack and +2 defence. Compared with a Nodachi indoors that buys 6 attack and 10 defence points while giving up 9 reach.</p>"
+        },
+        {
+          "h": "A robot on the route",
+          "body": "<p>All three have a 40% damage penalty against robots and negative armour penetration. Swapping among them cannot remove the robot penalty. Consider taking a Hacker for that job if someone in your party can use one.</p>"
+        }
+      ],
+      "fieldNote": "If you bring one sword as a backup, the Nodachi is off the list. It requires the main slot.",
       "related": [
         {
           "href": "/skills/katanas",
-          "label": "Katanas (Skill)"
+          "label": "Train Katanas and Dexterity"
         },
         {
           "href": "/weapons/nodachi",
@@ -68,12 +65,41 @@
         {
           "href": "/weapons/sabres",
           "label": "Sabres"
+        },
+        {
+          "href": "/weapons/hackers",
+          "label": "Hackers against robots"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/katanas",
+          "label": "Katanas",
+          "note": "Nodachi slot limit and all three blades’ reach, attack, defence and robot penalties."
+        },
+        {
+          "url": "https://kenshi.wiki/katana",
+          "label": "Katana",
+          "note": "Primary and secondary slot compatibility."
+        },
+        {
+          "url": "https://kenshi.wiki/wakizashi",
+          "label": "Wakizashi",
+          "note": "Slot options and indoor advantage."
+        },
+        {
+          "url": "https://kenshi.wiki/heavy-weapons",
+          "label": "Heavy Weapons, footnote 2",
+          "note": "How indoor modifiers apply to attack and defence."
+        },
+        {
+          "url": "https://kenshi.wiki/hackers",
+          "label": "Hackers",
+          "note": "Robot damage bonuses on alternative weapons."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Figures compare individual weapon modifiers on the same fighter."
     },
     {
       "id": "heavy-weapons",
@@ -82,55 +108,52 @@
       "cat": "Heavy",
       "weaponType": "Melee",
       "bestFor": "Crushing armour and hitting groups",
-      "intro": "Heavy weapons turn a strong character into a wrecking ball. They ask for Strength and pay back in carnage.",
-      "sections": [
-        {
-          "h": "Class Overview",
-          "body": "<p>Heavy weapons are the largest melee class — enormous damage, strong armour penetration, and wide swings that strike multiple enemies at once.</p>"
-        },
-        {
-          "h": "Damage & Penetration",
-          "body": "<p>Heavy weapons combine blunt and cutting damage with the best armour penetration in the game, making them the answer to heavily-armoured foes and Skeletons.</p>"
-        },
-        {
-          "h": "Speed, Weight & Indoors",
-          "body": "<p>They are slow, heavy and require high Strength to swing at full speed. Their long arc is penalised indoors — keep them for open ground.</p>"
-        },
-        {
-          "h": "Best & Worst Situations",
-          "body": "<p>Best against armoured enemies and crowds in the open. Worst indoors, in duels against fast light fighters, and in the hands of a low-Strength character.</p>"
-        },
-        {
-          "h": "Quality Tiers",
-          "body": "<p>Heavy weapons scale through crafted grades to Meitou. A masterwork heavy weapon on a high-Strength fighter is one of the strongest melee setups available.</p>"
-        }
-      ],
+      "headline": "Heavy Weapons by reach and hunting target",
+      "seo": {
+        "title": "Heavy Weapons by reach and hunting target | Kenshi Wiki",
+        "description": "Compare the Fragment Axe, Plank and Falling Sun by reach, cut and blunt multipliers, indoor penalties and bonuses against Beak Things, Gorillos and Leviathans."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "The Fragment Axe has the longest reach of these three. The Falling Sun gives up seven reach for a damage bonus against three specific hunting targets. The Plank sits between them.",
+      "summary": "First rule out any weapon that slows the intended fighter because of its Strength requirement. Then compare the remaining options for the next fight.",
       "infobox": [
         [
-          "Type",
-          "Melee"
+          "Fragment Axe",
+          "32 reach · 1.8× blunt"
         ],
         [
-          "Damage",
-          "Blunt + cutting"
+          "Plank",
+          "30 reach · 1.2× blunt"
         ],
         [
-          "Armour pen.",
-          "Very high"
-        ],
-        [
-          "Speed",
-          "Slow"
-        ],
-        [
-          "Indoors",
-          "Penalised"
+          "Falling Sun",
+          "25 reach · 1× blunt"
         ]
       ],
+      "sections": [
+        {
+          "h": "Clearing a group",
+          "body": "<p>For a fighter facing several enemies on open ground, I would start with the Fragment Axe. Its reach and sweeping attacks can catch more than one opponent. The Plank gives up only 2 reach and shifts the cut multiplier from 0.3× to 0.8×. Compare the actual blades if you want more cutting damage.</p>"
+        },
+        {
+          "h": "Choosing a hunting weapon",
+          "body": "<p>A Falling Sun gets +50% damage against Beak Things, Gorillos and Leviathans. If the target is on that list, I would trade the Plank’s extra 5 reach for the bonus. For a different animal, leave that bonus out of the decision.</p>"
+        },
+        {
+          "h": "Reading the damage split",
+          "body": "<p>The Falling Sun pairs a 1.2× cut multiplier with 1× blunt. Of these three it is the only one with the larger multiplier on cutting. These are weapon-type multipliers. Check the finished weapon for the actual cut and blunt values.</p>"
+        },
+        {
+          "h": "Moving the fight indoors",
+          "body": "<p>Each of the three takes −6 to attack and defence in a building. None has a built-in armour penetration bonus. If either problem is deciding the fight, changing from one of these heavy weapons to another leaves that problem in place.</p>"
+        }
+      ],
+      "fieldNote": "Check the species before giving up the Plank’s reach for the Falling Sun’s hunting bonus.",
       "related": [
         {
           "href": "/skills/heavy-weapons",
-          "label": "Heavy Weapons (Skill)"
+          "label": "Check Strength for Heavy Weapons"
         },
         {
           "href": "/weapons/falling-sun",
@@ -139,12 +162,36 @@
         {
           "href": "/skills/strength",
           "label": "Strength"
+        },
+        {
+          "href": "/weapons/fragment-axe",
+          "label": "Fragment Axe"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/heavy-weapons",
+          "label": "Heavy Weapons",
+          "note": "Reach, group attacks, cut and blunt multipliers, indoor penalties and named bonuses."
+        },
+        {
+          "url": "https://kenshi.wiki/fragment-axe",
+          "label": "Fragment Axe",
+          "note": "Heavy weapon handling and Strength requirements."
+        },
+        {
+          "url": "https://kenshi.wiki/plank",
+          "label": "Plank",
+          "note": "Reach and cut versus blunt profile."
+        },
+        {
+          "url": "https://kenshi.wiki/falling-sun",
+          "label": "Falling Sun",
+          "note": "Specific hunting bonuses and cutting damage profile."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. This compares the standard Plank, Fragment Axe and Falling Sun."
     },
     {
       "id": "polearms",
@@ -153,55 +200,52 @@
       "cat": "Polearm",
       "weaponType": "Melee",
       "bestFor": "Reach and fighting large creatures",
-      "intro": "Polearms hit first. Against Beak Things and in a shield-wall of allies, hitting first is hitting best.",
-      "sections": [
-        {
-          "h": "Class Overview",
-          "body": "<p>Polearms are long-reach weapons that strike enemies before they close and hit multiple foes in a line. They excel in formation fighting and against large creatures.</p>"
-        },
-        {
-          "h": "Damage & Penetration",
-          "body": "<p>Polearms deal solid cutting damage with good reach. Their length lets a back-rank fighter contribute safely behind front-line allies.</p>"
-        },
-        {
-          "h": "Speed, Weight & Indoors",
-          "body": "<p>Moderate speed, but a heavy indoor penalty — the long shaft is clumsy in tight spaces. Polearms are an open-field weapon.</p>"
-        },
-        {
-          "h": "Best & Worst Situations",
-          "body": "<p>Best against large beasts, in the open, and from a protected second rank. Worst inside ruins and buildings.</p>"
-        },
-        {
-          "h": "Quality Tiers",
-          "body": "<p>Polearms scale to Meitou like other classes. A quality polearm is the safest way to put damage into a fight without standing in the front line.</p>"
-        }
-      ],
+      "headline": "Polearms for hunting and indoor fights",
+      "seo": {
+        "title": "Polearms for hunting and indoor fights | Kenshi Wiki",
+        "description": "Compare the Polearm, Heavy Polearm and Naginata by reach, animal damage, armour penetration and the attack and defence changes inside buildings."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "For an outdoor hunt, the standard Polearm pairs a 50% animal damage bonus with 30% armour penetration. The Heavy Polearm gives up some reach and animal damage for a smaller indoor penalty.",
+      "summary": "If you can carry only one, choose for the part of the route where your squad most needs help. Compare weapons of similar quality that your fighter can handle.",
       "infobox": [
         [
-          "Type",
-          "Melee"
+          "Polearm",
+          "28 reach · +50% vs animals"
         ],
         [
-          "Damage",
-          "Cutting"
+          "Heavy Polearm",
+          "26 reach · +25% vs animals"
         ],
         [
-          "Reach",
-          "Very long"
-        ],
-        [
-          "Speed",
-          "Moderate"
-        ],
-        [
-          "Indoors",
-          "Heavy penalty"
+          "Naginata",
+          "28 reach · +50% vs animals"
         ]
       ],
+      "sections": [
+        {
+          "h": "On the road",
+          "body": "<p>The Naginata matches the Polearm’s reach and animal bonus. Each also gives +6 attack outdoors. If armour is the deciding factor, the Polearm has +30% penetration while the Naginata has zero. The Heavy Polearm keeps that +30% penetration.</p>"
+        },
+        {
+          "h": "At the door",
+          "body": "<p>The indoor modifier affects both attack and defence. For the Polearm and Naginata, combine +6 attack with −8 indoors. Each ends up at −2 attack and −8 defence relative to the fighter’s stats without these weapon modifiers.</p>"
+        },
+        {
+          "h": "If the fight moves inside",
+          "body": "<p>The Heavy Polearm starts at +4 attack with a −4 indoor modifier. That leaves zero net attack adjustment and −4 defence. In a building it comes out 2 attack and 4 defence points ahead of the other two, even though its outdoor attack bonus is smaller.</p>"
+        },
+        {
+          "h": "Before buying a replacement",
+          "body": "<p>For a hunt ending at an outdoor camp, I would keep the regular Polearm. For a trip ending in a difficult building fight, I would take the Heavy Polearm. These differences describe modifiers. The actual damage of the individual weapons still matters.</p>"
+        }
+      ],
+      "fieldNote": "Moving indoors reverses the attack advantage between the Polearm and Heavy Polearm.",
       "related": [
         {
           "href": "/skills/polearms",
-          "label": "Polearms (Skill)"
+          "label": "Train the Polearms skill"
         },
         {
           "href": "/creatures/beak-things",
@@ -209,13 +253,33 @@
         },
         {
           "href": "/guides/squad-formation",
-          "label": "Squad Formation Guide"
+          "label": "Squad formation"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/polearms",
+          "label": "Polearms",
+          "note": "Compare reach, animal bonuses, penetration, attack and indoor modifiers in the class table."
+        },
+        {
+          "url": "https://kenshi.wiki/polearm",
+          "label": "Polearm",
+          "note": "Standard Polearm hunting bonuses."
+        },
+        {
+          "url": "https://kenshi.wiki/heavy-polearm",
+          "label": "Heavy Polearm",
+          "note": "Armour penetration and damage profile."
+        },
+        {
+          "url": "https://kenshi.wiki/heavy-weapons",
+          "label": "Heavy Weapons, footnote 2",
+          "note": "How indoor modifiers apply to attack and defence."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The comparison isolates weapon modifiers at the same fighter stats."
     },
     {
       "id": "sabres",
@@ -295,69 +359,95 @@
       "cat": "Hacker",
       "weaponType": "Melee",
       "bestFor": "Severing limbs and cutting armour",
-      "intro": "Hackers exist to take pieces off people. Bring one when you want enemies crippled — and leave it home when you want them whole.",
-      "sections": [
-        {
-          "h": "Class Overview",
-          "body": "<p>Hackers are heavy cleaving blades built for high cutting damage and a strong tendency to dismember. They cut through armour better than katanas.</p>"
-        },
-        {
-          "h": "Damage & Penetration",
-          "body": "<p>Hackers have notably high limb damage and decent armour penetration, crippling enemies quickly.</p>"
-        },
-        {
-          "h": "Speed, Weight & Indoors",
-          "body": "<p>Slow to moderate speed and fairly heavy, with a manageable indoor penalty. They suit strong, deliberate fighters.</p>"
-        },
-        {
-          "h": "Best & Worst Situations",
-          "body": "<p>Best against armoured enemies and when you want them disabled. Worst when you want prisoners or recruits — they maim too readily.</p>"
-        },
-        {
-          "h": "Quality Tiers",
-          "body": "<p>Hackers scale to Meitou. The Fragment Axe is the iconic hacker-class weapon; a quality hacker dismantles armoured foes fast.</p>"
-        }
-      ],
+      "headline": "Hackers against robots and humans",
+      "seo": {
+        "title": "Hackers against robots and humans | Kenshi Wiki",
+        "description": "Choose between a Paladin’s Cross and Long Cleaver for robots, humans and mixed patrols. Compare their reach, defence, penetration and indoor penalties."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Bring a Paladin’s Cross for a robot hunt. Consider a Long Cleaver for a patrol through human territory, especially if reach matters to your fighter.",
+      "summary": "The two Hackers share the same cut and blunt multipliers and +30% armour penetration. Look at the expected target and the room you will fight in to break the tie.",
       "infobox": [
         [
-          "Type",
-          "Melee"
+          "Paladin’s Cross",
+          "23 reach · +2 defence"
         ],
         [
-          "Damage",
-          "Cutting"
+          "Long Cleaver",
+          "25 reach · −2 defence"
         ],
         [
-          "Limb damage",
-          "Very high"
-        ],
-        [
-          "Speed",
-          "Slow–moderate"
-        ],
-        [
-          "Indoors",
-          "Moderate"
+          "Both",
+          "−10% vs animals"
         ]
       ],
+      "sections": [
+        {
+          "h": "A robot target",
+          "body": "<p>The Cross has a +50% damage modifier against robots. The Long Cleaver gets +20%. The gap is 30 percentage points. For an illustrative base of 100 with only that modifier applied, compare 150 with 120. That makes the Cross result 25% larger than the Long Cleaver result in this example.</p>"
+        },
+        {
+          "h": "A human patrol",
+          "body": "<p>The Cross takes a 10% damage penalty against humans. The Long Cleaver avoids that penalty and reaches 2 units farther. You trade away 4 defence points outdoors, so consider who will take the return blows.</p>"
+        },
+        {
+          "h": "A fight in a building",
+          "body": "<p>The Cross loses 2 attack and defence indoors. Its +2 defence cancels that defence loss. The Long Cleaver loses 4 from both, putting it at −6 defence after its usual −2. A fighter holding a doorway may value the Cross even against humans.</p>"
+        },
+        {
+          "h": "If the route changes",
+          "body": "<p>When the job turns into an animal hunt, neither Hacker escapes the 10% penalty. If you have a Polearms specialist, compare the hunting alternatives before setting out.</p>"
+        }
+      ],
+      "fieldNote": "Pick the target first. The two cleavers have the same armour penetration.",
       "related": [
         {
           "href": "/skills/hackers",
-          "label": "Hackers (Skill)"
+          "label": "Train Hackers with a sidearm"
         },
         {
-          "href": "/weapons/fragment-axe",
-          "label": "Fragment Axe"
+          "href": "/weapons/polearms",
+          "label": "Polearms for animal hunts"
         },
         {
           "href": "/armor/heavy-armor",
-          "label": "Heavy Armor"
+          "label": "Heavy armour"
+        },
+        {
+          "href": "/weapons/fragment-axe",
+          "label": "Heavy Weapons alternative · Fragment Axe"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/hackers",
+          "label": "Hackers",
+          "note": "Target bonuses, penetration, reach, defence and indoor modifiers."
+        },
+        {
+          "url": "https://kenshi.wiki/long-cleaver",
+          "label": "Long Cleaver",
+          "note": "Reach and base damage comparison with the Cross."
+        },
+        {
+          "url": "https://kenshi.wiki/paladins-cross",
+          "label": "Paladin’s Cross",
+          "note": "Hacker class and target modifiers."
+        },
+        {
+          "url": "https://kenshi.wiki/heavy-weapons",
+          "label": "Heavy Weapons, footnote 2",
+          "note": "How indoor modifiers apply to attack and defence."
+        },
+        {
+          "url": "https://kenshi.wiki/polearms",
+          "label": "Polearms",
+          "note": "Animal damage alternatives."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The 100-point example isolates target modifiers and excludes armour."
     },
     {
       "id": "crossbows",

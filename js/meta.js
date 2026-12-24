@@ -233,7 +233,7 @@
       return {
         '@context': 'https://schema.org',
         '@type': 'Article',
-        headline: entityName(e),
+        headline: e.headline || entityName(e),
         description: seo.description,
         image: seo.ogImage,
         url: seo.canonical,
