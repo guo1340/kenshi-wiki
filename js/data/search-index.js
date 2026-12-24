@@ -475,7 +475,7 @@
       "href": "/regions/cannibal-plains"
     },
     {
-      "title": "Skinner's Roam",
+      "title": "Skinner's Roam bandit groups and mine ruins",
       "sub": "Region",
       "href": "/regions/skinners-roam"
     },
@@ -745,7 +745,7 @@
       "href": "/weapons/paladins-cross"
     },
     {
-      "title": "Eagle's Cross",
+      "title": "Eagle's Cross range, Long Bolts and friendly fire",
       "sub": "Weapon",
       "href": "/weapons/eagles-cross"
     },
@@ -1037,7 +1037,7 @@
       "href": "/creatures/gorillos"
     },
     {
-      "title": "River Raptors",
+      "title": "River Raptors on farms and at the roadside",
       "sub": "Creature",
       "href": "/creatures/river-raptors"
     },

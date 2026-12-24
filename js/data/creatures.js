@@ -446,63 +446,85 @@
       "id": "river-raptors",
       "name": "River Raptors",
       "danger": "Moderate",
-      "summary": "Fast reptilian predators of wetlands and coasts — quick, persistent, and dangerous to stragglers.",
-      "intro": "River Raptors hunt the edges — the slow squadmate, the lone traveller, the one who fell behind.",
-      "sections": [
-        {
-          "h": "Danger Level",
-          "body": "<p>River Raptors are a moderate threat — manageable for a formed squad but genuinely dangerous to isolated or slow characters.</p>"
-        },
-        {
-          "h": "Behaviour & Speed",
-          "body": "<p>They are fast and persistent predators of wet and coastal terrain, picking off stragglers and pursuing fleeing prey.</p>"
-        },
-        {
-          "h": "Loot",
-          "body": "<p>River Raptors yield meat and skins, providing food and modest trade income.</p>"
-        },
-        {
-          "h": "Weaknesses & Counters",
-          "body": "<p>Keep the squad together — Raptors prey on stragglers. A formed group with even modest combat skill handles them without much trouble.</p>"
-        }
-      ],
-      "tip": "River Raptors target the slowest member of your group. Keep low-Athletics characters inside the formation.",
+      "headline": "River Raptors on farms and at the roadside",
+      "seo": {
+        "title": "River Raptors on farms and at the roadside | Kenshi Wiki",
+        "description": "Recognise crop raids in Okran’s Pride, decide when to leave a scavenging River Raptor alone and distinguish its drops from ordinary raw meat."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "River Raptors scavenge corpses and eat growing crops. They do not hunt passing travelers. Attacking one can start a fight you could have avoided.",
+      "summary": "The decision changes when the same animal wanders into your fields. Look at what it is heading toward before you commit the squad.",
       "infobox": [
         [
-          "Danger",
-          "Moderate"
+          "Behaviour",
+          "Scavenger"
         ],
         [
-          "Speed",
-          "Fast"
+          "Farm risk",
+          "Growing crops"
         ],
         [
-          "Targets",
-          "Stragglers"
+          "Common area",
+          "Okran’s Pride"
         ],
         [
-          "Drops",
-          "Meat, skins"
+          "If attacked",
+          "Fights back"
         ]
       ],
+      "sections": [
+        {
+          "h": "On the road",
+          "body": "<p>Suppose your slowest traveler is standing near a fallen bandit and a group of raptors approaches. The corpse is a food source. Move your traveler clear and watch where the group goes before ordering an attack.</p>"
+        },
+        {
+          "h": "At a growing field",
+          "body": "<p>If the raptors start feeding on your crops, waiting for them to flee can cost you the harvest. Choose whether the field is worth a fight. If you decide to intervene, bring the defenders together first and leave someone available to help an injured farmer.</p>"
+        },
+        {
+          "h": "Check what you recovered",
+          "body": "<p>The listed drops for one River Raptor are one Animal Skin and four Foul Raw Meat. Two such carcasses give two skins and eight pieces of Foul Raw Meat. Keep that entry separate from Raw Meat when planning supplies.</p>"
+        },
+        {
+          "h": "Check the species near the Swamp",
+          "body": "<p>River Raptors are common in Okran’s Pride. A similar crop raid in or near the Swamp may involve Swamp Raptors, a stronger relative. Read the animal’s name before deciding how many defenders to send.</p>"
+        }
+      ],
+      "fieldNote": "If the animals pass the road and turn toward a field, move your defenders to the crop you want to save.",
       "related": [
         {
-          "href": "/skills/athletics",
-          "label": "Athletics"
+          "href": "/base-building/farming-systems",
+          "label": "Farm planning"
         },
         {
-          "href": "/guides/squad-formation",
-          "label": "Squad Formation Guide"
+          "href": "/regions/the-swamp",
+          "label": "Travel in the Swamp"
         },
         {
-          "href": "/regions/leviathan-coast",
-          "label": "Leviathan Coast"
+          "href": "/creatures",
+          "label": "Compare wildlife encounters"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/river-raptor",
+          "label": "River Raptor",
+          "note": "Passive scavenging, crop damage, retaliation, locations and death items."
+        },
+        {
+          "url": "https://kenshi.wiki/okrans-pride",
+          "label": "Okran’s Pride",
+          "note": "Farming region and River Raptor presence."
+        },
+        {
+          "url": "https://kenshi.wiki/swamp-raptor",
+          "label": "Swamp Raptor",
+          "note": "Habitat, crop feeding and relative strength."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The danger label assumes a fight over a field."
     },
     {
       "id": "security-spiders",

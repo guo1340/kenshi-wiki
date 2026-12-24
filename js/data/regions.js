@@ -688,67 +688,90 @@
       "id": "skinners-roam",
       "name": "Skinner's Roam",
       "danger": "High",
-      "summary": "A dry borderland prowled by Skin Bandits and Black Dragon Ninjas. Trust nothing that walks toward you.",
-      "intro": "In Skinner's Roam, the traveller waving hello is the one you should be watching.",
-      "sections": [
-        {
-          "h": "Environment",
-          "body": "<p>An arid, rocky borderland between western territories. Open ground, scattered ruins, exposed travel routes.</p>"
-        },
-        {
-          "h": "Threats",
-          "body": "<p>Skin Bandits — Skeletons disguised as humans — ambush travellers here, alongside Black Dragon Ninjas and ordinary raiders.</p>"
-        },
-        {
-          "h": "Loot & Resources",
-          "body": "<p>Modest ore, scattered ruins, and Skeleton-component salvage from defeated Skin Bandits.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>A travel corridor between western regions and a source of Skeleton salvage for the watchful.</p>"
-        }
-      ],
-      "warn": "Skin Bandits look like normal travellers until they strike. Keep your squad in formation and treat lone \"wanderers\" with suspicion.",
+      "headline": "Skinner's Roam bandit groups and mine ruins",
+      "seo": {
+        "title": "Skinner's Roam bandit groups and mine ruins | Kenshi Wiki",
+        "description": "Plan a crossing of Skinner’s Roam, recognise large Starving Bandit groups and distinguish the two Holy Mine Ruins from an inhabited supply stop."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Watch for large groups of Starving Bandits and herds of Wild Bulls in Skinner’s Roam. This rocky desert has no major town where you can count on restocking.",
+      "summary": "If you are looking for Skin Bandits, check Sonorous Dark. The similar name makes Skinner’s Roam an easy place to search for the wrong faction.",
       "infobox": [
         [
-          "Climate",
-          "Arid borderland"
+          "Terrain",
+          "Rocky desert"
         ],
         [
-          "Main threat",
-          "Skin Bandits"
+          "Watch for",
+          "Starving Bandits"
         ],
         [
-          "Resources",
-          "Skeleton salvage"
+          "Other traffic",
+          "Wild Bulls"
         ],
         [
-          "Region type",
-          "Travel corridor"
-        ],
-        [
-          "Recommended",
-          "Mid game"
+          "Major towns",
+          "None"
         ]
       ],
+      "sections": [
+        {
+          "h": "Choose a turnaround point",
+          "body": "<p>The Border Zone and the Deadlands both border Skinner’s Roam. Before setting out, pick the edge you intend to leave by and a point where you will turn back if you are low on supplies.</p>"
+        },
+        {
+          "h": "Count past the first group",
+          "body": "<p>A regular Starving Bandit mob can include one leader and five to nine followers. That makes six to ten people. The giant group listed for this region has two leaders and forty followers. If you see ten figures crest a ridge, pause to see how many more are behind them.</p>"
+        },
+        {
+          "h": "Decide whether a detour is worth it",
+          "body": "<p>The two Holy Mine Ruins on the edges of the region are uninhabited and can provide basic construction supplies. If your group needs a merchant, leave the ruins off the route. If you are scavenging building materials, check your carrying space before making the detour.</p>"
+        },
+        {
+          "h": "When the crossing gets crowded",
+          "body": "<p>If a bandit group blocks the route and a bull herd fills the gap beside it, wait for a clear path or turn back. Keep sight of the last person in your party before committing everyone to the crossing.</p>"
+        }
+      ],
+      "fieldNote": "Use the mine name as a prompt to check whether the marker says Ruin before you plan a stop.",
       "related": [
         {
-          "href": "/factions/skin-bandits",
-          "label": "Skin Bandits"
+          "href": "/regions/border-zone",
+          "label": "Border Zone"
         },
         {
-          "href": "/factions/skeleton-bandits",
-          "label": "Skeleton Bandits"
+          "href": "/regions/deadlands",
+          "label": "Deadlands"
         },
         {
-          "href": "/guides/squad-formation",
-          "label": "Squad Formation Guide"
+          "href": "/regions/sonorous-dark",
+          "label": "Sonorous Dark"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/skinners-roam",
+          "label": "Skinner’s Roam",
+          "note": "Borders, terrain, outposts, wild herds and two listed bandit squad templates."
+        },
+        {
+          "url": "https://kenshi.wiki/starving-bandits",
+          "label": "Starving Bandits",
+          "note": "Bandit presence on this frontier."
+        },
+        {
+          "url": "https://kenshi.wiki/holy-mine-ruin",
+          "label": "Holy Mine Ruin",
+          "note": "Two uninhabited sites and typical salvage."
+        },
+        {
+          "url": "https://kenshi.wiki/skin-bandits",
+          "label": "Skin Bandits",
+          "note": "Patrols and faction location in Sonorous Dark."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Group sizes describe possible spawns. The high danger rating is a route-planning judgment."
     },
     {
       "id": "stobes-gamble",

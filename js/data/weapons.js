@@ -992,72 +992,88 @@
       "id": "eagles-cross",
       "name": "Eagle's Cross",
       "kind": "Named",
-      "cat": "Heavy",
-      "weaponType": "Melee",
-      "bestFor": "Premium heavy-weapon performance",
-      "intro": "The Eagle's Cross is the Paladin's Cross with its ambitions raised — a top-shelf heavy weapon for a top-shelf fighter.",
-      "sections": [
-        {
-          "h": "Weapon Overview",
-          "body": "<p>The Eagle's Cross is a premium heavy-weapon-class blade — one of the strongest heavy weapons available, prized by powerful melee builds.</p>"
-        },
-        {
-          "h": "Damage & Penetration",
-          "body": "<p>It delivers exceptional damage and armour penetration with a wide swing, excelling against armour, Skeletons and crowds alike.</p>"
-        },
-        {
-          "h": "Requirements",
-          "body": "<p>It demands very high Strength and Heavy Weapons skill — a weapon for a developed fighter, not a recruit.</p>"
-        },
-        {
-          "h": "Best & Worst Uses",
-          "body": "<p>Best for endgame strength-built fighters in open combat. Worst indoors and on under-developed characters.</p>"
-        },
-        {
-          "h": "Quality Tiers",
-          "body": "<p>The Eagle's Cross is most sought in Meitou grade — a true endgame heavy weapon, rare and expensive when found at top quality.</p>"
-        }
-      ],
+      "cat": "Crossbow",
+      "weaponType": "Ranged",
+      "bestFor": "Long-range shots with Long Bolts",
+      "headline": "Eagle's Cross range, Long Bolts and friendly fire",
+      "seo": {
+        "title": "Eagle's Cross range, Long Bolts and friendly fire | Kenshi Wiki",
+        "description": "Pack Long Bolts for an Eagle’s Cross, estimate ammunition weight for two shooters and check the firing lane before your melee squad moves in."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "The Eagle’s Cross is a long-range crossbow. Pack Bolts [Longs] for it. One full stack gives a shooter ten shots and weighs 2 kg.",
+      "summary": "Before a long patrol, plan how many shots each shooter needs. Then decide where they will stand when the rest of the squad closes in.",
       "infobox": [
         [
           "Class",
-          "Heavy Weapon"
+          "Crossbow"
         ],
         [
-          "Type",
-          "Melee"
+          "Ammunition",
+          "Bolts [Longs]"
         ],
         [
-          "Damage",
-          "Exceptional"
+          "Full stack",
+          "10 shots"
         ],
         [
-          "Needs",
-          "Very high Strength"
-        ],
-        [
-          "Top grade",
-          "Meitou"
+          "Stack weight",
+          "2 kg"
         ]
       ],
+      "sections": [
+        {
+          "h": "Round up for each shooter",
+          "body": "<p>Suppose two shooters each need 14 shots without sharing ammunition. Give each one two full stacks. That means four stacks weighing 8 kg altogether, with 40 shots available for a planned 28.</p>"
+        },
+        {
+          "h": "Can three stacks do the job?",
+          "body": "<p>Three full stacks weigh 6 kg and hold 30 shots. You have enough shots in total, but handing out whole stacks leaves one shooter with only ten. Choose the lighter plan only if you can redistribute ammunition or one shooter needs fewer shots.</p>"
+        },
+        {
+          "h": "Move the firing lane",
+          "body": "<p>Imagine a swordsman running straight from the shooter toward the target. Move the shooter to a flank before firing again. If the swordsman crosses that line too, hold fire. An Eagle’s Cross can seriously injure an ally.</p>"
+        },
+        {
+          "h": "Check the shooter after an injury",
+          "body": "<p>Precision Shooting affects friendly fire avoidance, and injuries can make it worse. If a formation that worked earlier suddenly feels unsafe, check the shooter’s condition as well as the position of your front line.</p>"
+        }
+      ],
+      "fieldNote": "Count shots per shooter first. A full stack in the wrong pack is a poor reserve when the lines meet.",
       "related": [
         {
-          "href": "/weapons/heavy-weapons",
-          "label": "Heavy Weapons"
+          "href": "/weapons/crossbows",
+          "label": "Crossbow models"
         },
         {
-          "href": "/weapons/falling-sun",
-          "label": "Falling Sun"
+          "href": "/guides/crossbow-guide",
+          "label": "Crossbow tactics"
         },
         {
-          "href": "/guides/tank-builds",
-          "label": "Tank Builds"
+          "href": "/weapons/sidearms",
+          "label": "Choose a backup weapon"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/eagles-cross",
+          "label": "Eagle’s Cross",
+          "note": "Weapon class, Long Bolts, stack weight and friendly fire risk."
+        },
+        {
+          "url": "https://kenshi.wiki/crossbows",
+          "label": "Crossbows",
+          "note": "Ammunition compatibility and shots per stack."
+        },
+        {
+          "url": "https://kenshi.wiki/precision-shooting",
+          "label": "Precision Shooting",
+          "note": "Injuries and friendly fire avoidance."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The packing example counts ammunition only and assumes full stacks."
     }
   ]
 });
