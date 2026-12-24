@@ -55,187 +55,236 @@
   },
   "races": [
     {
-      "id": "greenlanders",
       "name": "Greenlanders",
-      "summary": "The baseline human race — no special strengths, no special weaknesses, and welcome almost everywhere.",
-      "intro": "Greenlanders are the wasteland's default. That sounds dull until you realise being unremarkable is its own kind of safety.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>Greenlanders are the standard human race — balanced stats, no environmental quirks, and the broadest social acceptance of any race.</p>"
-        },
-        {
-          "h": "Strengths",
-          "body": "<p>Greenlander males are tolerated by the Holy Nation, opening the safe green centre of the map. They have no stat penalties and adapt to any build.</p>"
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>They have no standout strengths either — no bonus toughness, no faster healing, no immunity to anything. They are the benchmark every other race is measured against.</p>"
-        },
-        {
-          "h": "Best Playstyles",
-          "body": "<p>Anything. Greenlanders suit every build, and a Greenlander male is the most frictionless choice for a first playthrough.</p>"
-        }
-      ],
-      "tip": "For a first run, a Greenlander male sidesteps the most painful faction hostility in the game. Pick one until you know the map.",
+      "id": "greenlanders",
+      "headline": "Greenlanders for farming, cooking and research",
+      "seo": {
+        "title": "Greenlanders for farming, cooking and research | Kenshi Wiki",
+        "description": "Compare a Greenlander’s training bonuses across three jobs and decide when to keep a more experienced worker on the kitchen shift."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "A Greenlander earns 1.2 times the standard experience for Farming, Cooking and Science. Those three bonuses make a useful combination when one recruit has to rotate between jobs.",
+      "summary": "Check who already knows each job before moving anyone. Faster learning tells you how a recruit develops and cannot tell you who is ready to cook tonight.",
       "infobox": [
         [
-          "Type",
+          "Group",
           "Human"
         ],
         [
-          "Stats",
-          "Balanced"
+          "Farming XP",
+          "1.2×"
         ],
         [
-          "Holy Nation",
-          "Tolerated (males)"
+          "Cooking XP",
+          "1.2×"
         ],
         [
-          "Best for",
-          "Any build, first run"
+          "Science XP",
+          "1.2×"
         ]
       ],
+      "sections": [
+        {
+          "h": "One recruit and two gaps",
+          "body": "<p>Suppose your usual cook is available but you need a farmer. Train the Greenlander on the farm first. When food stocks are comfortable, let the recruit take a kitchen shift so someone else can cover the cook’s next absence.</p>"
+        },
+        {
+          "h": "What the bonus buys",
+          "body": "<p>For an activity that would give 50 units of Cooking experience at the standard rate, a Greenlander would receive 60 under otherwise equal conditions. A Scorchlander at 0.8 times the standard rate would receive 40. These are example experience units, not meals produced.</p>"
+        },
+        {
+          "h": "When the kitchen is covered",
+          "body": "<p>If both food jobs have experienced workers, consider Science as the next assignment. For a vacancy at a weapon bench, compare the Scorchlander’s smithing bonus instead.</p>"
+        }
+      ],
+      "fieldNote": "List today’s highest skill beside each job, then choose a second worker to train as cover.",
       "related": [
         {
           "href": "/races/scorchlanders",
-          "label": "Scorchlanders"
+          "label": "Compare a smithing recruit"
         },
         {
-          "href": "/factions/holy-nation",
-          "label": "Holy Nation"
+          "href": "/skills/science",
+          "label": "Read the Science guide"
         },
         {
-          "href": "/guides/best-beginner-starts",
-          "label": "Best Beginner Starts"
+          "href": "/guides/best-squad-roles",
+          "label": "Plan other squad roles"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
-    },
-    {
-      "id": "scorchlanders",
-      "name": "Scorchlanders",
-      "summary": "A dark-skinned human race built for the desert — capable, but persecuted by the Holy Nation.",
-      "intro": "Scorchlanders survive the heat that wears other races down. The Holy Nation simply cannot forgive them for being different.",
-      "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Scorchlanders are a human race adapted to harsh, hot environments, with stat profiles that favour resilience in desert conditions.</p>"
+          "url": "https://kenshi.wiki/greenlander",
+          "label": "Greenlander",
+          "note": "Human group and the three training bonuses."
         },
         {
-          "h": "Strengths",
-          "body": "<p>Scorchlanders cope well with the wasteland's heat and make solid, well-rounded characters across most builds.</p>"
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The Holy Nation persecutes Scorchlanders, treating them as lesser. Living a Holy Nation-aligned game with a Scorchlander squad is difficult.</p>"
-        },
-        {
-          "h": "Best Playstyles",
-          "body": "<p>Desert-based squads, United Cities and Shek-aligned play, and any run that does not need Holy Nation goodwill.</p>"
+          "url": "https://kenshi.wiki/races",
+          "label": "Race comparison",
+          "note": "Cooking, Farming, Science and smithing multipliers."
         }
       ],
-      "warn": "The Holy Nation treats Scorchlanders poorly. Plan a non-theocracy route if your squad is Scorchlander-led.",
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Experience examples hold all other factors equal."
+    },
+    {
+      "name": "Scorchlanders",
+      "id": "scorchlanders",
+      "headline": "Scorchlanders at the weapon bench",
+      "seo": {
+        "title": "Scorchlanders at the weapon bench | Kenshi Wiki",
+        "description": "Check a Scorchlander’s smithing bonuses, a workshop’s quality limits and which jobs to choose when you already have an experienced smith."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Scorchlanders gain Weapon Smith and Armour Smith experience at 1.2 times the standard rate. If the next weapon still comes out below the grade you want, inspect the workshop before replacing the smith.",
+      "summary": "Research and bench tier can limit weapon quality. Darkness and injuries can also hinder a weapon smith. A training bonus cannot unlock a higher grade by itself.",
       "infobox": [
         [
-          "Type",
+          "Group",
           "Human"
         ],
         [
-          "Adapted to",
-          "Heat / desert"
+          "Weapon Smith XP",
+          "1.2×"
         ],
         [
-          "Holy Nation",
-          "Persecuted"
+          "Armour Smith XP",
+          "1.2×"
         ],
         [
-          "Best for",
-          "UC / Shek play"
+          "Stealth XP",
+          "1.2×"
         ]
       ],
+      "sections": [
+        {
+          "h": "Why did the night shift make worse weapons?",
+          "body": "<p>Keep the weapon design and worker the same for the comparison. Check for injuries, light the bench and compare the next result. If the desired grade still seems out of reach, check the bench tier and research before buying more materials.</p>"
+        },
+        {
+          "h": "When another recruit is already smithing",
+          "body": "<p>If you need a scout, compare Stealth and Athletics. Both have a 1.2× experience multiplier for Scorchlanders. Cooking and Farming each have a 0.8× multiplier. Put the experienced cook on urgent meals while the new recruit trains.</p>"
+        },
+        {
+          "h": "Before travelling",
+          "body": "<p>Scorchlanders share the human race check with Greenlanders in the Holy Nation. Other circumstances can still affect a visit. They also lack special weather immunity, so check the route before sending your new scout through acid rain.</p>"
+        }
+      ],
+      "fieldNote": "Record the bench, research and light level alongside the smith’s skill when comparing two weapons.",
       "related": [
         {
           "href": "/races/greenlanders",
-          "label": "Greenlanders"
+          "label": "Compare Cooking and Farming"
         },
         {
-          "href": "/factions/holy-nation",
-          "label": "Holy Nation"
+          "href": "/skills/athletics",
+          "label": "Check the scout’s load"
         },
         {
-          "href": "/regions/the-great-desert",
-          "label": "The Great Desert"
+          "href": "/skills/stealth",
+          "label": "Plan Stealth practice"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
-    },
-    {
-      "id": "shek",
-      "name": "Shek",
-      "summary": "Towering horned warriors with high Strength and Toughness. Born fighters — and Holy Nation enemies.",
-      "intro": "A Shek is a fighter before they are anything else. The wasteland made sure of that, and so did the Holy Nation.",
-      "sections": [
         {
-          "h": "Overview",
-          "body": "<p>The Shek are a tall, horned humanoid race with naturally high Strength and Toughness. They are the premier melee race in the game.</p>"
+          "url": "https://kenshi.wiki/scorchlander",
+          "label": "Scorchlander",
+          "note": "Human race checks, weather and skill bonuses."
         },
         {
-          "h": "Strengths",
-          "body": "<p>Shek excel at combat — they take and deal punishment well, swing heavy weapons easily, and train into formidable front-line fighters faster than most races.</p>"
+          "url": "https://kenshi.wiki/races",
+          "label": "Race comparison",
+          "note": "Smithing, scouting and food production training rates."
         },
         {
-          "h": "Weaknesses",
-          "body": "<p>The Holy Nation is hostile to the Shek, locking them out of the safe green centre. They are also less suited to non-combat utility roles.</p>"
-        },
-        {
-          "h": "Best Playstyles",
-          "body": "<p>Front-line tanks, heavy-weapon fighters, and Shek Kingdom-aligned squads. A poor pick for a Holy Nation playthrough.</p>"
+          "url": "https://kenshi.wiki/weapon-smith",
+          "label": "Weapon Smith",
+          "note": "Research, benches, light and injury effects."
         }
       ],
-      "tip": "Shek make outstanding tanks and heavy-weapon users. Start one in or near Shek territory to avoid early Holy Nation trouble.",
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. A comparison to try on your own bench. Weapon grades can vary."
+    },
+    {
+      "name": "Shek",
+      "id": "shek",
+      "headline": "Shek recruits and squad food planning",
+      "seo": {
+        "title": "Shek recruits and squad food planning | Kenshi Wiki",
+        "description": "Estimate the hunger change when two Shek join a four-person squad, then compare Strength, Toughness and Heavy Weapons training."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "For a long trip, budget for a Shek hunger rate of 1.25 times the Greenlander rate. Check the new recruit’s actual Strength before handing over a heavy weapon.",
+      "summary": "Shek learn Strength at 1.1 times the standard rate and Toughness at 1.2 times. Heavy Weapons experience has the standard multiplier.",
       "infobox": [
         [
-          "Type",
-          "Horned humanoid"
+          "Hunger rate",
+          "1.25×"
         ],
         [
-          "Strengths",
-          "Strength, Toughness"
+          "Strength XP",
+          "1.1×"
         ],
         [
-          "Holy Nation",
-          "Hostile"
+          "Toughness XP",
+          "1.2×"
         ],
         [
-          "Best for",
-          "Melee / tank builds"
+          "Heavy Weapons XP",
+          "1×"
         ]
       ],
+      "sections": [
+        {
+          "h": "Replacing two travellers",
+          "body": "<p>Start with four Greenlanders. Count each as one unit of hunger for the comparison. Replacing two with Shek brings the total to 2 + 2 × 1.25 = 4.5. That is half a unit more than four, or 12.5% more for the group under the same conditions.</p>"
+        },
+        {
+          "h": "Turning that into a packing decision",
+          "body": "<p>If the old trip took 80 nutrition units in your own records, the same estimate gives 90 for the new group. Add a separate margin for delays. The calculation assumes the same trip length, hunger settings and activities.</p>"
+        },
+        {
+          "h": "Before choosing a weapon",
+          "body": "<p>Check whether the recruit has the Strength to use the weapon at normal speed. Insufficient Strength or encumbrance can slow combat. If the recruit is also hauling food, move the cargo first and check the result before switching weapons.</p>"
+        }
+      ],
+      "fieldNote": "A faster Strength training rate can help a future weapon choice. Use the current skill for today’s fight.",
       "related": [
         {
-          "href": "/factions/shek-kingdom",
-          "label": "Shek Kingdom"
+          "href": "/skills/strength",
+          "label": "Check weapon requirements"
+        },
+        {
+          "href": "/skills/toughness",
+          "label": "Compare injury thresholds"
         },
         {
           "href": "/weapons/heavy-weapons",
-          "label": "Heavy Weapons"
-        },
-        {
-          "href": "/guides/tank-builds",
-          "label": "Tank Builds"
+          "label": "Choose a heavy weapon"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/shek",
+          "label": "Shek",
+          "note": "Strength and Toughness bonuses."
+        },
+        {
+          "url": "https://kenshi.wiki/races",
+          "label": "Race comparison",
+          "note": "Relative hunger and Heavy Weapons experience."
+        },
+        {
+          "url": "https://kenshi.wiki/strength",
+          "label": "Strength",
+          "note": "Combat speed penalties under load and with insufficient Strength."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Hunger example compares identical conditions. The 80 units are a hypothetical trip log."
     },
     {
       "id": "hivers",
@@ -299,65 +348,88 @@
       ]
     },
     {
-      "id": "skeletons",
       "name": "Skeletons",
-      "summary": "Ancient robotic people who do not eat, do not bleed, and shrug off the environments that kill the living.",
-      "intro": "A Skeleton remembers the old world. It also outlasts the new one — no hunger, no bleeding, no need for sleep.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>Skeletons are robotic humanoids built by the Ancient civilisation. They are the most mechanically distinct race, ignoring many of the survival pressures organics face.</p>"
-        },
-        {
-          "h": "Strengths",
-          "body": "<p>Skeletons do not eat, do not bleed, resist cutting damage, ignore acid rain and harsh environments, and need no sleep. They are the ideal race for the Deadlands, Ashlands and acid regions.</p>"
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>Skeletons cannot be healed with first aid — they require Skeleton Repair Kits and the Robotics skill. They are vulnerable to blunt damage, and the Holy Nation is hostile to them.</p>"
-        },
-        {
-          "h": "Best Playstyles",
-          "body": "<p>Acid-region exploration, endgame squads, solo runs, and self-sufficient builds. A Skeleton-only squad handles the deadliest regions best.</p>"
-        }
-      ],
-      "tip": "A Skeleton character ignores hunger, sleep and acid rain — making them the best race for exploring the Deadlands and Ashlands.",
+      "id": "skeletons",
+      "headline": "Skeletons and repairs away from town",
+      "seo": {
+        "title": "Skeletons and repairs away from town | Kenshi Wiki",
+        "description": "Tell ordinary damage from lost maximum health on a Kenshi Skeleton, choose a repair kit or powered repair bed and plan a mixed squad’s supplies."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "When a Skeleton’s arm still looks short of health after a repair, hover over the condition bar and check for wear. Wear lowers the maximum health of the affected part.",
+      "summary": "The standard playable Skeleton starts with 200 health per arm. A repair kit handles ordinary robotic injuries. Plan a stop at a powered Skeleton Repair Bed to restore wear.",
       "infobox": [
         [
-          "Type",
-          "Ancient robot"
+          "Food",
+          "None"
         ],
         [
-          "Immune to",
-          "Hunger, acid, bleeding"
+          "Repair skill",
+          "Robotics"
         ],
         [
-          "Healed with",
-          "Repair Kits + Robotics"
+          "Arm health",
+          "200 before wear"
         ],
         [
-          "Weakness",
-          "Blunt damage"
+          "Wear treatment",
+          "Skeleton Repair Bed"
         ]
       ],
+      "sections": [
+        {
+          "h": "Why the kit appears to stop",
+          "body": "<p>Suppose the arm now reads 188 out of 188 and the condition display confirms wear. The missing 12 points are the difference between the original maximum of 200 and the current limit. A second kit cannot restore that lost capacity.</p>"
+        },
+        {
+          "h": "At the repair bed",
+          "body": "<p>Check the power supply if the bed refuses to operate. A bed can be present in a building without being usable. Confirm the arm’s maximum again before you leave.</p>"
+        },
+        {
+          "h": "Packing for a human companion",
+          "body": "<p>The Skeleton needs no food and is immune to weather effects, but it can lose oil. Bring robotic repair supplies for it and pack food and first aid for the human. A companion who can handle the rain still needs a way to repair damage after a fight.</p>"
+        }
+      ],
+      "fieldNote": "Read both numbers on the condition bar. A full bar can hide a reduced maximum.",
       "related": [
         {
           "href": "/skills/robotics",
-          "label": "Robotics"
+          "label": "Use the Robotics skill"
         },
         {
-          "href": "/lore/skeleton-history",
-          "label": "Skeleton History"
+          "href": "/regions/sonorous-dark",
+          "label": "Prepare for acid rain"
         },
         {
-          "href": "/guides/skeleton-squad",
-          "label": "Skeleton Squad Guide"
+          "href": "/races/greenlanders",
+          "label": "Plan work for a human companion"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/skeleton-race",
+          "label": "Skeleton",
+          "note": "Standard model arm health, hunger, oil loss and weather immunity."
+        },
+        {
+          "url": "https://kenshi.wiki/damage",
+          "label": "Damage",
+          "note": "Checking wear on the condition bar and reduced maximum health."
+        },
+        {
+          "url": "https://kenshi.wiki/robotics",
+          "label": "Robotics",
+          "note": "Repair kits and organic first aid."
+        },
+        {
+          "url": "https://kenshi.wiki/skeleton-repair-bed",
+          "label": "Skeleton Repair Bed",
+          "note": "Restoring wear and power requirements."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Applies to standard playable Skeletons. The damaged arm is a hypothetical example."
     }
   ]
 });

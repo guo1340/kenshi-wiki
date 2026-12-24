@@ -751,75 +751,101 @@
       ]
     },
     {
-      "id": "nodachi",
       "name": "Nodachi",
       "kind": "Named",
       "cat": "Katana",
       "weaponType": "Melee",
       "bestFor": "Long-reach katana strikes",
-      "intro": "The Nodachi is a katana that decided reach mattered more than manners.",
-      "sections": [
-        {
-          "h": "Weapon Overview",
-          "body": "<p>The Nodachi is a long katana-class weapon, blending the katana's speed and cutting power with extended reach.</p>"
-        },
-        {
-          "h": "Damage & Penetration",
-          "body": "<p>It deals strong cutting damage and benefits from its length, hitting enemies a step earlier than a standard katana — though armour still blunts it.</p>"
-        },
-        {
-          "h": "Requirements",
-          "body": "<p>It uses the Katanas skill and rewards a fast, skilled fighter. Its length means it shares some of the indoor awkwardness of larger weapons.</p>"
-        },
-        {
-          "h": "Best & Worst Uses",
-          "body": "<p>Best in open combat against lightly-armoured foes. Worst in cramped ruins and against full heavy plate.</p>"
-        },
-        {
-          "h": "Quality Tiers",
-          "body": "<p>The Nodachi scales to Meitou. A masterwork Nodachi is a superb weapon for a high-Katanas duellist.</p>"
-        }
-      ],
+      "id": "nodachi",
+      "headline": "Nodachi or Katana for a second weapon slot?",
+      "seo": {
+        "title": "Nodachi or Katana for a second weapon slot? | Kenshi Wiki",
+        "description": "Compare the Nodachi and standard Katana in Kenshi by reach, indoor penalty and inventory space before choosing a sidearm."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Choose the standard Katana if the primary slot is already taken. The Nodachi needs the primary slot when equipped, even though both swords use the Katanas skill.",
+      "summary": "The Nodachi gives you four extra points of reach over a standard Katana. Inside a building it also carries a −4 indoor modifier.",
       "infobox": [
         [
           "Class",
-          "Katana"
+          "Katanas"
         ],
         [
-          "Type",
-          "Melee"
+          "Size",
+          "1 × 10"
         ],
         [
           "Reach",
-          "Long"
+          "25"
         ],
         [
-          "Speed",
-          "Fast"
-        ],
-        [
-          "Top grade",
-          "Meitou"
+          "Indoor modifier",
+          "−4"
         ]
       ],
+      "sections": [
+        {
+          "h": "Keep the main weapon or switch?",
+          "body": "<p>Suppose your fighter already has a main weapon and wants a backup before entering a building. The 1 × 7 Katana fits the secondary slot. The 1 × 10 Nodachi needs space in a backpack if you want to keep carrying it without equipping it.</p>"
+        },
+        {
+          "h": "Compare the same opponent",
+          "body": "<p>The Nodachi has reach 25 against 21 for the Katana. Both list +4 attack and −4 defence. Indoors the Katana has a zero modifier. For a fight that moves from an open road into a house, decide which advantage matters more before choosing the primary weapon.</p>"
+        },
+        {
+          "h": "If you are fighting robots",
+          "body": "<p>Both weapons have a 40% damage penalty against robots. Switching between these two blades leaves that penalty in place. If robot damage is your concern, check the modifiers on a different weapon class.</p>"
+        },
+        {
+          "h": "Finding the Meitou version",
+          "body": "<p>Savant carries the Meitou Nodachi. Check the Sonorous Dark route and the capture risk near Skinhouse HQ before planning a trip for the weapon.</p>"
+        }
+      ],
+      "fieldNote": "A reach difference describes the weapons. It cannot tell you which fighter will land the first hit.",
       "related": [
         {
           "href": "/weapons/katanas",
-          "label": "Katanas"
+          "label": "Compare the katana family"
         },
         {
           "href": "/skills/katanas",
-          "label": "Katanas (Skill)"
+          "label": "Train the Katanas skill"
         },
         {
-          "href": "/weapons/sabres",
-          "label": "Sabres"
+          "href": "/regions/sonorous-dark",
+          "label": "Check the route to Skinhouse HQ"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/nodachi",
+          "label": "Nodachi",
+          "note": "Size, primary slot, backpack and Meitou owner."
+        },
+        {
+          "url": "https://kenshi.wiki/katana",
+          "label": "Katana",
+          "note": "Standard Katana dimensions and slot options."
+        },
+        {
+          "url": "https://kenshi.wiki/katanas",
+          "label": "Katanas",
+          "note": "Family comparison for reach, attack, defence, indoor and robot modifiers."
+        },
+        {
+          "url": "https://kenshi.wiki/savant",
+          "label": "Savant",
+          "note": "Skinhouse HQ and Meitou weapon."
+        },
+        {
+          "url": "https://kenshi.wiki/skin-bandits",
+          "label": "Skin Bandits",
+          "note": "Capture risk near headquarters."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Comparison uses weapon modifiers without character or equipment bonuses."
     },
     {
       "id": "desert-sabre",

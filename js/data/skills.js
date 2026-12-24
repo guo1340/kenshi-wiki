@@ -135,70 +135,76 @@
       ]
     },
     {
-      "id": "toughness",
       "name": "Toughness",
       "category": "Combat",
-      "governs": "How much punishment you take before going down, and how well you recover.",
-      "intro": "In Kenshi you grow strong by losing. Toughness is the skill that turns defeats into progress instead of funerals.",
-      "sections": [
-        {
-          "h": "What It Does",
-          "body": "<p>Toughness reduces the lasting consequences of being hit — it raises the damage you can absorb before being knocked out and improves how you recover afterward.</p>"
-        },
-        {
-          "h": "Hidden Effects",
-          "body": "<p>High Toughness makes characters get back up after a beating instead of dying, and resist losing limbs. It is the backbone of Kenshi's \"fail forward\" design.</p>"
-        },
-        {
-          "h": "How XP Works",
-          "body": "<p>You gain Toughness by taking damage and surviving — by losing fights, not winning them. Getting beaten unconscious and recovering is the training loop.</p>"
-        },
-        {
-          "h": "Best Training Methods",
-          "body": "<p>Lose fights you can survive: get knocked down near town guards or allies who will drive the enemy off, then heal and repeat. Controlled defeat is the method.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Treating every knockdown as a disaster. With decent Toughness, being downed is a training event. Without it, the same hit is a lost character.</p>"
-        }
-      ],
+      "governs": "Damage resistance, wound deterioration and the knockout point.",
+      "id": "toughness",
+      "headline": "Toughness and the knockout point",
+      "seo": {
+        "title": "Toughness and the knockout point | Kenshi Wiki",
+        "description": "Work out the KO point and damage resistance from Toughness in Kenshi, then compare two fighters with the same chest injury."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Toughness changes how much damage gets through after armour and how far a vital body part can drop before a recovery coma. Check those two effects separately.",
+      "summary": "A hit that pushes the head, chest or stomach below zero knocks the fighter out. Falling below the KO point also changes what has to happen before they can get up.",
       "infobox": [
         [
-          "Type",
-          "Combat"
+          "Vital parts",
+          "Head, chest, stomach"
         ],
         [
-          "Trains via",
-          "Taking damage, losing"
+          "Resistance at 50",
+          "0%"
         ],
         [
-          "Protects against",
-          "Death, lost limbs"
-        ],
-        [
-          "Priority",
-          "Very high"
+          "KO point at 40",
+          "−40"
         ]
       ],
+      "sections": [
+        {
+          "h": "Two fighters at −30 chest health",
+          "body": "<p>Calculate the KO point by starting at −10 and subtracting 0.75 per Toughness level. At 20 Toughness that gives −25. At 40 it gives −40. Assume both fighters have a healthy head and stomach and started with positive chest health.</p>"
+        },
+        {
+          "h": "Which one can wake up?",
+          "body": "<p>At −30 the first fighter has gone below −25 and needs the chest back above zero. The second is still above −40 and may wake when the knockout timer ends. Watch for further damage that moves the chest below that threshold.</p>"
+        },
+        {
+          "h": "How much of a hit gets through?",
+          "body": "<p>For levels 0 through 100, multiply Toughness by 1.3 and subtract 65 to get resistance as a percentage. At level 40 that is −13%. With the global damage multiplier at 1, a hypothetical 20 points of cut damage left after armour becomes 20 × 1.13 = 22.6 before rounding. At level 50 the same 20 stays 20.</p>"
+        }
+      ],
+      "fieldNote": "The KO point is a health threshold. It does not tell you how many seconds a fighter will stay down.",
       "related": [
         {
           "href": "/guides/toughness-training",
-          "label": "Toughness Training"
+          "label": "Decide when to stand up"
         },
         {
           "href": "/skills/defense",
-          "label": "Defence"
+          "label": "Avoid the next hit"
         },
         {
           "href": "/guides/injury-recovery",
-          "label": "Injury Recovery Guide"
+          "label": "Treat an injured squad member"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/toughness",
+          "label": "Toughness",
+          "note": "KO point, resistance formula and wound deterioration."
+        },
+        {
+          "url": "https://kenshi.wiki/damage",
+          "label": "Damage",
+          "note": "Vital injuries, recovery and the order of armour and resistance calculations."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Examples isolate one injury and one damage type. Other wounds can change the outcome."
     },
     {
       "id": "martial-arts",
@@ -789,70 +795,76 @@
       "buildStatus": "Unmodded Kenshi on PC. The exercise compares equivalent hits for each skill separately."
     },
     {
-      "id": "athletics",
       "name": "Athletics",
       "category": "Utility",
-      "governs": "Run speed — how fast your character moves across the world.",
-      "intro": "Athletics is the most underrated stat in Kenshi. In a game where running away is a valid strategy, speed is survival.",
-      "sections": [
-        {
-          "h": "What It Does",
-          "body": "<p>Athletics sets your running speed. A faster character escapes danger, outpaces patrols, and chooses which fights happen.</p>"
-        },
-        {
-          "h": "Hidden Effects",
-          "body": "<p>Speed is reduced by encumbrance — carrying too much weight slows you and starves Athletics XP. A light, fast character controls the entire pace of the game.</p>"
-        },
-        {
-          "h": "How XP Works",
-          "body": "<p>Athletics trains simply by running, and trains faster while carrying weight (such as a body or heavy pack), since the character is \"working\" against load.</p>"
-        },
-        {
-          "h": "Best Training Methods",
-          "body": "<p>Travel everywhere on foot, and carry a knocked-out body or full pack while doing it to accelerate gains. Long marches double as free training.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Ignoring Athletics until something faster than you is chasing your squad. Train it early — slow characters die to things they could have outrun.</p>"
-        }
-      ],
+      "governs": "Running speed on land.",
+      "id": "athletics",
+      "headline": "Athletics training and heavy packs",
+      "seo": {
+        "title": "Athletics training and heavy packs | Kenshi Wiki",
+        "description": "Use the Athletics XP display and movement setting in Kenshi to see why a recruit carrying supplies trains differently from a scout."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Select the runner and look at the Athletics XP percentage in the lower left. Check it again after unloading heavy cargo.",
+      "summary": "Athletics affects maximum running speed. For practice on land, choose the running icon and keep encumbrance low. A long delivery with a heavy load can give a different training result.",
       "infobox": [
         [
-          "Type",
-          "Utility"
+          "Training",
+          "Movement on land"
         ],
         [
-          "Trains via",
-          "Running, carrying weight"
+          "Check",
+          "Athletics XP %"
         ],
         [
-          "Reduced by",
-          "Encumbrance"
-        ],
-        [
-          "Priority",
-          "High (early)"
+          "Load",
+          "Compare before and after"
         ]
       ],
+      "sections": [
+        {
+          "h": "Compare the same character",
+          "body": "<p>Pick a familiar stretch of road. With the running icon selected, record the Athletics XP percentage while carrying your normal equipment. Add the supply load and read it again. A lower figure means that the loaded leg gives less Athletics training for otherwise equal movement.</p>"
+        },
+        {
+          "h": "Check capacity before blaming the route",
+          "body": "<p>Base carrying capacity is Strength plus 15. For a recruit with 20 Strength that gives 35. Another with 30 Strength has 45. The same load can therefore affect them differently. Use the displayed encumbrance to compare their actual equipment.</p>"
+        },
+        {
+          "h": "Split the jobs",
+          "body": "<p>If you need a fast scout and a hauler, put the heavy goods on the hauler and keep the scout light. Encumbered movement can train Strength. Before sending the scout on the return trip, check that the movement setting is still on run.</p>"
+        }
+      ],
+      "fieldNote": "Compare the same recruit on the same road first. Different racial training rates can complicate a comparison between recruits.",
       "related": [
         {
-          "href": "/guides/why-running-away-matters",
-          "label": "Why Running Away Matters"
-        },
-        {
           "href": "/skills/strength",
-          "label": "Strength"
+          "label": "Check the hauler’s Strength"
         },
         {
-          "href": "/guides/avoiding-early-death",
-          "label": "Avoiding Early Death"
+          "href": "/guides/trading-routes",
+          "label": "Price a lighter load"
+        },
+        {
+          "href": "/guides/why-running-away-matters",
+          "label": "Plan a retreat"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/athletics",
+          "label": "Athletics",
+          "note": "Land movement, running icon, Athletics XP, encumbrance and race multipliers."
+        },
+        {
+          "url": "https://kenshi.wiki/strength",
+          "label": "Strength",
+          "note": "Base carrying capacity and training under load."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Carrying examples use base capacity only. Check the character panel for the equipped load."
     },
     {
       "id": "strength",

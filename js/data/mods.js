@@ -3,6 +3,49 @@
   const root = typeof window !== 'undefined' ? window : globalThis;
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
+  "modGuide": {
+    "lastUpdated": "2026-12-24",
+    "buildStatus": "Kenshi on PC. Workshop author descriptions and suggested checks. Verify current availability and warnings before installing.",
+    "fieldNote": "Record your save name, enabled mods and their order before making a comparison.",
+    "body": "<h2>What changed on screen?</h2><p>If a price looks stretched after adding Dark UI, keep the same item open for each comparison. The author suggests trying a different resolution. Check the shape of the digits before changing the rest of the mod list.</p><h2>Did a town stay the same?</h2><p>In Universal Wasteland Expansion, the author describes changes in ownership that can follow a leader’s death or capture. Record the town and leader involved. Visiting the town before that event tells you little about what happens afterwards.</p><h2>Are you bringing an old save?</h2><p>Keep a separate copy and check the author’s instructions before loading it. For example, Shidan requires an import when adding Reactive World to an existing game. Check the launcher’s Mods tab and write down which files are enabled.</p><h2>Choose a guide</h2>",
+    "cards": {
+      "essential-mods": "Plan your first comparison with one change.",
+      "qol-mods": "Decide whether to change a menu or the map.",
+      "graphics-mods": "Review graphics changes and performance considerations.",
+      "combat-mods": "Compare approaches to changing combat.",
+      "overhaul-mods": "Check a patch against the overhauls it names.",
+      "base-building-mods": "Check the route upstairs on uneven terrain.",
+      "performance-mods": "Explore performance changes and compatibility.",
+      "difficulty-mods": "Decide which part of a campaign to make harder.",
+      "reactive-world": "Follow the rivals who appear after the Dust King falls.",
+      "genesis": "Compare squad layouts for a large group.",
+      "kaizo": "Plan a rescue in a bandit town.",
+      "universal-wasteland-expansion": "Explore the scope of this overhaul.",
+      "dark-ui": "Compare the same price label at different resolutions."
+    },
+    "sources": [
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1200632417",
+        "label": "Dark UI",
+        "note": "The author’s advice for stretched or illegible text."
+      },
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2142406806",
+        "label": "Universal Wasteland Expansion",
+        "note": "Leader deaths, captures and changes in town ownership."
+      },
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1358096888",
+        "label": "Reactive World",
+        "note": "Import instructions for old saves and the Dust Bandit succession."
+      },
+      {
+        "url": "https://kenshi.wiki/mods",
+        "label": "Mods",
+        "note": "Enabling mods in the Kenshi launcher."
+      }
+    ]
+  },
   "mods": [
     {
       "name": "Essential Mods",

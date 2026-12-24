@@ -470,7 +470,7 @@
       "href": "/regions/leviathan-coast"
     },
     {
-      "title": "The Cannibal Plains",
+      "title": "The Cannibal Plains from the Hidden Forest",
       "sub": "Region",
       "href": "/regions/cannibal-plains"
     },
@@ -495,7 +495,7 @@
       "href": "/regions/black-desert"
     },
     {
-      "title": "The Sonorous Dark",
+      "title": "The Sonorous Dark crossing to the Ashlands",
       "sub": "Region",
       "href": "/regions/sonorous-dark"
     },
@@ -605,7 +605,7 @@
       "href": "/skills/defense"
     },
     {
-      "title": "Toughness",
+      "title": "Toughness and the knockout point",
       "sub": "Skill",
       "href": "/skills/toughness"
     },
@@ -645,7 +645,7 @@
       "href": "/skills/hackers"
     },
     {
-      "title": "Athletics",
+      "title": "Athletics training and heavy packs",
       "sub": "Skill",
       "href": "/skills/athletics"
     },
@@ -730,7 +730,7 @@
       "href": "/weapons/fragment-axe"
     },
     {
-      "title": "Nodachi",
+      "title": "Nodachi or Katana for a second weapon slot?",
       "sub": "Weapon",
       "href": "/weapons/nodachi"
     },
@@ -775,17 +775,17 @@
       "href": "/armor/robotic-limbs"
     },
     {
-      "title": "Greenlanders",
+      "title": "Greenlanders for farming, cooking and research",
       "sub": "Race",
       "href": "/races/greenlanders"
     },
     {
-      "title": "Scorchlanders",
+      "title": "Scorchlanders at the weapon bench",
       "sub": "Race",
       "href": "/races/scorchlanders"
     },
     {
-      "title": "Shek",
+      "title": "Shek recruits and squad food planning",
       "sub": "Race",
       "href": "/races/shek"
     },
@@ -795,7 +795,7 @@
       "href": "/races/hivers"
     },
     {
-      "title": "Skeletons",
+      "title": "Skeletons and repairs away from town",
       "sub": "Race",
       "href": "/races/skeletons"
     },

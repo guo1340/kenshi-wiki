@@ -283,7 +283,8 @@
       </ul>`;
     }
     const directory = route === '/getting-started' ? D.pages['getting-started'] : directoryGuide(route.slice(1));
-    const fieldNote = route === '/tips' ? 'Check which squad member can still move quickly while carrying a friend.' :
+    const fieldNote = route === '/about' ? 'Include the page link, game version and relevant mods when suggesting a correction.' :
+      route === '/tips' ? 'Check which squad member can still move quickly while carrying a friend.' :
       route === '/patches' ? 'Write down the name of the program alongside its version before searching the notes.' :
       directory ? directory.fieldNote : route === '/armor' ? 'Compare the same slot and grade before changing the rest of the outfit.' : route === '/' ? 'Check your starting bounty before planning a trip to Holy Nation territory.' : M.routeInfo(route).entity?.fieldNote;
     const tip = fieldNote || D.survivorTips[Array.from(parseRoute()).reduce((total, char) => total + char.charCodeAt(0), 0) % D.survivorTips.length];
@@ -500,14 +501,14 @@
       armor: 'Start with the problem you saw on the last trip. For a missing arm or leg, go straight to Robotic Limbs. For a hit that got through, check the coverage line for that body part.',
       races: 'Pick a race by the job you plan to train. If two recruits learn that job equally fast, compare their next assignment and the equipment you already own.',
       'base-building': 'If your outpost has stalled, check where supplies are piling up. Start with the last place you saw the missing item.',
-      mods: 'Kenshi has one of the strongest modding communities in survival gaming. These guides cover the mods wanderers reach for — and the load-order traps to avoid.',
+      mods: 'If something changed after you enabled a mod, start with the symptom. A stretched price label and a missing town takeover call for different checks.',
       lore: 'One fragment of dialogue can explain a ruin and still leave a mystery. Here are two ways to check a story against what survives.',
       creatures: 'Watch what happens when a scout falls. A predator may start feeding, a machine may stand nearby and a Fogman may carry your scout away.'
     })[section] || '';
   }
 
   function directoryGuide(section) {
-    return { cities: D.cityGuide, 'base-building': D.outpostGuide, creatures: D.creatureGuide, factions: D.factionGuide, races: D.raceGuide, lore: D.loreGuide, guides: D.survivalGuide }[section];
+    return { cities: D.cityGuide, 'base-building': D.outpostGuide, creatures: D.creatureGuide, factions: D.factionGuide, races: D.raceGuide, lore: D.loreGuide, guides: D.survivalGuide, mods: D.modGuide }[section];
   }
 
   function cardTag(section, e) {
@@ -900,14 +901,14 @@
         title: 'About Kenshi Wiki',
         crumb: 'About',
         body: `
-          <p><strong>Kenshi Wiki</strong> is an unofficial, fan-made survival wiki for players navigating the wasteland of Kenshi. It collects practical guidance on factions, regions, cities, skills, weapons, armor, races, base building, mods, lore and long-term survival strategy.</p>
-          <p>This site is built and maintained as a static community resource. It is not affiliated with, endorsed by, or sponsored by Lo-Fi Games or any rights holder of Kenshi.</p>
-          <h3>Our approach</h3>
-          <p>This wiki is written to sound like advice from wanderers who have actually put in the hours — practical, opinionated, and focused on the long game. Every page leads with what matters, explains why, and names the mistakes that get new players killed.</p>
-          <h3>Content accuracy</h3>
-          <p>Kenshi mechanics, balance and mod behaviour vary by game version and load order. Patch updates and community discoveries can make older pages incomplete. Use the <a href="/contact">Contact page</a> to report corrections.</p>
-          <h3>Advertising</h3>
-          <p>This site may display advertising to help cover hosting, domain and maintenance costs. Ads are placed so they do not block core wiki content.</p>
+          <p>Kenshi Wiki is an unofficial fan guide on GameWikiHub, a personal project. Use the <a href="/guides/">survival guides</a> to plan what to do next or the <a href="/skills/">skill directory</a> to look up a particular skill.</p>
+          <h3>How to read a guide</h3>
+          <p>Look for the conditions behind an answer. For instance, the <a href="/skills/lockpicking/">Lockpicking guide</a> separates a normal attempt from the case of a prisoner trying to get out of a cage. If a number looks different in your game, check which situation the example describes.</p>
+          <p>We use AI to help find source material, draft articles and flag claims for review. A suggested test is a way to check your own game. The <a href="/mods/">mod directory</a> points to author descriptions and suggests comparisons you can run on a separate save.</p>
+          <h3>Report a correction</h3>
+          <p>Use the <a href="/contact/">contact page</a> to report what you saw. Include the page address, your game version, any relevant mods and the result you expected. A screenshot or link to a patch note can help. Leave out private details.</p>
+          <h3>Advertising and privacy</h3>
+          <p>Some guide pages include advertising code. Read our <a href="/privacy-policy/">privacy policy</a> for information about cookies and your choices.</p>
         `
       },
       'privacy-policy': {

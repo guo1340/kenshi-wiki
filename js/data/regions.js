@@ -657,70 +657,80 @@
       ]
     },
     {
-      "id": "cannibal-plains",
       "name": "The Cannibal Plains",
       "danger": "Extreme",
-      "summary": "Forested eastern hills swarming with Cannibals. Cross it and you may not cross back.",
-      "intro": "The Cannibal Plains are not patrolled, not policed and not forgiving. They are simply hungry.",
-      "sections": [
-        {
-          "h": "Environment",
-          "body": "<p>A region of forested hills and plains in the east, green and almost pleasant — which is exactly how it lures travellers in.</p>"
-        },
-        {
-          "h": "Threats",
-          "body": "<p>Cannibal hordes in overwhelming numbers. They patrol constantly and converge on any squad they spot, then carry the downed back to their cooking fires.</p>"
-        },
-        {
-          "h": "Loot & Resources",
-          "body": "<p>Bounties on Cannibal leaders, decent terrain, and a route east — all gated behind the swarm.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Toughness training for strong squads and a path toward the eastern endgame regions.</p>"
-        }
-      ],
-      "warn": "The Cannibal Plains can pull a fresh squad apart through numbers alone. Do not cross until you can out-kill the swarm or out-run it entirely.",
+      "id": "cannibal-plains",
+      "headline": "The Cannibal Plains from the Hidden Forest",
+      "seo": {
+        "title": "The Cannibal Plains from the Hidden Forest | Kenshi Wiki",
+        "description": "Plan a crossing into the Cannibal Plains in northwest Kenshi. Check the two Scout Posts and know where to look for a missing squad member."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If you approach from the Hidden Forest, decide where to regroup before you cross into the Cannibal Plains. Either Scout Post can be a landmark, but only one has Mani.",
+      "summary": "The plains lie in the northwest, with the Hidden Forest and Leviathan Coast among their neighbours. Cannibals can carry unconscious organic characters away from a fight.",
       "infobox": [
         [
-          "Climate",
-          "Forested hills"
+          "Location",
+          "Northwest"
         ],
         [
-          "Main threat",
-          "Cannibal hordes"
+          "Border posts",
+          "Two"
         ],
         [
-          "Region type",
-          "Wilderness"
-        ],
-        [
-          "Resources",
-          "Bounties"
-        ],
-        [
-          "Recommended",
-          "Late game"
+          "Capture risk",
+          "Unconscious organics"
         ]
       ],
+      "sections": [
+        {
+          "h": "Can you resupply at the post?",
+          "body": "<p>The Flotsam Ninjas occupy both posts on the Hidden Forest border. At one of them you may be able to persuade Mani to trade. If the medic is out of kits and you find no Mani, turn back for supplies before you go farther.</p>"
+        },
+        {
+          "h": "What if a patrol follows you?",
+          "body": "<p>The guards may stop a small group of Scrawny Cannibals. Larger groups can overwhelm them. Pick a second meeting point beyond the post in case the entrance itself becomes a fight.</p>"
+        },
+        {
+          "h": "When a recruit disappears",
+          "body": "<p>Look for someone carrying the missing recruit before sending the medic to the spot where they fell. Cannibals take organic captives to camps or villages. Follow the carrier’s direction if you can do so without losing another squad member.</p>"
+        }
+      ],
+      "fieldNote": "Check who can still run and who would have to carry the injured before you commit to the crossing.",
       "related": [
         {
           "href": "/factions/cannibals",
-          "label": "The Cannibals"
+          "label": "Cannibal capture behaviour"
         },
         {
-          "href": "/guides/cannibal-hunter-run",
-          "label": "Cannibal Hunter Run"
+          "href": "/regions/leviathan-coast",
+          "label": "Check the adjoining coast"
         },
         {
-          "href": "/guides/night-travel",
-          "label": "Night Travel Guide"
+          "href": "/skills/athletics",
+          "label": "Compare running loads"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/cannibal-plains",
+          "label": "Cannibal Plains",
+          "note": "Northwest location, neighbours and encounters."
+        },
+        {
+          "url": "https://kenshi.wiki/scout-post",
+          "label": "Scout Post",
+          "note": "Two border posts, Mani and the limits of the guards."
+        },
+        {
+          "url": "https://kenshi.wiki/cannibals",
+          "label": "Cannibals",
+          "note": "Transport of unconscious organic captives."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The danger rating and fallback plan are editorial judgments."
     },
     {
       "id": "skinners-roam",
@@ -1010,70 +1020,85 @@
       ]
     },
     {
-      "id": "sonorous-dark",
       "name": "The Sonorous Dark",
       "danger": "Extreme",
-      "summary": "A perpetually dark, fog-bound region of strange sound and Fogman presence. Few go in; fewer come back.",
-      "intro": "The Sonorous Dark hums. Nobody who has stood in it for long can tell you what makes the sound.",
-      "sections": [
-        {
-          "h": "Environment",
-          "body": "<p>A region locked in permanent darkness and heavy fog, named for the eerie, resonant quality of the air. Visibility is minimal and orientation is hard.</p>"
-        },
-        {
-          "h": "Threats",
-          "body": "<p>Fogmen and other fog-dwellers haunt the region, and the darkness itself favours ambush. Getting lost here is its own danger.</p>"
-        },
-        {
-          "h": "Loot & Resources",
-          "body": "<p>Ruins and lore for those willing to brave the dark, alongside Fog Island-style salvage.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Late-game exploration and atmosphere for squads that have already conquered the Fog Islands.</p>"
-        }
-      ],
-      "warn": "Permanent darkness and fog make navigation treacherous. Travel the Sonorous Dark only with a strong, self-sufficient squad.",
+      "id": "sonorous-dark",
+      "headline": "The Sonorous Dark crossing to the Ashlands",
+      "seo": {
+        "title": "The Sonorous Dark crossing to the Ashlands | Kenshi Wiki",
+        "description": "Prepare for acid rain and Skin Bandit patrols in Sonorous Dark, then check gas protection separately before entering the Ashlands."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Pack acid rain protection for the humans in your squad before you cross Sonorous Dark. Keep someone close enough to help if a patrol knocks a traveller out.",
+      "summary": "Sonorous Dark borders the Ashlands. Skin Bandits can take unconscious organic captives away, so a lone scout who goes down can leave the rescue party chasing a moving target.",
       "infobox": [
         [
-          "Climate",
-          "Permanent dark, fog"
+          "Weather",
+          "Acid rain"
         ],
         [
-          "Main threat",
-          "Fogmen"
+          "Landmark",
+          "Skinhouse HQ"
         ],
         [
-          "Region type",
-          "Hazard zone"
-        ],
-        [
-          "Resources",
-          "Ruins, lore"
-        ],
-        [
-          "Recommended",
-          "Endgame"
+          "Next hazard",
+          "Ashlands gas"
         ]
       ],
+      "sections": [
+        {
+          "h": "Check a mixed squad",
+          "body": "<p>Suppose a Skeleton and a human are travelling together. The Skeleton can stand in acid rain without protective clothing. Check the human’s gear and pick somewhere to shelter. A tent or building can keep the rain off. Rain protection does not cover a swim in acid.</p>"
+        },
+        {
+          "h": "If a patrol cuts across the route",
+          "body": "<p>Skin Bandit patrols are listed while Savant is alive. Watch the route around Skinhouse HQ and keep the slower member in sight. If someone falls, check for a carrier before sending the rest of the group into the open. Iron Spiders also roam the region.</p>"
+        },
+        {
+          "h": "Before the Ashlands",
+          "body": "<p>Pause at the crossing and check for gas protection on each vulnerable traveller. Poison gas clouds in the Ashlands pose a separate problem. A Fog Mask is one option. If your human only has rain gear, stop and check the gas rating before going farther.</p>"
+        }
+      ],
+      "fieldNote": "Compare protection for each traveller. The member who can walk through acid rain may be a poor guide to what the rest of the squad needs.",
       "related": [
         {
-          "href": "/regions/fog-islands",
-          "label": "Fog Islands"
+          "href": "/regions/ashlands",
+          "label": "Plan for gas and patrols"
         },
         {
-          "href": "/factions/fogmen",
-          "label": "The Fogmen"
+          "href": "/weapons/nodachi",
+          "label": "Identify Savant’s sword"
         },
         {
-          "href": "/guides/night-travel",
-          "label": "Night Travel Guide"
+          "href": "/races/skeletons",
+          "label": "Check a Skeleton’s repair supplies"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/sonorous-dark",
+          "label": "Sonorous Dark",
+          "note": "Borders, Skinhouse HQ, Iron Spiders and the Savant condition."
+        },
+        {
+          "url": "https://kenshi.wiki/skin-bandits",
+          "label": "Skin Bandits",
+          "note": "Capture of unconscious organic characters."
+        },
+        {
+          "url": "https://kenshi.wiki/weather-effects",
+          "label": "Weather Effects",
+          "note": "Acid rain locations, shelter and limits of clothing."
+        },
+        {
+          "url": "https://kenshi.wiki/ashlands",
+          "label": "Ashlands",
+          "note": "Gas clouds and Fog Masks."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Danger and travel advice are editorial. Patrols depend on world state."
     }
   ]
 });

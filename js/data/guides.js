@@ -1135,48 +1135,61 @@
       "buildStatus": "Unmodded Kenshi on PC. Prices and available funds in the examples are hypothetical."
     },
     {
-      "id": "trading-routes",
-      "category": "economy",
-      "difficulty": "Intermediate",
       "title": "Trading Routes",
-      "tagline": "Trade is just knowing two prices and owning the legs to walk between them.",
-      "summary": "Buy goods cheap where they are produced, sell dear where they are scarce, and run a steady circuit between towns.",
+      "difficulty": "Intermediate",
+      "category": "economy",
+      "id": "trading-routes",
+      "headline": "Trading Routes",
+      "seo": {
+        "title": "Trading Routes | Kenshi Wiki",
+        "description": "Check whether a Kenshi trade route pays for the return journey. Compare local offers and calculate the break-even price before moving a full load."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "The same good can have different prices across towns, and some places have extra modifiers for particular goods. Compare your actual purchase price with the offer you receive for selling.",
       "sections": [
         {
-          "h": "How Trade Profit Works",
-          "body": "<p>Goods are cheap near where they are produced and expensive where they are scarce. A trading route buys low at the source and sells high at the destination.</p>"
+          "h": "Price the whole trip",
+          "body": "<p>Multiply the number of units by the difference between the sale and purchase prices. Subtract any extra costs of getting there and back. Include food you buy for this trip and leave out expenses you would have paid anyway.</p>"
         },
         {
-          "h": "Building A Route",
-          "body": "<p>Identify a pair or loop of towns with a real price gap on some good, then run a regular circuit. A pack animal multiplies how much profit each trip carries.</p>"
+          "h": "Would you load the pack?",
+          "body": "<p>Suppose you can buy 10 units at 120 Cats each and sell them for 150 each. That costs 1,200 and brings back 1,500. If you allow 80 Cats for the round trip, you keep 220. These are example offers, so check your towns before committing.</p>"
         },
         {
-          "h": "What To Trade",
-          "body": "<p>Look for goods with a wide regional price gap. Specialised regional products and processed goods tend to move better than raw bulk ore.</p>"
+          "h": "Find the lowest acceptable offer",
+          "body": "<p>Spread the 80 Cats across 10 units. The extra 8 per unit puts the break-even price at 128 Cats. At 127 you lose 10 on the trip. If you can only carry five units, the same journey costs 16 per unit and the break-even price rises to 136.</p>"
         },
         {
-          "h": "Risks",
-          "body": "<p>Trade routes cross open country — bandits, predators and faction patrols all threaten a loaded caravan. Guard your traders or keep routes short and safe.</p>"
+          "h": "When the second trip disappoints",
+          "body": "<p>Check the quantity you actually sold, the offer at that shop and whether the goods are marked stolen. Stolen items can fetch less. If the deal depends on a return cargo, price that leg separately before setting off.</p>"
         }
       ],
+      "fieldNote": "Write down both offers and the number of units that fit. A profitable unit price can still leave you short on a small load.",
       "related": [
         {
-          "href": "/factions/traders-guild",
-          "label": "Traders Guild"
+          "href": "/skills/athletics",
+          "label": "Check the cost of carrying a heavy pack"
         },
         {
-          "href": "/factions/nomads",
-          "label": "The Nomads"
+          "href": "/factions/traders-guild",
+          "label": "Budget for Traders Guild membership"
         },
         {
           "href": "/guides/base-economy",
-          "label": "Base Economy"
+          "label": "Compare production at home"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/trade-goods",
+          "label": "Trade Goods",
+          "note": "Town price variation, local modifiers and the distinction between ordinary and stolen goods."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. All prices and costs in the example are hypothetical. No fixed town pair is assumed.",
+      "tagline": "Take a small sample of an ordinary, legally owned trade good to the destination. Write down what a trader there will pay you for one unit."
     },
     {
       "id": "hashish-trading",
@@ -1688,94 +1701,143 @@
       ]
     },
     {
-      "id": "training-safely",
-      "category": "combat",
-      "difficulty": "Beginner",
       "title": "Training Safely",
-      "tagline": "The wasteland will train your squad for free. The trick is surviving the lesson.",
-      "summary": "Use town guards, training dummies, captivity and controlled fights to build stats without losing characters.",
+      "difficulty": "Beginner",
+      "category": "combat",
+      "id": "training-safely",
+      "headline": "Training Safely",
+      "seo": {
+        "title": "Training Safely | Kenshi Wiki",
+        "description": "Choose a Kenshi training dummy by Melee Attack level, avoid hostile reactions in NPC buildings and check why practice has stopped."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "A Mark I dummy can take the skill to 5, a Mark II to 10 and a Mark III to 15. A recruit who has reached the limit needs a different training option.",
       "sections": [
         {
-          "h": "Guard-Assisted Training",
-          "body": "<p>Lead enemies to town guards and fight alongside them. Your characters gain combat XP while the guards ensure the fight stays survivable.</p>"
+          "h": "Who gets the better dummy?",
+          "body": "<p>You have one Mark I and one Mark II. One recruit has Melee Attack 3 and the other has 6. Give the Mark I to the first recruit, who has two levels left before the cap. The second recruit is already past that limit but has four levels available on the Mark II.</p>"
         },
         {
-          "h": "Training Equipment",
-          "body": "<p>Training dummies and similar base equipment build combat skills safely, with no risk. Slow, but ideal for early characters who cannot yet fight.</p>"
+          "h": "If you have no equipment yet",
+          "body": "<p>Research Simple Training Dummies and set aside four Iron Plates for the first indoor dummy. If all your recruits already have Melee Attack 5 or higher, that first model will not raise the skill further.</p>"
         },
         {
-          "h": "Controlled Fights",
-          "body": "<p>Pick fights you can win against enemies slightly above your level, near a fallback. Losing carefully trains Toughness; winning trains everything else.</p>"
+          "h": "If you find a dummy in town",
+          "body": "<p>Some police stations have training equipment. An occupant can warn you to stop and become hostile if you keep using it. Leave when challenged. A quiet room does not tell you whether you have permission.</p>"
         },
         {
-          "h": "Captivity As Training",
-          "body": "<p>Enslavement forces labour and hardship that train Strength, Athletics and Toughness. A planned stint as a slave is a legitimate training strategy.</p>"
+          "h": "If the wrong number is changing",
+          "body": "<p>Watch Melee Attack, then check the dummy’s tier. For Toughness, read the separate guide to playing dead before taking any risks in a fight.</p>"
         }
       ],
+      "fieldNote": "At the exact training limit, give the equipment to a less experienced recruit.",
       "related": [
         {
-          "href": "/skills/toughness",
-          "label": "Toughness"
+          "href": "/skills/attack",
+          "label": "Read the Melee Attack stat"
         },
         {
           "href": "/guides/toughness-training",
-          "label": "Toughness Training"
+          "label": "Recognise a chance to train Toughness"
         },
         {
-          "href": "/cities/squin",
-          "label": "Squin"
+          "href": "/skills/toughness",
+          "label": "Check the knockout threshold"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides",
-        "redditCommunity"
-      ]
-    },
-    {
-      "id": "toughness-training",
-      "category": "combat",
-      "difficulty": "Intermediate",
-      "title": "Toughness Training",
-      "tagline": "Toughness is the one stat you cannot train by winning. You have to be willing to lose.",
-      "summary": "Build Toughness by surviving defeats — get downed in survivable conditions, recover, and repeat until your squad stops dying.",
-      "sections": [
         {
-          "h": "Why Toughness Is Special",
-          "body": "<p>Toughness rises when a character takes damage and survives. Winning fights cleanly barely trains it — you have to be hit, and hit hard.</p>"
+          "url": "https://kenshi.wiki/training-dummy",
+          "label": "Training Dummy",
+          "note": "Research, first model cost, equipment limits and NPC warnings."
         },
         {
-          "h": "Safe Defeat",
-          "body": "<p>Get characters downed where they will not be killed or carried off — near town guards, who drive enemies away once your character falls. Then heal and repeat.</p>"
+          "url": "https://kenshi.wiki/melee-attack",
+          "label": "Melee Attack",
+          "note": "Skill trained and the three caps."
         },
         {
-          "h": "The Slavery Route",
-          "body": "<p>Captivity reliably trains Toughness through hardship and beatings. Many players treat a stint of enslavement as deliberate Toughness training.</p>"
-        },
-        {
-          "h": "Why It Pays Off",
-          "body": "<p>A high-Toughness squad gets back up instead of dying, keeps limbs, and turns every lost fight into progress. It is the stat that makes Kenshi's \"fail forward\" loop work.</p>"
+          "url": "https://kenshi.wiki/toughness",
+          "label": "Toughness",
+          "note": "Getting up from playing dead."
         }
       ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Examples use current skill levels and the listed dummy caps. No training time is assumed.",
+      "tagline": "For early Melee Attack practice, use a training dummy you own. Check the recruit’s current Melee Attack before you assign a turn."
+    },
+    {
+      "title": "Toughness Training",
+      "difficulty": "Intermediate",
+      "category": "combat",
+      "id": "toughness-training",
+      "headline": "Toughness Training",
+      "seo": {
+        "title": "Toughness Training | Kenshi Wiki",
+        "description": "Decide when to stand up from playing dead for Toughness experience and when to wait for help in Kenshi."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "A character in a recovery coma cannot take that opportunity. Look at the status before you issue a move order or send someone into danger.",
+      "sections": [
+        {
+          "h": "Before the fight",
+          "body": "<p>Leave a medic with a first aid kit away from the fighting when you train a human recruit. Pick a place for the pair to meet afterwards. If the recruit falls beside an enemy who takes prisoners, getting them out takes priority over another training attempt.</p>"
+        },
+        {
+          "h": "When the squad goes down",
+          "body": "<p>Survivors may play dead while enemies are nearby. Suppose your recruit is playing dead and the bandits are walking away. If a second group is still crossing the retreat path, let both groups pass. If the way out is clear and you accept the risk of renewed combat, order the recruit to move while still playing dead.</p>"
+        },
+        {
+          "h": "When the timer runs out",
+          "body": "<p>Check the head, chest and stomach. If one fell below the character’s KO point, the fighter needs all three back above zero to leave a recovery coma. A move order cannot shorten that wait. Bring help when the approach is clear.</p>"
+        },
+        {
+          "h": "What to count as progress",
+          "body": "<p>Compare Toughness before the encounter and after recovery. Taking damage can also raise the stat. If you took hits and got up in the same fight, that comparison cannot tell you how much experience came from standing up alone.</p>"
+        }
+      ],
+      "fieldNote": "A fighter who can choose to get up and one who must recover need different plans.",
       "related": [
         {
           "href": "/skills/toughness",
-          "label": "Toughness"
+          "label": "Calculate a fighter’s KO point"
         },
         {
           "href": "/guides/training-safely",
-          "label": "Training Safely"
+          "label": "Start Melee Attack practice indoors"
         },
         {
           "href": "/guides/injury-recovery",
-          "label": "Injury Recovery Guide"
+          "label": "Plan the recovery"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/toughness",
+          "label": "Toughness",
+          "note": "Playing dead, giving an order and other sources of experience."
+        },
+        {
+          "url": "https://kenshi.wiki/damage",
+          "label": "Damage",
+          "note": "Vital body parts and recovery coma conditions."
+        },
+        {
+          "url": "https://kenshi.wiki/medical-items",
+          "label": "Medical Items",
+          "note": "First aid for human recruits."
+        },
+        {
+          "url": "https://kenshi.wiki/cannibals",
+          "label": "Cannibals",
+          "note": "An example of enemies who carry away unconscious recruits."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The retreat is an example. A standing order can expose the fighter to attack.",
+      "tagline": "If your fighter is playing dead, giving an order to get up can train Toughness. First check whether the fighter is conscious and how far the nearest enemy has moved."
     },
     {
       "id": "heavy-armor-guide",
@@ -1984,49 +2046,61 @@
       ]
     },
     {
-      "id": "endgame-city-building",
-      "category": "base",
-      "difficulty": "Advanced",
       "title": "Endgame City Building",
-      "tagline": "By the endgame your base stops being a shelter and starts being a statement.",
-      "summary": "Scale a settled base into a self-sufficient city with full production, strong defences and a large trained population.",
+      "difficulty": "Advanced",
+      "category": "base",
+      "id": "endgame-city-building",
+      "headline": "Endgame City Building",
+      "seo": {
+        "title": "Endgame City Building | Kenshi Wiki",
+        "description": "Use the Factions event list, a staffing plan and a supply calculation to decide whether your Kenshi outpost is ready for another production line."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "You can keep buying a scarce input if making it locally would take your only spare worker. Test the settlement through a busy shift before expanding it.",
       "sections": [
         {
-          "h": "From Base To City",
-          "body": "<p>An endgame base is a city — full production chains, large-scale farming, deep defences and a population of trained characters who run it all.</p>"
+          "h": "Read the event timers",
+          "body": "<p>The right side of the Factions window lists scheduled visits and can show time left on a bodyguard job. Several visits can appear together. Suppose a contract ends in two hours and the next visit starts in three. Plan for an hour without that contract before the visit even starts.</p>"
         },
         {
-          "h": "Self-Sufficiency",
-          "body": "<p>A true city produces its own food, power, gear and income, needing nothing from the outside world. Every chain is closed and stocked.</p>"
+          "h": "Cover the gate without closing the kitchen",
+          "body": "<p>For a ten-person example, assign three to the gate, two to food, two to materials, one to medical work and one to hauling. That leaves one spare. Try moving the hauler to the gate. If the spare has to take over deliveries, a new full-time smith would leave no cover for that change.</p>"
         },
         {
-          "h": "Defence At Scale",
-          "body": "<p>Large cities draw the heaviest raids. Extensive walls, many turrets and a strong standing garrison are required, not optional.</p>"
+          "h": "Decide what to buy",
+          "body": "<p>Suppose the workshop needs 12 plates each shift and the settlement makes eight. Over three shifts you need 36 and make 24. Set aside 12 plates before you start, assuming they arrive in time and no other job uses them. Compare that purchase with the cost of moving someone off food duty.</p>"
         },
         {
-          "h": "The Payoff",
-          "body": "<p>An endgame city is the closest Kenshi has to a victory condition — a permanent mark on an indifferent world, built and held by a squad that started with nothing.</p>"
+          "h": "When the raids change",
+          "body": "<p>Check faction range, earlier encounters and the town raid frequency and size settings. A wealthier base alone does not determine raid size. The Shek Tribute Round has its own base-level condition, so check which event you are facing before redesigning the gate.</p>"
         }
       ],
+      "fieldNote": "Write a replacement name beside each job. If the same worker covers every absence, test two absences together.",
       "related": [
         {
-          "href": "/base-building/multi-base-strategy",
-          "label": "Multi-Base Strategy"
+          "href": "/guides/defending-against-raids",
+          "label": "Review the gate plan"
         },
         {
           "href": "/base-building/automated-production",
-          "label": "Automated Production"
+          "label": "Trace a supply interruption"
         },
         {
-          "href": "/guides/defending-against-raids",
-          "label": "Defending Against Raids"
+          "href": "/base-building/multi-base-strategy",
+          "label": "Consider a second settlement"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/events",
+          "label": "Events",
+          "note": "Factions window, bodyguard timers, visits, faction conditions and town raid settings."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Staffing levels, timers and production figures are planning examples. They are not building requirements.",
+      "tagline": "Before you add a workshop, check which jobs would stop if everyone at the gate left their usual posts. Then open the Factions window and read the upcoming visits."
     },
     {
       "id": "best-squad-roles",
