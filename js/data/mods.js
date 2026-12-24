@@ -382,74 +382,73 @@
       "buildStatus": "Kenshi on PC. Mod author descriptions only. The example does not certify compatibility with a current build."
     },
     {
-      "id": "base-building-mods",
       "name": "Base Building Mods",
-      "summary": "Mods that expand and smooth base construction — more buildings, better placement, deeper production.",
-      "intro": "Base building is one of Kenshi's deepest systems and one of its fiddliest. These mods keep the depth and lose the fiddle.",
-      "sections": [
-        {
-          "h": "What This Covers",
-          "body": "<p>Base-building mods add new structures, improve placement and snapping, expand production chains, and refine the construction interface.</p>"
-        },
-        {
-          "h": "Compatibility",
-          "body": "<p>Building mods that add structures are usually safe; those that rework production can conflict with overhauls. Check notes before mixing.</p>"
-        },
-        {
-          "h": "Beginner Friendliness",
-          "body": "<p>Placement and interface improvements are beginner-friendly. Mods that add complex new production chains are better saved for experienced builders.</p>"
-        }
-      ],
-      "modList": [
-        {
-          "name": "Better building placement mods",
-          "why": "Easier, more forgiving structure placement and snapping."
-        },
-        {
-          "name": "More buildings / furniture packs",
-          "why": "Expands the structures and decorations available."
-        },
-        {
-          "name": "Expanded production mods",
-          "why": "Adds new crafting and production options for self-sufficiency."
-        }
-      ],
+      "id": "base-building-mods",
+      "headline": "Base Building Mods for slopes in Kenshi",
+      "seo": {
+        "title": "Base Building Mods for slopes in Kenshi | Kenshi Wiki",
+        "description": "Use Slopeless as a placement example. Check the foundation, doorway and upper floor before committing an outpost to a hillside."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "A building can fit on the hillside and still have a bad route upstairs. With Slopeless, test one structure before laying out the rest of the settlement.",
+      "summary": "The mod relaxes slope limits and lets you adjust building height while the foundation still supports the structure. The author also reports problems when balconies intersect the hillside.",
       "infobox": [
         [
-          "Category",
-          "Base building"
+          "Example",
+          "Slopeless"
         ],
         [
-          "Risk",
-          "Low–medium"
+          "Placement",
+          "Uneven terrain"
         ],
         [
-          "Adds",
-          "Structures, production"
-        ],
-        [
-          "Beginner",
-          "Mostly safe"
+          "Watch for",
+          "Buried balconies"
         ]
       ],
+      "sections": [
+        {
+          "h": "Choose a test site",
+          "body": "<p>On a separate save, try a slope with a clear approach from the road. Put the entrance on the open side. Leave enough space to walk around the building so you can compare a direct approach with a trip from behind the hill.</p>"
+        },
+        {
+          "h": "If the preview still tilts",
+          "body": "<p>The author says a building can still follow the slope. Hold the slope adjustment key to level it. The Workshop page lists the right bracket key as the default. Check your bindings if the preview does not change.</p>"
+        },
+        {
+          "h": "Walk the route upstairs",
+          "body": "<p>Once the test structure is built, send a character from the road through the door and upstairs, then back out. Watch the balcony. The author reports that an upper floor embedded in the hill can move a character onto the ground above and disrupt pathfinding. Move the planned footprint farther out before repeating the test.</p>"
+        },
+        {
+          "h": "Check the edition",
+          "body": "<p>The Workshop author describes a bug fix in the Nexus edition that could not be pushed to Steam. Record which copy you tried. If your gate menu shows two versions, the same notes say the extra Single Mode entry became redundant after an update.</p>"
+        }
+      ],
+      "fieldNote": "Photograph the hill from the side before committing to the site. A top view can hide the point where a balcony enters the ground.",
       "related": [
         {
           "href": "/base-building/best-base-locations",
-          "label": "Best Base Locations"
+          "label": "Compare outpost locations"
         },
         {
-          "href": "/mods/qol-mods",
-          "label": "QoL Mods"
+          "href": "/mods/kaizo",
+          "label": "Buying an existing building in Kaizo"
         },
         {
           "href": "/base-building/automated-production",
-          "label": "Automated Production"
+          "label": "Plan work routes after placement"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1740462542",
+          "label": "Slopeless",
+          "note": "Placement limits, adjustment key, gate entries, version note and balcony pathfinding issue."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Kenshi on PC. Mod author descriptions only. Workshop description only. The route is a proposed test. Check the listing for current availability."
     },
     {
       "id": "performance-mods",
@@ -745,64 +744,78 @@
       "buildStatus": "Kenshi on PC. Mod author descriptions only. Other mods can change the effective limits. Check Workshop notices for your installation."
     },
     {
-      "id": "kaizo",
       "name": "Kaizo",
-      "summary": "An overhaul focused on a coherent, expanded and more challenging wasteland.",
-      "intro": "Kaizo rebuilds Kenshi with an eye for consistency — a wasteland that expands without losing its grim logic.",
-      "sections": [
-        {
-          "h": "What It Changes",
-          "body": "<p>Kaizo is a large overhaul that expands content and rebalances the world with an emphasis on coherence and a measured increase in challenge.</p>"
-        },
-        {
-          "h": "Compatibility",
-          "body": "<p>Like other overhauls, Kaizo is a dominant mod. Run it alone among overhauls, load it low, and use only compatible small additions.</p>"
-        },
-        {
-          "h": "Performance",
-          "body": "<p>Expanded content adds engine load; pair with performance mods for stability over a long campaign.</p>"
-        },
-        {
-          "h": "Beginner Friendliness",
-          "body": "<p>Best for players who have completed a vanilla run and want a deeper, harder world.</p>"
-        }
-      ],
+      "id": "kaizo",
+      "headline": "Kenshi Kaizo and the risk of a town fight",
+      "seo": {
+        "title": "Kenshi Kaizo and the risk of a town fight | Kenshi Wiki",
+        "description": "Plan a rescue in a bandit town, check property after a change of control and prepare an old save for Kenshi Kaizo."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If a scout falls in a bandit town, send the rest of the squad somewhere safe before you plan a rescue. Kaizo lets bandits there take an unconscious visitor captive.",
+      "summary": "The author describes changes to how characters react to injuries, hunger and defeat. Those changes can matter before you notice anything different on the map.",
       "infobox": [
         [
           "Type",
-          "Major overhaul"
+          "Overhaul"
         ],
         [
-          "Focus",
-          "Coherence, challenge"
+          "Old save",
+          "Import required"
         ],
         [
-          "Load order",
-          "Low / dominant"
-        ],
-        [
-          "Beginner",
-          "Not recommended"
+          "Encounter",
+          "Bandit town"
         ]
       ],
+      "sections": [
+        {
+          "h": "Before a fight",
+          "body": "<p>Hungry Bandits may ask for food more often before they attack. Pause to read the demand. If your goal is to pass through with a wounded companion, decide in advance how much food you can spare. A demand is no guarantee of safe passage.</p>"
+        },
+        {
+          "h": "When a scout goes down",
+          "body": "<p>Imagine your scout is inside the town and a medic is waiting outside. Check whether the scout is still where they fell. The author describes both kidnapping in bandit towns and more frequent looting of unconscious opponents. Locate the scout and check what supplies remain before exposing the medic.</p>"
+        },
+        {
+          "h": "Buying a building later",
+          "body": "<p>Kaizo makes more buildings available to buy. Some purchases depend on the state of the world. If you return after a faction change, inspect the property again before spending your building budget elsewhere. For a new outpost on a slope, the placement problem is different. See the Slopeless example below.</p>"
+        },
+        {
+          "h": "Bringing an old squad",
+          "body": "<p>The author requires an import for old saves. Keep a copy with the original mod list. Check any patch against the exact overhauls it names. An import requirement alone tells you nothing about whether two overhauls can run together.</p>"
+        }
+      ],
+      "fieldNote": "For a rescue, write down where the scout fell, where they are now and who still carries medical supplies.",
       "related": [
         {
+          "href": "/mods/base-building-mods",
+          "label": "Placing a new building with Slopeless"
+        },
+        {
           "href": "/mods/overhaul-mods",
-          "label": "Overhaul Mods"
+          "label": "Check the UWE and Kaizo patch"
         },
         {
-          "href": "/mods/genesis",
-          "label": "Genesis"
-        },
-        {
-          "href": "/mods/difficulty-mods",
-          "label": "Difficulty Mods"
+          "href": "/guides/reactive-world-mod",
+          "label": "Compare setup for a separate Reactive World campaign"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1880985984",
+          "label": "Kenshi Kaizo",
+          "note": "Old saves, Hungry Bandits, kidnapping, looting and property changes."
+        },
+        {
+          "url": "https://kenshi.wiki/why-load-order-matters-and-other-faq-about-using-mods",
+          "label": "Mod load order",
+          "note": "Later changes to a shared value win. A patch follows its parent mods."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Kenshi on PC. Mod author descriptions only. The encounter is a planning example. No measured probabilities or compatibility claims."
     },
     {
       "id": "universal-wasteland-expansion",
@@ -865,64 +878,74 @@
       ]
     },
     {
-      "id": "dark-ui",
       "name": "Dark UI",
-      "summary": "The near-universal interface mod — a darker, cleaner, more readable Kenshi UI.",
-      "intro": "Dark UI is so widely installed that many players forget it is a mod at all.",
-      "sections": [
-        {
-          "h": "What It Changes",
-          "body": "<p>Dark UI replaces Kenshi's interface theme with a darker, higher-contrast, more readable design. It changes no gameplay — purely presentation.</p>"
-        },
-        {
-          "h": "Why It Is So Common",
-          "body": "<p>The vanilla UI can be hard to read for long sessions. Dark UI's clarity makes it one of the first installs for a huge share of the community.</p>"
-        },
-        {
-          "h": "Compatibility",
-          "body": "<p>As a pure interface mod, Dark UI is compatible with almost everything. Load it high in the order.</p>"
-        },
-        {
-          "h": "Beginner Friendliness",
-          "body": "<p>Completely beginner-safe — it improves readability without altering balance or content.</p>"
-        }
-      ],
+      "id": "dark-ui",
+      "headline": "Dark UI text looks stretched in Kenshi",
+      "seo": {
+        "title": "Dark UI text looks stretched in Kenshi | Kenshi Wiki",
+        "description": "Troubleshoot stretched inventory labels with the Dark UI author’s recommended display mode and a repeatable comparison at your own resolution."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Start with the same inventory open each time. If the letters look wider than usual or a price is hard to read, check the display settings before changing the rest of your mod list.",
+      "summary": "The author recommends a borderless window at 1920 × 1080 and suggests trying a different resolution for stretched or illegible text. Treat that size as a starting point if your display supports it.",
       "infobox": [
         [
-          "Type",
-          "Interface mod"
+          "Change",
+          "Darker interface"
         ],
         [
-          "Changes",
-          "UI theme only"
+          "Suggested size",
+          "1920 × 1080"
         ],
         [
-          "Risk",
-          "None"
-        ],
-        [
-          "Beginner",
-          "Recommended"
+          "Window",
+          "Borderless"
         ]
       ],
+      "sections": [
+        {
+          "h": "Pick a label you can compare",
+          "body": "<p>Choose an item with a long name and a visible price. Take a screenshot at your current resolution and note the window mode. Look at the shape of the letters, whether the name fits, and how easy it is to tell the digits apart.</p>"
+        },
+        {
+          "h": "Change one setting at a time",
+          "body": "<p>If you normally play full screen, try borderless at the same resolution first. Then try the author’s suggested resolution if available. Return to the same item after each change. Keep the rest of the interface mods unchanged during this comparison.</p>"
+        },
+        {
+          "h": "Separate contrast from stretching",
+          "body": "<p>Suppose the darker panel makes the price stand out but the digits still look squashed. Keep the theme fixed and try another supported resolution. If that makes the price readable, save both settings alongside the screenshot.</p>"
+        },
+        {
+          "h": "If the label still fails",
+          "body": "<p>For a separate check, use the launcher’s Mods tab to compare the same screen with Dark UI disabled on a test setup. Restore your original settings afterwards. If both views have the same problem, include both screenshots and the window settings in any report.</p>"
+        }
+      ],
+      "fieldNote": "Compare each screenshot at its original size. A resized preview can make a clear label look blurry.",
       "related": [
         {
-          "href": "/mods/essential-mods",
-          "label": "Essential Mods"
-        },
-        {
           "href": "/mods/qol-mods",
-          "label": "QoL Mods"
+          "label": "Choose between a menu and a map change"
         },
         {
-          "href": "/mods/performance-mods",
-          "label": "Performance Mods"
+          "href": "/mods/essential-mods",
+          "label": "Test one change at a time"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1200632417",
+          "label": "Dark UI",
+          "note": "Author’s suggested resolution, window mode and known display issue."
+        },
+        {
+          "url": "https://kenshi.wiki/mods",
+          "label": "Kenshi launcher",
+          "note": "Where to enable mods and arrange the list."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Kenshi on PC. Mod author descriptions only. Display comparison only. Check Workshop warnings. No universal resolution or compatibility guarantee."
     }
   ]
 });

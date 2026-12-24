@@ -927,7 +927,7 @@
       "href": "/mods/overhaul-mods"
     },
     {
-      "title": "Base Building Mods",
+      "title": "Base Building Mods for slopes in Kenshi",
       "sub": "Mod",
       "href": "/mods/base-building-mods"
     },
@@ -952,7 +952,7 @@
       "href": "/mods/genesis"
     },
     {
-      "title": "Kaizo",
+      "title": "Kenshi Kaizo and the risk of a town fight",
       "sub": "Mod",
       "href": "/mods/kaizo"
     },
@@ -962,7 +962,7 @@
       "href": "/mods/universal-wasteland-expansion"
     },
     {
-      "title": "Dark UI",
+      "title": "Dark UI text looks stretched in Kenshi",
       "sub": "Mod",
       "href": "/mods/dark-ui"
     },

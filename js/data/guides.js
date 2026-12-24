@@ -2748,49 +2748,66 @@
       "buildStatus": "Unmodded Kenshi on PC. Food counts and squad limits are examples for this challenge."
     },
     {
-      "id": "reactive-world-mod",
-      "category": "advanced",
-      "difficulty": "Intermediate",
       "title": "Reactive World Guide",
-      "tagline": "Vanilla Kenshi has a living world. Reactive World makes it a world that lives because of you.",
-      "summary": "Install and play with the Reactive World mod for a wasteland whose towns and factions visibly respond to your actions.",
+      "difficulty": "Intermediate",
+      "category": "advanced",
+      "id": "reactive-world-mod",
+      "headline": "Reactive World Guide",
+      "seo": {
+        "title": "Reactive World Guide | Kenshi Wiki",
+        "description": "Set up a separate Reactive World campaign in Kenshi, check the author’s conflict list and decide which optional downloads to skip before import."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "Keep the original campaign and a copy of its mod list together. Use a separate save for the import so that you can return to the original setup.",
       "sections": [
         {
-          "h": "What It Adds",
-          "body": "<p>Reactive World expands Kenshi's dynamic systems so factions, town control and the map respond far more dramatically to player actions and faction wars.</p>"
+          "h": "Check the list before you import",
+          "body": "<p>Suppose the current save uses Genesis. Moving Reactive World below Genesis would still leave both enabled. Keep that save with its original list and start a separate campaign for Reactive World. Apply the same precaution to Living World.</p>"
         },
         {
-          "h": "Installing It",
-          "body": "<p>Reactive World touches town and faction data. Load it carefully, check for overhaul compatibility patches, and avoid stacking it with conflicting world-state mods.</p>"
+          "h": "Sort out the optional files",
+          "body": "<p>The author recommends Kenshi Extension Plugin for world state bugs but does not require it. Unique Settlement Placements is already built into Reactive World. If you only wanted it for this mod, skip the separate download.</p>"
         },
         {
-          "h": "Playing With It",
-          "body": "<p>With Reactive World, clearing leaders, supporting factions and triggering wars produce visible consequences in the towns themselves — the world remembers what you did.</p>"
+          "h": "Enable the mod in the launcher",
+          "body": "<p>In the Kenshi launcher, use the Mods tab to enable Reactive World. Shidan recommends placing it near the bottom so it loads late. Check for Workshop warnings before you proceed. For an existing game, the author requires an import when you add the mod.</p>"
         },
         {
-          "h": "Is It For You",
-          "body": "<p>If Kenshi's living, indifferent world is what draws you, Reactive World deepens exactly that. It is one of the most beloved mods in the scene.</p>"
+          "h": "Record a baseline",
+          "body": "<p>On the imported copy, visit a Waystation and find the world state checker. Record the state you intend to change before acting on a faction leader. If the result later surprises you, compare the two checks. The Dust King example below shows why a single victory can leave rivals in the field.</p>"
         }
       ],
+      "fieldNote": "Keep the save name, enabled mods and order together. That makes a later comparison possible even if you switch campaigns.",
       "related": [
         {
           "href": "/mods/reactive-world",
-          "label": "Reactive World"
+          "label": "Follow the Dust King succession"
+        },
+        {
+          "href": "/mods/genesis",
+          "label": "Check what Genesis includes"
         },
         {
           "href": "/mods/overhaul-mods",
-          "label": "Overhaul Mods"
-        },
-        {
-          "href": "/mods/essential-mods",
-          "label": "Essential Mods"
+          "label": "Read a patch requirement list"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity",
-        "steamGuides"
-      ]
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1358096888",
+          "label": "Reactive World",
+          "note": "Shidan’s description of world states, imports, placement and incompatible mods."
+        },
+        {
+          "url": "https://kenshi.wiki/mods",
+          "label": "Kenshi launcher",
+          "note": "Where to enable mods and arrange the list."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Kenshi on PC. Mod author descriptions only. Setup decisions follow Shidan’s Workshop description. Check current availability and warnings. No installation test.",
+      "tagline": "Before loading an old campaign, check the mod list for Living World and Project Genesis. Shidan lists both as incompatible with Reactive World."
     }
   ]
 });
