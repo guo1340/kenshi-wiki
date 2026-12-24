@@ -375,12 +375,12 @@
       "href": "/factions/skeleton-bandits"
     },
     {
-      "title": "The Traders Guild",
+      "title": "The Traders Guild membership price and Yamdu’s offer",
       "sub": "Faction",
       "href": "/factions/traders-guild"
     },
     {
-      "title": "The Slave Traders",
+      "title": "The Slave Traders and missing prisoners",
       "sub": "Faction",
       "href": "/factions/slave-traders"
     },
@@ -445,7 +445,7 @@
       "href": "/regions/fog-islands"
     },
     {
-      "title": "Vain",
+      "title": "Vain river crossings and Hive Village detours",
       "sub": "Region",
       "href": "/regions/vain"
     },
@@ -460,7 +460,7 @@
       "href": "/regions/deadlands"
     },
     {
-      "title": "The Ashlands",
+      "title": "The Ashlands gas protection and dome routes",
       "sub": "Region",
       "href": "/regions/ashlands"
     },
@@ -660,7 +660,7 @@
       "href": "/skills/stealth"
     },
     {
-      "title": "Lockpicking",
+      "title": "Lockpicking chances and the prison cage exception",
       "sub": "Skill",
       "href": "/skills/lockpicking"
     },
@@ -902,12 +902,12 @@
       "href": "/base-building/multi-base-strategy"
     },
     {
-      "title": "Essential Mods",
+      "title": "Essential Mods for a first Kenshi setup",
       "sub": "Mod",
       "href": "/mods/essential-mods"
     },
     {
-      "title": "QoL Mods",
+      "title": "QoL Mods for readable menus and clearer routes",
       "sub": "Mod",
       "href": "/mods/qol-mods"
     },
@@ -922,7 +922,7 @@
       "href": "/mods/combat-mods"
     },
     {
-      "title": "Overhaul Mods",
+      "title": "Overhaul Mods and conflicting town changes",
       "sub": "Mod",
       "href": "/mods/overhaul-mods"
     },
@@ -942,12 +942,12 @@
       "href": "/mods/difficulty-mods"
     },
     {
-      "title": "Reactive World",
+      "title": "Reactive World after the Dust King falls",
       "sub": "Mod",
       "href": "/mods/reactive-world"
     },
     {
-      "title": "Genesis",
+      "title": "Genesis squad limits and the standalone map option",
       "sub": "Mod",
       "href": "/mods/genesis"
     },
@@ -977,7 +977,7 @@
       "href": "/lore/skeleton-history"
     },
     {
-      "title": "Cat-Lon",
+      "title": "Cat-Lon and the two domes of the Exile",
       "sub": "Lore",
       "href": "/lore/cat-lon"
     },
@@ -1007,7 +1007,7 @@
       "href": "/lore/stobe"
     },
     {
-      "title": "AI Core History",
+      "title": "AI Core History and the cost of lost technology",
       "sub": "Lore",
       "href": "/lore/ai-core-history"
     },
@@ -1032,7 +1032,7 @@
       "href": "/creatures/blood-spiders"
     },
     {
-      "title": "Gorillos",
+      "title": "Gorillos in Vain and how to keep your distance",
       "sub": "Creature",
       "href": "/creatures/gorillos"
     },

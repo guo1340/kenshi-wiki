@@ -985,69 +985,80 @@
       ]
     },
     {
-      "id": "lockpicking",
       "name": "Lockpicking",
       "category": "Utility",
-      "governs": "Your ability to open locked doors, gates and containers.",
-      "intro": "Every locked door in Kenshi is a question. Lockpicking is how you stop asking permission.",
-      "sections": [
-        {
-          "h": "What It Does",
-          "body": "<p>Lockpicking lets you open locked doors and containers. Higher skill opens tougher locks and reduces the chance of failing and alerting nearby NPCs.</p>"
-        },
-        {
-          "h": "Hidden Effects",
-          "body": "<p>Failed lockpick attempts can raise an alarm and turn a town hostile. High Lockpicking is as much about not getting caught as it is about access.</p>"
-        },
-        {
-          "h": "How XP Works",
-          "body": "<p>You train Lockpicking by picking locks — start on easy doors and work up as the skill climbs.</p>"
-        },
-        {
-          "h": "Best Training Methods",
-          "body": "<p>Pick low-level locks repeatedly in safe conditions, then graduate to tougher locks. Doing it crouched also trains Stealth.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Attempting hard locks too early. Repeated failures draw guards. Build the skill on cheap locks before reaching for the valuable ones.</p>"
-        }
-      ],
+      "governs": "Opening locked doors and containers.",
+      "id": "lockpicking",
+      "headline": "Lockpicking chances and the prison cage exception",
+      "seo": {
+        "title": "Lockpicking chances and the prison cage exception | Kenshi Wiki",
+        "description": "Read the progress bar, distinguish a failed attempt from an inaccessible lock and see why an imprisoned character may still try below five percent."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If the bar keeps cycling, the character can try the lock. If the character says the lock is beyond their skill, waiting longer will not start an attempt.",
+      "summary": "For a locked door or container, hold the right mouse button and select Lockpick. The percentage is the chance at the end of a cycle.",
       "infobox": [
         [
-          "Type",
-          "Utility"
+          "Ordinary threshold",
+          "5%"
         ],
         [
-          "Trains via",
-          "Picking locks"
+          "Chance cap",
+          "90%"
         ],
         [
-          "Risk",
-          "Failed picks raise alarms"
-        ],
-        [
-          "Pairs with",
-          "Stealth, Thievery"
+          "Practice",
+          "Locksmith Training Box"
         ]
       ],
+      "sections": [
+        {
+          "h": "Read the gap",
+          "body": "<p>For an ordinary lock, start at 90% when skill and complexity match. Each ten levels that complexity exceeds skill halves the chance. That puts a character 20 levels behind at 22.5% per attempt. A failed cycle leaves another chance, and retry times can vary.</p>"
+        },
+        {
+          "h": "Where ordinary attempts stop",
+          "body": "<p>A 40-level gap gives 5.625%. At a 50-level gap the calculation gives 2.8125%, below the normal 5% minimum. Switch to another character or train before trying that container again.</p>"
+        },
+        {
+          "h": "Why a cage can look different",
+          "body": "<p>Imprisonment applies a ten-level penalty. If you could already attempt the cage without that penalty, it can still be picked. For instance, a character 40 levels behind before imprisonment can still try at the reduced 2.8125% chance.</p>"
+        },
+        {
+          "h": "When practice stops helping",
+          "body": "<p>A Locksmith Training Box improves the skill only up to its training limit. Watch the skill progress rather than the animation. Allied Shinobi towers provide access to boxes, and you can build one after researching Lockpick Training.</p>"
+        }
+      ],
+      "fieldNote": "If an attempt is possible, the chance shown belongs to one cycle. Repeated failures do not establish that the lock is impossible.",
       "related": [
         {
-          "href": "/skills/stealth",
-          "label": "Stealth"
-        },
-        {
-          "href": "/skills/assassination",
-          "label": "Assassination"
-        },
-        {
           "href": "/factions/shinobi-thieves",
-          "label": "Shinobi Thieves"
+          "label": "Get access to a training box"
+        },
+        {
+          "href": "/guides/escaping-slavery",
+          "label": "Escape with unlocked shackles"
+        },
+        {
+          "href": "/skills/stealth",
+          "label": "Stealth practice"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/lockpicking",
+          "label": "Lockpicking",
+          "note": "Controls, per-cycle formula, attempt floor, prison exception and tower access."
+        },
+        {
+          "url": "https://kenshi.wiki/locksmith-training-box",
+          "label": "Locksmith Training Box",
+          "note": "Research requirement and training ceiling."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Examples use the documented chance formula before interface rounding."
     },
     {
       "id": "assassination",

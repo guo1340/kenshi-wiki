@@ -197,48 +197,71 @@
       "buildStatus": "Unmodded Kenshi on PC · 1.0.68 reference · Wanderer with one Greenlander, initial town ownership and example shop prices"
     },
     {
-      "id": "escaping-slavery",
-      "category": "survival",
-      "difficulty": "Intermediate",
       "title": "Escaping Slavery",
-      "tagline": "A collar is a setback, not an ending. Some of the strongest characters in the game were forged in a slave camp.",
-      "summary": "If you are enslaved, train your stats in captivity, pick your moment, break the collar and run for friendly ground.",
+      "difficulty": "Intermediate",
+      "category": "survival",
+      "id": "escaping-slavery",
+      "headline": "Escaping Slavery",
+      "seo": {
+        "title": "Escaping Slavery | Kenshi Wiki",
+        "description": "Check the shackles, the Obedient Slave job and the recognition indicator separately when planning an escape from a Kenshi camp."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "An open lock, a free path out and a change in status are three separate things. Check each one before taking the next risk.",
       "sections": [
         {
-          "h": "Captivity Is Training",
-          "body": "<p>Enslaved characters keep training. Forced labour builds Labouring and Strength; the harsh conditions build Toughness. Many players leave captivity stronger than they entered it.</p>"
+          "h": "Check the prisoner’s equipment",
+          "body": "<p>Look for Prisoner Shackles in the inventory. You can pick their lock, use tools or try to break them with Strength. If you are also inside a locked cage, check the cage separately. An unlocked pair of shackles does not open that door.</p>"
         },
         {
-          "h": "Preparing To Escape",
-          "body": "<p>Build Athletics and combat stats while collared, and watch the guard patterns. Escape attempts are far safer once you can actually outrun and outfight the guards.</p>"
+          "h": "Wait for an opening",
+          "body": "<p>Suppose the shackles are unlocked but a guard is standing by the exit. Leave them on and watch the route. Taking them off in view of the guards risks an attack. Once the route is clear, remove them so they no longer slow the character down.</p>"
         },
         {
-          "h": "Breaking Out",
-          "body": "<p>Wait for guards to be distracted or thin, break for a fence or gate, and remove the collar once clear. Then run hard for the nearest non-UC friendly town.</p>"
+          "h": "Check what the character will do",
+          "body": "<p>Enslavement replaces the usual jobs with Obedient Slave. Removing that job can mark the character as an escaped slave after a delay. Plan the change for departure and check where the character actually moves.</p>"
         },
         {
-          "h": "After The Escape",
-          "body": "<p>You will be weak and wanted. Get to safe ground, heal, and clear your bounty or stay out of UC patrol routes until you are strong again.</p>"
+          "h": "Once outside",
+          "body": "<p>Check the Looks like a Slave percentage in the inventory before approaching a patrol. If the character still looks easy to recognise, take a quieter route. On a team rescue, pick a meeting point outside the gate so the returning prisoner has somewhere to go.</p>"
         }
       ],
+      "fieldNote": "Check the lock, the equipped item and the jobs list separately before leaving the camp.",
       "related": [
         {
+          "href": "/skills/lockpicking",
+          "label": "Understand the cage exception"
+        },
+        {
+          "href": "/skills/stealth",
+          "label": "Stealth skills"
+        },
+        {
           "href": "/factions/slave-traders",
-          "label": "Slave Traders"
-        },
-        {
-          "href": "/skills/athletics",
-          "label": "Athletics"
-        },
-        {
-          "href": "/guides/anti-slaver-run",
-          "label": "Anti-Slaver Run"
+          "label": "Where captives may be taken"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/slavery",
+          "label": "Slavery",
+          "note": "Guard response, job changes, movement and recognition after escape."
+        },
+        {
+          "url": "https://kenshi.wiki/prisoner-shackles",
+          "label": "Prisoner Shackles",
+          "note": "Ways to remove standard restraints."
+        },
+        {
+          "url": "https://kenshi.wiki/lockpicking",
+          "label": "Lockpicking",
+          "note": "Separate attempts on prisoner cages."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Examples use standard shackles. Guard positions and escape routes vary.",
+      "tagline": "Unlock the shackles while you wait for an opening. Leave them equipped while guards are watching, then take them off when you are ready to move."
     },
     {
       "id": "desert-survival",

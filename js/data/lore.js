@@ -205,64 +205,83 @@
       }
     },
     {
-      "id": "cat-lon",
       "name": "Cat-Lon",
-      "summary": "The Last Emperor — a powerful Skeleton ruler tied to the Second Empire and one of Kenshi's great endgame figures.",
-      "intro": "Cat-Lon ruled an empire that no longer exists, and waits, in the dead lands, for someone to come and end the title.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>Cat-Lon, often called the Last Emperor, is a Skeleton figure tied to the Second Empire — a ruler whose reign and fall are central to Kenshi's deepest lore.</p>"
-        },
-        {
-          "h": "The Second Empire Connection",
-          "body": "<p>Cat-Lon's story is the story of the Second Empire's rise and collapse, and of the conflict between humans and the Skeleton-led order.</p>"
-        },
-        {
-          "h": "Endgame Figure",
-          "body": "<p>Cat-Lon is a formidable endgame encounter, found in the most dangerous regions. Confronting the Last Emperor is one of Kenshi's signature lore payoffs.</p>"
-        },
-        {
-          "h": "Why It Matters",
-          "body": "<p>Cat-Lon ties together the Skeletons, the Second Empire and the collapse — the closest Kenshi comes to a central historical figure.</p>"
-        }
-      ],
+      "id": "cat-lon",
+      "headline": "Cat-Lon and the two domes of the Exile",
+      "seo": {
+        "title": "Cat-Lon and the two domes of the Exile | Kenshi Wiki",
+        "description": "Locate the last ruler of the Second Empire, compare his speech with the CPU description and understand what changes when Stormthralls are nearby."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Cat-Lon, the last ruler of the Second Empire, sits in the second dome of Cat-Lon’s Exile deep in the Ashlands.",
+      "summary": "The sections below reveal the encounter and the consequence of removing his CPU. Stop after the route notes if you want to discover his account in person.",
       "infobox": [
         [
-          "Title",
-          "The Last Emperor"
+          "Location",
+          "Cat-Lon’s Exile"
         ],
         [
-          "Race",
-          "Skeleton"
+          "First dome",
+          "Stormthralls"
         ],
         [
-          "Tied to",
-          "Second Empire"
-        ],
-        [
-          "Role",
-          "Endgame figure"
+          "Second dome",
+          "Throne"
         ]
       ],
+      "sections": [
+        {
+          "h": "Find the right marker",
+          "body": "<p>A map of the Ashlands or the Bugmaster’s Map can reveal the Exile. The numbered Ashland Domes belong to a different location group. Check the marker before using a dome as your destination.</p>"
+        },
+        {
+          "h": "Why a lone ruler can have an army",
+          "body": "<p>The first dome can contain up to 120 Stormthralls. They can join the battle in the throne dome. If you see only Cat-Lon at first, check what remains in the other building before committing your squad.</p>"
+        },
+        {
+          "h": "Read two accounts of the same reign",
+          "body": "<p>Cat-Lon’s speech blames betrayal and defends his actions. His CPU description tells a longer story about an effort to rebuild civilisation that became increasingly coercive. One way to read the scene is to ask which of his decisions he still considers justified.</p>"
+        },
+        {
+          "h": "Before taking the CPU",
+          "body": "<p>Removing the CPU from an unconscious Cat-Lon kills him. If you intend to keep him alive, leave it in place. You can read the item reference below without taking it in your save.</p>"
+        }
+      ],
+      "fieldNote": "For a lore visit, read the speech and the CPU description separately before deciding whose account to trust.",
       "related": [
         {
-          "href": "/lore/second-empire",
-          "label": "The Second Empire"
-        },
-        {
-          "href": "/lore/skeleton-history",
-          "label": "Skeleton History"
-        },
-        {
           "href": "/regions/ashlands",
-          "label": "The Ashlands"
+          "label": "Prepare for the Ashlands"
+        },
+        {
+          "href": "/lore/second-empire",
+          "label": "Second Empire history"
+        },
+        {
+          "href": "/lore/ai-core-history",
+          "label": "Ordinary AI Cores"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/mad-cat-lon",
+          "label": "Mad Cat-Lon",
+          "note": "Last ruler, throne encounter, speech and reinforcements."
+        },
+        {
+          "url": "https://kenshi.wiki/cat-lons-exile",
+          "label": "Cat-Lon’s Exile",
+          "note": "Map markers, dome order and maximum Stormthrall count."
+        },
+        {
+          "url": "https://kenshi.wiki/cpu-of-cat-lon",
+          "label": "CPU of Cat-Lon",
+          "note": "Item description and lethal removal."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The interpretation of the two accounts is a reading of the lore."
     },
     {
       "id": "second-empire",
@@ -565,64 +584,88 @@
       ]
     },
     {
-      "id": "ai-core-history",
       "name": "AI Core History",
-      "summary": "The intelligences of the Ancient world, now reduced to rare salvage that powers research and runs deep.",
-      "intro": "An AI Core is a mind in a box, asleep for centuries. The wasteland sells them by weight and never asks what they used to be.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>AI Cores are advanced artificial intelligences from the Ancient era. In the present they survive as rare, valuable salvage recovered from the deepest ruins.</p>"
-        },
-        {
-          "h": "Gameplay Role",
-          "body": "<p>AI Cores are required for the highest tiers of research and are among the most valuable items in the game — a key reward for surviving the deadliest regions.</p>"
-        },
-        {
-          "h": "Lore Significance",
-          "body": "<p>The Cores hint at the role artificial intelligence played in the Ancient world and its collapse — and at minds that may not be as dormant as they appear.</p>"
-        },
-        {
-          "h": "Why It Matters",
-          "body": "<p>AI Cores link Kenshi's research economy directly to its deepest lore: to advance, you must dig into the very catastrophe that made the wasteland.</p>"
-        }
-      ],
+      "id": "ai-core-history",
+      "headline": "AI Core History and the cost of lost technology",
+      "seo": {
+        "title": "AI Core History and the cost of lost technology | Kenshi Wiki",
+        "description": "Separate the AI Core item description from speculation, compare two Tech Level 5 projects and decide whether to spend the last core."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "The AI Core description identifies a rare piece of ancient technology. It leaves its original maker and purpose open. The clearest clue to its value is what researchers can do with it now.",
+      "summary": "At Tech Level 5, a choice between Hydroponics and Tech Level 6 can come down to a single core.",
       "infobox": [
         [
-          "Type",
-          "Ancient AI / salvage"
+          "Item",
+          "Research artifact"
         ],
         [
-          "Use",
-          "High-tier research"
+          "Hydroponics",
+          "1 AI Core"
         ],
         [
-          "Source",
-          "Deepest ruins"
-        ],
-        [
-          "Value",
-          "Very high"
+          "Tech Level 6",
+          "2 AI Cores"
         ]
       ],
+      "sections": [
+        {
+          "h": "What the item can tell you",
+          "body": "<p>The item record classifies the core as an artifact and connects it to advanced research. The description alone cannot tell you whose memories, if any, a particular core contains. Treat a story about a former owner as an interpretation.</p>"
+        },
+        {
+          "h": "Two cores on the bench",
+          "body": "<p>Suppose you have two AI Cores and meet the other requirements for both projects. Spending one on Hydroponics leaves one, so you need another before starting Tech Level 6. Spending both on Tech Level 6 leaves none for Hydroponics. Budget three to cover both core costs.</p>"
+        },
+        {
+          "h": "A lead in the Deadlands",
+          "body": "<p>The Scraphouse lies east of Black Desert City. Its stock list places three AI Cores among one-time items. If an earlier visit cleared the shelves, do not plan another purchase around an ordinary restock.</p>"
+        },
+        {
+          "h": "Check the price before setting out",
+          "body": "<p>At the listed price of 25,000 Cats each, buying all three would cost 75,000 Cats. If you already have two, check which project you still need before committing that much money.</p>"
+        }
+      ],
+      "fieldNote": "Reserve the cores for your next research choice before pricing the rest of the expedition.",
       "related": [
         {
-          "href": "/lore/ancient-empire",
-          "label": "The Ancient Empire"
-        },
-        {
-          "href": "/skills/science",
-          "label": "Science"
-        },
-        {
           "href": "/regions/deadlands",
-          "label": "The Deadlands"
+          "label": "Deadlands travel"
+        },
+        {
+          "href": "/lore/second-empire",
+          "label": "The Second Empire"
+        },
+        {
+          "href": "/base-building/automated-production",
+          "label": "Production planning"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/ai-core",
+          "label": "AI Core",
+          "note": "Artifact description, costs and Scraphouse listing."
+        },
+        {
+          "url": "https://kenshi.wiki/hydroponics-tech",
+          "label": "Hydroponics research",
+          "note": "Tech level and core cost."
+        },
+        {
+          "url": "https://kenshi.wiki/tech-level-tech",
+          "label": "Tech Level research",
+          "note": "Requirements for Tech Level 6."
+        },
+        {
+          "url": "https://kenshi.wiki/scraphouse",
+          "label": "Scraphouse",
+          "note": "Location, one-time stock and listed prices."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Core costs follow the 1.0.68 reference. The budget excludes other research requirements."
     }
   ]
 });

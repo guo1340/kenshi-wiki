@@ -382,65 +382,79 @@
       }
     },
     {
-      "id": "gorillos",
       "name": "Gorillos",
       "danger": "High",
-      "summary": "Powerful ape-like creatures that hit hard up close. Dangerous individually, not just in numbers.",
-      "intro": "A Gorillo does not need a pack. One of them, in melee, is already a problem worth respecting.",
-      "sections": [
-        {
-          "h": "Danger Level",
-          "body": "<p>Gorillos are strong, hard-hitting creatures that pose a real melee threat even one at a time — unusual among Kenshi's wildlife.</p>"
-        },
-        {
-          "h": "Behaviour & Speed",
-          "body": "<p>They are aggressive when provoked and powerful in close combat, capable of staggering and downing fighters quickly.</p>"
-        },
-        {
-          "h": "Loot",
-          "body": "<p>Gorillo corpses yield meat and materials, making them a worthwhile hunt for a capable squad.</p>"
-        },
-        {
-          "h": "Weaknesses & Counters",
-          "body": "<p>Gorillos commit to melee, so ranged support and a strong, well-armoured front line counter them well. Avoid letting them isolate a weak character.</p>"
-        }
-      ],
+      "id": "gorillos",
+      "headline": "Gorillos in Vain and how to keep your distance",
+      "seo": {
+        "title": "Gorillos in Vain and how to keep your distance | Kenshi Wiki",
+        "description": "Recognise a lone white Gorillo, choose a crossbow position and check the actual hide yield before deciding whether to fight for supplies."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Give a white Gorillo room. It usually travels alone, but it can attack as you pass. If the squad needs food, leave it alone. Its listed loot is six Animal Skins.",
+      "summary": "In Vain or Greyshelf, look for a route with somewhere to retreat before taking a shot.",
       "infobox": [
         [
-          "Danger",
-          "High"
+          "Standard Gorillo",
+          "White fur"
         ],
         [
-          "Threat",
-          "Strong melee"
+          "Encounter",
+          "Usually alone"
         ],
         [
-          "Drops",
-          "Meat, materials"
-        ],
-        [
-          "Counter",
-          "Ranged + armoured front"
+          "Listed loot",
+          "6 Animal Skins"
         ]
       ],
+      "sections": [
+        {
+          "h": "Test the route before the shot",
+          "body": "<p>Pick a landmark behind the shooter. Imagine the Gorillo closing the gap while the shooter backs toward that point. If the route ends at a cliff or brings the animal through the rest of the squad, change position or pass by.</p>"
+        },
+        {
+          "h": "When your squad is split",
+          "body": "<p>The ordinary Gorillo moves slowly enough for a mobile shooter to keep moving between shots. Check the slowest traveler before drawing attention. If the shooter would have to retreat past a wounded companion, let the companion leave first.</p>"
+        },
+        {
+          "h": "Count hides before committing",
+          "body": "<p>Suppose you need ten skins and already have five. One standard Gorillo’s six would bring you to eleven, one more than the order. If your supply problem is dinner, a fight here does nothing for that shortage.</p>"
+        },
+        {
+          "h": "Check the coat",
+          "body": "<p>Black Gorillos are more dangerous relatives found in places such as Sonorous Dark and Stobe’s Gamble. Keep the white Gorillo’s loot estimate separate when planning a trip into those regions.</p>"
+        }
+      ],
+      "fieldNote": "If you lose your retreat route, stop treating the next crossbow shot as the priority.",
       "related": [
         {
-          "href": "/guides/anti-bandit-strategies",
-          "label": "Anti-Bandit Strategies"
+          "href": "/regions/vain",
+          "label": "Travel through Vain"
         },
         {
-          "href": "/armor/heavy-armor",
-          "label": "Heavy Armor"
+          "href": "/guides/crossbow-guide",
+          "label": "Crossbow positioning"
         },
         {
-          "href": "/guides/ranged-combat",
-          "label": "Ranged Combat Guide"
+          "href": "/creatures/beak-things",
+          "label": "Respond to a Beak Thing"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/gorillo",
+          "label": "Gorillo",
+          "note": "Normal white variant, locations, movement, ranged tactics and death items."
+        },
+        {
+          "url": "https://kenshi.wiki/black-gorillo",
+          "label": "Black Gorillo",
+          "note": "Distinct variant, danger and habitat."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The danger rating assumes close combat with the standard white variant."
     },
     {
       "id": "river-raptors",

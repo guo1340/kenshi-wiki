@@ -692,143 +692,179 @@
       }
     },
     {
-      "id": "traders-guild",
       "name": "The Traders Guild",
-      "disposition": "Neutral",
-      "summary": "The merchant backbone of the United Cities. Not a fighting force — a network of shops, caravans and money.",
-      "intro": "The Traders Guild never fired a shot in its life. It does not have to. It owns the people who do.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>The Traders Guild is the commercial institution running shops and caravans across United Cities territory and beyond. It is less a faction you fight and more an economy you participate in.</p>"
-        },
-        {
-          "h": "Gameplay Impact",
-          "body": "<p>Guild shops are where you sell loot and buy gear. Guild caravans move goods between cities and can be escorted, traded with, or — if you are willing to take the reputation hit — robbed.</p>"
-        },
-        {
-          "h": "Joining & Reputation",
-          "body": "<p>Trade fairly and reputation stays neutral-to-positive. Robbing caravans damages standing with the Traders Guild and the United Cities both.</p>"
-        },
-        {
-          "h": "Military Strength",
-          "body": "<p>Caravans travel with hired guards, but the Guild is not a military faction. Its power is financial leverage, not soldiers.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Best for: reliable selling of bulk goods, caravan escort income, and price-checking before you commit to a trade route.</p>"
-        }
-      ],
+      "disposition": "Conditional",
+      "id": "traders-guild",
+      "headline": "The Traders Guild membership price and Yamdu’s offer",
+      "seo": {
+        "title": "The Traders Guild membership price and Yamdu’s offer | Kenshi Wiki",
+        "description": "Compare the two fees at Trader’s Edge, check why the membership dialogue might be locked and calculate how much cash the squad can keep."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Find Yamdu at the Traders Guild headquarters in Trader’s Edge. The standard alliance fee is 100,000 Cats. An outpost can unlock a 75,000 Cat option.",
+      "summary": "Check whether the conversation is available before you make the trip with your savings.",
       "infobox": [
         [
-          "Type",
-          "Merchant network"
+          "Contact",
+          "Yamdu"
         ],
         [
-          "Aligned with",
-          "United Cities"
+          "Standard fee",
+          "100,000 Cats"
         ],
         [
-          "Role",
-          "Shops & caravans"
-        ],
-        [
-          "Politics",
-          "Neutral"
-        ],
-        [
-          "Threat tier",
-          "Low"
+          "Outpost option",
+          "75,000 Cats"
         ]
       ],
+      "sections": [
+        {
+          "h": "When Yamdu has no offer",
+          "body": "<p>Check whether you are enemies of the Slave Traders or allies of the Anti-Slavers. Either relationship can block the dialogue. Killing Tengu or Longen can also close it. Raising more money will not solve those conditions.</p>"
+        },
+        {
+          "h": "Can you afford the trip home?",
+          "body": "<p>Suppose you have 92,000 Cats and want to keep 12,000 for supplies. That leaves 80,000 to spend. You are 20,000 short of the standard fee once you protect the reserve. With the outpost option, paying leaves 17,000 in cash.</p>"
+        },
+        {
+          "h": "Price the outpost separately",
+          "body": "<p>The discount saves 25,000 Cats. If your only reason to build is that discount, compare your planned construction spending with that figure. A more expensive build needs another reason to justify it.</p>"
+        },
+        {
+          "h": "Read all three changes",
+          "body": "<p>The alliance adds 75 points each to Traders Guild and Slave Traders relations and takes 30 points from Anti-Slavers relations. If you mean to approach Grey later, check the Anti-Slavers guide before committing.</p>"
+        }
+      ],
+      "fieldNote": "Having the fee in your inventory and being able to spare it are two different budget checks.",
       "related": [
         {
-          "href": "/factions/united-cities",
-          "label": "United Cities"
+          "href": "/factions/anti-slavers",
+          "label": "Check Grey’s conditions"
+        },
+        {
+          "href": "/factions/slave-traders",
+          "label": "Slave Traders and the United Cities"
         },
         {
           "href": "/guides/trading-routes",
-          "label": "Trading Routes"
-        },
-        {
-          "href": "/guides/base-economy",
-          "label": "Base Economy"
+          "label": "Plan a trading route"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
-    },
-    {
-      "id": "slave-traders",
-      "name": "The Slave Traders",
-      "disposition": "Hostile",
-      "summary": "The slaving arm of the United Cities economy. They want you alive — which is worse than wanting you dead.",
-      "intro": "Death in Kenshi is a setback. Capture by the Slave Traders is a second game, played from a cage.",
-      "sections": [
         {
-          "h": "Overview",
-          "body": "<p>The Slave Traders capture, transport and sell people across United Cities territory, supplying labour to mines and noble estates. They are closely tied to the UC and despised by the Anti-Slavers.</p>"
+          "url": "https://kenshi.wiki/traders-guild",
+          "label": "Traders Guild",
+          "note": "Headquarters, prices and three relation changes."
         },
         {
-          "h": "Gameplay Impact",
-          "body": "<p>If your character is knocked out by slavers — or arrested in UC land while wanted — you can be enslaved rather than killed. You wake in a slave camp, collared, forced to work, and must escape.</p><p>This is not always a disaster. Enslavement is a viable, deliberate way to train Athletics, Labouring and Toughness while plotting a breakout.</p>"
+          "url": "https://kenshi.wiki/yamdu",
+          "label": "Yamdu",
+          "note": "Outpost discount and conditions that lock dialogue."
         },
         {
-          "h": "Joining & Reputation",
-          "body": "<p>You can technically work with slavers, but it tanks Anti-Slaver and Shek standing. Most players treat them purely as enemies.</p>"
-        },
-        {
-          "h": "Military Strength",
-          "body": "<p>Slaver patrols are armed and use harpoon weapons to drag down runners. They are mid-tier fighters whose real weapon is the collar and the cage.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Best for: a dramatic escaped-slave origin story, or harvesting bounties for the Anti-Slaver cause.</p>"
+          "url": "https://kenshi.wiki/grey",
+          "label": "Grey",
+          "note": "Rival alliances that make a later approach dangerous."
         }
       ],
-      "warn": "Being enslaved is recoverable and even useful for training. Panicking and dying in the escape attempt is not.",
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The cash reserve and outpost comparison are planning examples."
+    },
+    {
+      "name": "The Slave Traders",
+      "disposition": "Conditional",
+      "id": "slave-traders",
+      "headline": "The Slave Traders and missing prisoners",
+      "seo": {
+        "title": "The Slave Traders and missing prisoners | Kenshi Wiki",
+        "description": "Check the difference between a police cell and a Slave Shop, trace a possible handover and understand what happens when a captive is freed."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If a squad member disappears from a United Cities police station, check for a transfer to the Slave Traders. Samurai Police can hand prisoners over to them.",
+      "summary": "The Slave Traders run markets, farms and mines. Their network overlaps with the United Cities and the Traders Guild, so start with the last place you saw the prisoner.",
       "infobox": [
         [
-          "Type",
-          "Slaver faction"
+          "Possible transfer",
+          "United Cities police station"
         ],
         [
-          "Aligned with",
-          "United Cities"
+          "Shop operator",
+          "Slave Traders"
         ],
         [
-          "Enemy",
-          "Anti-Slavers, Shek"
-        ],
-        [
-          "Threat",
-          "Capture, not death"
-        ],
-        [
-          "Threat tier",
-          "High"
+          "Recruitment",
+          "Not guaranteed"
         ]
       ],
+      "sections": [
+        {
+          "h": "Identify who holds the prisoner",
+          "body": "<p>Select the missing squad member and check the current location and job. An Obedient Slave job is a clue that the situation has changed. If you can see a captor, record the faction before sending anyone across the map.</p>"
+        },
+        {
+          "h": "Pick a place to check",
+          "body": "<p>Slave Shops are common in United Cities settlements and usually contain cages. The Holy Nation also uses slave labour, but its cities do not have these shops. If your plan depends on a shop, check the settlement first.</p>"
+        },
+        {
+          "h": "Separate rescue from recruitment",
+          "body": "<p>A character freed through a purchase may join at once, follow as an ally while deciding, or leave. For example, if a freed traveler follows your party but you cannot select them as a squad member, keep the return plan manageable with the people you already control.</p>"
+        },
+        {
+          "h": "Check the political cost",
+          "body": "<p>Joining the Traders Guild through Yamdu also increases standing with the Slave Traders. Joining the Anti-Slavers through Grey reduces it. Check the intended alliance before using either offer as part of your plan.</p>"
+        }
+      ],
+      "fieldNote": "Write down the last known captor and settlement before choosing a rescue route.",
       "related": [
         {
           "href": "/guides/escaping-slavery",
-          "label": "Escaping Slavery"
+          "label": "Getting out of captivity"
+        },
+        {
+          "href": "/factions/traders-guild",
+          "label": "Yamdu’s offer"
         },
         {
           "href": "/factions/anti-slavers",
-          "label": "Anti-Slavers"
-        },
-        {
-          "href": "/factions/united-cities",
-          "label": "United Cities"
+          "label": "Grey’s offer"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/slave-traders",
+          "label": "Slave Traders",
+          "note": "Faction ties, police transfers and outposts."
+        },
+        {
+          "url": "https://kenshi.wiki/slavery",
+          "label": "Slavery",
+          "note": "Changes to the jobs list."
+        },
+        {
+          "url": "https://kenshi.wiki/slave-shop",
+          "label": "Slave Shop",
+          "note": "Operator, cages and settlement differences."
+        },
+        {
+          "url": "https://kenshi.wiki/slave-recruits",
+          "label": "Slave Recruits",
+          "note": "Possible outcomes after a purchase."
+        },
+        {
+          "url": "https://kenshi.wiki/traders-guild",
+          "label": "Traders Guild",
+          "note": "Relation gain through Yamdu."
+        },
+        {
+          "url": "https://kenshi.wiki/anti-slavers",
+          "label": "Anti-Slavers",
+          "note": "Relation loss through Grey."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The transfer is a possibility. Follow the selected character’s actual location."
     },
     {
       "id": "cannibals",

@@ -5,153 +5,157 @@
   Object.assign(root.WikiData, {
   "mods": [
     {
-      "id": "essential-mods",
       "name": "Essential Mods",
-      "summary": "The mods most veterans install before they even start a new game. Quality-of-life so basic it feels like patches.",
-      "intro": "Kenshi's modding scene is so strong that \"vanilla\" quietly became \"vanilla plus the obvious fixes\". These are those fixes.",
-      "sections": [
-        {
-          "h": "What This Covers",
-          "body": "<p>Essential mods are the near-universal picks — bug fixes, interface improvements and small conveniences that smooth Kenshi's rough edges without changing how the game plays.</p>"
-        },
-        {
-          "h": "Compatibility",
-          "body": "<p>Most essential mods are lightweight and compatible with almost everything. Load them high in the order, before large overhauls.</p>"
-        },
-        {
-          "h": "Beginner Friendliness",
-          "body": "<p>Safe for new players — they fix annoyances rather than altering balance or content. Install them first, then explore bigger mods later.</p>"
-        }
-      ],
-      "modList": [
-        {
-          "name": "Dark UI",
-          "why": "A cleaner, easier-to-read interface theme — almost universally installed."
-        },
-        {
-          "name": "Attack Slots +",
-          "why": "Lets more characters attack a single enemy at once, fixing the awkward vanilla \"queue\"."
-        },
-        {
-          "name": "Recruitable Prisoners",
-          "why": "Lets you recruit captured enemies, opening unique squad members."
-        },
-        {
-          "name": "Compressed Textures Project",
-          "why": "Reduces memory use and stutter with no visible quality loss."
-        }
-      ],
+      "id": "essential-mods",
+      "headline": "Essential Mods for a first Kenshi setup",
+      "seo": {
+        "title": "Essential Mods for a first Kenshi setup | Kenshi Wiki",
+        "description": "Decide whether you need an interface change or a combat change, then use Attack Slots x3 to check which mod should load last."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Start with one problem you can describe. If you want larger or clearer text, try an interface change first. If you want more fighters to engage one target at once, examine the combat rules.",
+      "summary": "Keep one unchanged save and use a separate copy for comparisons. Enable a single candidate in the launcher’s Mods tab.",
       "infobox": [
         [
-          "Category",
-          "Quality of life"
+          "First test",
+          "One change"
         ],
         [
-          "Risk",
-          "Very low"
+          "Combat example",
+          "Attack Slots x3"
         ],
         [
-          "Load order",
-          "High (before overhauls)"
-        ],
-        [
-          "Beginner",
-          "Recommended"
+          "Check in",
+          "Launcher Mods tab"
         ]
       ],
+      "sections": [
+        {
+          "h": "Would you keep the original fight?",
+          "body": "<p>The Attack Slots x3 author describes a change from one attack slot to three on the same target. If you want the original limit, leave this mod out even if it appears in a recommended collection.</p>"
+        },
+        {
+          "h": "Count attackers, not the whole squad",
+          "body": "<p>Picture four fighters facing a single enemy. Under a three-slot limit, at most three can use those slots at once. A fourth fighter does not add another slot. The setting alone says nothing about how many attacks will land.</p>"
+        },
+        {
+          "h": "Resolve a disagreement",
+          "body": "<p>Suppose another mod sets two slots. If you want three, the Attack Slots x3 author recommends placing it at the bottom so its value wins. Apply that advice to this setting. A different conflict may need a different order.</p>"
+        },
+        {
+          "h": "Keep a short change log",
+          "body": "<p>Write down the original setting, the one change you made and what you expected to see. If the change was for readability, check the same inventory screen instead of starting a new fight. Keep only changes you can explain.</p>"
+        }
+      ],
+      "fieldNote": "An entry on a recommended list is a candidate. Decide what you want to change before enabling it.",
       "related": [
         {
           "href": "/mods/qol-mods",
-          "label": "QoL Mods"
+          "label": "Compare interface changes"
         },
         {
-          "href": "/mods/dark-ui",
-          "label": "Dark UI"
+          "href": "/mods/combat-mods",
+          "label": "Combat modifications"
         },
         {
-          "href": "/mods/performance-mods",
-          "label": "Performance Mods"
+          "href": "/mods/overhaul-mods",
+          "label": "Check larger bundles"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/mods",
+          "label": "Kenshi launcher",
+          "note": "Where to enable mods and arrange the list."
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1257514584",
+          "label": "Attack Slots x3",
+          "note": "Original and replacement slot limits and the author’s placement advice."
+        },
+        {
+          "url": "https://kenshi.wiki/why-load-order-matters-and-other-faq-about-using-mods",
+          "label": "Mod load order",
+          "note": "Later changes to a shared value win. A patch follows its parent mods."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Kenshi on PC. Mod author descriptions only. Check dependencies and current Workshop warnings first."
     },
     {
-      "id": "qol-mods",
       "name": "QoL Mods",
-      "summary": "Quality-of-life mods that remove tedium without touching difficulty or balance.",
-      "intro": "QoL mods do not make Kenshi easier. They make it less annoying — and that is a different, very welcome thing.",
-      "sections": [
-        {
-          "h": "What This Covers",
-          "body": "<p>Quality-of-life mods streamline interface, squad management, building and inventory handling. They cut clicks and confusion, not challenge.</p>"
-        },
-        {
-          "h": "Compatibility",
-          "body": "<p>Generally safe and lightweight. A few that change building or UI deeply can conflict with overhauls — read each mod's notes.</p>"
-        },
-        {
-          "h": "Beginner Friendliness",
-          "body": "<p>Excellent for new players. QoL mods make Kenshi's harsh systems easier to operate without removing the harshness itself.</p>"
-        }
-      ],
-      "modList": [
-        {
-          "name": "Faster characters animations",
-          "why": "Speeds up slow interaction animations like sitting and crafting."
-        },
-        {
-          "name": "Build it yourself / better building",
-          "why": "Improves the base-building interface and placement."
-        },
-        {
-          "name": "Living World",
-          "why": "Adds variety and life to towns and NPC behaviour."
-        },
-        {
-          "name": "Animal Backpacks",
-          "why": "Lets pack animals carry far more, easing loot logistics."
-        }
-      ],
+      "id": "qol-mods",
+      "headline": "QoL Mods for readable menus and clearer routes",
+      "seo": {
+        "title": "QoL Mods for readable menus and clearer routes | Kenshi Wiki",
+        "description": "Compare Dark UI with a labelled map, test text at your own resolution and decide how much route information you want before exploring."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If item names are hard to read, test the interface. If you can read them but lose your route between towns, compare map labels instead.",
+      "summary": "Use the same save, camera position and display settings for the first comparison. Change just one thing so you can tell what helped.",
       "infobox": [
         [
-          "Category",
-          "Quality of life"
+          "Text test",
+          "Dark UI"
         ],
         [
-          "Risk",
-          "Low"
+          "Route test",
+          "Nice Map"
         ],
         [
-          "Affects",
-          "Convenience, not balance"
-        ],
-        [
-          "Beginner",
-          "Recommended"
+          "Compare",
+          "Same display settings"
         ]
       ],
+      "sections": [
+        {
+          "h": "Read a crowded panel",
+          "body": "<p>Open an inventory with several similar items. Pick a name, a quantity and a description to read before and after the interface change. If you can distinguish the items but lose the smallest text, record that separately.</p>"
+        },
+        {
+          "h": "Try the author’s display setting",
+          "body": "<p>The Dark UI author suggests 1920 × 1080 in a borderless window and recommends trying another resolution if text is hard to read. If your display supports it, compare that setup with your usual one. Keep the setting that makes the smallest labels legible.</p>"
+        },
+        {
+          "h": "Choose how much the map reveals",
+          "body": "<p>The Zones, Zone names and Roads edition of Nice Map draws region boundaries and adds names and roads. Try tracing a route you already know. If you want to discover roads yourself, a labelled road map may give away more than you want.</p>"
+        },
+        {
+          "h": "Check the version before keeping it",
+          "body": "<p>The Nice Map author names Kenshi 1.0.9. Treat that as the documented version. Check current warnings and inspect the map on your own build before relying on the roads for a longer trip.</p>"
+        }
+      ],
+      "fieldNote": "Test menu contrast and route information separately. A clearer map cannot tell you whether the inventory font improved.",
       "related": [
-        {
-          "href": "/mods/essential-mods",
-          "label": "Essential Mods"
-        },
-        {
-          "href": "/mods/base-building-mods",
-          "label": "Base Building Mods"
-        },
         {
           "href": "/mods/dark-ui",
           "label": "Dark UI"
+        },
+        {
+          "href": "/mods/essential-mods",
+          "label": "Plan a first mod list"
+        },
+        {
+          "href": "/mods/genesis",
+          "label": "Consider a map-only download"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1200632417",
+          "label": "Dark UI",
+          "note": "Display recommendations and resolution troubleshooting."
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1613829988",
+          "label": "Nice Map",
+          "note": "Specific edition, visual additions and version stated by the author."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Kenshi on PC. Mod author descriptions only. Readability depends on the display. No current compatibility claim."
     },
     {
       "id": "graphics-mods",
@@ -294,75 +298,88 @@
       ]
     },
     {
-      "id": "overhaul-mods",
       "name": "Overhaul Mods",
-      "summary": "Total conversions that rebuild factions, items, regions and balance. A second Kenshi inside Kenshi.",
-      "intro": "Overhaul mods are not tweaks. They are new games built on Kenshi's bones — and they expect you to know the originals.",
-      "sections": [
-        {
-          "h": "What This Covers",
-          "body": "<p>Overhaul mods substantially rework the game — new factions, items, regions, recipes and balance. Genesis, Kaizo and Universal Wasteland Expansion are the headline examples.</p>"
-        },
-        {
-          "h": "Compatibility",
-          "body": "<p>Overhauls touch almost everything and rarely combine cleanly. Run one major overhaul, load it low in the order, and add only small mods known to be compatible.</p>"
-        },
-        {
-          "h": "Beginner Friendliness",
-          "body": "<p>Not for first-time players. Overhauls assume you understand vanilla systems and often raise difficulty or complexity. Finish a vanilla run first.</p>"
-        }
-      ],
-      "modList": [
-        {
-          "name": "Genesis",
-          "why": "Massive expansion of factions, items, regions and depth."
-        },
-        {
-          "name": "Kaizo",
-          "why": "Rebalances and expands the world with a focus on coherence and challenge."
-        },
-        {
-          "name": "Universal Wasteland Expansion (UWE)",
-          "why": "Adds survival depth, new content and a harsher economy."
-        }
-      ],
+      "id": "overhaul-mods",
+      "headline": "Overhaul Mods and conflicting town changes",
+      "seo": {
+        "title": "Overhaul Mods and conflicting town changes | Kenshi Wiki",
+        "description": "Read a town override patch, check which parent mods it needs and compare a documented patch with an explicitly incompatible pair."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Before combining overhauls, pick a town that both projects change. Check which event changes its owner and whether a patch covers that exact overlap.",
+      "summary": "Universal Wasteland Expansion describes towns changing hands after leaders are captured or killed. A normal visit before that event can miss the conflict.",
       "infobox": [
         [
-          "Category",
-          "Total conversion"
+          "Example",
+          "UWE and Kenshi Kaizo"
         ],
         [
-          "Risk",
-          "High"
+          "Patch scope",
+          "Town overrides"
         ],
         [
-          "Rule",
-          "Run only one"
-        ],
-        [
-          "Beginner",
-          "Not recommended"
+          "Placement",
+          "After both parents"
         ]
       ],
+      "sections": [
+        {
+          "h": "Read the requirements first",
+          "body": "<p>The UWE and Kenshi Kaizo compatibility patch lists both projects as required items. If you use only UWE, leave the two-project patch out. If you use both, compare your installed versions with the current requirements.</p>"
+        },
+        {
+          "h": "Put the patch where it can work",
+          "body": "<p>For an ordinary shared setting, the later edit wins. A patch intended to reconcile two mods should follow both. That tells you where the patch belongs relative to its parents. Check their instructions separately before deciding which parent goes first.</p>"
+        },
+        {
+          "h": "Test the event you care about",
+          "body": "<p>In a disposable save, record the town owner and the leader’s status. Check again after the intended event and after reloading. If the expected owner never appears, check the event conditions and patch coverage before reordering unrelated mods.</p>"
+        },
+        {
+          "h": "When to use separate saves",
+          "body": "<p>The Reactive World listing explicitly flags Project Genesis as incompatible. The UWE and Kaizo patch addresses a different pair. Keep Genesis and Reactive World in separate campaigns.</p>"
+        }
+      ],
+      "fieldNote": "Write the two parent names beside each patch. Recheck the list whenever one parent changes.",
       "related": [
-        {
-          "href": "/mods/genesis",
-          "label": "Genesis"
-        },
-        {
-          "href": "/mods/kaizo",
-          "label": "Kaizo"
-        },
         {
           "href": "/mods/universal-wasteland-expansion",
           "label": "Universal Wasteland Expansion"
+        },
+        {
+          "href": "/mods/kaizo",
+          "label": "Kenshi Kaizo"
+        },
+        {
+          "href": "/mods/reactive-world",
+          "label": "Reactive World"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity",
-        "steamGuides"
-      ]
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2142406806",
+          "label": "Universal Wasteland Expansion",
+          "note": "Leadership changes and town ownership."
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2294357535",
+          "label": "UWE and Kenshi Kaizo patch",
+          "note": "Required items and scope of the town overrides."
+        },
+        {
+          "url": "https://kenshi.wiki/why-load-order-matters-and-other-faq-about-using-mods",
+          "label": "Mod load order",
+          "note": "Later changes to a shared value win. A patch follows its parent mods."
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1358096888",
+          "label": "Reactive World",
+          "note": "Shidan’s description of world states, imports, placement and incompatible mods."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Kenshi on PC. Mod author descriptions only. The example does not certify compatibility with a current build."
     },
     {
       "id": "base-building-mods",
@@ -575,126 +592,157 @@
       ]
     },
     {
-      "id": "reactive-world",
       "name": "Reactive World",
-      "summary": "A landmark mod that lets your actions reshape towns, factions and the map state.",
-      "intro": "Reactive World answers Kenshi's biggest \"what if\": what if the world actually noticed you?",
-      "sections": [
-        {
-          "h": "What It Changes",
-          "body": "<p>Reactive World expands Kenshi's dynamic world systems so that factions, town control and the map respond to player actions and faction conflicts far more dramatically than in vanilla.</p>"
-        },
-        {
-          "h": "Why Players Love It",
-          "body": "<p>It deepens Kenshi's signature feature — a living, indifferent world — by making conquests, collapses and faction shifts visible in the towns themselves.</p>"
-        },
-        {
-          "h": "Compatibility",
-          "body": "<p>Reactive World touches town and faction data, so it can conflict with large overhauls and other world-state mods. Load it carefully and check overhaul compatibility patches.</p>"
-        },
-        {
-          "h": "Beginner Friendliness",
-          "body": "<p>Reasonably beginner-safe on top of vanilla — it adds reactivity rather than raising raw difficulty — but new players should still learn the base game first.</p>"
-        }
-      ],
+      "id": "reactive-world",
+      "headline": "Reactive World after the Dust King falls",
+      "seo": {
+        "title": "Reactive World after the Dust King falls | Kenshi Wiki",
+        "description": "Trace the Dust Bandit succession, check an existing save import and find the Waystation world state checker before repeating a fight."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If the Dust King is down and Dust Bandits still appear, check the succession first. Shidan describes rival leaders taking over after the king falls.",
+      "summary": "Adding Reactive World to an existing save requires an import according to the author. Preserve a separate copy of the original save before testing.",
       "infobox": [
         [
-          "Type",
-          "World-state mod"
+          "Author",
+          "Shidan"
         ],
         [
-          "Changes",
-          "Town & faction reactivity"
+          "Existing save",
+          "Import required"
         ],
         [
-          "Risk",
-          "Medium (conflicts)"
-        ],
-        [
-          "Beginner",
-          "Mostly safe"
+          "World state check",
+          "Waystations"
         ]
       ],
-      "related": [
+      "sections": [
         {
-          "href": "/mods/overhaul-mods",
-          "label": "Overhaul Mods"
+          "h": "What should change?",
+          "body": "<p>The Dust King’s fall starts a struggle for leadership. The rival groups can use nearby ruins as bases and fight each other in the wilderness. Removing the successor leaders is the further condition Shidan gives for disbanding the Dust Bandits.</p>"
         },
+        {
+          "h": "Check the transition",
+          "body": "<p>If you see two rival groups fighting, record which leaders you have dealt with. Visit the world state checker at a Waystation. Compare its result with that list before deciding that a town or faction change failed.</p>"
+        },
+        {
+          "h": "If the old state persists",
+          "body": "<p>Confirm that you loaded the imported save. Then review other mods that change the same towns. Shidan recommends placing Reactive World near the bottom of the list so that it loads late. Keep any test changes away from the original save.</p>"
+        },
+        {
+          "h": "Already playing Genesis?",
+          "body": "<p>The Reactive World author lists Project Genesis as incompatible. Keep these campaigns separate. A change in load order cannot establish that both sets of world changes work together.</p>"
+        }
+      ],
+      "fieldNote": "Write down the last leader removed and the world state you expect before revisiting a town.",
+      "related": [
         {
           "href": "/mods/genesis",
-          "label": "Genesis"
+          "label": "Check the scope of Genesis"
         },
-        {
-          "href": "/guides/reactive-world-mod",
-          "label": "Reactive World Guide"
-        }
-      ],
-      "sources": [
-        "kenshiWiki",
-        "redditCommunity",
-        "steamGuides"
-      ]
-    },
-    {
-      "id": "genesis",
-      "name": "Genesis",
-      "summary": "One of the largest Kenshi overhauls — sweeping new factions, items, regions and depth.",
-      "intro": "Genesis takes Kenshi's map and pours another game's worth of content into it.",
-      "sections": [
-        {
-          "h": "What It Changes",
-          "body": "<p>Genesis is a major overhaul adding new factions, expanded regions, additional items and weapons, and reworked balance — a substantially larger Kenshi.</p>"
-        },
-        {
-          "h": "Compatibility",
-          "body": "<p>As a large overhaul, Genesis should be the dominant mod in your load order, placed low, with only known-compatible small mods on top. Do not run it alongside another overhaul.</p>"
-        },
-        {
-          "h": "Performance",
-          "body": "<p>The extra content raises memory and CPU load. Pair Genesis with performance mods for a stable long run.</p>"
-        },
-        {
-          "h": "Beginner Friendliness",
-          "body": "<p>Not a first-playthrough mod. Genesis assumes vanilla familiarity and adds both content and complexity.</p>"
-        }
-      ],
-      "infobox": [
-        [
-          "Type",
-          "Major overhaul"
-        ],
-        [
-          "Adds",
-          "Factions, regions, items"
-        ],
-        [
-          "Load order",
-          "Low / dominant"
-        ],
-        [
-          "Beginner",
-          "Not recommended"
-        ]
-      ],
-      "related": [
         {
           "href": "/mods/overhaul-mods",
-          "label": "Overhaul Mods"
+          "label": "Compare town overrides"
         },
         {
-          "href": "/mods/kaizo",
-          "label": "Kaizo"
-        },
-        {
-          "href": "/mods/performance-mods",
-          "label": "Performance Mods"
+          "href": "/mods/essential-mods",
+          "label": "Build a small test list"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity",
-        "steamGuides"
-      ]
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1358096888",
+          "label": "Reactive World",
+          "note": "Shidan’s description of world states, imports, placement and incompatible mods."
+        },
+        {
+          "url": "https://steamcommunity.com/workshop/filedetails/discussion/1358096888/1751275426754338654/",
+          "label": "Genesis compatibility discussion",
+          "note": "Atlas explains the conflict between the two projects."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Kenshi on PC. Mod author descriptions only. Check current Workshop warnings before changing a save."
+    },
+    {
+      "name": "Genesis",
+      "id": "genesis",
+      "headline": "Genesis squad limits and the standalone map option",
+      "seo": {
+        "title": "Genesis squad limits and the standalone map option | Kenshi Wiki",
+        "description": "Decide whether you want the Genesis overhaul or just its map, then check the advertised squad and faction limits with a 53-person roster."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If you only want the map, start with the separate Genesis map listing. The full project bundles a custom map with changes that also affect how you organise a large faction.",
+      "summary": "The Workshop description labels the overhaul a beta. Use the listed settings as a starting point and check the version you actually run.",
+      "infobox": [
+        [
+          "Listed squad limit",
+          "50"
+        ],
+        [
+          "Listed faction limit",
+          "256"
+        ],
+        [
+          "Map alone",
+          "Separate listing"
+        ]
+      ],
+      "sections": [
+        {
+          "h": "Why a squad can fill up early",
+          "body": "<p>A squad is one group inside the faction. With the listed limits, a roster of 53 fits under the faction ceiling but exceeds a single squad by three. Split it into 50 and three, or make two patrols of 27 and 26. Both arrangements keep every squad at or below 50.</p>"
+        },
+        {
+          "h": "Diagnose the limit you reached",
+          "body": "<p>If a squad already has 50 members, check whether another squad can take the next recruit. If the entire faction has reached 256, moving a member between squads leaves the total unchanged. These are capacity checks only. Individual recruitment conditions still matter.</p>"
+        },
+        {
+          "h": "When the map is enough",
+          "body": "<p>Compare the same stretch of your usual route on the original map and the standalone Genesis map. If the second one solves your navigation problem, you have a reason to stop there.</p>"
+        },
+        {
+          "h": "Protect an existing campaign",
+          "body": "<p>Keep a separate save for an overhaul trial. If your current game uses Reactive World, start a separate test without it. The authors describe a conflict between these projects.</p>"
+        }
+      ],
+      "fieldNote": "Count everyone in the faction once, then count the members of the particular squad you want to expand.",
+      "related": [
+        {
+          "href": "/mods/reactive-world",
+          "label": "Reactive World conflicts"
+        },
+        {
+          "href": "/mods/qol-mods",
+          "label": "Compare interface and map changes"
+        },
+        {
+          "href": "/mods/overhaul-mods",
+          "label": "Check overhaul dependencies"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2228579107",
+          "label": "Kenshi: Genesis",
+          "note": "The project’s beta scope, map and squad settings."
+        },
+        {
+          "url": "https://steamcommunity.com/workshop/filedetails/?id=1990529172",
+          "label": "Genesis map",
+          "note": "Separate map-only release."
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1358096888",
+          "label": "Reactive World",
+          "note": "Shidan’s description of world states, imports, placement and incompatible mods."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Kenshi on PC. Mod author descriptions only. Other mods can change the effective limits. Check Workshop notices for your installation."
     },
     {
       "id": "kaizo",

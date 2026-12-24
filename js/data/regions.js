@@ -289,70 +289,89 @@
       "buildStatus": "Unmodded Kenshi on PC. Check your current town and faction state before travelling."
     },
     {
-      "id": "vain",
       "name": "Vain",
       "danger": "High",
-      "summary": "A jungle of bone and rock, home to Beak Things and Skin Bandits. Beautiful, alien, and quietly lethal.",
-      "intro": "Vain does not roar at you. It just watches from the bone-trees until the Beak Things are hungry.",
-      "sections": [
-        {
-          "h": "Environment",
-          "body": "<p>Vain is a strange jungle region of red rock and pale bone-like vegetation in the far east. Striking to look at, with a dense, broken landscape that hides its predators.</p>"
-        },
-        {
-          "h": "Threats",
-          "body": "<p>Beak Things — the iconic apex predator of the wasteland — den here in numbers. Skin Bandits and other dangers cross the region too.</p>"
-        },
-        {
-          "h": "Loot & Resources",
-          "body": "<p>Beak Thing corpses are valuable, ruins exist for the brave, and the region links eastern routes. The danger keeps casual travellers — and casual loot — out.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Beak Thing hunting for income and Toughness training, and a route through the far east for established squads.</p>"
-        }
-      ],
-      "warn": "Beak Things are fast, hit hard, and eat the downed. Vain is not a sightseeing trip. Travel it armed and in numbers.",
+      "id": "vain",
+      "headline": "Vain river crossings and Hive Village detours",
+      "seo": {
+        "title": "Vain river crossings and Hive Village detours | Kenshi Wiki",
+        "description": "Plan a route through Vain without relying on a river crossing or assuming the Western Hive will intervene when wildlife gives chase."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Keep the red acidic river on your map when crossing Vain. If a Beak Thing cuts off your path, check where the rest of the squad can retreat before sending them toward the water.",
+      "summary": "Vain is Western Hive territory on the west coast. The region lists five Hive Villages, with Gorillos and Beak Things roaming nearby.",
       "infobox": [
         [
-          "Climate",
-          "Bone jungle"
+          "Faction",
+          "Western Hive"
         ],
         [
-          "Main threat",
-          "Beak Things"
+          "Water hazard",
+          "Acidic river"
         ],
         [
-          "Resources",
-          "Creature loot, ruins"
-        ],
-        [
-          "Region type",
-          "Wilderness"
-        ],
-        [
-          "Recommended",
-          "Mid–late game"
+          "Wildlife",
+          "Gorillos and Beak Things"
         ]
       ],
+      "sections": [
+        {
+          "h": "Trace both sides of the river",
+          "body": "<p>Pick your destination and follow the route back to the squad. If the path puts the river between you and your intended refuge, look for a stopping point on your current bank. Use that point to regroup before considering a crossing.</p>"
+        },
+        {
+          "h": "What happens near a village?",
+          "body": "<p>An animal can follow you to a Hive Village. If you are unaffiliated, do not count on the villagers fighting just because you need help. A pursuer that attacks a Hive drone can draw the villagers into the fight.</p>"
+        },
+        {
+          "h": "Choose between two escape routes",
+          "body": "<p>Imagine a short route that cuts across the water and a longer path along your bank. If your group is spread out, try the longer route first. Keep the rear traveler in sight and check the space ahead for more wildlife.</p>"
+        },
+        {
+          "h": "Identify the pursuer",
+          "body": "<p>A white Gorillo usually travels alone and can be outmaneuvered. A Beak Thing can catch several characters with a downward strike. Spread out if one closes in, especially if a squad member is already down.</p>"
+        }
+      ],
+      "fieldNote": "Pick a second retreat point before the first one fills with wildlife.",
       "related": [
         {
+          "href": "/creatures/gorillos",
+          "label": "Identify a Gorillo"
+        },
+        {
           "href": "/creatures/beak-things",
-          "label": "Beak Things"
+          "label": "Rescue a downed fighter"
         },
         {
-          "href": "/guides/avoiding-beak-things",
-          "label": "How To Avoid Beak Things"
-        },
-        {
-          "href": "/factions/skin-bandits",
-          "label": "Skin Bandits"
+          "href": "/factions/hivers",
+          "label": "Hive factions"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/vain",
+          "label": "Vain",
+          "note": "Coast, acidic river, Western Hive settlements and animals."
+        },
+        {
+          "url": "https://kenshi.wiki/hive-village",
+          "label": "Hive Village",
+          "note": "Village count and intervention during an animal attack."
+        },
+        {
+          "url": "https://kenshi.wiki/gorillo",
+          "label": "Gorillo",
+          "note": "Movement and solitary behaviour."
+        },
+        {
+          "url": "https://kenshi.wiki/beak-thing",
+          "label": "Beak Thing",
+          "note": "Attack arc and multiple targets."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Route choices are suggestions for a squad vulnerable to acid."
     },
     {
       "id": "the-swamp",
@@ -487,70 +506,89 @@
       ]
     },
     {
-      "id": "ashlands",
       "name": "The Ashlands",
       "danger": "Extreme",
-      "summary": "The endgame region — choking ash, lethal acid rain, and the most dangerous enemies in the world.",
-      "intro": "The Ashlands are where Kenshi stops testing you and starts trying, sincerely, to kill you.",
-      "sections": [
-        {
-          "h": "Environment",
-          "body": "<p>A volcanic, ash-choked region in the far east. Constant heavy acid rain, near-zero visibility in places, and a landscape actively hostile to organic life.</p>"
-        },
-        {
-          "h": "Threats",
-          "body": "<p>Elder Beak Things, powerful Skeleton enemies, and the deepest secrets of the Ancient world. Every threat here is tuned for fully-developed squads.</p>"
-        },
-        {
-          "h": "Loot & Resources",
-          "body": "<p>The richest Ancient tech in the game and the lore payoff of the entire map — but only for squads that can survive the journey and the fights.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>The final challenge: lore discovery, the best loot in the game, and a true test of an endgame squad.</p>"
-        }
-      ],
-      "warn": "The Ashlands assume a maxed, fully-equipped squad. Skeleton-only squads handle the acid rain best. There is no casual entry.",
+      "id": "ashlands",
+      "headline": "The Ashlands gas protection and dome routes",
+      "seo": {
+        "title": "The Ashlands gas protection and dome routes | Kenshi Wiki",
+        "description": "Check Fog Mask coverage for each traveler, recognise Skeleton Legion patrols and distinguish Cat-Lon’s Exile from the numbered Ashland Domes."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Check gas protection before entering the Ashlands. Poison gas clouds can appear along the route, and a spare helmet in someone else’s pack leaves the wearer exposed.",
+      "summary": "The former territory of the Second Empire contains research artifacts, numbered domes and patrols that can interrupt a salvage trip.",
       "infobox": [
         [
-          "Climate",
-          "Volcanic, acid rain"
+          "Hazard",
+          "Poison gas"
         ],
         [
-          "Main threat",
-          "Elder Beak Things"
+          "Fog Mask",
+          "100% gas protection"
         ],
         [
-          "Resources",
-          "Top-tier Ancient tech"
-        ],
-        [
-          "Region type",
-          "Endgame zone"
-        ],
-        [
-          "Recommended",
-          "Endgame only"
+          "Patrols",
+          "Skeletons and Iron Spiders"
         ]
       ],
+      "sections": [
+        {
+          "h": "Count exposed travelers",
+          "body": "<p>Suppose five squad members need gas protection and you have three Fog Masks with no other protective gear. Two travelers still lack coverage. Bring two more suitable helmets or leave those travelers outside the zone.</p>"
+        },
+        {
+          "h": "Check the route when a cloud appears",
+          "body": "<p>If someone lacks protection, back away from the cloud. Watch for Skeleton Legion patrols before committing to a detour. Groups include Skeletons and Iron Spiders, and Cleanser Units also appear in the area.</p>"
+        },
+        {
+          "h": "Read the dome name",
+          "body": "<p>Ashland Domes I through IV and Cat-Lon’s Exile are separate destinations. If you came for the throne, look for the Exile marker. If you came to search for research artifacts, set a return point before extending the trip to another dome.</p>"
+        },
+        {
+          "h": "Plan the return",
+          "body": "<p>Write down the approach you took from the edge of the region. A neighboring zone such as Sonorous Dark has its own threats, so keep the protection check and the patrol check separate on the way back.</p>"
+        }
+      ],
+      "fieldNote": "Before leaving a shelter, check each vulnerable character’s equipped helmet.",
       "related": [
         {
-          "href": "/lore/ancient-empire",
-          "label": "The Ancient Empire"
+          "href": "/lore/cat-lon",
+          "label": "Cat-Lon and the Exile"
         },
         {
-          "href": "/creatures/beak-things",
-          "label": "Beak Things"
+          "href": "/lore/ai-core-history",
+          "label": "AI Core research costs"
         },
         {
-          "href": "/guides/hardcore-settings",
-          "label": "Hardcore Survival Settings"
+          "href": "/regions/sonorous-dark",
+          "label": "Sonorous Dark"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/ashlands",
+          "label": "Ashlands",
+          "note": "Patrols, neighboring areas, gas clouds, research artifacts and dome names."
+        },
+        {
+          "url": "https://kenshi.wiki/fog-mask",
+          "label": "Fog Mask",
+          "note": "Gas protection value."
+        },
+        {
+          "url": "https://kenshi.wiki/cat-lons-exile",
+          "label": "Cat-Lon’s Exile",
+          "note": "Distinct location of the throne."
+        },
+        {
+          "url": "https://kenshi.wiki/skin-bandits",
+          "label": "Skin Bandits",
+          "note": "Sonorous Dark patrols."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The coverage example assumes everyone in the count is vulnerable to gas."
     },
     {
       "id": "leviathan-coast",
