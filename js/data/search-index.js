@@ -430,12 +430,12 @@
       "href": "/regions/border-zone"
     },
     {
-      "title": "Holy Nation Territory",
+      "title": "Holy Nation Territory guide to patrols and Prayer Day",
       "sub": "Region",
       "href": "/regions/holy-nation-territory"
     },
     {
-      "title": "The Great Desert",
+      "title": "The Great Desert guide to Heft, Sho-Battai and Skimmer nests",
       "sub": "Region",
       "href": "/regions/the-great-desert"
     },
@@ -465,7 +465,7 @@
       "href": "/regions/ashlands"
     },
     {
-      "title": "The Leviathan Coast",
+      "title": "The Leviathan Coast guide to ruins and wildlife",
       "sub": "Region",
       "href": "/regions/leviathan-coast"
     },
@@ -1002,7 +1002,7 @@
       "href": "/lore/behemoths"
     },
     {
-      "title": "Stobe",
+      "title": "Where to find Stobe and what Elder’s story leaves open",
       "sub": "Lore",
       "href": "/lore/stobe"
     },

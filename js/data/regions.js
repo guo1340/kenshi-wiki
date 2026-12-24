@@ -209,136 +209,200 @@
       "buildStatus": "Unmodded Kenshi on PC. The route comparison is a field exercise. Travel times and earnings depend on your squad and the local situation."
     },
     {
-      "id": "holy-nation-territory",
       "name": "Holy Nation Territory",
-      "danger": "Low",
-      "summary": "Green, farmed and patrolled — the safest land on the map for the right character, a minefield for the wrong one.",
-      "intro": "Holy Nation land is the closest Kenshi gets to peace. Whether you are allowed to enjoy it depends entirely on your face.",
-      "sections": [
-        {
-          "h": "Environment",
-          "body": "<p>A band of fertile green territory across the centre-west of the map, dotted with farms, fortified towns and shrines. No environmental hazards, excellent farmland, mild weather.</p>"
-        },
-        {
-          "h": "Threats",
-          "body": "<p>For tolerated characters, very few — Paladin patrols keep bandits suppressed. For Shek, Hivers, Skeletons and women, the Holy Nation itself is the threat.</p>"
-        },
-        {
-          "h": "Loot & Resources",
-          "body": "<p>The best general farmland in the game, plus stable towns for trade. Ore is modest; the value here is safety and agriculture.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>A safe Greenlander base, large-scale farming, and low-stress early training. Wasted on a character the Holy Nation refuses to tolerate.</p>"
-        }
-      ],
-      "warn": "If your squad includes \"unclean\" races, Holy Nation towns will turn on you at the gate. Scout your roster before settling here.",
+      "danger": "Conditional",
+      "id": "holy-nation-territory",
+      "headline": "Holy Nation Territory guide to patrols and Prayer Day",
+      "seo": {
+        "title": "Holy Nation Territory guide to patrols and Prayer Day | Kenshi Wiki",
+        "description": "Compare Stack and Blister Hill, plan a route for a mixed squad and decide who should stay home for Prayer Day in Kenshi’s Holy Nation territory."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Check the travel party before choosing a road. A human escort matters for Shek and Hivers in Holy Nation lands. A Skeleton or a traveller with a robotic limb faces a different risk even with a human beside them.",
+      "summary": "Holy Nation territory covers several zones. Use the town you want to reach to narrow down which terrain and patrols to prepare for.",
       "infobox": [
         [
-          "Climate",
-          "Temperate, fertile"
+          "Capital",
+          "Blister Hill"
         ],
         [
-          "Controlled by",
-          "Holy Nation"
+          "Western town",
+          "Stack"
         ],
         [
-          "Key towns",
-          "Stack, Blister Hill, Bad Teeth"
+          "Farming risk",
+          "River Raptors"
         ],
         [
-          "Resources",
-          "Farmland"
+          "Outpost event",
+          "Prayer Day"
         ],
         [
-          "Recommended",
-          "Early game"
+          "Risk rating",
+          "Depends on the party"
         ]
       ],
+      "sections": [
+        {
+          "h": "Who goes through the checkpoint?",
+          "body": "<p>Shek and Hive travellers without a human escort risk imprisonment. The Holy Nation treats Skeletons as enemies and can mistake people with robotic limbs for disguised Skeletons. Check the limbs of your human courier too. If you only need supplies, consider sending a human without prosthetics and meeting the rest of the squad outside the territory.</p>"
+        },
+        {
+          "h": "Stack or Blister Hill?",
+          "body": "<p>Stack lies in Okran’s Gulf, on the flat, arid western side of the territory. Blister Hill lies in Okran’s Pride. The Pride has water and fertile grassland, but River Raptors eat growing crops. Scout the fields as well as the road before committing people to a farm.</p>"
+        },
+        {
+          "h": "When the courier is also your prayer leader",
+          "body": "<p>If your outpost receives Prayer Day visits, keep a human man with a copy of The Holy Flame available to speak to the priest. Suppose the only person meeting those conditions is about to escort a trading party. Delay the trip or arrange a replacement before the caravan leaves.</p>"
+        }
+      ],
+      "fieldNote": "Check the people left at home as well as the names on the caravan roster.",
       "related": [
         {
           "href": "/factions/holy-nation",
-          "label": "Holy Nation"
+          "label": "Review Holy Nation relations"
         },
         {
           "href": "/cities/blister-hill",
-          "label": "Blister Hill"
+          "label": "Plan a stop in the capital"
+        },
+        {
+          "href": "/cities/stack",
+          "label": "Find Stack in Okran’s Gulf"
         },
         {
           "href": "/base-building/farming-systems",
-          "label": "Farming Systems"
+          "label": "Plan a farm workforce"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
-    },
-    {
-      "id": "the-great-desert",
-      "name": "The Great Desert",
-      "danger": "High",
-      "summary": "The vast eastern heartland of the United Cities — rich in ore and money, thick with slavers and Dust Bandits.",
-      "intro": "The Great Desert pays better than anywhere else. It also collects its debts in chains.",
-      "sections": [
         {
-          "h": "Environment",
-          "body": "<p>An enormous arid region forming the core of United Cities territory. Hot, dry, with frequent dust and acid-rain pockets at the edges. Sparse vegetation, abundant rock and ore.</p>"
+          "url": "https://kenshi.wiki/the-holy-nation",
+          "label": "The Holy Nation",
+          "note": "Human escorts, treatment of Skeletons and suspicion of robotic limbs."
         },
         {
-          "h": "Threats",
-          "body": "<p>Dust Bandits, slaver patrols, and United Cities forces if you are wanted. The desert is patrolled, but the patrols are as likely to enslave you as protect you.</p>"
+          "url": "https://kenshi.wiki/okrans-gulf",
+          "label": "Okran’s Gulf",
+          "note": "Stack and the terrain on the western edge."
         },
         {
-          "h": "Loot & Resources",
-          "body": "<p>Some of the richest ore in the game — copper and iron in quantity, plus stone. UC cities offer the deepest markets for selling. Mining and trade here fund mid-game expansion.</p>"
+          "url": "https://kenshi.wiki/okrans-pride",
+          "label": "Okran’s Pride",
+          "note": "Blister Hill, water, grasslands and River Raptors."
         },
         {
-          "h": "Best Uses",
-          "body": "<p>Mid-game economy: heavy mining, trade routes between UC cities, and bounty hunting. A strong but politically loaded place to base.</p>"
+          "url": "https://kenshi.wiki/river-raptor",
+          "label": "River Raptor",
+          "note": "How these animals damage crops."
+        },
+        {
+          "url": "https://kenshi.wiki/prayer-day",
+          "label": "Prayer Day",
+          "note": "Event eligibility, participants, book and priest interaction."
         }
       ],
-      "warn": "Lose a fight here while wanted and you wake up enslaved, not dead. Keep your bounties clear or stay out of UC patrol routes.",
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Assumes ordinary faction relations before town changes. The risk rating and travel plans are editorial advice."
+    },
+    {
+      "name": "The Great Desert",
+      "danger": "High",
+      "id": "the-great-desert",
+      "headline": "The Great Desert guide to Heft, Sho-Battai and Skimmer nests",
+      "seo": {
+        "title": "The Great Desert guide to Heft, Sho-Battai and Skimmer nests | Kenshi Wiki",
+        "description": "Navigate between Stoat, Sho-Battai and Heft in Kenshi, choose a shop for headgear or robotics and spot sleeping Skimmers before crossing a nest."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Head east from Stoat or southeast from Sho-Battai to reach Heft. For a replacement robotic limb, look for the Robotics Workshop in Heft. For headgear, check the specialist shop in Sho-Battai first.",
+      "summary": "The Great Desert is an arid United Cities region in the northeast. Its towns include Bark as well as Heft, Stoat and Sho-Battai. Between them, watch for Skimmers, Sand Ninjas and Manhunters.",
       "infobox": [
         [
-          "Climate",
-          "Arid, hot"
+          "Capital",
+          "Heft"
         ],
         [
-          "Controlled by",
-          "United Cities"
+          "Headgear",
+          "Sho-Battai"
         ],
         [
-          "Main threat",
-          "Dust Bandits, slavers"
+          "From Stoat to Heft",
+          "East"
         ],
         [
-          "Resources",
-          "Copper, iron, stone"
+          "From Sho-Battai to Heft",
+          "Southeast"
         ],
         [
-          "Recommended",
-          "Mid game"
+          "Hidden threat",
+          "Skimmer nests"
         ]
       ],
-      "related": [
+      "sections": [
         {
-          "href": "/factions/united-cities",
-          "label": "United Cities"
+          "h": "A shopping route from Stoat",
+          "body": "<p>Suppose your group needs a limb and a new hat. If the limb is urgent, take the direct leg to Heft and check the workshop first. Then travel northwest towards Sho-Battai for headgear. If you have already reached Sho-Battai, check the back of town for the shop before leaving for the capital.</p>"
         },
         {
+          "h": "What is sticking out of the sand?",
+          "body": "<p>At a nest, sleeping Skimmers can lie buried with just their white faceplates showing. Stop the caravan when you spot one. Check the ground on either side for more before picking a detour. A single visible plate gives you no reliable count of the animals ahead.</p>"
+        },
+        {
+          "h": "When a dust storm arrives",
+          "body": "<p>Dust storms interfere with attack accuracy. A character shielding their eyes with an arm still suffers the effect. If the road ahead passes a nest, wait for clearer conditions or take a wider line around it.</p>"
+        }
+      ],
+      "fieldNote": "Mark the direction of the next town before walking around a nest. Check your heading again once the caravan is clear.",
+      "related": [
+        {
           "href": "/cities/heft",
-          "label": "Heft"
+          "label": "Find services in the capital"
+        },
+        {
+          "href": "/factions/united-cities",
+          "label": "Learn who controls the towns"
+        },
+        {
+          "href": "/guides/desert-survival",
+          "label": "Prepare equipment for a desert trip"
         },
         {
           "href": "/guides/smuggling",
-          "label": "Smuggling Guide"
+          "label": "Check cargo before entering town"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/the-great-desert",
+          "label": "The Great Desert",
+          "note": "Towns, geography, patrols and wildlife."
+        },
+        {
+          "url": "https://kenshi.wiki/heft",
+          "label": "Heft",
+          "note": "Bearings from Stoat and Sho-Battai and the Robotics Workshop."
+        },
+        {
+          "url": "https://kenshi.wiki/sho-battai",
+          "label": "Sho-Battai",
+          "note": "Location of the headgear shop."
+        },
+        {
+          "url": "https://kenshi.wiki/skimmer",
+          "label": "Skimmer",
+          "note": "Hidden nests and visible faceplates."
+        },
+        {
+          "url": "https://kenshi.wiki/weather-effects",
+          "label": "Weather Effects",
+          "note": "Dust storms, accuracy and the eye-covering animation."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Assumes starting town control. Shop stock varies, and the danger rating is an estimate."
     },
     {
       "id": "fog-islands",
@@ -798,70 +862,98 @@
       "buildStatus": "Unmodded Kenshi on PC. The coverage example assumes everyone in the count is vulnerable to gas."
     },
     {
-      "id": "leviathan-coast",
       "name": "The Leviathan Coast",
       "danger": "High",
-      "summary": "A forested coast roamed by the colossal Leviathans. The danger here can also be the best loot on the map.",
-      "intro": "On the Leviathan Coast the biggest threat is also the biggest payday — if you can drop it without dying under it.",
-      "sections": [
-        {
-          "h": "Environment",
-          "body": "<p>A green, forested coastal region with rolling terrain and a mild climate. Pleasant by Kenshi standards — until a Leviathan ambles into view.</p>"
-        },
-        {
-          "h": "Threats",
-          "body": "<p>Leviathans — enormous creatures that are extremely dangerous up close. Crab Raiders also operate here, though they can become allies.</p>"
-        },
-        {
-          "h": "Loot & Resources",
-          "body": "<p>Leviathan corpses yield Leviathan Pearls, among the most valuable single items in the game. Decent farmland and a workable coast otherwise.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Leviathan hunting for huge income, befriending the Crab Raiders, and a scenic mid-game base for a strong squad.</p>"
-        }
-      ],
-      "warn": "Leviathans are slow but devastating. Hunt them with ranged support and an escape route — never get cornered against the terrain.",
+      "id": "leviathan-coast",
+      "headline": "The Leviathan Coast guide to ruins and wildlife",
+      "seo": {
+        "title": "The Leviathan Coast guide to ruins and wildlife | Kenshi Wiki",
+        "description": "Tell the Fallen Tower from a Lost Armoury, decide what to bring for a library search and avoid drawing a Leviathan family into a fight in Kenshi."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "The Fallen Tower on the Leviathan Coast has no accessible interior or loot. If you came for equipment, look for a Lost Armoury. If you need maps, make the Lost Library your first destination.",
+      "summary": "The coast is in the northwest, north of the Cannibal Plains. There are no major towns or minor outposts here. Bring supplies for the return trip before you leave the last settlement.",
       "infobox": [
         [
-          "Climate",
-          "Temperate, forested"
+          "Armouries",
+          "Three Lost Armouries"
         ],
         [
-          "Main threat",
-          "Leviathans"
+          "Map search",
+          "Lost Library"
         ],
         [
-          "Resources",
-          "Leviathan Pearls"
+          "Landmark",
+          "Fallen Tower"
         ],
         [
-          "Faction",
-          "Crab Raiders"
-        ],
-        [
-          "Recommended",
-          "Mid game"
+          "Wildlife",
+          "Leviathans and Beak Things"
         ]
       ],
+      "sections": [
+        {
+          "h": "What to do at a fallen tower",
+          "body": "<p>Use the wreck as a meeting point if your scouts split up. Once you have identified it, move the search elsewhere. A party that spends its remaining daylight circling the tower for a door still has to make the trip home.</p>"
+        },
+        {
+          "h": "Choose one ruin for the trip",
+          "body": "<p>The coast has three Lost Armouries. They can hold equipment behind difficult locks, and Security Spiders may be inside. Send a lockpicker with an escort. For a research trip, save space for maps from the Lost Library. You may also find an Ancient Science Book there.</p>"
+        },
+        {
+          "h": "When the route crosses a herd",
+          "body": "<p>Look for young Leviathans near the adults before moving closer. Attacking a member of the family can bring the others into the fight. If the goal is the library, take the detour and watch for Beak Things along the new route. A pearl hunt is a separate commitment.</p>"
+        }
+      ],
+      "fieldNote": "Use the Fallen Tower to regroup. Save the lockpicker’s time for the armouries.",
       "related": [
         {
           "href": "/creatures/leviathans",
-          "label": "Leviathans"
+          "label": "Decide whether to hunt a Leviathan"
         },
         {
-          "href": "/factions/crab-raiders",
-          "label": "Crab Raiders"
+          "href": "/regions/cannibal-plains",
+          "label": "Plan the southern approach"
         },
         {
-          "href": "/guides/best-money-making-methods",
-          "label": "Best Money Methods"
+          "href": "/creatures/security-spiders",
+          "label": "Identify ruin defenders"
+        },
+        {
+          "href": "/guides/avoiding-beak-things",
+          "label": "Avoid a second fight outside the ruins"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/leviathan-coast",
+          "label": "Leviathan Coast",
+          "note": "Location, settlement limits, ruin counts and Beak Things."
+        },
+        {
+          "url": "https://kenshi.wiki/fallen-tower",
+          "label": "Fallen Tower",
+          "note": "Inaccessible landmark without loot."
+        },
+        {
+          "url": "https://kenshi.wiki/lost-armoury",
+          "label": "Lost Armoury",
+          "note": "Possible equipment, locks and defenders."
+        },
+        {
+          "url": "https://kenshi.wiki/lost-library",
+          "label": "Lost Library",
+          "note": "Maps and occasional Ancient Science Books."
+        },
+        {
+          "url": "https://kenshi.wiki/leviathan",
+          "label": "Leviathan",
+          "note": "Family defence and pearl hunting."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Ruin contents vary. The danger estimate and suggested priorities depend on your expedition."
     },
     {
       "name": "The Cannibal Plains",

@@ -524,64 +524,87 @@
       ]
     },
     {
-      "id": "stobe",
       "name": "Stobe",
-      "summary": "A legendary wanderer remembered in place-names across the map — Kenshi's quiet patron of the doomed journey.",
-      "intro": "Stobe never built an empire. He just walked, and the wasteland remembered him for it.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>Stobe is a legendary figure of Kenshi's folklore, a wanderer whose long, hard journey is memorialised in regions like Stobe's Gamble and Stobe's Garden.</p>"
-        },
-        {
-          "h": "The Legend",
-          "body": "<p>Stobe's story is one of endurance against a hostile world — a traveller defined by the journey rather than conquest or rule.</p>"
-        },
-        {
-          "h": "Place-Names",
-          "body": "<p>Locations bearing Stobe's name are scattered across harsh terrain, turning the map itself into a memorial of his passage.</p>"
-        },
-        {
-          "h": "Why It Matters",
-          "body": "<p>Stobe embodies Kenshi's core ethos — survival and the journey matter more than glory. He is the wanderer every player unknowingly becomes.</p>"
-        }
-      ],
+      "id": "stobe",
+      "headline": "Where to find Stobe and what Elder’s story leaves open",
+      "seo": {
+        "title": "Where to find Stobe and what Elder’s story leaves open | Kenshi Wiki",
+        "description": "Find Stobe’s remains between a Reaver Camp and Ark in Kenshi. Compare the Skeleton Bandits’ beliefs with the reply a Skeleton can give their leader."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "To find Stobe, go to Stobe’s Garden. Look west of Ark and east of a Reaver Camp. If you have reached Spring, you are in Stobe’s Gamble, the neighbouring region that also bears his name.",
+      "summary": "The remains give you a location. For an account of what Stobe did, listen to Elder, the leader of the Skeleton Bandits, and pay attention to who can challenge his version.",
       "infobox": [
         [
-          "Type",
-          "Folklore figure"
+          "Location",
+          "Stobe’s Garden"
         ],
         [
-          "Remembered in",
-          "Stobe's Gamble & others"
+          "Eastern landmark",
+          "Ark"
         ],
         [
-          "Theme",
-          "Endurance, the journey"
+          "Speaker",
+          "Elder"
         ],
         [
-          "Status",
-          "Legend"
+          "Faction",
+          "Skeleton Bandits"
         ]
       ],
+      "sections": [
+        {
+          "h": "What does Elder believe?",
+          "body": "<p>The Skeleton Bandits worship Stobe. Elder describes him as a martyr and credits him with destroying humanity. A Skeleton speaking to Elder can accuse him of lying about that last claim. Read the exchange from both sides before taking the bandits’ account as history.</p>"
+        },
+        {
+          "h": "What does the reply settle?",
+          "body": "<p>Imagine writing a caption for the remains. You can name the faction that reveres Stobe and the speaker who disputes Elder’s account. The exchange leaves a harder question open. What was Stobe trying to do? Rejecting one story about the outcome gives you no reliable answer about his intentions.</p>"
+        },
+        {
+          "h": "Was he a Behemoth?",
+          "body": "<p>Compare the size and shape of the remains in the Garden with the bodies at Obedience. Stobe is much larger than an ordinary Skeleton, yet smaller than the giants there. The resemblance is a reason to investigate. It cannot establish his origin or tell you how he died.</p>"
+        }
+      ],
+      "fieldNote": "Keep the speaker’s name beside a claim. Removing Elder’s name turns a disputed belief into a misleading biography.",
       "related": [
         {
           "href": "/regions/stobes-gamble",
-          "label": "Stobe's Gamble"
+          "label": "Locate Spring in the neighbouring Gamble"
         },
         {
-          "href": "/guides/desert-survival",
-          "label": "Desert Survival"
+          "href": "/factions/skeleton-bandits",
+          "label": "Understand Elder’s faction"
         },
         {
-          "href": "/lore/the-collapse",
-          "label": "The Collapse"
+          "href": "/lore/behemoths",
+          "label": "Compare the remains at Obedience"
+        },
+        {
+          "href": "/lore/skeleton-history",
+          "label": "Trace the Skeleton timeline"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/stobe",
+          "label": "Stobe",
+          "note": "Position relative to Ark, the dialogue with Elder, and uncertainties about size, identity and death."
+        },
+        {
+          "url": "https://kenshi.wiki/stobes-garden",
+          "label": "Stobe’s Garden",
+          "note": "Location of the remains and the neighbouring zone."
+        },
+        {
+          "url": "https://kenshi.wiki/stobes-gamble",
+          "label": "Stobe’s Gamble",
+          "note": "Spring and the Anti-Slavers."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Lore spoilers. Elder’s words are a character’s testimony. Stobe’s motives and the cause of his death remain uncertain."
     },
     {
       "name": "AI Core History",
