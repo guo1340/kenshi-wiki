@@ -704,75 +704,113 @@
       "buildStatus": "Unmodded Kenshi on PC. Examples compare inventory fit and selected modifiers. Switching depends on the character and current conditions."
     },
     {
-      "id": "falling-sun",
       "name": "Falling Sun",
       "kind": "Named",
       "cat": "Heavy",
       "weaponType": "Melee",
       "bestFor": "Reach 25 with a −6 indoor modifier",
-      "intro": "The Falling Sun is what happens when a blade gives up on subtlety entirely.",
-      "sections": [
-        {
-          "h": "Weapon Overview",
-          "body": "<p>The Falling Sun is a heavy-weapon-class blade — a massive two-handed weapon that delivers some of the highest single-hit damage in the game.</p>"
-        },
-        {
-          "h": "Damage & Penetration",
-          "body": "<p>It combines huge cutting damage with strong armour penetration and a wide swing arc, making it lethal against both armoured single targets and groups.</p>"
-        },
-        {
-          "h": "Requirements",
-          "body": "<p>The Falling Sun demands very high Strength to swing without penalty. On a strong fighter it is terrifying; on a weak one it is a slow, missing liability.</p>"
-        },
-        {
-          "h": "Best & Worst Uses",
-          "body": "<p>Best in the hands of a powerful Shek or strength-built fighter in open combat. Worst indoors and for under-strength characters.</p>"
-        },
-        {
-          "h": "Quality Tiers",
-          "body": "<p>The Falling Sun is most coveted in its Meitou grade. A Meitou Falling Sun is an endgame-defining weapon — find one in a top vendor or loot it from the strongest foes.</p>"
-        }
-      ],
+      "id": "falling-sun",
+      "headline": "Falling Sun strength requirements and animal bonuses",
+      "seo": {
+        "title": "Falling Sun strength requirements and animal bonuses | Kenshi Wiki",
+        "description": "Compare Edge Type 3 and Meitou Falling Suns in Kenshi, check the Strength needed for normal speed and see exactly which Gorillos take bonus damage."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "A fighter with 70 Strength can swing an Edgewalkers Edge Type 3 Falling Sun without a Strength penalty. Hand the same fighter the Meitou version and they fall ten points short.",
+      "summary": "The Falling Sun combines cutting and blunt damage. Its attraction for hunters is a bonus against specific targets. The weapon has 0% base armour penetration.",
       "infobox": [
         [
           "Class",
-          "Heavy Weapon"
+          "Heavy Weapons"
         ],
         [
-          "Type",
-          "Melee"
+          "Reach",
+          "25"
         ],
         [
-          "Damage",
-          "Very high"
+          "Indoors",
+          "−6"
         ],
         [
-          "Needs",
-          "High Strength"
+          "Base armour penetration",
+          "0%"
         ],
         [
-          "Top grade",
-          "Meitou"
+          "Edge Type 3 Strength",
+          "64"
+        ],
+        [
+          "Meitou Strength",
+          "80"
         ]
       ],
+      "sections": [
+        {
+          "h": "Check the grade before equipping",
+          "body": "<p>Use the higher of the weapon’s unmodified weight in kilograms and 40 times its blunt damage. Read blunt damage from the specific blade. The 1.00× class multiplier alone will give you the wrong answer for these two grades.</p>"
+        },
+        {
+          "h": "Two blades at 70 Strength",
+          "body": "<p>The Edgewalkers blade weighs 32 kg and has 1.60 blunt damage. Multiplying by 40 gives 64, leaving six points to spare. The Cross Meitou weighs 40 kg with 2.00 blunt damage, so the requirement rises to 80. Keep the lighter blade if you need to avoid a combat speed penalty.</p>"
+        },
+        {
+          "h": "Which hunts get the bonus?",
+          "body": "<p>The +50% modifier applies to Beak Things, Leviathans, standard Gorillos and the Great White Gorillo. Black Gorillos and the King Gorillo are excluded. If you are heading to the Nest at the Crumbling Labs, take the weapon you handle best instead of relying on that bonus.</p>"
+        },
+        {
+          "h": "Where to look",
+          "body": "<p>Check the Scraphouse in the Deadlands for a Falling Sun. If you are looking specifically for the Meitou blade, Mad Cat-Lon carries it.</p>"
+        }
+      ],
+      "fieldNote": "Use the blunt damage on the item you intend to wield. A heavier upgrade can slow the same fighter down.",
       "related": [
         {
           "href": "/weapons/heavy-weapons",
-          "label": "Heavy Weapons"
+          "label": "Compare reach across heavy weapons"
         },
         {
           "href": "/skills/strength",
-          "label": "Strength"
+          "label": "Check Strength and combat speed"
         },
         {
-          "href": "/races/shek",
-          "label": "Shek (Race)"
+          "href": "/regions/deadlands",
+          "label": "Reach the Scraphouse"
+        },
+        {
+          "href": "/regions/stobes-gamble",
+          "label": "Locate the King Gorillo encounter"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/falling-sun",
+          "label": "Falling Sun",
+          "note": "Base stats, manufactured grades, named targets and the Meitou carrier."
+        },
+        {
+          "url": "https://kenshi.wiki/strength",
+          "label": "Strength",
+          "note": "Unmodified weapon weight, blunt damage and speed penalties."
+        },
+        {
+          "url": "https://kenshi.wiki/heavy-weapons",
+          "label": "Heavy Weapons",
+          "note": "Weapon comparison and availability."
+        },
+        {
+          "url": "https://kenshi.wiki/scraphouse",
+          "label": "Scraphouse",
+          "note": "Falling Sun in the shop inventory."
+        },
+        {
+          "url": "https://kenshi.wiki/crumbling-labs",
+          "label": "Crumbling Labs",
+          "note": "King Gorillo in the Nest."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Examples use the manufactured grades in the weapon reference. Other speed modifiers and final damage are outside the calculation."
     },
     {
       "name": "Fragment Axe",

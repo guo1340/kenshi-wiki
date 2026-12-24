@@ -115,70 +115,98 @@
   },
   "regions": [
     {
-      "id": "border-zone",
       "name": "The Border Zone",
       "danger": "Moderate",
-      "summary": "The classic starting region. Green, central and full of Hungry Bandits — deceptively dangerous for a \"beginner\" zone.",
-      "intro": "The Border Zone looks safe until starving bandits outnumber your squad and beat everyone unconscious for stale bread.",
-      "sections": [
-        {
-          "h": "Environment",
-          "body": "<p>The Border Zone is a temperate green region between Holy Nation and Shek territory, holding the iconic starter town of the Hub. Mild climate, no environmental damage, decent farmland.</p>"
-        },
-        {
-          "h": "Threats",
-          "body": "<p>The signature threat is the Hungry Bandit — desperate, starving raiders who attack for food. They are weak individually but travel in large packs. Dust Bandits and Holy Nation patrols also cross the region.</p>"
-        },
-        {
-          "h": "Loot & Resources",
-          "body": "<p>Copper and iron nodes are common, and the Hub sits on a copper-rich patch that makes mining a reliable early income. Farmland is workable. Ancient ruins are modest but accessible.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Early-game training, copper mining for starting cash, and a stepping stone to Squin and Shek territory. A reasonable but not painless first home.</p>"
-        }
-      ],
-      "warn": "\"Beginner region\" does not mean safe. Hungry Bandit packs can knock out a fresh squad. Mine near the Hub, keep the town gate close, and run when outnumbered.",
+      "id": "border-zone",
+      "headline": "The Border Zone guide to finding Squin and choosing a mine",
+      "seo": {
+        "title": "The Border Zone guide to finding Squin and choosing a mine | Kenshi Wiki",
+        "description": "Find Squin when the Border Zone map only marks The Hub, Tiny Settlement and Waystation. Compare two early ore runs before committing to a mine in Kenshi."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If you read a Map of the Border Zone and still cannot see Squin, you have the right region. The map item reveals only The Hub, Tiny Settlement and Waystation. The Map of the Shek Kingdom includes Squin.",
+      "summary": "The Border Zone is arid country south of Okran’s Pride and east of Vain. Both The Hub and the Shek town of Squin are inside its borders.",
       "infobox": [
         [
-          "Climate",
-          "Temperate"
+          "Terrain",
+          "Arid"
         ],
         [
-          "Key town",
-          "The Hub"
+          "Major settlements",
+          "The Hub and Squin"
         ],
         [
-          "Main threat",
-          "Hungry Bandits"
+          "Ore",
+          "Copper and iron"
         ],
         [
-          "Resources",
-          "Copper, iron"
-        ],
-        [
-          "Recommended",
-          "Early game"
+          "Patrol risks",
+          "Starving Bandits and Dust Bandits"
         ]
       ],
+      "sections": [
+        {
+          "h": "Choose an endpoint before a vein",
+          "body": "<p>Start at The Hub’s bar or a shop in Squin. Check what the merchant can buy, then scout nearby copper and iron deposits. Pick a place where you can see the route back. A short walk past a blind rise deserves a closer look before you leave a miner there.</p>"
+        },
+        {
+          "h": "Compare two return trips",
+          "body": "<p>Take the same miner and the same amount of ore on each trial. Time the walk from the vein to the merchant and back. Include time spent waiting for a patrol to pass. If the apparently closer vein keeps you hiding, try the longer route in the open.</p>"
+        },
+        {
+          "h": "When to move on",
+          "body": "<p>Watch for both Starving Bandits and Dust Bandits. If you repeatedly have to abandon a load to get away, move the next shift nearer town. Test the new walk before you assign the rest of the squad.</p>"
+        }
+      ],
+      "fieldNote": "Keep ore type and load the same on both walks so that the route is what changes.",
       "related": [
         {
           "href": "/cities/the-hub",
-          "label": "The Hub"
+          "label": "Find the bar in The Hub"
         },
         {
           "href": "/cities/squin",
-          "label": "Squin"
+          "label": "Plan a shopping stop in Squin"
         },
         {
           "href": "/guides/copper-mining",
-          "label": "Copper Mining"
+          "label": "Set up an early copper run"
+        },
+        {
+          "href": "/regions/the-swamp",
+          "label": "Continue south towards Shark"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/border-zone",
+          "label": "Border Zone",
+          "note": "Arid terrain, neighbouring regions, settlements, resources and bandits."
+        },
+        {
+          "url": "https://kenshi.wiki/map-of-the-border-zone",
+          "label": "Map of the Border Zone",
+          "note": "The three locations revealed by the item."
+        },
+        {
+          "url": "https://kenshi.wiki/map-of-the-shek-kingdom",
+          "label": "Map of the Shek Kingdom",
+          "note": "Squin on the Shek map."
+        },
+        {
+          "url": "https://kenshi.wiki/the-hub",
+          "label": "The Hub",
+          "note": "The bar as a starting landmark."
+        },
+        {
+          "url": "https://kenshi.wiki/squin",
+          "label": "Squin",
+          "note": "Town location and shops."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The route comparison is a field exercise. Travel times and earnings depend on your squad and the local situation."
     },
     {
       "id": "holy-nation-territory",
@@ -484,136 +512,205 @@
       "buildStatus": "Unmodded Kenshi on PC. Route choices are suggestions for a squad vulnerable to acid."
     },
     {
-      "id": "the-swamp",
       "name": "The Swamp",
       "danger": "High",
-      "summary": "A toxic wetland of acid rain and Blood Spiders — and the heart of the wasteland's drug economy.",
-      "intro": "The Swamp will rot your boots, poison your rain and pay you handsomely for the privilege.",
-      "sections": [
-        {
-          "h": "Environment",
-          "body": "<p>A dark, waterlogged region in the south-west with frequent acid rain that damages unprotected characters. Murky, dense and oppressive.</p>"
-        },
-        {
-          "h": "Threats",
-          "body": "<p>Blood Spiders hunt in packs, Swamp Ninjas and bandits roam, and the acid rain itself is a slow environmental killer without proper coverage.</p>"
-        },
-        {
-          "h": "Loot & Resources",
-          "body": "<p>The Swamp is the centre of the hashish trade — hemp grows well and the drug economy is lucrative. Towns like Mud Town and Shark anchor a grey-market boom.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Hashish farming and trading, an outlaw economy base, and a foothold for anti-Holy-Nation play with the Flotsam Ninjas.</p>"
-        }
-      ],
-      "warn": "Acid rain damages characters caught in the open. Build or shelter with proper roofing, and watch the weather before long marches.",
+      "id": "the-swamp",
+      "headline": "The Swamp route to Shark and how to escape Blood Spiders",
+      "seo": {
+        "title": "The Swamp route to Shark and how to escape Blood Spiders | Kenshi Wiki",
+        "description": "Approach Shark from the Border Zone, choose a retreat on dry ground and check the Burning Forest boundary if acid rain starts on your journey."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Coming from the Border Zone, head south into The Swamp. Shark sits near the centre. Fog and dense vegetation can hide the far bank of a pool, so plan short moves while you can still see your last stretch of clear ground.",
+      "summary": "A lake can cut off your retreat. Blood Spiders walk along the bottom and can keep attacking while you swim.",
       "infobox": [
         [
-          "Climate",
-          "Acid rain, wet"
+          "Trade centre",
+          "Shark"
         ],
         [
-          "Main threat",
-          "Blood Spiders, acid"
+          "North",
+          "Border Zone"
         ],
         [
-          "Economy",
-          "Hashish / hemp"
+          "East",
+          "Burning Forest"
         ],
         [
-          "Key towns",
-          "Mud Town, Shark"
+          "Patrols",
+          "Red Sabres and Swamp Ninjas"
         ],
         [
-          "Recommended",
-          "Mid game"
+          "Crops",
+          "Hemp and riceweed"
         ]
       ],
-      "related": [
+      "sections": [
         {
-          "href": "/guides/hashish-trading",
-          "label": "Hashish Trading"
+          "h": "Choose a bank before a crossing",
+          "body": "<p>Pause at the near bank and trace a way back over dry ground. If spiders appear while the squad is still on land, follow that path instead of sending the leader into deep water. Check the last traveller before issuing another order. A clear far bank does little for a straggler still in the pool.</p>"
         },
         {
-          "href": "/factions/flotsam-ninjas",
-          "label": "Flotsam Ninjas"
+          "h": "Which ninjas patrol here?",
+          "body": "<p>Watch for Swamp Ninjas and Red Sabres on the approaches to Shark. The similarly named Flotsam Ninjas are a different faction with patrols in the Hidden Forest. If you are hunting the Swamp Ninja hideout, continue south into the South Wetlands.</p>"
+        },
+        {
+          "h": "Why did acid rain start?",
+          "body": "<p>Open Prospect and read the Zone field. On the eastern edge you may have walked into the Burning Forest, where acid rain falls during the acid forest season. If your destination is Shark, check your position and turn back towards the centre of The Swamp.</p>"
+        }
+      ],
+      "fieldNote": "If you lose sight of the rear of the party, stop on the bank and bring everyone together before crossing.",
+      "related": [
+        {
+          "href": "/cities/shark",
+          "label": "Find your way around Shark"
         },
         {
           "href": "/creatures/blood-spiders",
-          "label": "Blood Spiders"
+          "label": "Recognise a Blood Spider attack"
+        },
+        {
+          "href": "/factions/flotsam-ninjas",
+          "label": "Distinguish the Flotsam Ninjas"
+        },
+        {
+          "href": "/guides/hashish-trading",
+          "label": "Plan a trading trip from Shark"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
-    },
-    {
-      "id": "deadlands",
-      "name": "The Deadlands",
-      "danger": "Extreme",
-      "summary": "A black, blasted wasteland of Ancient ruin and roaming Skeletons. The scar the old world left behind.",
-      "intro": "The Deadlands are what victory looked like, once. Nobody won.",
-      "sections": [
         {
-          "h": "Environment",
-          "body": "<p>A vast region of dark, cracked, lifeless ground in the centre-east, littered with the wreckage of the Ancient civilisation. Acid rain falls and nothing grows.</p>"
+          "url": "https://kenshi.wiki/the-swamp",
+          "label": "The Swamp",
+          "note": "Borders, visibility, crops, patrols and hideouts."
         },
         {
-          "h": "Threats",
-          "body": "<p>Skeleton Bandits and the Broken roam in force, indifferent to hunger and fear. Environmental damage from acid rain compounds the danger.</p>"
+          "url": "https://kenshi.wiki/shark",
+          "label": "Shark",
+          "note": "Town location and trade."
         },
         {
-          "h": "Loot & Resources",
-          "body": "<p>Outstanding Ancient ruins — robotics components, Skeleton Repair Kits, engineering research and AI Cores for those who can survive the trip.</p>"
+          "url": "https://kenshi.wiki/blood-spider",
+          "label": "Blood Spider",
+          "note": "Movement and attacks underwater."
         },
         {
-          "h": "Best Uses",
-          "body": "<p>High-tier ruin diving, robotics-economy supply runs, and lore. Strictly endgame travel.</p>"
+          "url": "https://kenshi.wiki/flotsam-ninjas",
+          "label": "Flotsam Ninjas",
+          "note": "Separate faction and patrol areas."
+        },
+        {
+          "url": "https://kenshi.wiki/prospecting",
+          "label": "Prospecting",
+          "note": "Zone field in the prospecting results."
+        },
+        {
+          "url": "https://kenshi.wiki/weather-effects",
+          "label": "Weather Effects",
+          "note": "Seasonal acid rain in the Burning Forest."
         }
       ],
-      "warn": "The Deadlands combine relentless Skeleton enemies with acid rain. Only a strong, well-equipped squad with a clear extraction plan should enter.",
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The dry retreat is a route suggestion. Visibility and encounters vary."
+    },
+    {
+      "name": "The Deadlands",
+      "danger": "Extreme",
+      "id": "deadlands",
+      "headline": "The Deadlands guide to Black Desert City and the Scraphouse",
+      "seo": {
+        "title": "The Deadlands guide to Black Desert City and the Scraphouse | Kenshi Wiki",
+        "description": "Prepare for acid rain, ground and water in the Deadlands, find the beds in Black Desert City and cross the bridge to the Scraphouse in Kenshi."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If you came for a weapon or a research book, head for Black Desert City in the middle of the Deadlands. From there a bridge leads to the Scraphouse. You can shop without entering a ruin.",
+      "summary": "Check every traveller at the edge of the zone. A human following a Skeleton along the same route faces very different hazards.",
       "infobox": [
         [
-          "Climate",
-          "Acid rain, barren"
+          "Destination",
+          "Black Desert City"
         ],
         [
-          "Main threat",
-          "Skeleton Bandits"
+          "Shop",
+          "Scraphouse"
         ],
         [
-          "Resources",
-          "Ancient tech, AI Cores"
+          "Weather",
+          "Acid rain"
         ],
         [
-          "Region type",
-          "Ruined wasteland"
+          "Terrain",
+          "Acid ground and lakes"
         ],
         [
-          "Recommended",
-          "Endgame"
+          "Roaming threat",
+          "Iron Spiders"
         ]
       ],
-      "related": [
+      "sections": [
         {
-          "href": "/factions/skeleton-bandits",
-          "label": "Skeleton Bandits"
+          "h": "What still hurts under a raincoat?",
+          "body": "<p>Check rain protection on your human and Shek travellers, then check their feet. Shoes protect their legs from the acidic ground. Even a complete set of rain protection leaves a swimmer exposed to acid water. Plot the walk around lake edges and inspect the route again if the squad splits.</p>"
         },
         {
-          "href": "/lore/the-collapse",
-          "label": "The Collapse"
+          "h": "Who should make the last leg?",
+          "body": "<p>Hivers and Skeletons are immune to acid. If the only human in a small trading party has no shoes, leave them somewhere safe and send an immune trader with the shopping money. Watch for Iron Spiders along the way.</p>"
+        },
+        {
+          "h": "Where to rest and shop",
+          "body": "<p>Pack food before you set out. The Skeletons who run the city have little use for provisions. Look upstairs in the bar for regular beds and Skeleton repair beds. Cross the bridge at the edge of town to check the shop for Engineering Research or a Falling Sun before planning a separate expedition.</p>"
+        }
+      ],
+      "fieldNote": "A barefoot companion can take leg damage even when the rain is covered. Check footwear before you set a long travel order.",
+      "related": [
+        {
+          "href": "/guides/skeleton-squad",
+          "label": "Plan a repair stop for a Skeleton squad"
+        },
+        {
+          "href": "/weapons/falling-sun",
+          "label": "Choose a Falling Sun grade before shopping"
+        },
+        {
+          "href": "/regions/black-desert",
+          "label": "Distinguish the Black Desert from the Deadlands"
         },
         {
           "href": "/guides/robotics-economy",
-          "label": "Robotics Economy"
+          "label": "Budget for robotic limbs and maintenance"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/deadlands",
+          "label": "Deadlands",
+          "note": "Zone hazards, Iron Spiders and the city."
+        },
+        {
+          "url": "https://kenshi.wiki/acid-ground",
+          "label": "Acid Ground",
+          "note": "Leg damage, footwear and immunity."
+        },
+        {
+          "url": "https://kenshi.wiki/weather-effects",
+          "label": "Weather Effects",
+          "note": "Rain protection and the risk of swimming in acid."
+        },
+        {
+          "url": "https://kenshi.wiki/black-desert-city",
+          "label": "Black Desert City",
+          "note": "Food supply, upstairs beds and bridge."
+        },
+        {
+          "url": "https://kenshi.wiki/scraphouse",
+          "label": "Scraphouse",
+          "note": "Research materials and weapons in the shop inventory."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The shopping route is a suggestion. Check the actual stock on arrival."
     },
     {
       "name": "The Ashlands",
@@ -932,136 +1029,195 @@
       "buildStatus": "Unmodded Kenshi on PC. Group sizes describe possible spawns. The high danger rating is a route-planning judgment."
     },
     {
-      "id": "stobes-gamble",
       "name": "Stobe's Gamble",
       "danger": "High",
-      "summary": "A bleak acid-rain region named for a doomed wanderer. The land itself is the enemy here.",
-      "intro": "Stobe took the gamble, and the desert kept the winnings. The name is a warning, not a tribute.",
-      "sections": [
-        {
-          "h": "Environment",
-          "body": "<p>A harsh, exposed region of acid rain and barren ground, tied to the legend of Stobe — a wanderer remembered for his long, hopeless journey.</p>"
-        },
-        {
-          "h": "Threats",
-          "body": "<p>Acid rain is the constant threat, draining unprotected characters. Bandits and roaming dangers add to a generally inhospitable crossing.</p>"
-        },
-        {
-          "h": "Loot & Resources",
-          "body": "<p>Scattered ruins and lore tied to Stobe's story. The region rewards curiosity more than mining.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Lore exploration and a tough travel route for prepared squads.</p>"
-        }
-      ],
-      "warn": "Without acid-resistant coverage, crossing Stobe's Gamble slowly kills your squad. Roof your routes or carry the right protection.",
+      "id": "stobes-gamble",
+      "headline": "Stobe's Gamble guide to Spring and the Crumbling Labs",
+      "seo": {
+        "title": "Stobe's Gamble guide to Spring and the Crumbling Labs | Kenshi Wiki",
+        "description": "Find Spring in Stobe's Gamble, check Anti-Slaver relations and identify the two dangers inside the Crumbling Labs before attempting the acid crossing."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Spring and the Crumbling Labs call for different preparations. If you want to meet Tinfist, head for the mountain in the southwest of Stobe's Gamble. The labs lie northeast of town.",
+      "summary": "Watch for roaming groups of Landbats on both trips. Keep a clear route back to your party before sending a scout towards a building.",
       "infobox": [
         [
-          "Climate",
-          "Acid rain, barren"
+          "Town",
+          "Spring"
         ],
         [
-          "Main threat",
-          "Environment"
+          "Faction",
+          "Anti-Slavers"
         ],
         [
-          "Resources",
-          "Ruins, lore"
+          "Roaming threat",
+          "Landbats"
         ],
         [
-          "Region type",
-          "Hazard zone"
+          "Lab approach",
+          "Acid water"
         ],
         [
-          "Recommended",
-          "Mid–late game"
+          "Nest occupant",
+          "King Gorillo"
         ]
       ],
+      "sections": [
+        {
+          "h": "Before you enter Spring",
+          "body": "<p>Check the uniforms on your front line. Armour belonging to an enemy faction can provoke the Anti-Slavers. An alliance with one of their enemies can also cause trouble, even if everyone changes clothes. If relations allow a visit, look for Tinfist inside faction headquarters.</p>"
+        },
+        {
+          "h": "Which lab building are you approaching?",
+          "body": "<p>The water around the Crumbling Labs is acidic. Rain gear will not protect a swimmer. If your scout cannot cross safely and return, turn back here. The building marked Nest houses the King Gorillo. The other building holds Security Spiders. Clearing one tells you little about the danger inside the other.</p>"
+        },
+        {
+          "h": "Looking for Stobe instead?",
+          "body": "<p>Check the zone name before searching the ruins. Both regions carry his name, but the remains are in Stobe’s Garden. A search of the labs in the Gamble will take you to the wrong landmark.</p>"
+        }
+      ],
+      "fieldNote": "Decide who can make the return swim before committing a rescuer to the labs.",
       "related": [
         {
+          "href": "/factions/anti-slavers",
+          "label": "Check Anti-Slaver affiliations"
+        },
+        {
+          "href": "/creatures/security-spiders",
+          "label": "Prepare for Security Spiders"
+        },
+        {
           "href": "/lore/stobe",
-          "label": "Stobe"
+          "label": "Background on the name Stobe"
         },
         {
-          "href": "/guides/desert-survival",
-          "label": "Desert Survival"
-        },
-        {
-          "href": "/regions/the-great-desert",
-          "label": "The Great Desert"
+          "href": "/weapons/falling-sun",
+          "label": "Check the King Gorillo exception"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
-    },
-    {
-      "id": "gut",
-      "name": "The Gut",
-      "danger": "Extreme",
-      "summary": "A grim region near the swamp, dense with Beak Things and Cannibal pressure. A corridor to the deep east.",
-      "intro": "They call it the Gut because the wasteland digests whatever wanders in.",
-      "sections": [
         {
-          "h": "Environment",
-          "body": "<p>A dark, broken region bordering the swamp and the eastern wilds — muddy, overgrown and oppressive.</p>"
+          "url": "https://kenshi.wiki/stobes-gamble",
+          "label": "Stobe's Gamble",
+          "note": "Landbat swarms, Spring and ancient sites."
         },
         {
-          "h": "Threats",
-          "body": "<p>Beak Things den here in dangerous numbers, and Cannibal and bandit pressure from neighbouring regions bleeds in. A genuinely deadly crossing.</p>"
+          "url": "https://kenshi.wiki/spring",
+          "label": "Spring",
+          "note": "Mountain location, Tinfist and hostility triggers."
         },
         {
-          "h": "Loot & Resources",
-          "body": "<p>Creature loot and a route toward eastern endgame regions. Little reason to linger beyond passing through.</p>"
+          "url": "https://kenshi.wiki/crumbling-labs",
+          "label": "Crumbling Labs",
+          "note": "Acid crossing and occupants of both buildings."
         },
         {
-          "h": "Best Uses",
-          "body": "<p>A travel corridor for strong squads heading deeper east, and Beak Thing hunting for those equipped for it.</p>"
+          "url": "https://kenshi.wiki/weather-effects",
+          "label": "Weather Effects",
+          "note": "Limits of acid rain gear in water."
+        },
+        {
+          "url": "https://kenshi.wiki/stobe",
+          "label": "Stobe",
+          "note": "Names of the two zones and location of the remains."
         }
       ],
-      "warn": "The Gut concentrates Beak Things. Crossing it underprepared is one of the faster ways to lose a mid-game squad.",
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Routes are suggestions. Entry into Spring depends on your faction relationships and equipment."
+    },
+    {
+      "name": "The Gut",
+      "danger": "Extreme",
+      "id": "gut",
+      "headline": "The Gut egg run from Heng and how much to carry",
+      "seo": {
+        "title": "The Gut egg run from Heng and how much to carry | Kenshi Wiki",
+        "description": "Recognise Gut by its blue sand and Iron Trees, plan a return to Heng and check the space and weight needed for Beak Thing Eggs in Kenshi."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Look for blue sand and Iron Trees on the Heng side of Gut. The zone also borders Howler Maze, The Eye and Stormgap Coast. Decide where you will sell before you start looking for nests.",
+      "summary": "Beak Things are the main risk. Gut has no major town, and the marker for Strange Camp is a minor outpost. Plan the return trip to Heng or Brink while your bags are empty.",
       "infobox": [
         [
-          "Climate",
-          "Dark, overgrown"
+          "Landmarks",
+          "Blue sand and Iron Trees"
         ],
         [
           "Main threat",
           "Beak Things"
         ],
         [
-          "Region type",
-          "Corridor"
+          "Egg weight",
+          "6 kg"
         ],
         [
-          "Resources",
-          "Creature loot"
+          "Egg footprint",
+          "5 × 4"
         ],
         [
-          "Recommended",
-          "Late game"
+          "Trade options",
+          "Heng or Brink"
         ]
       ],
+      "sections": [
+        {
+          "h": "Scout before unpacking",
+          "body": "<p>Nests appear in different places. If a previous route ends at empty sand, scout the surrounding ground before bringing the carrier forward. Pick a landmark along the way back so you can regroup without running through a second nest.</p>"
+        },
+        {
+          "h": "Will two eggs fit?",
+          "body": "<p>One egg takes a rectangle five cells wide and four high. In an ordinary inventory without stacking, two eggs need 40 cells in the right shape. A clear space ten wide and four high fits them side by side. Several narrow gaps with the same total area may hold neither.</p>"
+        },
+        {
+          "h": "How much can you bring back?",
+          "body": "<p>Two eggs add 12 kg before bag effects. A third brings the load to 18 kg. Check the carrier’s movement after each pickup. Leave the last egg if it costs you the ability to keep up with the escort.</p>"
+        },
+        {
+          "h": "If the carrier gets spotted",
+          "body": "<p>Keep the carrier behind the fighters and approach the animal from different sides. A single Beak Thing can hit several people bunched together. Break off the collection if someone falls. Beak Things can eat their prey alive.</p>"
+        }
+      ],
+      "fieldNote": "For a two-egg run, reserve two clear rectangles before entering Gut. Leave your medical supplies within reach.",
       "related": [
         {
           "href": "/creatures/beak-things",
-          "label": "Beak Things"
-        },
-        {
-          "href": "/regions/the-swamp",
-          "label": "The Swamp"
+          "label": "Recognise a Beak Thing attack"
         },
         {
           "href": "/guides/avoiding-beak-things",
-          "label": "How To Avoid Beak Things"
+          "label": "Plan a route around a nest"
+        },
+        {
+          "href": "/weapons/falling-sun",
+          "label": "Check the Beak Thing damage bonus"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/gut",
+          "label": "Gut",
+          "note": "Terrain, borders, outpost and wildlife."
+        },
+        {
+          "url": "https://kenshi.wiki/nest-of-beak-things",
+          "label": "Nest of Beak Things",
+          "note": "Random nest locations including Gut."
+        },
+        {
+          "url": "https://kenshi.wiki/beak-thing-egg",
+          "label": "Beak Thing Egg",
+          "note": "Size, weight and nearby selling options."
+        },
+        {
+          "url": "https://kenshi.wiki/beak-thing",
+          "label": "Beak Thing",
+          "note": "Predation and how to space melee fighters."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Packing examples assume loose eggs with no stacking or weight reduction. Shop funds and prices vary."
     },
     {
       "name": "The Black Desert",

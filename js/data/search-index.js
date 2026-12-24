@@ -425,7 +425,7 @@
       "href": "/factions/shinobi-thieves"
     },
     {
-      "title": "The Border Zone",
+      "title": "The Border Zone guide to finding Squin and choosing a mine",
       "sub": "Region",
       "href": "/regions/border-zone"
     },
@@ -450,12 +450,12 @@
       "href": "/regions/vain"
     },
     {
-      "title": "The Swamp",
+      "title": "The Swamp route to Shark and how to escape Blood Spiders",
       "sub": "Region",
       "href": "/regions/the-swamp"
     },
     {
-      "title": "The Deadlands",
+      "title": "The Deadlands guide to Black Desert City and the Scraphouse",
       "sub": "Region",
       "href": "/regions/deadlands"
     },
@@ -480,12 +480,12 @@
       "href": "/regions/skinners-roam"
     },
     {
-      "title": "Stobe's Gamble",
+      "title": "Stobe's Gamble guide to Spring and the Crumbling Labs",
       "sub": "Region",
       "href": "/regions/stobes-gamble"
     },
     {
-      "title": "The Gut",
+      "title": "The Gut egg run from Heng and how much to carry",
       "sub": "Region",
       "href": "/regions/gut"
     },
@@ -720,7 +720,7 @@
       "href": "/weapons/sidearms"
     },
     {
-      "title": "Falling Sun",
+      "title": "Falling Sun strength requirements and animal bonuses",
       "sub": "Weapon",
       "href": "/weapons/falling-sun"
     },
