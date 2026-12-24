@@ -385,7 +385,7 @@
       "href": "/factions/slave-traders"
     },
     {
-      "title": "The Cannibals",
+      "title": "The Cannibals and their prisoner camps",
       "sub": "Faction",
       "href": "/factions/cannibals"
     },
@@ -490,7 +490,7 @@
       "href": "/regions/gut"
     },
     {
-      "title": "The Black Desert",
+      "title": "The Black Desert and the road to Black Desert City",
       "sub": "Region",
       "href": "/regions/black-desert"
     },
@@ -715,7 +715,7 @@
       "href": "/weapons/crossbows"
     },
     {
-      "title": "Sidearms",
+      "title": "Sidearms that fit Weapon II",
       "sub": "Weapon",
       "href": "/weapons/sidearms"
     },
@@ -725,7 +725,7 @@
       "href": "/weapons/falling-sun"
     },
     {
-      "title": "Fragment Axe",
+      "title": "Fragment Axe reach and indoor penalties",
       "sub": "Weapon",
       "href": "/weapons/fragment-axe"
     },
@@ -740,7 +740,7 @@
       "href": "/weapons/desert-sabre"
     },
     {
-      "title": "Paladin's Cross",
+      "title": "Paladin's Cross against robots and humans",
       "sub": "Weapon",
       "href": "/weapons/paladins-cross"
     },
@@ -897,7 +897,7 @@
       ]
     },
     {
-      "title": "Multi-Base Strategy",
+      "title": "Multi-Base Strategy for two staffed outposts",
       "sub": "Base Building",
       "href": "/base-building/multi-base-strategy"
     },

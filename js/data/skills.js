@@ -3,6 +3,74 @@
   const root = typeof window !== 'undefined' ? window : globalThis;
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
+  "skillGuide": {
+    "lastUpdated": "2026-12-24",
+    "buildStatus": "Kenshi on PC without mods. This directory groups selected skills by the jobs they help with.",
+    "fieldNote": "Select the recruit and hover over a skill in the Stats window to see the description and progress towards the next level.",
+    "body": "<h2>Why check two skills for one sword?</h2><p>Suppose a recruit switches from a Longsword to a Short-Cleaver as a backup. Both fit the secondary slot. If opponents keep blocking, check Melee Attack first. If hits land but the damage looks low, check the skill for the blade being used.</p><p>The Longsword uses Sabres. The Short-Cleaver uses Hackers. Compare the recruit’s levels in those two skills before choosing a backup. Other factors can change damage too, so the higher skill alone cannot tell you which weapon will hit harder.</p><h2>Which repair skill helps?</h2><p>For a damaged structure, look up Engineer. For a damaged robotic arm, look up Robotics and check for a repair kit. If the job is researching a technology at a bench, look up Science.</p><h2>Find a skill guide</h2>",
+    "names": {
+      "attack": "Melee Attack",
+      "defense": "Melee Defence",
+      "engineering": "Engineer"
+    },
+    "governs": {
+      "attack": "The chance to land a melee hit with a weapon.",
+      "defense": "The chance to block an incoming melee attack.",
+      "toughness": "Damage resistance, wound deterioration and the knockout point.",
+      "martial-arts": "Unarmed hits, damage and access to fighting techniques.",
+      "dodge": "Evasion while unarmed or recovering from a stagger.",
+      "heavy-weapons": "Damage with heavy weapons.",
+      "katanas": "Damage with katana-class weapons.",
+      "sabres": "Damage with sabres, including the Longsword.",
+      "polearms": "Damage with polearm-class weapons.",
+      "hackers": "Damage with hackers, including the Short-Cleaver.",
+      "athletics": "Running speed on land.",
+      "strength": "Carrying capacity, blunt damage and handling heavy weapons.",
+      "stealth": "Avoiding detection while sneaking.",
+      "lockpicking": "The chance to pick a lock on a door, container or cage.",
+      "assassination": "The chance and duration of a stealth knockout.",
+      "science": "Research speed and prospecting.",
+      "engineering": "How quickly you build and repair structures.",
+      "robotics": "Repairing Skeletons and robotic limbs with a repair kit."
+    },
+    "sources": [
+      {
+        "url": "https://kenshi.wiki/statistics",
+        "label": "Statistics",
+        "note": "Stats window, weapon damage, combat, attributes and work skills."
+      },
+      {
+        "url": "https://kenshi.wiki/melee-attack",
+        "label": "Melee Attack",
+        "note": "How an opponent’s ability to block interacts with an attack."
+      },
+      {
+        "url": "https://kenshi.wiki/longsword",
+        "label": "Longsword",
+        "note": "Sabre class and secondary slot."
+      },
+      {
+        "url": "https://kenshi.wiki/short-cleaver",
+        "label": "Short-Cleaver",
+        "note": "Hacker class and secondary slot."
+      },
+      {
+        "url": "https://kenshi.wiki/engineer",
+        "label": "Engineer",
+        "note": "Building and repairing structures."
+      },
+      {
+        "url": "https://kenshi.wiki/robotics",
+        "label": "Robotics",
+        "note": "Repair kits for Skeletons and robotic limbs."
+      },
+      {
+        "url": "https://kenshi.wiki/lockpicking",
+        "label": "Lockpicking",
+        "note": "Doors, containers and cages."
+      }
+    ]
+  },
   "skills": [
     {
       "id": "attack",

@@ -6,21 +6,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- kw:head -->
     <title>Weapons | Kenshi Survival Wiki</title>
-    <meta name="description" content="Kenshi weapon guides — damage types, armour penetration, speed, weight and the best and worst situations for every weapon class." />
+    <meta name="description" content="Compare Kenshi weapons by class, reach, indoor modifiers and slot size. Check which blades fit beside a crossbow or heavy weapon." />
     <meta name="keywords" content="kenshi, kenshi weapons" />
     <link rel="canonical" href="https://kenshi.gamewikihub.com/weapons/" />
     <meta property="og:site_name" content="Kenshi Survival Wiki" />
     <meta property="og:title" content="Weapons | Kenshi Survival Wiki" />
-    <meta property="og:description" content="Kenshi weapon guides — damage types, armour penetration, speed, weight and the best and worst situations for every weapon class." />
+    <meta property="og:description" content="Compare Kenshi weapons by class, reach, indoor modifiers and slot size. Check which blades fit beside a crossbow or heavy weapon." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://kenshi.gamewikihub.com/weapons/" />
     <meta property="og:image" content="https://kenshi.gamewikihub.com/assets/images/og/default-og.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Weapons | Kenshi Survival Wiki" />
-    <meta name="twitter:description" content="Kenshi weapon guides — damage types, armour penetration, speed, weight and the best and worst situations for every weapon class." />
+    <meta name="twitter:description" content="Compare Kenshi weapons by class, reach, indoor modifiers and slot size. Check which blades fit beside a crossbow or heavy weapon." />
     <meta name="twitter:image" content="https://kenshi.gamewikihub.com/assets/images/og/default-og.jpg" />
     <!-- /kw:head -->
-    <script type="application/ld+json" id="kw-jsonld">{"@context":"https://schema.org","@type":"CollectionPage","name":"Weapons | Kenshi Survival Wiki","description":"Kenshi weapon guides — damage types, armour penetration, speed, weight and the best and worst situations for every weapon class.","url":"https://kenshi.gamewikihub.com/weapons/","isPartOf":{"@type":"WebSite","name":"Kenshi Survival Wiki","url":"https://kenshi.gamewikihub.com"},"publisher":{"@type":"Organization","name":"Kenshi Survival Wiki","url":"https://kenshi.gamewikihub.com"}}</script>
+    <script type="application/ld+json" id="kw-jsonld">{"@context":"https://schema.org","@type":"CollectionPage","name":"Weapons | Kenshi Survival Wiki","description":"Compare Kenshi weapons by class, reach, indoor modifiers and slot size. Check which blades fit beside a crossbow or heavy weapon.","url":"https://kenshi.gamewikihub.com/weapons/","isPartOf":{"@type":"WebSite","name":"Kenshi Survival Wiki","url":"https://kenshi.gamewikihub.com"},"publisher":{"@type":"Organization","name":"Kenshi Survival Wiki","url":"https://kenshi.gamewikihub.com"}}</script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -39,6 +39,7 @@
       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1319817671788428"
       crossorigin="anonymous"
     ></script>
+  <link rel="stylesheet" href="/css/directories.css" />
   </head>
   <body class="is-loading">
     <noscript><style>body.is-loading #main{opacity:1;visibility:visible;transform:none}.page-load-buffer{display:none}</style></noscript>
@@ -164,99 +165,110 @@
       <div class="page">
         <h1>Weapons</h1>
         <div class="breadcrumb">Home / Weapons</div>
-        <p>A weapon is a long-term relationship. The best one is rarely the hardest-hitting — it is the one that suits the fighter, the armour and the fight.</p>
-        <div class="toolbar" id="wpnTb">
+        <p>Check the space in your weapon slots, the skill you have trained and the next place you expect to fight. The table lists individual weapons alongside their families.</p>
+        <h2>Do you need the extra reach?</h2><p>Suppose you are choosing a heavy weapon for the road. The Fragment Axe has reach 32 and the Falling Sun has 25. That gives the axe seven more points of reach. Both have a −6 indoor modifier, so switching between them keeps the same penalty inside a building.</p><h2>What fits beside it?</h2><p>Weapon II takes a weapon up to one cell high and seven wide. A standard Katana fits at 1 × 7. A Nodachi is 1 × 10 and needs the primary slot. Use the Sidearms guide to compare backups across weapon families.</p><h2>Find a weapon guide</h2>
+        <div class="toolbar" hidden id="wpnTb">
           <div class="filter-group">
             <span class="filter-label">Type</span>
             <button data-f="type" data-v="all">All</button><button data-f="type" data-v="Melee">Melee</button><button data-f="type" data-v="Ranged">Ranged</button>
           </div>
-          <input type="text" class="filter-search" placeholder="Filter by name…" data-f="search" value="">
-          <span class="result-count" id="wpnCount">13 of 13</span>
+          <input type="text" class="filter-search" aria-label="Filter weapons by name" placeholder="Filter by name…" data-f="search" value="">
+          <span class="result-count" role="status" id="wpnCount">13 of 13</span>
         </div>
-        <div class="table-wrap">
-          <table class="data">
-            <thead><tr><th>Weapon</th><th>Category</th><th>Type</th><th>Best For</th></tr></thead>
+        <div class="table-wrap directory-results">
+          <table class="data" aria-label="Weapons guides">
+            <thead><tr><th>Weapon</th><th>Category</th><th>Type</th><th>What to check</th></tr></thead>
             <tbody id="wpnBody">
         <tr>
           <td><a href="/weapons/katanas/" class="row-link">Katanas</a></td>
           <td><span class="tag ">Katana</span></td>
           <td><span class="tag ">Melee</span></td>
-          <td>Fast strikes against unarmoured foes</td>
+          <td>Compare attack and defence modifiers</td>
         </tr>
         <tr>
           <td><a href="/weapons/heavy-weapons/" class="row-link">Heavy Weapons</a></td>
           <td><span class="tag ">Heavy</span></td>
           <td><span class="tag ">Melee</span></td>
-          <td>Crushing armour and hitting groups</td>
+          <td>Compare reach and indoor penalties</td>
         </tr>
         <tr>
           <td><a href="/weapons/polearms/" class="row-link">Polearms</a></td>
           <td><span class="tag ">Polearm</span></td>
           <td><span class="tag ">Melee</span></td>
-          <td>Reach and fighting large creatures</td>
+          <td>Compare reach and animal bonuses</td>
         </tr>
         <tr>
           <td><a href="/weapons/sabres/" class="row-link">Sabres</a></td>
           <td><span class="tag ">Sabre</span></td>
           <td><span class="tag ">Melee</span></td>
-          <td>Defence and sidearm choices</td>
+          <td>Check defence and secondary slot options</td>
         </tr>
         <tr>
           <td><a href="/weapons/hackers/" class="row-link">Hackers</a></td>
           <td><span class="tag ">Hacker</span></td>
           <td><span class="tag ">Melee</span></td>
-          <td>Severing limbs and cutting armour</td>
+          <td>Compare armour penetration and robot bonuses</td>
         </tr>
         <tr>
           <td><a href="/weapons/crossbows/" class="row-link">Crossbows</a></td>
           <td><span class="tag ">Crossbow</span></td>
           <td><span class="tag bad">Ranged</span></td>
-          <td>Ranged damage before melee closes</td>
+          <td>Match the bow to its ammunition</td>
         </tr>
         <tr>
           <td><a href="/weapons/sidearms/" class="row-link">Sidearms</a></td>
-          <td><span class="tag ">Sidearm</span></td>
+          <td><span class="tag ">Secondary slot</span></td>
           <td><span class="tag ">Melee</span></td>
-          <td>Backup blades and indoor fighting</td>
+          <td>Check the size limit for Weapon II</td>
         </tr>
         <tr>
           <td><a href="/weapons/falling-sun/" class="row-link">Falling Sun</a></td>
           <td><span class="tag ">Heavy</span></td>
           <td><span class="tag ">Melee</span></td>
-          <td>Devastating heavy-weapon strikes</td>
+          <td>Reach 25 with a −6 indoor modifier</td>
         </tr>
         <tr>
           <td><a href="/weapons/fragment-axe/" class="row-link">Fragment Axe</a></td>
-          <td><span class="tag ">Hacker</span></td>
+          <td><span class="tag ">Heavy</span></td>
           <td><span class="tag ">Melee</span></td>
-          <td>Cleaving through armour and limbs</td>
+          <td>Reach 32 with a −6 indoor modifier</td>
         </tr>
         <tr>
           <td><a href="/weapons/nodachi/" class="row-link">Nodachi</a></td>
           <td><span class="tag ">Katana</span></td>
           <td><span class="tag ">Melee</span></td>
-          <td>Long-reach katana strikes</td>
+          <td>Reach 25 in the primary slot</td>
         </tr>
         <tr>
           <td><a href="/weapons/desert-sabre/" class="row-link">Desert Sabre</a></td>
           <td><span class="tag ">Sabre</span></td>
           <td><span class="tag ">Melee</span></td>
-          <td>Skin and Blood Spiders</td>
+          <td>Check bonuses against Skin and Blood Spiders</td>
         </tr>
         <tr>
           <td><a href="/weapons/paladins-cross/" class="row-link">Paladin&#39;s Cross</a></td>
-          <td><span class="tag ">Heavy</span></td>
+          <td><span class="tag ">Hacker</span></td>
           <td><span class="tag ">Melee</span></td>
-          <td>Holy Nation-style heavy combat</td>
+          <td>Check the robot bonus and human penalty</td>
         </tr>
         <tr>
           <td><a href="/weapons/eagles-cross/" class="row-link">Eagle&#39;s Cross</a></td>
           <td><span class="tag ">Crossbow</span></td>
           <td><span class="tag bad">Ranged</span></td>
-          <td>Long-range shots with Long Bolts</td>
+          <td>Pack Long Bolts for ranged shots</td>
         </tr></tbody>
           </table>
         </div>
+        <section class="source-notes" aria-label="Sources and update notes">
+      <div class="src-head">Sources &amp; Update Notes</div>
+      <div class="src-meta">
+        <span><strong>Last updated:</strong> 2026-12-24</span>
+        <span><strong>Game version:</strong> Unmodded Kenshi on PC. The table compares weapon families, individual weapons and the secondary slot. Reach uses the weapon stat. It does not predict which fighter will hit first.</span>
+      </div>
+      <div class="src-checked"><strong>Sources checked:</strong></div>
+      <ul class="src-list"><li><a href="https://kenshi.wiki/weapons" target="_blank" rel="noopener noreferrer">Weapon slots</a><span> — Weapon II dimensions and ranged equipment.</span></li><li><a href="https://kenshi.wiki/katanas" target="_blank" rel="noopener noreferrer">Katanas</a><span> — Combat modifiers and the main-slot restriction on the Nodachi.</span></li><li><a href="https://kenshi.wiki/katana" target="_blank" rel="noopener noreferrer">Katana</a><span> — The standard 1 × 7 blade fits either slot.</span></li><li><a href="https://kenshi.wiki/nodachi" target="_blank" rel="noopener noreferrer">Nodachi</a><span> — The 1 × 10 blade requires the primary slot.</span></li><li><a href="https://kenshi.wiki/heavy-weapons" target="_blank" rel="noopener noreferrer">Heavy Weapons</a><span> — Fragment Axe and Falling Sun reach and indoor modifiers.</span></li><li><a href="https://kenshi.wiki/polearms" target="_blank" rel="noopener noreferrer">Polearms</a><span> — Reach and animal bonuses vary by weapon.</span></li><li><a href="https://kenshi.wiki/sabres" target="_blank" rel="noopener noreferrer">Sabres</a><span> — Defence modifiers and the Longsword as a secondary weapon.</span></li><li><a href="https://kenshi.wiki/desert-sabre" target="_blank" rel="noopener noreferrer">Desert Sabre</a><span> — Skin Spider and Blood Spider target names.</span></li><li><a href="https://kenshi.wiki/hackers" target="_blank" rel="noopener noreferrer">Hackers</a><span> — Paladin’s Cross class, armour penetration and target modifiers.</span></li><li><a href="https://kenshi.wiki/crossbows" target="_blank" rel="noopener noreferrer">Crossbows</a><span> — Ammunition, including Long Bolts for Eagle’s Cross.</span></li><li><a href="https://kenshi.wiki/paladins-cross" target="_blank" rel="noopener noreferrer">Paladin’s Cross</a><span> — Hacker class and different bonuses against humans and robots.</span></li></ul>
+      <p class="src-uncertain">Note: Kenshi mechanics, balance and mod behaviour vary by version and load order. Treat exact numbers and requirements as patch-dependent.</p>
+    </section>
       </div>
 
       <div class="ad-slot ad-in-article" role="complementary" aria-label="Advertisements">
@@ -273,9 +285,9 @@
 
       <!-- kw:right-sidebar -->
       <aside class="right" id="rightNav">
-            <h3>Most Searched</h3>
+            <h3>More guides</h3>
             <ul>
-              <li><a href="/guides/best-base-locations/">Best Base Locations</a></li>
+              <li><a href="/guides/best-base-locations/">Base scouting guide</a></li>
               <li><a href="/guides/surviving-first-week/">Beginner Guide</a></li>
               <li><a href="/factions/">Faction Guide</a></li>
               <li><a href="/guides/toughness-training/">Toughness Training</a></li>
@@ -288,7 +300,7 @@
               <li><a href="/guides/melee-combat-basics/">Combat basics</a></li>
             </ul>
             <h3>Wanderer's Note</h3>
-            <p class="qd">&ldquo;Skeletons ignore hunger, sleep and acid rain. They are the wasteland’s explorers.&rdquo;</p>
+            <p class="qd">&ldquo;Check the slot first. Even a light weapon may be too long for Weapon II.&rdquo;</p>
             <h3>Kenshi 2</h3>
             <p class="qd">Kenshi 2 — In Development &mdash; the prequel from Lo-Fi Games. <a href="/patches/">Read more.</a></p>
 

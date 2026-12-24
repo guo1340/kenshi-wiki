@@ -973,66 +973,73 @@
       "buildStatus": "Unmodded Kenshi on PC · 1.0.68 research · wells, rain and farm supply"
     },
     {
-      "id": "multi-base-strategy",
       "name": "Multi-Base Strategy",
-      "summary": "A second base spreads risk, resources and reach — once your squad can defend two fronts at once.",
-      "intro": "One base is a home. Two bases is an operation — and an operation that can be raided in two places at once.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>A multi-base strategy runs more than one settlement — for example a safe production base and a forward outpost near dangerous, resource-rich regions.</p>"
-        },
-        {
-          "h": "Why Do It",
-          "body": "<p>Multiple bases let you exploit resources spread across the map, stage expeditions closer to deep regions, and avoid putting every asset in one raidable place.</p>"
-        },
-        {
-          "h": "The Cost",
-          "body": "<p>Every base raids independently and needs its own defenders. Splitting a squad across bases risks each one being too thin to hold. Multi-basing demands a large, well-trained roster.</p>"
-        },
-        {
-          "h": "When To Expand",
-          "body": "<p>Expand to a second base only once your first is stable, profitable and defensible, and your squad is large enough to garrison both.</p>"
-        }
-      ],
-      "warn": "Each base is raided separately. Do not build a second base until your squad can defend both at once.",
+      "id": "multi-base-strategy",
+      "headline": "Multi-Base Strategy for two staffed outposts",
+      "seo": {
+        "title": "Multi-Base Strategy for two staffed outposts | Kenshi Wiki",
+        "description": "Decide whether you can spare a second outpost crew in Kenshi. Check scheduled visits, staff the return trip and see what changes when one site empties."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Before moving anyone, list the jobs that must continue at home while the new crew travels. Count the people carrying supplies separately from the people staying at either outpost.",
+      "summary": "Open the Factions window and check scheduled visits before departure. The event list can show several visits. The same faction runs only one of its scheduled events at a time.",
       "infobox": [
         [
-          "Benefit",
-          "Risk spread, more resources"
+          "Planning example",
+          "Two outposts"
         ],
         [
-          "Cost",
-          "Separate raids, split squad"
+          "Check before leaving",
+          "Faction events"
         ],
         [
-          "Needs",
-          "Large trained roster"
-        ],
-        [
-          "Stage",
-          "Late game"
+          "Reserve",
+          "One relief worker"
         ]
       ],
+      "sections": [
+        {
+          "h": "Can the crew get back?",
+          "body": "<p>Suppose twelve people are available. Six keep the first outpost running, three work at the second and two carry supplies between them. That leaves one relief worker. If you send that worker to escort the carriers, nobody is free to cover an injury back home.</p>"
+        },
+        {
+          "h": "Test the move before building",
+          "body": "<p>Keep the proposed crew off its usual jobs for one delivery cycle. Watch the work that stops at home. If the relief worker has to cover both the kitchen and the gate at the same time, postpone the second site or reduce its staffing plan.</p>"
+        },
+        {
+          "h": "When the second site empties",
+          "body": "<p>The event rules distinguish an empty outpost from an occupied one. An already scheduled visit can wait or move to another base before it is eventually cancelled if it cannot proceed. Check the event list again when the crew leaves. Avoid assuming that an empty site makes the other one safe.</p>"
+        },
+        {
+          "h": "Which job can you drop?",
+          "body": "<p>If you need two relief workers in the twelve-person example, move one of the three permanent jobs at the second site back to the main base. That leaves six at home, two at the new site, two travelling and two available. Try the smaller plan before committing to a regular supply run.</p>"
+        }
+      ],
+      "fieldNote": "Count each person once. A hauler halfway between settlements cannot also stand at either gate.",
       "related": [
         {
           "href": "/base-building/best-base-locations",
-          "label": "Best Base Locations"
+          "label": "Choose a second location"
         },
         {
           "href": "/base-building/raid-defense",
-          "label": "Raid Defense"
+          "label": "Check the first outpost’s defences"
         },
         {
           "href": "/guides/endgame-city-building",
-          "label": "Endgame City Building"
+          "label": "Budget for work at the main base"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/events",
+          "label": "Events",
+          "note": "Factions window and the scheduling, occupancy and retargeting rules for faction visits."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The headcounts are planning examples. Scheduled faction visits and encounters with roaming groups are separate risks."
     }
   ]
 });

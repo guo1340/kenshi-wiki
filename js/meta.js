@@ -37,10 +37,10 @@
   const LIST_DESC = {
     guides: 'Choose the right kit for an injured scout in Kenshi and find guides to survival, trading, combat, settlements, squad roles and challenge runs.',
     factions: 'Check Kenshi faction alliances before meeting Grey in Spring, plan a supply stop with a Hiver and tell the Skeleton Bandits from the Skin Bandits.',
-    regions: 'Kenshi region and map guides — climate, threats, loot, recommended levels and travel warnings for every part of the wasteland.',
+    regions: 'Find Black Desert City in the Deadlands, compare acid and gas hazards and choose a Kenshi travel guide for the next part of your route.',
     cities: 'Find Beep, budget for Green and locate the Great Library. Compare the starting factions and destinations of twelve Kenshi towns.',
-    skills: 'Kenshi skill and stat guides — what each skill does, hidden effects, the best training methods and common mistakes.',
-    weapons: 'Kenshi weapon guides — damage types, armour penetration, speed, weight and the best and worst situations for every weapon class.',
+    skills: 'Compare 18 Kenshi skills and stats. Find the right skill for landing a hit, improving weapon damage, carrying supplies or repairing a squad member.',
+    weapons: 'Compare Kenshi weapons by class, reach, indoor modifiers and slot size. Check which blades fit beside a crossbow or heavy weapon.',
     armor: 'Compare Kenshi armour by body coverage, weather protection and skill modifiers. Learn how to fit a robotic limb and check it for wear.',
     races: 'Compare Kenshi race choices for Farming, Cooking, smithing and repairs. Check which recruit can wear your spare Crab Helmet.',
     'base-building': 'Trace water from a Kenshi well to the farm, check job order and compare iron plate production with hauling before adding another refinery.',

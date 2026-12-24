@@ -3,6 +3,116 @@
   const root = typeof window !== 'undefined' ? window : globalThis;
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
+  "regionGuide": {
+    "lastUpdated": "2026-12-24",
+    "buildStatus": "Unmodded Kenshi on PC. These are selected travel guides. Danger labels are editorial estimates and depend on your party, equipment and faction relations.",
+    "fieldNote": "Read the town name and the surrounding region separately. Then check the next border before you buy travel gear.",
+    "body": "<h2>Which way to Black Desert City?</h2><p>For the repair beds upstairs in the bar, head to the Deadlands. The neighbouring Black Desert is a separate region. If your map shows that name, check where you are heading before you lead everyone farther into the desert.</p><h2>Would the whole squad take the same route?</h2><p>Suppose a human is escorting an injured Skeleton to the city. The Skeleton can ignore acid rain. For the human, check rain protection and shoes for the acidic ground. If your planned detour crosses the Black Desert, check gas protection as well. Moving poison clouds add a separate hazard there.</p><h2>Planning a different trip</h2><p>For a northern crossing from the Hidden Forest, check the Cannibal Plains before the Leviathan Coast. For a southern expedition through Sonorous Dark into the Ashlands, plan for both acid rain on the approach and gas clouds beyond the border. Decide where the least protected traveller should turn back.</p><h2>Choose a region</h2>",
+    "cards": {
+      "border-zone": "Find The Hub in the arid country south of Okran’s Pride.",
+      "holy-nation-territory": "Locate Blister Hill in Okran’s Pride and check who is travelling with you.",
+      "the-great-desert": "Plan a journey between Heft, Stoat and Sho-Battai in the northeast.",
+      "fog-islands": "Choose a return route from Mongrel through the foggy valleys.",
+      "vain": "Watch for Gorillos and Beak Things near Western Hive territory.",
+      "the-swamp": "Allow for poor visibility and Blood Spiders on the way to Shark.",
+      "deadlands": "Check acid protection and footwear for a visit to Black Desert City.",
+      "ashlands": "Look for gas clouds and Skeleton Legion patrols.",
+      "leviathan-coast": "Scout for Leviathans north of the Cannibal Plains.",
+      "cannibal-plains": "Choose a fallback near the Hidden Forest border before crossing.",
+      "skinners-roam": "Watch for groups of Starving Bandits among the rocky ridges.",
+      "stobes-gamble": "Look for Spring, home of the Anti-Slavers, and watch for Landbats.",
+      "gut": "Look for blue sand and Iron Trees in Beak Thing territory near Heng.",
+      "black-desert": "Check gas protection before crossing the dark sand beside the Deadlands.",
+      "sonorous-dark": "Prepare for Skin Bandits and acid rain on the approach to the Ashlands."
+    },
+    "sources": [
+      {
+        "url": "https://kenshi.wiki/black-desert-city",
+        "label": "Black Desert City",
+        "note": "The Deadlands location and upstairs bar repair beds."
+      },
+      {
+        "url": "https://kenshi.wiki/weather-effects",
+        "label": "Weather Effects",
+        "note": "Acid rain, footwear, immunity and gas protection."
+      },
+      {
+        "url": "https://kenshi.wiki/deadlands",
+        "label": "Deadlands",
+        "note": "Acidic ground, rain and the city."
+      },
+      {
+        "url": "https://kenshi.wiki/the-black-desert",
+        "label": "The Black Desert",
+        "note": "Neighbouring zones and moving poison clouds."
+      },
+      {
+        "url": "https://kenshi.wiki/border-zone",
+        "label": "Border Zone",
+        "note": "Arid terrain, The Hub and Okran’s Pride."
+      },
+      {
+        "url": "https://kenshi.wiki/okrans-pride",
+        "label": "Okran’s Pride",
+        "note": "Blister Hill and the Holy Nation."
+      },
+      {
+        "url": "https://kenshi.wiki/the-great-desert",
+        "label": "The Great Desert",
+        "note": "Northeastern towns."
+      },
+      {
+        "url": "https://kenshi.wiki/fog-islands",
+        "label": "Fog Islands",
+        "note": "Mongrel and the valleys."
+      },
+      {
+        "url": "https://kenshi.wiki/vain",
+        "label": "Vain",
+        "note": "Western Hive and wildlife."
+      },
+      {
+        "url": "https://kenshi.wiki/the-swamp",
+        "label": "The Swamp",
+        "note": "Visibility, Shark and Blood Spiders."
+      },
+      {
+        "url": "https://kenshi.wiki/ashlands",
+        "label": "Ashlands",
+        "note": "Patrols, gas and the border with Sonorous Dark."
+      },
+      {
+        "url": "https://kenshi.wiki/leviathan-coast",
+        "label": "Leviathan Coast",
+        "note": "Northern location and wildlife."
+      },
+      {
+        "url": "https://kenshi.wiki/cannibal-plains",
+        "label": "Cannibal Plains",
+        "note": "Borders with the Hidden Forest and Leviathan Coast."
+      },
+      {
+        "url": "https://kenshi.wiki/skinners-roam",
+        "label": "Skinner’s Roam",
+        "note": "Terrain and Starving Bandits."
+      },
+      {
+        "url": "https://kenshi.wiki/stobes-gamble",
+        "label": "Stobe’s Gamble",
+        "note": "Spring, the Anti-Slavers and Landbats."
+      },
+      {
+        "url": "https://kenshi.wiki/gut",
+        "label": "Gut",
+        "note": "Sand, Iron Trees, Beak Things and the border with Heng."
+      },
+      {
+        "url": "https://kenshi.wiki/sonorous-dark",
+        "label": "Sonorous Dark",
+        "note": "Skin Bandits and the approach to the Ashlands."
+      }
+    ]
+  },
   "regions": [
     {
       "id": "border-zone",
@@ -954,70 +1064,90 @@
       ]
     },
     {
-      "id": "black-desert",
       "name": "The Black Desert",
       "danger": "Extreme",
-      "summary": "A dark, irradiated desert of Ancient ruin and Skeleton presence. Where the old world's machines still stir.",
-      "intro": "The Black Desert is quiet. That quiet is not safety — it is the sound of a place where nothing soft survived.",
-      "sections": [
-        {
-          "h": "Environment",
-          "body": "<p>A dark, blasted desert region scarred by the Ancient civilisation's fall, with acid rain and a landscape that has never recovered.</p>"
-        },
-        {
-          "h": "Threats",
-          "body": "<p>Skeleton enemies and the Broken patrol the ruins, untroubled by the environment that punishes organic squads.</p>"
-        },
-        {
-          "h": "Loot & Resources",
-          "body": "<p>High-value Ancient ruins, robotics components and lore. The Black Desert is a destination for tech, not a place to live.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Late-game ruin diving and robotics-economy supply runs.</p>"
-        }
-      ],
-      "warn": "Acid rain plus relentless Skeletons makes the Black Desert an endgame trip. Skeleton squads cope best with the environment.",
+      "id": "black-desert",
+      "headline": "The Black Desert and the road to Black Desert City",
+      "seo": {
+        "title": "The Black Desert and the road to Black Desert City | Kenshi Wiki",
+        "description": "Distinguish the Black Desert from the Deadlands in Kenshi. Prepare for moving gas clouds and check the route to Black Desert City’s repair beds."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Looking for Black Desert City? The town is in the Deadlands, next to the Black Desert. If you are crossing dark sand and watching poison clouds move past, check your location before pressing on.",
+      "summary": "The Black Desert has no major town. A detour through it can add a gas hazard to a trip you planned around acid rain.",
       "infobox": [
         [
-          "Climate",
-          "Dark, acid rain"
+          "Terrain",
+          "Dark sand"
         ],
         [
-          "Main threat",
-          "Skeletons"
+          "Hazard",
+          "Moving poison clouds"
         ],
         [
-          "Resources",
-          "Ancient tech"
-        ],
-        [
-          "Region type",
-          "Ruined wasteland"
-        ],
-        [
-          "Recommended",
-          "Endgame"
+          "Nearby city",
+          "Black Desert City in the Deadlands"
         ]
       ],
+      "sections": [
+        {
+          "h": "If the destination is the bar",
+          "body": "<p>For Skeleton Repair Beds, look upstairs in the bar in Black Desert City. Check the Deadlands side of the border first. If your route takes you into the Black Desert, decide whether the detour is worth the extra protective equipment.</p>"
+        },
+        {
+          "h": "When the cloud moves",
+          "body": "<p>Gas can injure an unprotected traveller’s chest. Watch where the cloud is moving and keep a clear path back. A Fog Mask lists 100% gas protection. Check that each vulnerable character can wear the protection you plan to give them.</p>"
+        },
+        {
+          "h": "Two travellers, two checks",
+          "body": "<p>Suppose a human is taking a damaged Skeleton to the city. For the human, check acid rain protection and shoes for the acidic ground in the Deadlands. Check gas protection separately if you use the desert route. A Skeleton’s weather immunity can make a route look easier than it is for the escort.</p>"
+        }
+      ],
+      "fieldNote": "A town name on a shopping list and a region name on the map can point to different places.",
       "related": [
         {
           "href": "/regions/deadlands",
-          "label": "The Deadlands"
+          "label": "Plan for acid in the Deadlands"
         },
         {
-          "href": "/lore/ai-core-history",
-          "label": "AI Core History"
+          "href": "/guides/skeleton-squad",
+          "label": "Budget for a repair stop"
         },
         {
           "href": "/races/skeletons",
-          "label": "Skeletons (Race)"
+          "label": "Check a damaged limb"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/the-black-desert",
+          "label": "The Black Desert",
+          "note": "Moving clouds, neighbours and absence of towns."
+        },
+        {
+          "url": "https://kenshi.wiki/black-desert-city",
+          "label": "Black Desert City",
+          "note": "Town location and bar repair beds."
+        },
+        {
+          "url": "https://kenshi.wiki/weather-effects",
+          "label": "Weather Effects",
+          "note": "Gas injury, acid protection, footwear and exposure."
+        },
+        {
+          "url": "https://kenshi.wiki/fog-mask",
+          "label": "Fog Mask",
+          "note": "Gas protection rating."
+        },
+        {
+          "url": "https://kenshi.wiki/skeleton-race",
+          "label": "Skeleton",
+          "note": "Weather immunity for the standard Skeleton."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The danger rating is an editorial estimate. Check the squad’s actual equipment."
     },
     {
       "name": "The Sonorous Dark",

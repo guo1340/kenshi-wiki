@@ -1,0 +1,19 @@
+/* The full tables are usable before the interactive filters bind. */
+.toolbar[hidden] { display: none; }
+.directory-results .row-link { overflow-wrap: anywhere; }
+@media (max-width: 720px) {
+  .toolbar input.filter-search { width: 100%; min-width: 0; }
+  .directory-results table.data { display: block; min-width: 0; width: 100%; }
+  .directory-results thead {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip-path: inset(50%); white-space: nowrap;
+  }
+  .directory-results tbody { display: block; }
+  .directory-results tr {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+    padding: 12px; border-bottom: 1px solid rgba(21,17,14,.3);
+  }
+  .directory-results table.data td { padding: 0; border: 0; white-space: normal; }
+  .directory-results td:first-child, .directory-results td:last-child { flex: 0 0 100%; }
+  .directory-results .row-link { font-size: 1.05rem; }
+}

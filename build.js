@@ -134,6 +134,9 @@ function buildPage(template, route) {
   if (['/about', '/privacy-policy', '/contact'].includes(route)) {
     html = html.replace(/<script\s+async\s+src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/, '');
   }
+  if (route === '/skills' || route === '/weapons') {
+    html = html.replace('</head>', '<link rel="stylesheet" href="/css/directories.css" />\n  </head>');
+  }
   if (route === '/base-building/automated-production') {
     html = html.replace('</head>', '<link rel="stylesheet" href="/css/plate-planner.css" />\n    <script defer src="/js/plate-planner.js"></script>\n  </head>');
   }
@@ -196,7 +199,7 @@ function writeSitemap(routes) {
   const updated = new Set(['/', '/patches', '/contact']);
   const urls = routes.map(function (r) {
     const loc = M.seoFor(r).canonical;
-    const directory = { '/cities': D.cityGuide, '/base-building': D.outpostGuide, '/getting-started': D.pages['getting-started'], '/factions': D.factionGuide, '/creatures': D.creatureGuide, '/lore': D.loreGuide, '/races': D.raceGuide, '/guides': D.survivalGuide, '/mods': D.modGuide, '/about': { lastUpdated: '2026-12-24' } }[r];
+    const directory = { '/cities': D.cityGuide, '/base-building': D.outpostGuide, '/getting-started': D.pages['getting-started'], '/factions': D.factionGuide, '/creatures': D.creatureGuide, '/lore': D.loreGuide, '/races': D.raceGuide, '/guides': D.survivalGuide, '/mods': D.modGuide, '/regions': D.regionGuide, '/skills': D.skillGuide, '/weapons': D.weaponGuide, '/about': { lastUpdated: '2026-12-24' } }[r];
     const lastModified = (r === '/tips' || r === '/patches') ? '2026-12-21' : directory ? directory.lastUpdated : (r === '/privacy-policy' || r === '/' || r === '/armor') ? '2026-12-18' : M.routeInfo(r).entity?.lastUpdated || (updated.has(r) ? '2026-12-17' : D.site.lastUpdated);
     return '  <url>\n    <loc>' + escText(loc) + '</loc>\n    <lastmod>' + lastModified +
       '</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>' +

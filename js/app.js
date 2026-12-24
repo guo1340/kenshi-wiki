@@ -494,10 +494,10 @@
     return ({
       guides: 'If your scout is hurt, check the injured body part and the name on the kit. For other problems, pick a task below.',
       factions: 'An old alliance can turn a recruitment trip into a fight. Your newest recruit can also change who will sell you supplies.',
-      regions: 'Where you travel matters as much as how. These guides rate every region by climate, threats, loot and the level you should be before entering.',
+      regions: 'Start with your destination, then check the ground and weather between you and the next stop. The danger labels below are estimates for planning a trip.',
       cities: 'Looking for a recruit? Compare the fee with your travel budget. For a shopping trip, start with the item you need.',
-      skills: 'Skills are how a squad stops depending on luck. Each page covers what the skill does, hidden effects, the fastest training and the common mistakes.',
-      weapons: 'A weapon is a long-term relationship. The best one is rarely the hardest-hitting — it is the one that suits the fighter, the armour and the fight.',
+      skills: 'Choose a skill by the problem you are trying to solve. Combat, Weapon and Utility are the groups used in this guide. Open the Stats window to check your recruit.',
+      weapons: 'Check the space in your weapon slots, the skill you have trained and the next place you expect to fight. The table lists individual weapons alongside their families.',
       armor: 'Start with the problem you saw on the last trip. For a missing arm or leg, go straight to Robotic Limbs. For a hit that got through, check the coverage line for that body part.',
       races: 'Pick a race by the job you plan to train. If two recruits learn that job equally fast, compare their next assignment and the equipment you already own.',
       'base-building': 'If your outpost has stalled, check where supplies are piling up. Start with the last place you saw the missing item.',
@@ -508,7 +508,7 @@
   }
 
   function directoryGuide(section) {
-    return { cities: D.cityGuide, 'base-building': D.outpostGuide, creatures: D.creatureGuide, factions: D.factionGuide, races: D.raceGuide, lore: D.loreGuide, guides: D.survivalGuide, mods: D.modGuide }[section];
+    return { cities: D.cityGuide, 'base-building': D.outpostGuide, creatures: D.creatureGuide, factions: D.factionGuide, races: D.raceGuide, lore: D.loreGuide, guides: D.survivalGuide, mods: D.modGuide, regions: D.regionGuide, skills: D.skillGuide, weapons: D.weaponGuide }[section];
   }
 
   function cardTag(section, e) {
@@ -583,6 +583,10 @@
     `;
   }
 
+  function filterText(value) {
+    return String(value).trim().toLowerCase().replace(/[’']/g, '').replace(/defense/g, 'defence');
+  }
+
   function renderSkillsList() {
     const cats = ['all', 'Combat', 'Weapon', 'Utility'];
     const initialState = loadState('skills-filters', { cat: 'all', search: '' });
@@ -593,20 +597,22 @@
         <h1>Skills &amp; Stats</h1>
         <div class="breadcrumb">Home / Skills &amp; Stats</div>
         <p>${esc(listIntro('skills'))}</p>
-        <div class="toolbar" id="skTb">
+        ${D.skillGuide.body}
+        <div class="toolbar" hidden id="skTb">
           <div class="filter-group">
-            <span class="filter-label">Category</span>
+            <span class="filter-label">Guide group</span>
             ${cats.map((t) => `<button data-f="cat" data-v="${t}">${titleCase(t)}</button>`).join('')}
           </div>
-          <input type="text" class="filter-search" placeholder="Filter by name…" data-f="search" value="${esc(initialState.search)}">
-          <span class="result-count" id="skCount">${D.skills.length} of ${D.skills.length}</span>
+          <input type="text" class="filter-search" aria-label="Filter skills by name" placeholder="Filter by name…" data-f="search" value="${esc(initialState.search)}">
+          <span class="result-count" role="status" id="skCount">${D.skills.length} of ${D.skills.length}</span>
         </div>
-        <div class="table-wrap">
-          <table class="data">
-            <thead><tr><th>Skill</th><th>Category</th><th>What It Governs</th></tr></thead>
+        <div class="table-wrap directory-results">
+          <table class="data" aria-label="Skills guides">
+            <thead><tr><th>Skill</th><th>Guide group</th><th>What it affects</th></tr></thead>
             <tbody id="skBody">${skillRowsHTML(initialRows)}</tbody>
           </table>
         </div>
+        ${sourceNotes(D.skillGuide, true)}
       </div>
       ${adSlot('in-article')}
     `;
@@ -629,18 +635,23 @@
       let rows = D.skills.slice();
       if (state.cat !== 'all') rows = rows.filter((s) => s.category === state.cat);
       if (state.search) {
-        const q = state.search.toLowerCase();
-        rows = rows.filter((s) => s.name.toLowerCase().includes(q));
+        const q = filterText(state.search);
+        rows = rows.filter((s) => [s.name, s.id, D.skillGuide.names[s.id]].some(name => name && filterText(name).includes(q)));
       }
       $('#skBody').innerHTML = skillRowsHTML(rows);
       $('#skCount').textContent = `${rows.length} of ${D.skills.length}`;
-      document.querySelectorAll('#skTb [data-f="cat"]').forEach((b) => b.classList.toggle('active', b.dataset.v === state.cat));
+      document.querySelectorAll('#skTb [data-f="cat"]').forEach((b) => {
+        const active = b.dataset.v === state.cat;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
     }
     toolbar.querySelectorAll('[data-f="cat"]').forEach((b) => {
       b.addEventListener('click', () => { state.cat = b.dataset.v; applyAndRender(); });
     });
     search.addEventListener('input', () => { state.search = search.value; applyAndRender(); });
     applyAndRender();
+    toolbar.hidden = false;
   }
 
   function skillRowsHTML(rows) {
@@ -648,9 +659,9 @@
       ? `<tr><td colspan="3"><div class="empty-result">No skills match.</div></td></tr>`
       : rows.map((s) => `
         <tr>
-          <td><a href="/skills/${esc(s.id)}/" class="row-link">${esc(s.name)}</a></td>
+          <td><a href="/skills/${esc(s.id)}/" class="row-link">${esc(D.skillGuide.names[s.id] || s.name)}</a></td>
           <td>${tag(s.category)}</td>
-          <td>${esc(s.governs)}</td>
+          <td>${esc(D.skillGuide.governs[s.id])}</td>
         </tr>`).join('');
   }
 
@@ -663,20 +674,22 @@
         <h1>Weapons</h1>
         <div class="breadcrumb">Home / Weapons</div>
         <p>${esc(listIntro('weapons'))}</p>
-        <div class="toolbar" id="wpnTb">
+        ${D.weaponGuide.body}
+        <div class="toolbar" hidden id="wpnTb">
           <div class="filter-group">
             <span class="filter-label">Type</span>
             ${['all', 'Melee', 'Ranged'].map((t) => `<button data-f="type" data-v="${t}">${titleCase(t)}</button>`).join('')}
           </div>
-          <input type="text" class="filter-search" placeholder="Filter by name…" data-f="search" value="${esc(initialState.search)}">
-          <span class="result-count" id="wpnCount">${D.weapons.length} of ${D.weapons.length}</span>
+          <input type="text" class="filter-search" aria-label="Filter weapons by name" placeholder="Filter by name…" data-f="search" value="${esc(initialState.search)}">
+          <span class="result-count" role="status" id="wpnCount">${D.weapons.length} of ${D.weapons.length}</span>
         </div>
-        <div class="table-wrap">
-          <table class="data">
-            <thead><tr><th>Weapon</th><th>Category</th><th>Type</th><th>Best For</th></tr></thead>
+        <div class="table-wrap directory-results">
+          <table class="data" aria-label="Weapons guides">
+            <thead><tr><th>Weapon</th><th>Category</th><th>Type</th><th>What to check</th></tr></thead>
             <tbody id="wpnBody">${weaponRowsHTML(initialRows)}</tbody>
           </table>
         </div>
+        ${sourceNotes(D.weaponGuide, true)}
       </div>
       ${adSlot('in-article')}
     `;
@@ -699,18 +712,23 @@
       let rows = D.weapons.slice();
       if (state.type !== 'all') rows = rows.filter((w) => w.weaponType === state.type);
       if (state.search) {
-        const q = state.search.toLowerCase();
-        rows = rows.filter((w) => w.name.toLowerCase().includes(q));
+        const q = filterText(state.search);
+        rows = rows.filter((w) => filterText(w.name).includes(q));
       }
       $('#wpnBody').innerHTML = weaponRowsHTML(rows);
       $('#wpnCount').textContent = `${rows.length} of ${D.weapons.length}`;
-      document.querySelectorAll('#wpnTb [data-f="type"]').forEach((b) => b.classList.toggle('active', b.dataset.v === state.type));
+      document.querySelectorAll('#wpnTb [data-f="type"]').forEach((b) => {
+        const active = b.dataset.v === state.type;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
     }
     toolbar.querySelectorAll('[data-f="type"]').forEach((b) => {
       b.addEventListener('click', () => { state.type = b.dataset.v; applyAndRender(); });
     });
     search.addEventListener('input', () => { state.search = search.value; applyAndRender(); });
     applyAndRender();
+    toolbar.hidden = false;
   }
 
   function weaponRowsHTML(rows) {

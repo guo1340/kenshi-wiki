@@ -3,6 +3,69 @@
   const root = typeof window !== 'undefined' ? window : globalThis;
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
+  "weaponGuide": {
+    "lastUpdated": "2026-12-24",
+    "buildStatus": "Unmodded Kenshi on PC. The table compares weapon families, individual weapons and the secondary slot. Reach uses the weapon stat. It does not predict which fighter will hit first.",
+    "fieldNote": "Check the slot first. Even a light weapon may be too long for Weapon II.",
+    "body": "<h2>Do you need the extra reach?</h2><p>Suppose you are choosing a heavy weapon for the road. The Fragment Axe has reach 32 and the Falling Sun has 25. That gives the axe seven more points of reach. Both have a −6 indoor modifier, so switching between them keeps the same penalty inside a building.</p><h2>What fits beside it?</h2><p>Weapon II takes a weapon up to one cell high and seven wide. A standard Katana fits at 1 × 7. A Nodachi is 1 × 10 and needs the primary slot. Use the Sidearms guide to compare backups across weapon families.</p><h2>Find a weapon guide</h2>",
+    "sources": [
+      {
+        "url": "https://kenshi.wiki/weapons",
+        "label": "Weapon slots",
+        "note": "Weapon II dimensions and ranged equipment."
+      },
+      {
+        "url": "https://kenshi.wiki/katanas",
+        "label": "Katanas",
+        "note": "Combat modifiers and the main-slot restriction on the Nodachi."
+      },
+      {
+        "url": "https://kenshi.wiki/katana",
+        "label": "Katana",
+        "note": "The standard 1 × 7 blade fits either slot."
+      },
+      {
+        "url": "https://kenshi.wiki/nodachi",
+        "label": "Nodachi",
+        "note": "The 1 × 10 blade requires the primary slot."
+      },
+      {
+        "url": "https://kenshi.wiki/heavy-weapons",
+        "label": "Heavy Weapons",
+        "note": "Fragment Axe and Falling Sun reach and indoor modifiers."
+      },
+      {
+        "url": "https://kenshi.wiki/polearms",
+        "label": "Polearms",
+        "note": "Reach and animal bonuses vary by weapon."
+      },
+      {
+        "url": "https://kenshi.wiki/sabres",
+        "label": "Sabres",
+        "note": "Defence modifiers and the Longsword as a secondary weapon."
+      },
+      {
+        "url": "https://kenshi.wiki/desert-sabre",
+        "label": "Desert Sabre",
+        "note": "Skin Spider and Blood Spider target names."
+      },
+      {
+        "url": "https://kenshi.wiki/hackers",
+        "label": "Hackers",
+        "note": "Paladin’s Cross class, armour penetration and target modifiers."
+      },
+      {
+        "url": "https://kenshi.wiki/crossbows",
+        "label": "Crossbows",
+        "note": "Ammunition, including Long Bolts for Eagle’s Cross."
+      },
+      {
+        "url": "https://kenshi.wiki/paladins-cross",
+        "label": "Paladin’s Cross",
+        "note": "Hacker class and different bonuses against humans and robots."
+      }
+    ]
+  },
   "weapons": [
     {
       "id": "katanas",
@@ -10,7 +73,7 @@
       "kind": "Class",
       "cat": "Katana",
       "weaponType": "Melee",
-      "bestFor": "Fast strikes against unarmoured foes",
+      "bestFor": "Compare attack and defence modifiers",
       "headline": "Katanas for main and secondary slots",
       "seo": {
         "title": "Katanas for main and secondary slots | Kenshi Wiki",
@@ -107,7 +170,7 @@
       "kind": "Class",
       "cat": "Heavy",
       "weaponType": "Melee",
-      "bestFor": "Crushing armour and hitting groups",
+      "bestFor": "Compare reach and indoor penalties",
       "headline": "Heavy Weapons by reach and hunting target",
       "seo": {
         "title": "Heavy Weapons by reach and hunting target | Kenshi Wiki",
@@ -199,7 +262,7 @@
       "kind": "Class",
       "cat": "Polearm",
       "weaponType": "Melee",
-      "bestFor": "Reach and fighting large creatures",
+      "bestFor": "Compare reach and animal bonuses",
       "headline": "Polearms for hunting and indoor fights",
       "seo": {
         "title": "Polearms for hunting and indoor fights | Kenshi Wiki",
@@ -287,7 +350,7 @@
       "kind": "Class",
       "cat": "Sabre",
       "weaponType": "Melee",
-      "bestFor": "Defence and sidearm choices",
+      "bestFor": "Check defence and secondary slot options",
       "headline": "Sabres for defence, reach and the secondary slot",
       "seo": {
         "title": "Sabres for defence, reach and the secondary slot | Kenshi Wiki",
@@ -375,7 +438,7 @@
       "kind": "Class",
       "cat": "Hacker",
       "weaponType": "Melee",
-      "bestFor": "Severing limbs and cutting armour",
+      "bestFor": "Compare armour penetration and robot bonuses",
       "headline": "Hackers against robots and humans",
       "seo": {
         "title": "Hackers against robots and humans | Kenshi Wiki",
@@ -472,7 +535,7 @@
       "kind": "Class",
       "cat": "Crossbow",
       "weaponType": "Ranged",
-      "bestFor": "Ranged damage before melee closes",
+      "bestFor": "Match the bow to its ammunition",
       "intro": "A crossbow line softens the enemy before they ever reach your wall. It also shoots your own people in the back if you let it.",
       "sections": [
         {
@@ -538,75 +601,107 @@
       ]
     },
     {
-      "id": "sidearms",
       "name": "Sidearms",
       "kind": "Class",
-      "cat": "Sidearm",
+      "cat": "Secondary slot",
       "weaponType": "Melee",
-      "bestFor": "Backup blades and indoor fighting",
-      "intro": "A sidearm is the weapon you carry for the fight you did not plan — cramped, sudden and close.",
-      "sections": [
-        {
-          "h": "Class Overview",
-          "body": "<p>Sidearms are short, light blades — the smallest melee class. They are fast, easy to swing, and free of indoor penalties.</p>"
-        },
-        {
-          "h": "Damage & Penetration",
-          "body": "<p>Sidearms deal modest cutting damage with limited armour penetration. They are a supplementary weapon, not a primary one for most fighters.</p>"
-        },
-        {
-          "h": "Speed, Weight & Indoors",
-          "body": "<p>Very fast and light, with no indoor penalty — sidearms are excellent in ruins and tight rooms where longer weapons struggle.</p>"
-        },
-        {
-          "h": "Best & Worst Situations",
-          "body": "<p>Best for indoor fights, as a backup blade, and for fast lightly-built characters. Worst against heavy armour, where their weak penetration shows.</p>"
-        },
-        {
-          "h": "Quality Tiers",
-          "body": "<p>Sidearms scale to Meitou like other classes. A quality sidearm is a smart secondary for any polearm or heavy-weapon user who may have to fight indoors.</p>"
-        }
-      ],
+      "bestFor": "Check the size limit for Weapon II",
+      "id": "sidearms",
+      "headline": "Sidearms that fit Weapon II",
+      "seo": {
+        "title": "Sidearms that fit Weapon II | Kenshi Wiki",
+        "description": "Pick a backup for a Kenshi fighter by slot size, existing weapon skill and indoor modifier. Compare the Wakizashi, Longsword and Short-Cleaver."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "For Weapon II, check the size of the item first. A backup can be at most one cell high and seven wide. Then look at which weapon skill the fighter already uses.",
+      "summary": "A sidearm is a role that several weapon families can fill. A Longsword uses Sabres, a Short-Cleaver uses Hackers and a Wakizashi uses Katanas.",
       "infobox": [
         [
-          "Type",
-          "Melee"
+          "Slot",
+          "Weapon II"
         ],
         [
-          "Damage",
-          "Cutting"
+          "Maximum size",
+          "1 × 7"
         ],
         [
-          "Speed",
-          "Very fast"
+          "Longsword",
+          "1 × 7"
         ],
         [
-          "Weight",
-          "Light"
-        ],
-        [
-          "Indoors",
-          "Excellent"
+          "Wakizashi",
+          "1 × 6"
         ]
       ],
+      "sections": [
+        {
+          "h": "For a katana user",
+          "body": "<p>A standard Katana fits at 1 × 7. The Wakizashi takes one fewer cell and has a +4 indoor modifier against the standard Katana’s zero. The 1 × 10 Nodachi is three cells too long for Weapon II.</p>"
+        },
+        {
+          "h": "For a defence or robot matchup",
+          "body": "<p>The Longsword has a +2 defence modifier. For a fighter trained in Hackers who expects robots, the 1 × 7 Short-Cleaver has a +20% robot damage bonus. Check which benefit suits the next encounter.</p>"
+        },
+        {
+          "h": "If the backup stays unused",
+          "body": "<p>Check that the spare blade is in Weapon II. If you put two weapons in Weapon I, the character uses the top one there. A disabled right arm prevents the character from using equipped weapons, even if a backup fits.</p>"
+        }
+      ],
+      "fieldNote": "A spare blade in the primary slot is different from a weapon equipped in Weapon II.",
       "related": [
         {
           "href": "/weapons/katanas",
-          "label": "Katanas"
-        },
-        {
-          "href": "/guides/melee-combat-basics",
-          "label": "Melee Combat Basics"
+          "label": "Compare katana sizes"
         },
         {
           "href": "/weapons/sabres",
-          "label": "Sabres"
+          "label": "Check the Longsword"
+        },
+        {
+          "href": "/weapons/hackers",
+          "label": "Compare the Short-Cleaver"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/weapons",
+          "label": "Weapon slots",
+          "note": "Dimensions, primary slot priority and right arm injury."
+        },
+        {
+          "url": "https://kenshi.wiki/katana",
+          "label": "Katana",
+          "note": "Standard blade dimensions."
+        },
+        {
+          "url": "https://kenshi.wiki/katanas",
+          "label": "Katanas",
+          "note": "Indoor penalties by model."
+        },
+        {
+          "url": "https://kenshi.wiki/wakizashi",
+          "label": "Wakizashi",
+          "note": "Size and indoor modifier."
+        },
+        {
+          "url": "https://kenshi.wiki/nodachi",
+          "label": "Nodachi",
+          "note": "Length and primary slot."
+        },
+        {
+          "url": "https://kenshi.wiki/longsword",
+          "label": "Longsword",
+          "note": "Sabre class, size and defence."
+        },
+        {
+          "url": "https://kenshi.wiki/short-cleaver",
+          "label": "Short-Cleaver",
+          "note": "Hacker class, size and robot bonus."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Examples compare inventory fit and selected modifiers. Switching depends on the character and current conditions."
     },
     {
       "id": "falling-sun",
@@ -614,7 +709,7 @@
       "kind": "Named",
       "cat": "Heavy",
       "weaponType": "Melee",
-      "bestFor": "Devastating heavy-weapon strikes",
+      "bestFor": "Reach 25 with a −6 indoor modifier",
       "intro": "The Falling Sun is what happens when a blade gives up on subtlety entirely.",
       "sections": [
         {
@@ -680,82 +775,112 @@
       ]
     },
     {
-      "id": "fragment-axe",
       "name": "Fragment Axe",
       "kind": "Named",
-      "cat": "Hacker",
+      "cat": "Heavy",
       "weaponType": "Melee",
-      "bestFor": "Cleaving through armour and limbs",
-      "intro": "The Fragment Axe does not cut so much as it disassembles.",
-      "sections": [
-        {
-          "h": "Weapon Overview",
-          "body": "<p>The Fragment Axe is a premier hacker-class weapon — a heavy cleaving blade with exceptional cutting and limb damage.</p>"
-        },
-        {
-          "h": "Damage & Penetration",
-          "body": "<p>It tears through armour better than most cutting weapons and severs limbs readily, crippling enemies in only a few hits.</p>"
-        },
-        {
-          "h": "Requirements",
-          "body": "<p>It rewards a strong fighter — high Strength keeps its slow swings effective, and the Hackers skill governs its accuracy.</p>"
-        },
-        {
-          "h": "Best & Worst Uses",
-          "body": "<p>Best against armoured enemies you want disabled. Worst when you need prisoners or recruits intact — it dismembers too eagerly.</p>"
-        },
-        {
-          "h": "Quality Tiers",
-          "body": "<p>Like other weapons it scales to Meitou. A Meitou Fragment Axe dismantles even heavily-armoured Skeletons and Paladins.</p>"
-        }
-      ],
+      "bestFor": "Reach 32 with a −6 indoor modifier",
+      "id": "fragment-axe",
+      "headline": "Fragment Axe reach and indoor penalties",
+      "seo": {
+        "title": "Fragment Axe reach and indoor penalties | Kenshi Wiki",
+        "description": "Compare the Fragment Axe with the Plank and Falling Sun in Kenshi, then check Strength and the secondary slot before heading indoors."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Pick the Fragment Axe when you want the longest reach of the three heavy weapons listed here. Before you buy one, check the wielder’s Strength and leave room for a backup.",
+      "summary": "The axe has reach 32, a −6 indoor modifier and no armour penetration bonus. It uses the Heavy Weapons skill.",
       "infobox": [
         [
           "Class",
-          "Hacker"
+          "Heavy Weapons"
         ],
         [
-          "Type",
-          "Melee"
+          "Size",
+          "2 × 10"
         ],
         [
-          "Limb damage",
-          "Very high"
+          "Reach",
+          "32"
         ],
         [
-          "Needs",
-          "Strength, Hackers"
-        ],
-        [
-          "Top grade",
-          "Meitou"
+          "Armour penetration",
+          "0%"
         ]
       ],
+      "sections": [
+        {
+          "h": "Which heavy weapon reaches farther?",
+          "body": "<p>The Plank has reach 30 and the Falling Sun has 25. The axe gains two points over the Plank and seven over the Falling Sun. If you are choosing between a Plank your fighter already handles well and a new axe, decide how much the smaller two-point gain matters.</p>"
+        },
+        {
+          "h": "When the fighter slows down",
+          "body": "<p>Check the fighter’s Strength and encumbrance separately. A character who lacks the Strength to handle the weapon swings and blocks more slowly. If you have just loaded the fighter with loot, transfer that load to a companion before comparing weapons.</p>"
+        },
+        {
+          "h": "What to carry inside",
+          "body": "<p>The Fragment Axe, Plank and Falling Sun all have a −6 indoor modifier. A 2 × 10 axe cannot go in Weapon II. Consider a secondary blade such as the 1 × 6 Wakizashi, which has a +4 indoor modifier. That comparison only covers the indoor stat. The two weapons draw on different skills.</p>"
+        }
+      ],
+      "fieldNote": "If the destination is a building, check the backup before spending money on another heavy weapon.",
       "related": [
         {
-          "href": "/weapons/hackers",
-          "label": "Hackers"
+          "href": "/weapons/heavy-weapons",
+          "label": "Compare the heavy weapon family"
         },
         {
-          "href": "/skills/hackers",
-          "label": "Hackers (Skill)"
+          "href": "/skills/heavy-weapons",
+          "label": "Train Heavy Weapons"
         },
         {
-          "href": "/armor/heavy-armor",
-          "label": "Heavy Armor"
+          "href": "/skills/strength",
+          "label": "Check weapon requirements"
+        },
+        {
+          "href": "/weapons/sidearms",
+          "label": "Choose a backup"
+        },
+        {
+          "href": "/weapons/falling-sun",
+          "label": "Compare the Falling Sun"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/fragment-axe",
+          "label": "Fragment Axe",
+          "note": "Heavy weapon class, size, reach, penetration and indoor penalty."
+        },
+        {
+          "url": "https://kenshi.wiki/heavy-weapons",
+          "label": "Heavy Weapons",
+          "note": "Comparison of reach, indoor modifiers and handling."
+        },
+        {
+          "url": "https://kenshi.wiki/strength",
+          "label": "Strength",
+          "note": "Strength and encumbrance effects on combat speed."
+        },
+        {
+          "url": "https://kenshi.wiki/wakizashi",
+          "label": "Wakizashi",
+          "note": "Katana skill family, dimensions, secondary slot and indoor modifier."
+        },
+        {
+          "url": "https://kenshi.wiki/weapons",
+          "label": "Weapon slots",
+          "note": "Weapon II dimensions."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. This comparison uses reach and indoor modifiers. Damage varies with the weapon and fighter."
     },
     {
       "name": "Nodachi",
       "kind": "Named",
       "cat": "Katana",
       "weaponType": "Melee",
-      "bestFor": "Long-reach katana strikes",
+      "bestFor": "Reach 25 in the primary slot",
       "id": "nodachi",
       "headline": "Nodachi or Katana for a second weapon slot?",
       "seo": {
@@ -853,7 +978,7 @@
       "kind": "Named",
       "cat": "Sabre",
       "weaponType": "Melee",
-      "bestFor": "Skin and Blood Spiders",
+      "bestFor": "Check bonuses against Skin and Blood Spiders",
       "headline": "Desert Sabre targets and crafting materials",
       "seo": {
         "title": "Desert Sabre targets and crafting materials | Kenshi Wiki",
@@ -944,75 +1069,97 @@
       "buildStatus": "Unmodded Kenshi on PC. The material plan assumes you have the recipe and the indicated bench."
     },
     {
-      "id": "paladins-cross",
       "name": "Paladin's Cross",
       "kind": "Named",
-      "cat": "Heavy",
+      "cat": "Hacker",
       "weaponType": "Melee",
-      "bestFor": "Holy Nation-style heavy combat",
-      "intro": "The Paladin's Cross is the Holy Nation's faith made into a weapon — heavy, righteous and unsubtle.",
-      "sections": [
-        {
-          "h": "Weapon Overview",
-          "body": "<p>The Paladin's Cross is a heavy-weapon-class blade carried by Holy Nation Paladins — a powerful two-handed weapon with strong damage and armour penetration.</p>"
-        },
-        {
-          "h": "Damage & Penetration",
-          "body": "<p>It hits hard with good penetration and a wide arc, performing well against armoured enemies and groups.</p>"
-        },
-        {
-          "h": "Requirements",
-          "body": "<p>As a heavy weapon it needs high Strength and the Heavy Weapons skill to use without penalty.</p>"
-        },
-        {
-          "h": "Best & Worst Uses",
-          "body": "<p>Best for strong open-field fighters, especially in a Holy Nation-aligned squad. Worst indoors and for under-strength characters.</p>"
-        },
-        {
-          "h": "Quality Tiers",
-          "body": "<p>The Paladin's Cross scales to Meitou. Looted from Holy Nation forces or bought in their cities, a high-grade one is a serious heavy weapon.</p>"
-        }
-      ],
+      "bestFor": "Check the robot bonus and human penalty",
+      "id": "paladins-cross",
+      "headline": "Paladin's Cross against robots and humans",
+      "seo": {
+        "title": "Paladin's Cross against robots and humans | Kenshi Wiki",
+        "description": "Check the Hacker class, armour penetration, robot bonus and slot requirements of the Paladin’s Cross in Kenshi."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "The Paladin’s Cross is a Hacker. Its listed damage modifier rises to +50% against robots and drops to −10% against humans and animals. Check who you expect to fight before using it as your main weapon.",
+      "summary": "The blade has +30% armour penetration, reach 23 and a −2 indoor modifier. At 2 × 10 it only fits the primary weapon slot.",
       "infobox": [
         [
           "Class",
-          "Heavy Weapon"
+          "Hacker"
         ],
         [
-          "Type",
-          "Melee"
+          "Defence",
+          "+2"
         ],
         [
-          "Faction",
-          "Holy Nation"
+          "Reach",
+          "23"
         ],
         [
-          "Needs",
-          "High Strength"
-        ],
-        [
-          "Top grade",
-          "Meitou"
+          "Size",
+          "2 × 10"
         ]
       ],
-      "related": [
+      "sections": [
         {
-          "href": "/weapons/heavy-weapons",
-          "label": "Heavy Weapons"
+          "h": "What changes when the target changes?",
+          "body": "<p>Suppose a hit would deal 40 damage before the target modifier. Keeping everything else equal, the robot modifier raises that to 60. The human modifier gives 36. Real targets can have different armour and other defences. The example isolates the target adjustment.</p>"
         },
         {
-          "href": "/factions/holy-nation",
-          "label": "Holy Nation"
+          "h": "If Weapon I is occupied",
+          "body": "<p>Suppose your fighter already carries an Eagle’s Cross. If you want to keep that crossbow in Weapon I, the Paladin’s Cross cannot serve as the backup. A Short-Cleaver fits Weapon II and uses the same Hacker skill as the Paladin’s Cross.</p>"
+        },
+        {
+          "h": "Compare the smaller Hacker",
+          "body": "<p>The Short-Cleaver has reach 17, +10% armour penetration and a +20% robot damage bonus. Compare those tradeoffs with the value of keeping the bow equipped. Neither weapon’s penetration figure tells you how many health points a hit will remove.</p>"
+        }
+      ],
+      "fieldNote": "Check whether the next destination calls for a ranged opening or a dedicated anti-robot blade.",
+      "related": [
+        {
+          "href": "/weapons/hackers",
+          "label": "Compare other Hacker blades"
+        },
+        {
+          "href": "/skills/hackers",
+          "label": "Check the Hackers skill"
         },
         {
           "href": "/weapons/eagles-cross",
-          "label": "Eagle's Cross"
+          "label": "Prepare the ranged alternative"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/paladins-cross",
+          "label": "Paladin’s Cross",
+          "note": "Class, target modifiers, dimensions and combat stats."
+        },
+        {
+          "url": "https://kenshi.wiki/hackers",
+          "label": "Hackers",
+          "note": "Family comparison, damage modifiers and secondary choice."
+        },
+        {
+          "url": "https://kenshi.wiki/short-cleaver",
+          "label": "Short-Cleaver",
+          "note": "Secondary slot, reach and combat modifiers."
+        },
+        {
+          "url": "https://kenshi.wiki/weapons",
+          "label": "Weapon slots",
+          "note": "Crossbows use Weapon I."
+        },
+        {
+          "url": "https://kenshi.wiki/eagles-cross",
+          "label": "Eagle’s Cross",
+          "note": "Identification as a crossbow."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The 40-point comparison uses invented input and isolates one modifier."
     },
     {
       "id": "eagles-cross",
@@ -1020,7 +1167,7 @@
       "kind": "Named",
       "cat": "Crossbow",
       "weaponType": "Ranged",
-      "bestFor": "Long-range shots with Long Bolts",
+      "bestFor": "Pack Long Bolts for ranged shots",
       "headline": "Eagle's Cross range, Long Bolts and friendly fire",
       "seo": {
         "title": "Eagle's Cross range, Long Bolts and friendly fire | Kenshi Wiki",

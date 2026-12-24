@@ -867,74 +867,103 @@
       "buildStatus": "Unmodded Kenshi on PC. The transfer is a possibility. Follow the selected character’s actual location."
     },
     {
-      "id": "cannibals",
       "name": "The Cannibals",
       "disposition": "Hostile",
-      "summary": "Tribal hordes of the eastern forests who hunt the living for food. Overwhelming in numbers, merciless to the downed.",
-      "intro": "The Cannibals do not loot your corpse. They prepare it.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>The Cannibals are tribal humans inhabiting the Cannibal Plains and surrounding forests. They hunt other people as a food source, dragging the unconscious back to their cooking camps.</p>"
-        },
-        {
-          "h": "Gameplay Impact",
-          "body": "<p>Their danger is numbers. Individually weak, they swarm in enormous packs that can bury a strong squad through sheer mass. A downed character is carried off and eaten — there is no looting your gear back later.</p>"
-        },
-        {
-          "h": "Joining & Reputation",
-          "body": "<p>You cannot ally with them. They are hostile to nearly everyone. Their leader, the Cannibal Grand Wizard, is a notable late-game target.</p>"
-        },
-        {
-          "h": "Military Strength",
-          "body": "<p>Poor gear, low stats, terrifying numbers. They are a threat through attrition and the speed at which they pile onto a single body.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Best for: Toughness training (carefully), bounty income, and clearing the path to the eastern Ashlands route.</p>"
-        }
-      ],
-      "warn": "Never travel the Cannibal Plains with a squad that cannot kill faster than the Cannibals can arrive. Once they surround you, leaving is not an option.",
+      "id": "cannibals",
+      "headline": "The Cannibals and their prisoner camps",
+      "seo": {
+        "title": "The Cannibals and their prisoner camps | Kenshi Wiki",
+        "description": "Identify a Cannibal camp or village in Kenshi, search for a captive and decide what risks a Skeleton rescuer still faces."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Look for prisoner poles in a camp and cages in a village. If someone disappeared during a fight, watch where the carrier goes before sending a rescuer to the nearest settlement.",
+      "summary": "The Cannibals are hostile in the Cannibal Plains, Darkfinger and nearby areas. They can carry unconscious organic travellers back to a camp or village. Captives can be killed there.",
       "infobox": [
         [
-          "Type",
-          "Tribal horde"
+          "Disposition",
+          "Hostile"
         ],
         [
-          "Territory",
-          "Cannibal Plains"
+          "Camp clue",
+          "Prisoner poles"
+        ],
+        [
+          "Village clue",
+          "Cages and shacks"
         ],
         [
           "Leader",
           "Cannibal Grand Wizard"
-        ],
-        [
-          "Threat",
-          "Swarm numbers"
-        ],
-        [
-          "Threat tier",
-          "Extreme"
         ]
       ],
+      "sections": [
+        {
+          "h": "Where did they take the prisoner?",
+          "body": "<p>Suppose a patrol carried your scout away from a road in Darkfinger. You know the location of a village, but you see the carrier head towards a group of beds and poles around a cooking pit. Check those poles first. Camps can appear in different places, so a familiar village may be the wrong destination.</p>"
+        },
+        {
+          "h": "If you reach a village",
+          "body": "<p>Look among the tents and metal shacks for cages. Check who is inside before moving the rest of the squad closer. Shrieking Bandits can also be held there. Watch for groups resting inside the settlement as well as patrols outside it.</p>"
+        },
+        {
+          "h": "Could a Skeleton handle the rescue?",
+          "body": "<p>The Cannibals attack Skeletons and animals even though they do not eat them. If your Skeleton is the only squad member still standing, look for an exit before approaching the guards. A second fight could leave nobody able to get the prisoner out.</p>"
+        },
+        {
+          "h": "Where is the faction leader?",
+          "body": "<p>The Cannibal Grand Wizard is at the Cannibal Capital in the northwestern Cannibal Plains. A search for that leader takes you to a specific settlement. For a missing traveller, start instead with the last place you saw the carrier.</p>"
+        }
+      ],
+      "fieldNote": "An occupied cage could hold someone from a different fight. Check the captive’s identity before committing the squad.",
       "related": [
         {
           "href": "/regions/cannibal-plains",
-          "label": "Cannibal Plains"
+          "label": "Plan the Hidden Forest crossing"
         },
         {
           "href": "/guides/cannibal-hunter-run",
-          "label": "Cannibal Hunter Run"
+          "label": "Escape the Cannibal Hunters start"
         },
         {
-          "href": "/guides/anti-bandit-strategies",
-          "label": "Anti-Bandit Strategies"
+          "href": "/skills/lockpicking",
+          "label": "Check the cage lock"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/cannibals",
+          "label": "Cannibals",
+          "note": "Range, hostility, capture and risks to prisoners, Skeletons and animals."
+        },
+        {
+          "url": "https://kenshi.wiki/cannibal-camp",
+          "label": "Cannibal Camp",
+          "note": "Random camp locations, beds, prisoner poles and cooking pit."
+        },
+        {
+          "url": "https://kenshi.wiki/cannibal-village",
+          "label": "Cannibal Village",
+          "note": "Cages, buildings, patrols and other prisoners."
+        },
+        {
+          "url": "https://kenshi.wiki/cannibal-grand-wizard",
+          "label": "Cannibal Grand Wizard",
+          "note": "Faction leader and location."
+        },
+        {
+          "url": "https://kenshi.wiki/cannibal-capital",
+          "label": "Cannibal Capital",
+          "note": "Settlement in the Cannibal Plains."
+        },
+        {
+          "url": "https://kenshi.wiki/cannibal-plains",
+          "label": "Cannibal Plains",
+          "note": "Northwest location."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Capture scenario and rescue suggestions. Patrols vary."
     },
     {
       "id": "fogmen",

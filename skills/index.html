@@ -6,21 +6,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- kw:head -->
     <title>Skills &amp; Stats | Kenshi Survival Wiki</title>
-    <meta name="description" content="Kenshi skill and stat guides — what each skill does, hidden effects, the best training methods and common mistakes." />
+    <meta name="description" content="Compare 18 Kenshi skills and stats. Find the right skill for landing a hit, improving weapon damage, carrying supplies or repairing a squad member." />
     <meta name="keywords" content="kenshi, kenshi skills &amp; stats" />
     <link rel="canonical" href="https://kenshi.gamewikihub.com/skills/" />
     <meta property="og:site_name" content="Kenshi Survival Wiki" />
     <meta property="og:title" content="Skills &amp; Stats | Kenshi Survival Wiki" />
-    <meta property="og:description" content="Kenshi skill and stat guides — what each skill does, hidden effects, the best training methods and common mistakes." />
+    <meta property="og:description" content="Compare 18 Kenshi skills and stats. Find the right skill for landing a hit, improving weapon damage, carrying supplies or repairing a squad member." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://kenshi.gamewikihub.com/skills/" />
     <meta property="og:image" content="https://kenshi.gamewikihub.com/assets/images/og/default-og.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Skills &amp; Stats | Kenshi Survival Wiki" />
-    <meta name="twitter:description" content="Kenshi skill and stat guides — what each skill does, hidden effects, the best training methods and common mistakes." />
+    <meta name="twitter:description" content="Compare 18 Kenshi skills and stats. Find the right skill for landing a hit, improving weapon damage, carrying supplies or repairing a squad member." />
     <meta name="twitter:image" content="https://kenshi.gamewikihub.com/assets/images/og/default-og.jpg" />
     <!-- /kw:head -->
-    <script type="application/ld+json" id="kw-jsonld">{"@context":"https://schema.org","@type":"CollectionPage","name":"Skills & Stats | Kenshi Survival Wiki","description":"Kenshi skill and stat guides — what each skill does, hidden effects, the best training methods and common mistakes.","url":"https://kenshi.gamewikihub.com/skills/","isPartOf":{"@type":"WebSite","name":"Kenshi Survival Wiki","url":"https://kenshi.gamewikihub.com"},"publisher":{"@type":"Organization","name":"Kenshi Survival Wiki","url":"https://kenshi.gamewikihub.com"}}</script>
+    <script type="application/ld+json" id="kw-jsonld">{"@context":"https://schema.org","@type":"CollectionPage","name":"Skills & Stats | Kenshi Survival Wiki","description":"Compare 18 Kenshi skills and stats. Find the right skill for landing a hit, improving weapon damage, carrying supplies or repairing a squad member.","url":"https://kenshi.gamewikihub.com/skills/","isPartOf":{"@type":"WebSite","name":"Kenshi Survival Wiki","url":"https://kenshi.gamewikihub.com"},"publisher":{"@type":"Organization","name":"Kenshi Survival Wiki","url":"https://kenshi.gamewikihub.com"}}</script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -39,6 +39,7 @@
       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1319817671788428"
       crossorigin="anonymous"
     ></script>
+  <link rel="stylesheet" href="/css/directories.css" />
   </head>
   <body class="is-loading">
     <noscript><style>body.is-loading #main{opacity:1;visibility:visible;transform:none}.page-load-buffer{display:none}</style></noscript>
@@ -164,28 +165,29 @@
       <div class="page">
         <h1>Skills &amp; Stats</h1>
         <div class="breadcrumb">Home / Skills &amp; Stats</div>
-        <p>Skills are how a squad stops depending on luck. Each page covers what the skill does, hidden effects, the fastest training and the common mistakes.</p>
-        <div class="toolbar" id="skTb">
+        <p>Choose a skill by the problem you are trying to solve. Combat, Weapon and Utility are the groups used in this guide. Open the Stats window to check your recruit.</p>
+        <h2>Why check two skills for one sword?</h2><p>Suppose a recruit switches from a Longsword to a Short-Cleaver as a backup. Both fit the secondary slot. If opponents keep blocking, check Melee Attack first. If hits land but the damage looks low, check the skill for the blade being used.</p><p>The Longsword uses Sabres. The Short-Cleaver uses Hackers. Compare the recruit’s levels in those two skills before choosing a backup. Other factors can change damage too, so the higher skill alone cannot tell you which weapon will hit harder.</p><h2>Which repair skill helps?</h2><p>For a damaged structure, look up Engineer. For a damaged robotic arm, look up Robotics and check for a repair kit. If the job is researching a technology at a bench, look up Science.</p><h2>Find a skill guide</h2>
+        <div class="toolbar" hidden id="skTb">
           <div class="filter-group">
-            <span class="filter-label">Category</span>
+            <span class="filter-label">Guide group</span>
             <button data-f="cat" data-v="all">All</button><button data-f="cat" data-v="Combat">Combat</button><button data-f="cat" data-v="Weapon">Weapon</button><button data-f="cat" data-v="Utility">Utility</button>
           </div>
-          <input type="text" class="filter-search" placeholder="Filter by name…" data-f="search" value="">
-          <span class="result-count" id="skCount">18 of 18</span>
+          <input type="text" class="filter-search" aria-label="Filter skills by name" placeholder="Filter by name…" data-f="search" value="">
+          <span class="result-count" role="status" id="skCount">18 of 18</span>
         </div>
-        <div class="table-wrap">
-          <table class="data">
-            <thead><tr><th>Skill</th><th>Category</th><th>What It Governs</th></tr></thead>
+        <div class="table-wrap directory-results">
+          <table class="data" aria-label="Skills guides">
+            <thead><tr><th>Skill</th><th>Guide group</th><th>What it affects</th></tr></thead>
             <tbody id="skBody">
         <tr>
-          <td><a href="/skills/attack/" class="row-link">Attack</a></td>
+          <td><a href="/skills/attack/" class="row-link">Melee Attack</a></td>
           <td><span class="tag ">Combat</span></td>
-          <td>Your chance to land a hit and break through an opponent&#39;s defence.</td>
+          <td>The chance to land a melee hit with a weapon.</td>
         </tr>
         <tr>
-          <td><a href="/skills/defense/" class="row-link">Defence</a></td>
+          <td><a href="/skills/defense/" class="row-link">Melee Defence</a></td>
           <td><span class="tag ">Combat</span></td>
-          <td>Your chance to block incoming melee attacks.</td>
+          <td>The chance to block an incoming melee attack.</td>
         </tr>
         <tr>
           <td><a href="/skills/toughness/" class="row-link">Toughness</a></td>
@@ -195,37 +197,37 @@
         <tr>
           <td><a href="/skills/martial-arts/" class="row-link">Martial Arts</a></td>
           <td><span class="tag ">Combat</span></td>
-          <td>Unarmed combat effectiveness — strikes, throws and damage with no weapon equipped.</td>
+          <td>Unarmed hits, damage and access to fighting techniques.</td>
         </tr>
         <tr>
           <td><a href="/skills/dodge/" class="row-link">Dodge</a></td>
           <td><span class="tag ">Combat</span></td>
-          <td>Your chance to evade attacks entirely instead of blocking them.</td>
+          <td>Evasion while unarmed or recovering from a stagger.</td>
         </tr>
         <tr>
           <td><a href="/skills/heavy-weapons/" class="row-link">Heavy Weapons</a></td>
           <td><span class="tag ">Weapon</span></td>
-          <td>Effectiveness with the largest, hardest-hitting weapon class.</td>
+          <td>Damage with heavy weapons.</td>
         </tr>
         <tr>
           <td><a href="/skills/katanas/" class="row-link">Katanas</a></td>
           <td><span class="tag ">Weapon</span></td>
-          <td>Effectiveness with katana-class weapons — fast, sharp cutting blades.</td>
+          <td>Damage with katana-class weapons.</td>
         </tr>
         <tr>
           <td><a href="/skills/sabres/" class="row-link">Sabres</a></td>
           <td><span class="tag ">Weapon</span></td>
-          <td>Damage with sabre-class weapons, including the Longsword.</td>
+          <td>Damage with sabres, including the Longsword.</td>
         </tr>
         <tr>
           <td><a href="/skills/polearms/" class="row-link">Polearms</a></td>
           <td><span class="tag ">Weapon</span></td>
-          <td>Effectiveness with long-reach polearm weapons.</td>
+          <td>Damage with polearm-class weapons.</td>
         </tr>
         <tr>
           <td><a href="/skills/hackers/" class="row-link">Hackers</a></td>
           <td><span class="tag ">Weapon</span></td>
-          <td>Effectiveness with hacker-class weapons — heavy cleaving blades built to dismember.</td>
+          <td>Damage with hackers, including the Short-Cleaver.</td>
         </tr>
         <tr>
           <td><a href="/skills/athletics/" class="row-link">Athletics</a></td>
@@ -235,40 +237,50 @@
         <tr>
           <td><a href="/skills/strength/" class="row-link">Strength</a></td>
           <td><span class="tag ">Utility</span></td>
-          <td>Carry capacity and the ability to use heavy weapons and armour without penalty.</td>
+          <td>Carrying capacity, blunt damage and handling heavy weapons.</td>
         </tr>
         <tr>
           <td><a href="/skills/stealth/" class="row-link">Stealth</a></td>
           <td><span class="tag ">Utility</span></td>
-          <td>How well you move and act unseen.</td>
+          <td>Avoiding detection while sneaking.</td>
         </tr>
         <tr>
           <td><a href="/skills/lockpicking/" class="row-link">Lockpicking</a></td>
           <td><span class="tag ">Utility</span></td>
-          <td>Opening locked doors and containers.</td>
+          <td>The chance to pick a lock on a door, container or cage.</td>
         </tr>
         <tr>
           <td><a href="/skills/assassination/" class="row-link">Assassination</a></td>
           <td><span class="tag ">Utility</span></td>
-          <td>Knocking out unaware targets instantly with a stealth attack.</td>
+          <td>The chance and duration of a stealth knockout.</td>
         </tr>
         <tr>
           <td><a href="/skills/science/" class="row-link">Science</a></td>
           <td><span class="tag ">Utility</span></td>
-          <td>Researching technologies and unlocking better crafting and base options.</td>
+          <td>Research speed and prospecting.</td>
         </tr>
         <tr>
-          <td><a href="/skills/engineering/" class="row-link">Engineering</a></td>
+          <td><a href="/skills/engineering/" class="row-link">Engineer</a></td>
           <td><span class="tag ">Utility</span></td>
-          <td>Constructing and the speed of building base structures.</td>
+          <td>How quickly you build and repair structures.</td>
         </tr>
         <tr>
           <td><a href="/skills/robotics/" class="row-link">Robotics</a></td>
           <td><span class="tag ">Utility</span></td>
-          <td>Repairing Skeletons and crafting and maintaining robotic limbs.</td>
+          <td>Repairing Skeletons and robotic limbs with a repair kit.</td>
         </tr></tbody>
           </table>
         </div>
+        <section class="source-notes" aria-label="Sources and update notes">
+      <div class="src-head">Sources &amp; Update Notes</div>
+      <div class="src-meta">
+        <span><strong>Last updated:</strong> 2026-12-24</span>
+        <span><strong>Game version:</strong> Kenshi on PC without mods. This directory groups selected skills by the jobs they help with.</span>
+      </div>
+      <div class="src-checked"><strong>Sources checked:</strong></div>
+      <ul class="src-list"><li><a href="https://kenshi.wiki/statistics" target="_blank" rel="noopener noreferrer">Statistics</a><span> — Stats window, weapon damage, combat, attributes and work skills.</span></li><li><a href="https://kenshi.wiki/melee-attack" target="_blank" rel="noopener noreferrer">Melee Attack</a><span> — How an opponent’s ability to block interacts with an attack.</span></li><li><a href="https://kenshi.wiki/longsword" target="_blank" rel="noopener noreferrer">Longsword</a><span> — Sabre class and secondary slot.</span></li><li><a href="https://kenshi.wiki/short-cleaver" target="_blank" rel="noopener noreferrer">Short-Cleaver</a><span> — Hacker class and secondary slot.</span></li><li><a href="https://kenshi.wiki/engineer" target="_blank" rel="noopener noreferrer">Engineer</a><span> — Building and repairing structures.</span></li><li><a href="https://kenshi.wiki/robotics" target="_blank" rel="noopener noreferrer">Robotics</a><span> — Repair kits for Skeletons and robotic limbs.</span></li><li><a href="https://kenshi.wiki/lockpicking" target="_blank" rel="noopener noreferrer">Lockpicking</a><span> — Doors, containers and cages.</span></li></ul>
+      <p class="src-uncertain">Note: Kenshi mechanics, balance and mod behaviour vary by version and load order. Treat exact numbers and requirements as patch-dependent.</p>
+    </section>
       </div>
 
       <div class="ad-slot ad-in-article" role="complementary" aria-label="Advertisements">
@@ -285,9 +297,9 @@
 
       <!-- kw:right-sidebar -->
       <aside class="right" id="rightNav">
-            <h3>Most Searched</h3>
+            <h3>More guides</h3>
             <ul>
-              <li><a href="/guides/best-base-locations/">Best Base Locations</a></li>
+              <li><a href="/guides/best-base-locations/">Base scouting guide</a></li>
               <li><a href="/guides/surviving-first-week/">Beginner Guide</a></li>
               <li><a href="/factions/">Faction Guide</a></li>
               <li><a href="/guides/toughness-training/">Toughness Training</a></li>
@@ -297,7 +309,7 @@
             </ul>
 
             <h3>Wanderer's Note</h3>
-            <p class="qd">&ldquo;Check your squad’s races against a region before you travel into it.&rdquo;</p>
+            <p class="qd">&ldquo;Select the recruit and hover over a skill in the Stats window to see the description and progress towards the next level.&rdquo;</p>
             <h3>Kenshi 2</h3>
             <p class="qd">Kenshi 2 — In Development &mdash; the prequel from Lo-Fi Games. <a href="/patches/">Read more.</a></p>
 
