@@ -524,66 +524,87 @@
       "id": "sabres",
       "name": "Sabres",
       "category": "Weapon",
-      "governs": "Effectiveness with sabre-class weapons — balanced, versatile cutting blades.",
-      "intro": "The sabre asks nothing exotic of you. It just works — which is exactly why so many wanderers carry one.",
-      "sections": [
-        {
-          "h": "What It Does",
-          "body": "<p>The Sabres skill governs versatile mid-weight blades that balance cutting power, speed and reach. The most all-round weapon class in the game.</p>"
-        },
-        {
-          "h": "Hidden Effects",
-          "body": "<p>Sabres have generous reach and decent multi-hit potential, making them strong in open-field group fights without the strength demands of heavy weapons.</p>"
-        },
-        {
-          "h": "How XP Works",
-          "body": "<p>Trains through general combat with a sabre equipped.</p>"
-        },
-        {
-          "h": "Best Training Methods",
-          "body": "<p>Sabres train well in almost any fight — bounty hunting and bandit clearing both work. Their versatility is the point.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Few — the sabre's flexibility is its strength. The only real error is expecting it to out-penetrate a dedicated heavy weapon against full plate.</p>"
-        }
-      ],
+      "governs": "Damage with sabre-class weapons, including the Longsword.",
+      "headline": "Sabres training when Melee Attack is already high",
+      "seo": {
+        "title": "Sabres training when Melee Attack is already high | Kenshi Wiki",
+        "description": "Learn why Sabres can improve at a different rate from Melee Attack, which opponent stat matters and how to check a Longsword switch."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "A swordsman with high Melee Attack can still be a beginner with Sabres. To train the weapon skill, fight with a sabre and compare your Sabres level with the opponent’s defensive skill.",
+      "summary": "The Sabres skill affects damage with that class. The Longsword belongs to it, even though its name gives no hint.",
       "infobox": [
         [
-          "Type",
-          "Weapon"
+          "Training action",
+          "Fight with a sabre"
         ],
         [
-          "Strength",
-          "Versatile, good reach"
+          "Armed opponent",
+          "Melee Defense"
         ],
         [
-          "Speed",
-          "Moderate"
-        ],
-        [
-          "Best for",
-          "All-round fighters"
+          "Unarmed opponent",
+          "Martial Arts"
         ]
       ],
+      "sections": [
+        {
+          "h": "Check the blade in use",
+          "body": "<p>A Longsword fits the secondary slot. If your fighter carries a different weapon in the main slot, watch which blade actually comes out. For a simple test, give that fighter only a Longsword and record Sabres before the fight.</p>"
+        },
+        {
+          "h": "Read the two comparisons",
+          "body": "<p>Against an armed fighter, Sabres experience depends on the gap between your weapon skill and their Melee Defense. Melee Attack experience uses your Melee Attack against that same defence. Against an unarmed fighter, use their Martial Arts in both comparisons. Use modified levels.</p>"
+        },
+        {
+          "h": "Work through a veteran’s first fight",
+          "body": "<p>Imagine a veteran with 50 Melee Attack and 10 Sabres facing an armed opponent with 30 Melee Defense. The veteran is 20 levels ahead on the attack check but 20 behind on the weapon check. The opponent counts as stronger for Sabres training even though the veteran already has the higher attack.</p>"
+        },
+        {
+          "h": "Check the result after a block",
+          "body": "<p>A strike the opponent blocks awards less weapon experience than a hit. Before blaming the blade, compare two encounters with similar opponents and note how often your strikes connected. Record the change to Sabres separately from Melee Attack.</p>"
+        }
+      ],
+      "fieldNote": "An enemy’s weapon tells you whether to look up Melee Defense or Martial Arts for this comparison.",
       "related": [
         {
           "href": "/weapons/sabres",
-          "label": "Sabres (Class)"
-        },
-        {
-          "href": "/weapons/desert-sabre",
-          "label": "Desert Sabre"
+          "label": "Compare sabre models"
         },
         {
           "href": "/skills/attack",
-          "label": "Attack"
+          "label": "Melee Attack"
+        },
+        {
+          "href": "/skills/martial-arts",
+          "label": "Martial Arts"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/statistics",
+          "label": "Statistics",
+          "note": "Direct combat and weapon skill damage."
+        },
+        {
+          "url": "https://kenshi.wiki/stronger-opponent-logic",
+          "label": "Stronger Opponent Logic",
+          "note": "Modified levels, armed and unarmed matchups and blocked attacks."
+        },
+        {
+          "url": "https://kenshi.wiki/sabres",
+          "label": "Sabres",
+          "note": "Class membership, weapon skill effect and weapon comparison table."
+        },
+        {
+          "url": "https://kenshi.wiki/longsword",
+          "label": "Longsword",
+          "note": "Weapon class, secondary slot and combat modifiers."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The example compares levels. The exact experience gain depends on the fight."
     },
     {
       "id": "polearms",

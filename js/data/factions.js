@@ -365,72 +365,86 @@
     {
       "id": "anti-slavers",
       "name": "The Anti-Slavers",
-      "disposition": "Friendly",
-      "summary": "A rebel movement of escaped slaves and idealists fighting the United Cities slave trade. Allies of conscience, not of strength.",
-      "intro": "The Anti-Slavers are losing. That is exactly why they need you, and exactly why joining them costs so much.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>Led by Tinfist — a Skeleton with a long memory and a longer grudge — the Anti-Slavers are a guerrilla faction dedicated to destroying the United Cities slave economy. They shelter freed slaves and strike at slave camps and noble convoys.</p><p>They are the closest thing to a \"good guys\" faction, and the game makes you pay for siding with them.</p>"
-        },
-        {
-          "h": "Gameplay Impact",
-          "body": "<p>Allying with the Anti-Slavers turns the entire United Cities against you over time, locking you out of the richest trade region on the map. In exchange you gain a cause, freed-slave recruits, and access to faction events.</p><p>It is a mid-to-late game commitment, not an early one. New squads cannot survive UC hostility.</p>"
-        },
-        {
-          "h": "Joining & Reputation",
-          "body": "<p>Free slaves, kill slavers, and destroy slave camps to gain reputation. You cannot meaningfully raise it without wrecking your UC standing.</p><p>High reputation can trigger the world-state shift where the Anti-Slavers move against the UC outright — one of the game's major dynamic outcomes.</p>"
-        },
-        {
-          "h": "Military Strength",
-          "body": "<p>Individually the Anti-Slavers are weak: poorly equipped ex-slaves with patchy stats. Their strength is numbers, terrain and your support. They cannot win the war alone.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Best for: a story-driven anti-slavery playthrough, freed-slave recruits, and triggering the late-game collapse of UC power. Not a beginner faction.</p>"
-        }
-      ],
-      "warn": "Do not commit to the Anti-Slavers until your squad can survive losing the United Cities. That is a huge chunk of the map turning hostile.",
+      "disposition": "Conditional",
+      "headline": "The Anti-Slavers and Grey’s alliance costs",
+      "seo": {
+        "title": "The Anti-Slavers and Grey’s alliance costs | Kenshi Wiki",
+        "description": "Check whether Grey will be hostile, find him at Spring and work out the separate changes to United Cities, Traders Guild and Slave Traders relations."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Check your alliances before walking into the Anti-Slavers’ headquarters. Grey handles recruitment, but he can attack visitors who already back a rival faction.",
+      "summary": "Tinfist leads the Anti-Slavers from Spring, on a mountain in southwestern Stobe’s Gamble. Grey is with him at faction headquarters.",
       "infobox": [
         [
-          "Type",
-          "Rebel movement"
+          "Headquarters",
+          "Spring"
+        ],
+        [
+          "Recruiter",
+          "Grey"
         ],
         [
           "Leader",
           "Tinfist"
         ],
         [
-          "Enemy",
-          "United Cities, Slavers"
-        ],
-        [
-          "Game stage",
-          "Mid to late"
-        ],
-        [
-          "Threat tier",
-          "Low"
+          "Grey’s offer",
+          "+75 Anti-Slavers"
         ]
       ],
+      "sections": [
+        {
+          "h": "Check four rival alliances",
+          "body": "<p>Grey can attack you on sight if you are allied with the Holy Nation, United Cities, Traders Guild or Slave Traders. If one of those alliances is active, stop here before planning a conversation.</p>"
+        },
+        {
+          "h": "Who should speak to Grey?",
+          "body": "<p>Grey looks for opposition to the slavers. A character with Ex-slave or Escaped slave status has a refugee route into the faction. If that describes one squad member, try speaking with that character after checking the alliances above.</p>"
+        },
+        {
+          "h": "Price the offer one faction at a time",
+          "body": "<p>Joining through Grey gives 75 points of Anti-Slavers standing and costs 30 points each with the United Cities, Slave Traders and Traders Guild. The Holy Nation matters when approaching Grey, but it is absent from this list of three deductions.</p>"
+        },
+        {
+          "h": "Compare two starting positions",
+          "body": "<p>Suppose your United Cities standing is +20 and your Traders Guild standing is −5. Subtract 30 from each and you get −10 and −35 respectively. The same offer leaves a 25-point gap. Check your actual standings before deciding which relationship you can afford to hurt.</p>"
+        }
+      ],
+      "fieldNote": "Write down each faction separately. A gain with the Anti-Slavers does not cancel a loss with a trading partner.",
       "related": [
+        {
+          "href": "/guides/anti-slaver-run",
+          "label": "Plan the trip to Spring"
+        },
         {
           "href": "/factions/united-cities",
           "label": "United Cities"
         },
         {
-          "href": "/factions/slave-traders",
-          "label": "Slave Traders"
-        },
-        {
-          "href": "/guides/anti-slaver-run",
-          "label": "Anti-Slaver Run"
+          "href": "/factions/traders-guild",
+          "label": "Traders Guild"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/grey",
+          "label": "Grey",
+          "note": "Recruitment dialogue, refugee status and rival alliances."
+        },
+        {
+          "url": "https://kenshi.wiki/spring",
+          "label": "Spring",
+          "note": "Location of the headquarters and Tinfist."
+        },
+        {
+          "url": "https://kenshi.wiki/anti-slavers",
+          "label": "Anti-Slavers",
+          "note": "Leadership and the specific relation changes for joining through Grey."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The relation changes here apply to Grey’s offer. The sample assumes no other changes."
     },
     {
       "id": "tech-hunters",
@@ -1323,72 +1337,85 @@
       "id": "shinobi-thieves",
       "name": "The Shinobi Thieves",
       "disposition": "Conditional",
-      "summary": "A guild of thieves operating from hidden Thieves' Towers. Join them and the world's locks open for you.",
-      "intro": "The Shinobi Thieves do not steal because they are poor. They steal because the wasteland left the doors unlocked.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>The Shinobi Thieves are a covert guild running hidden Thieves' Towers in many cities. They deal in stolen goods, lockpicking knowledge and quiet escape routes.</p>"
-        },
-        {
-          "h": "Gameplay Impact",
-          "body": "<p>Joining the Shinobi Thieves grants access to their towers as safe houses, lets you sell stolen goods, and supports a stealth-and-theft playstyle. It is one of the few \"joinable\" factions with concrete mechanical perks.</p>"
-        },
-        {
-          "h": "Joining & Reputation",
-          "body": "<p>You join by seeking out a Thieves' Tower and meeting the Master Thief. Membership is tied to a stealthy, low-violence approach to the game.</p>"
-        },
-        {
-          "h": "Military Strength",
-          "body": "<p>The Shinobi are not fighters. Their power is information, fences for stolen goods, and refuge — not soldiers.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Best for: stealth playthroughs, fencing stolen loot, lockpicking and assassination builds, and safe houses in hostile cities.</p>"
-        }
-      ],
-      "tip": "Join the Shinobi Thieves early if you plan a stealth run — their towers double as free safe houses across many cities.",
+      "headline": "The Shinobi Thieves membership fee and tower benefits",
+      "seo": {
+        "title": "The Shinobi Thieves membership fee and tower benefits | Kenshi Wiki",
+        "description": "Find the Thief Boss in The Hub, compare tower services with the 10,000 Cat joining fee and decide what you can still afford after paying."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Bring 10,000 Cats to the Thief Boss at a Thieves Tower. In The Hub, look for the watchtower at the far end of town. There is no initiation job to complete first.",
+      "summary": "The biggest reason to pay early is having a place you expect to use repeatedly. Decide which service you need before handing over your travel money.",
       "infobox": [
         [
-          "Type",
-          "Thieves' guild"
+          "Contact",
+          "Thief Boss"
         ],
         [
-          "Bases",
-          "Hidden Thieves' Towers"
+          "Fee",
+          "10,000 Cats"
         ],
         [
-          "Joinable",
-          "Yes"
+          "Example town",
+          "The Hub"
         ],
         [
-          "Playstyle",
-          "Stealth / theft"
-        ],
-        [
-          "Threat tier",
-          "Low"
+          "Training",
+          "Locksmith and assassination"
         ]
       ],
+      "sections": [
+        {
+          "h": "At the bar with no offer to join?",
+          "body": "<p>The Trade Ninjas run the bar in The Hub. Walk to the Shinobi watchtower and check around the entrance and just inside for the Thief Boss. A Shinobi Trader is a different character.</p>"
+        },
+        {
+          "h": "Plan the first visit",
+          "body": "<p>For lock practice, look for the Locksmith Training Boxes. For assassination practice, use the Assassination Dummies. Membership also gives access to tower beds and Shinobi Traders. If two squad members need different services, plan both stops before leaving town.</p>"
+        },
+        {
+          "h": "Set a cash floor",
+          "body": "<p>Imagine you have 12,600 Cats and want to keep 3,000 for supplies. Paying now leaves 2,600 Cats. You would be 400 short of your reserve. Wait until you have 13,000 if that reserve matters to your route.</p>"
+        },
+        {
+          "h": "When to delay joining",
+          "body": "<p>If you are passing through once and have no immediate training or trade plans, keep the cash. If you intend to return after each outing, put the tower on your route and decide which character will use each facility.</p>"
+        }
+      ],
+      "fieldNote": "Choose your reserve first. Add the 10,000 Cat fee to find your own joining budget.",
       "related": [
         {
-          "href": "/skills/stealth",
-          "label": "Stealth"
+          "href": "/cities/the-hub",
+          "label": "Find your way around The Hub"
         },
         {
           "href": "/skills/lockpicking",
-          "label": "Lockpicking"
+          "label": "Lockpicking practice"
         },
         {
-          "href": "/guides/stealth-builds",
-          "label": "Stealth Builds"
+          "href": "/skills/assassination",
+          "label": "Assassination practice"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/shinobi-thieves",
+          "label": "Shinobi Thieves",
+          "note": "Joining fee, entry conditions, tower services and staff."
+        },
+        {
+          "url": "https://kenshi.wiki/thief-boss",
+          "label": "Thief Boss",
+          "note": "Who handles membership and where to look."
+        },
+        {
+          "url": "https://kenshi.wiki/the-hub",
+          "label": "The Hub",
+          "note": "Watchtower location and ownership of the bar."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The example reserve is a personal spending choice."
     }
   ]
 });

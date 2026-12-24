@@ -355,7 +355,7 @@
       "href": "/factions/shek-kingdom"
     },
     {
-      "title": "The Anti-Slavers",
+      "title": "The Anti-Slavers and Grey’s alliance costs",
       "sub": "Faction",
       "href": "/factions/anti-slavers"
     },
@@ -420,7 +420,7 @@
       "href": "/factions/nomads"
     },
     {
-      "title": "The Shinobi Thieves",
+      "title": "The Shinobi Thieves membership fee and tower benefits",
       "sub": "Faction",
       "href": "/factions/shinobi-thieves"
     },
@@ -630,7 +630,7 @@
       "href": "/skills/katanas"
     },
     {
-      "title": "Sabres",
+      "title": "Sabres training when Melee Attack is already high",
       "sub": "Skill",
       "href": "/skills/sabres"
     },
@@ -700,7 +700,7 @@
       "href": "/weapons/polearms"
     },
     {
-      "title": "Sabres",
+      "title": "Sabres for defence, reach and the secondary slot",
       "sub": "Weapon",
       "href": "/weapons/sabres"
     },
@@ -735,7 +735,7 @@
       "href": "/weapons/nodachi"
     },
     {
-      "title": "Desert Sabre",
+      "title": "Desert Sabre targets and crafting materials",
       "sub": "Weapon",
       "href": "/weapons/desert-sabre"
     },
@@ -1012,7 +1012,7 @@
       "href": "/lore/ai-core-history"
     },
     {
-      "title": "Beak Things",
+      "title": "Beak Things and how to rescue a downed fighter",
       "sub": "Creature",
       "href": "/creatures/beak-things"
     },

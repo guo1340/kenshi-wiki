@@ -287,70 +287,87 @@
       "kind": "Class",
       "cat": "Sabre",
       "weaponType": "Melee",
-      "bestFor": "All-round balanced combat",
-      "intro": "If you do not know what weapon a character should carry, the answer is a sabre. It is the wasteland's safe default.",
-      "sections": [
-        {
-          "h": "Class Overview",
-          "body": "<p>Sabres are versatile mid-weight blades balancing cutting damage, speed and reach. They are the most all-round weapon class and suit almost any fighter.</p>"
-        },
-        {
-          "h": "Damage & Penetration",
-          "body": "<p>Sabres deal reliable cutting damage with moderate armour penetration — not specialised, but never useless.</p>"
-        },
-        {
-          "h": "Speed, Weight & Indoors",
-          "body": "<p>Moderate weight and speed, with good reach and only a mild indoor penalty. Comfortable in nearly every fight.</p>"
-        },
-        {
-          "h": "Best & Worst Situations",
-          "body": "<p>Best as a general-purpose weapon for new and flexible characters. Worst only when a specialist is needed — heavy armour wants a heavy weapon, soft targets want a katana.</p>"
-        },
-        {
-          "h": "Quality Tiers",
-          "body": "<p>Sabres scale to Meitou. The Desert Sabre and the Holy Sabre are notable sabre-class weapons; a Meitou sabre is an excellent all-purpose blade.</p>"
-        }
-      ],
+      "bestFor": "Defence and sidearm choices",
+      "headline": "Sabres for defence, reach and the secondary slot",
+      "seo": {
+        "title": "Sabres for defence, reach and the secondary slot | Kenshi Wiki",
+        "description": "Choose between a Foreign Sabre, Desert Sabre and Longsword by comparing weapon slots, attack and defence modifiers, reach and armour penetration."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "For a spare blade, choose the Longsword. For the largest defence bonus of these three, choose the Foreign Sabre. The Desert Sabre gives you more reach without an attack penalty.",
+      "summary": "Check the available slot first. A better defence modifier is little use if the blade cannot fit beside your main weapon.",
       "infobox": [
         [
-          "Type",
-          "Melee"
+          "Foreign Sabre",
+          "−4 attack, +8 defence"
         ],
         [
-          "Damage",
-          "Cutting"
+          "Desert Sabre",
+          "0 attack, +2 defence"
         ],
         [
-          "Armour pen.",
-          "Moderate"
-        ],
-        [
-          "Speed",
-          "Moderate"
-        ],
-        [
-          "Indoors",
-          "Good"
+          "Longsword",
+          "−2 attack, +2 defence"
         ]
       ],
+      "sections": [
+        {
+          "h": "Fill an empty secondary slot",
+          "body": "<p>The Longsword is the only sabre that fits the secondary slot. It has reach 20 and an armour penetration modifier of −15%. If you plan to keep your main weapon, this is the sabre to compare with your current backup.</p>"
+        },
+        {
+          "h": "Pick a primary weapon",
+          "body": "<p>A Foreign Sabre and a Desert Sabre both need the primary slot. The Foreign Sabre has reach 20. The Desert Sabre reaches 22. Both list 0% armour penetration and neither has an indoor modifier.</p>"
+        },
+        {
+          "h": "Try a swap before buying",
+          "body": "<p>Moving from the Foreign Sabre to the Desert Sabre restores four attack points and adds two reach at the cost of six defence points. If your goal is to hold the front with the highest defence bonus, keep the Foreign Sabre. If you want the longer blade, check whether you can spare that defence.</p>"
+        },
+        {
+          "h": "Compare like with like",
+          "body": "<p>The two primary blades have different cut and blunt multipliers. Compare their displayed damage at the grades you can actually buy. The attack and defence point changes above are separate from damage per hit.</p>"
+        }
+      ],
+      "fieldNote": "Decide which weapon must stay equipped before you compare the other slot.",
       "related": [
         {
           "href": "/skills/sabres",
-          "label": "Sabres (Skill)"
+          "label": "Train the Sabres skill"
         },
         {
           "href": "/weapons/desert-sabre",
-          "label": "Desert Sabre"
+          "label": "Desert Sabre targets and materials"
         },
         {
-          "href": "/guides/melee-combat-basics",
-          "label": "Melee Combat Basics"
+          "href": "/weapons/sidearms",
+          "label": "Other sidearms"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/sabres",
+          "label": "Sabres",
+          "note": "Class membership, weapon skill effect and weapon comparison table."
+        },
+        {
+          "url": "https://kenshi.wiki/foreign-sabre",
+          "label": "Foreign Sabre",
+          "note": "Primary slot, reach and defence bonus."
+        },
+        {
+          "url": "https://kenshi.wiki/desert-sabre",
+          "label": "Desert Sabre",
+          "note": "Dimensions, reach and attack modifier."
+        },
+        {
+          "url": "https://kenshi.wiki/longsword",
+          "label": "Longsword",
+          "note": "Weapon class, secondary slot and combat modifiers."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Comparisons use the weapon modifiers alone."
     },
     {
       "id": "hackers",
@@ -810,70 +827,95 @@
       "kind": "Named",
       "cat": "Sabre",
       "weaponType": "Melee",
-      "bestFor": "Reliable all-round combat",
-      "intro": "The Desert Sabre is the wanderer's blade — common, dependable, and good at everything that keeps you alive.",
-      "sections": [
-        {
-          "h": "Weapon Overview",
-          "body": "<p>The Desert Sabre is a widely-available sabre-class weapon — balanced, versatile, and an excellent default for almost any fighter.</p>"
-        },
-        {
-          "h": "Damage & Penetration",
-          "body": "<p>It deals dependable cutting damage with moderate reach and penetration. Nothing extreme, nothing weak — a true all-rounder.</p>"
-        },
-        {
-          "h": "Requirements",
-          "body": "<p>It uses the Sabres skill and has modest stat demands, making it friendly for new and developing characters.</p>"
-        },
-        {
-          "h": "Best & Worst Uses",
-          "body": "<p>Best as a reliable everyday weapon for general combat. Worst only against extremes — full heavy plate, where a heavy weapon does more.</p>"
-        },
-        {
-          "h": "Quality Tiers",
-          "body": "<p>The Desert Sabre is easy to find in good grades and scales to Meitou. An early Edge-tier Desert Sabre is a strong upgrade for a starting squad.</p>"
-        }
-      ],
+      "bestFor": "Skin and Blood Spiders",
+      "headline": "Desert Sabre targets and crafting materials",
+      "seo": {
+        "title": "Desert Sabre targets and crafting materials | Kenshi Wiki",
+        "description": "Identify the spider targets on a Desert Sabre, check the primary slot and budget plates, bars and fabric for a batch of blades."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Choose a Desert Sabre for a spider hunt if you can give it the primary weapon slot. The two spider labels on the blade refer to different creatures.",
+      "summary": "The blade takes a 2 by 8 space. If you are looking for a sabre to carry alongside your main weapon, the Longsword fits the secondary slot.",
       "infobox": [
         [
           "Class",
-          "Sabre"
+          "Sabres"
         ],
         [
-          "Type",
-          "Melee"
+          "Reach",
+          "22"
         ],
         [
-          "Availability",
-          "Common"
+          "Attack",
+          "0"
         ],
         [
-          "Speed",
-          "Moderate"
+          "Defence",
+          "+2"
         ],
         [
-          "Top grade",
-          "Meitou"
+          "Armour penetration",
+          "0%"
         ]
       ],
+      "sections": [
+        {
+          "h": "Read the target labels",
+          "body": "<p>Spider means Skin Spider. Small Spider means Blood Spider. The blade also has bonuses against Bonedogs and Skimmers. Check the target name before planning a hunt. A creature with a similar name may have a different entry.</p>"
+        },
+        {
+          "h": "Check the recipe at your bench",
+          "body": "<p>For one Desert Sabre, the first Weapon Smith uses five iron plates. Weapon Smith II uses five iron plates and five fabrics. Weapon Smith III switches the metal to five steel bars and still uses five fabrics.</p>"
+        },
+        {
+          "h": "Supply three fighters",
+          "body": "<p>At Weapon Smith II, plan for 15 iron plates and 15 fabrics for three blades. If you already have 12 plates and 16 fabrics, bring three more plates. You will have one fabric left after the batch.</p>"
+        },
+        {
+          "h": "Moving the same order to a new bench",
+          "body": "<p>For the same three blades at Weapon Smith III, keep the fabric allocation and set aside 15 steel bars. Leave the iron plates for another job. Check that the Desert Sabre recipe is available before moving supplies.</p>"
+        }
+      ],
+      "fieldNote": "Count the metal by bench type. The fabric requirement stays the same when you move from Weapon Smith II to III.",
       "related": [
         {
+          "href": "/creatures/blood-spiders",
+          "label": "Blood Spider encounters"
+        },
+        {
           "href": "/weapons/sabres",
-          "label": "Sabres"
+          "label": "Compare sabre slots"
         },
         {
           "href": "/skills/sabres",
-          "label": "Sabres (Skill)"
-        },
-        {
-          "href": "/guides/surviving-first-week",
-          "label": "Surviving Your First Week"
+          "label": "Sabres training"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/desert-sabre",
+          "label": "Desert Sabre",
+          "note": "Target names, dimensions, combat modifiers and per-blade material table."
+        },
+        {
+          "url": "https://kenshi.wiki/skin-spider",
+          "label": "Skin Spider",
+          "note": "Desert Sabre matchup."
+        },
+        {
+          "url": "https://kenshi.wiki/weapon-smith",
+          "label": "Weapon Smith",
+          "note": "Metal and fabric inputs by bench."
+        },
+        {
+          "url": "https://kenshi.wiki/longsword",
+          "label": "Longsword",
+          "note": "Secondary slot option."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The material plan assumes you have the recipe and the indicated bench."
     },
     {
       "id": "paladins-cross",

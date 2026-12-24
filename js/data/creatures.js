@@ -71,63 +71,80 @@
       "id": "beak-things",
       "name": "Beak Things",
       "danger": "Extreme",
-      "summary": "The wasteland's apex predator — fast, huge and merciless. The creature that teaches new players to check the horizon.",
-      "intro": "There is a moment every Kenshi player remembers: the first Beak Thing, and the realisation that running was always the plan.",
-      "sections": [
-        {
-          "h": "Danger Level",
-          "body": "<p>Beak Things are among the deadliest creatures in the game. A single one can wipe an unprepared squad; a den of them ends runs.</p>"
-        },
-        {
-          "h": "Behaviour & Speed",
-          "body": "<p>They are aggressive, fast — faster than a low-Athletics character — and they hunt. They den in regions like Vain and the Gut and will chase prey relentlessly.</p>"
-        },
-        {
-          "h": "Loot",
-          "body": "<p>Beak Thing corpses yield meat and valuable materials, making them lucrative to hunt — for squads strong enough to win.</p>"
-        },
-        {
-          "h": "Weaknesses & Counters",
-          "body": "<p>Beak Things are vulnerable to ranged fire and to being fought one at a time. Crossbow support, polearms and a strong front line are the standard counter; never fight a den in the open.</p>"
-        }
-      ],
-      "warn": "If you see a Beak Thing and your squad is not built for it, leave immediately. They are fast — a head start is the only safe margin.",
+      "headline": "Beak Things and how to rescue a downed fighter",
+      "seo": {
+        "title": "Beak Things and how to rescue a downed fighter | Kenshi Wiki",
+        "description": "Separate the rescue party from the front line, read the downward strike and check the space and weight needed to carry eggs out of a Beak Thing nest."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If a Beak Thing starts eating a squadmate in a recovery coma, draw it away before sending someone in to help. It can feed on living prey.",
+      "summary": "Keep one fighter free of the first attack. A second casualty in the same spot turns a rescue into a choice between two people.",
       "infobox": [
         [
-          "Danger",
-          "Extreme"
+          "Also called",
+          "Gutters"
         ],
         [
-          "Speed",
-          "Very fast"
+          "Watch for",
+          "Downward strike"
         ],
         [
-          "Found in",
-          "Vain, the Gut"
+          "Egg weight",
+          "6 kg each"
         ],
         [
-          "Counter",
-          "Ranged + chokepoint"
+          "Egg space",
+          "5 × 4 slots"
         ]
       ],
+      "sections": [
+        {
+          "h": "Read the head swing",
+          "body": "<p>Watch the neck as the animal winds up. The head comes down in a slow strike that can catch several people. Move away from the animal if you can. A short sidestep can leave you in reach because it can turn.</p>"
+        },
+        {
+          "h": "Give three fighters separate jobs",
+          "body": "<p>Suppose one squad member is down and three are still standing. Have one engage the Beak Thing away from the casualty. Keep the second back with a crossbow. Send the third in only when the animal follows the first. If it stays over the victim, hold the rescuer back and keep trying to draw it off.</p>"
+        },
+        {
+          "h": "When everyone has a melee weapon",
+          "body": "<p>Approach from different sides. If the Beak Thing turns toward the rescuer, move that character away again. Leave a clear approach to the casualty instead of crowding everyone around the same shoulder.</p>"
+        },
+        {
+          "h": "Decide what to leave behind",
+          "body": "<p>Eggs come from nests. A defeated Beak Thing supplies skins and meat. If the squad came for eggs, budget 6 kg and a clear 5 by 4 rectangle per egg. Two weigh 12 kg. A pack with just one such opening can take one egg even if its owner could carry the weight of both. Recover the squad before going back for another.</p>"
+        }
+      ],
+      "fieldNote": "If the rescuer and the fighter drawing attention can both be hit by one swing, spread them farther apart.",
       "related": [
         {
           "href": "/guides/avoiding-beak-things",
-          "label": "How To Avoid Beak Things"
+          "label": "Avoid a chase"
         },
         {
-          "href": "/regions/vain",
-          "label": "Vain"
+          "href": "/guides/crossbow-guide",
+          "label": "Crossbow tactics"
         },
         {
-          "href": "/weapons/polearms",
-          "label": "Polearms"
+          "href": "/regions/gut",
+          "label": "Plan a trip through Gut"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/beak-thing",
+          "label": "Beak Thing",
+          "note": "Feeding, recovery coma, attack direction, group positioning and harvest items."
+        },
+        {
+          "url": "https://kenshi.wiki/beak-thing-egg",
+          "label": "Beak Thing Egg",
+          "note": "Nest location, weight and inventory dimensions."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The rescue positions are a suggested drill. A second predator changes the situation."
     },
     {
       "id": "leviathans",
