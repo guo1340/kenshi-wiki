@@ -2367,48 +2367,86 @@
       ]
     },
     {
-      "id": "skeleton-squad",
-      "category": "squad",
-      "difficulty": "Advanced",
       "title": "Skeleton Squad Guide",
-      "tagline": "A Skeleton squad does not eat, does not sleep and does not fear the rain. It just keeps going.",
-      "summary": "An all-Skeleton squad ignores hunger, acid and harsh environments — ideal for the deadliest regions, but reliant on Robotics.",
+      "difficulty": "Advanced",
+      "category": "squad",
+      "id": "skeleton-squad",
+      "headline": "Skeleton Squad Guide",
+      "seo": {
+        "title": "Skeleton Squad Guide | Kenshi Wiki",
+        "description": "Split repair gear between Skeletons, check for lost maximum health and budget for repair beds in Black Desert City before a long Kenshi expedition."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "A standard Skeleton needs no food and can ignore acid rain. It can still lose oil and suffer limb damage. Plan the next trip around repair access and the condition of the squad.",
       "sections": [
         {
-          "h": "Why Go All-Skeleton",
-          "body": "<p>Skeletons do not eat, do not bleed, ignore acid rain and harsh environments, and need no sleep. An all-Skeleton squad shrugs off the survival pressures that limit organics.</p>"
+          "h": "Split the repair work",
+          "body": "<p>Check who has Robotics skill and where each kit is packed. For a three-member expedition, give the scout and a companion separate kits if you have them. Keep the companion close enough to reach a disabled scout without crossing another patrol.</p>"
         },
         {
-          "h": "The Deep Regions",
-          "body": "<p>This makes a Skeleton squad the best choice for the Deadlands, Black Desert and Ashlands — acid-bound regions that slowly kill organic characters.</p>"
+          "h": "When to turn back",
+          "body": "<p>After a fight, hover over the condition bars and compare the maximum health of each damaged part. A falling maximum indicates wear. If several members have accumulated wear, plan a stop at a powered Skeleton Repair Bed before the next long route.</p>"
         },
         {
-          "h": "Repair, Not Healing",
-          "body": "<p>Skeletons cannot be healed with first aid. They need Skeleton Repair Kits applied through the Robotics skill, so a Skeleton squad must keep both skill and supplies.</p>"
+          "h": "Compare two stops in Black Desert City",
+          "body": "<p>The upstairs bar beds are listed at 200 Cats per use. The Robotics Shop bed is listed at 2,000. If all three travellers need one paid use each, that comes to 600 at the bar or 6,000 at the shop. Check the displayed fee, power and availability before committing.</p>"
         },
         {
-          "h": "Weaknesses",
-          "body": "<p>Skeletons take extra blunt damage, and the Holy Nation is hostile to them. Plan routes and fights around those two facts.</p>"
+          "h": "If you have only 1,000 Cats",
+          "body": "<p>At the listed bar rate, all three uses leave 400 Cats. That starting budget cannot cover even one shop use. If the upstairs beds are busy, consider waiting before spending your emergency reserve.</p>"
         }
       ],
+      "fieldNote": "Count the squad members who need wear repairs. A stop for one badly worn arm can cost less than treating the whole group.",
       "related": [
         {
           "href": "/races/skeletons",
-          "label": "Skeletons (Race)"
+          "label": "Read a reduced health maximum"
         },
         {
           "href": "/skills/robotics",
-          "label": "Robotics"
+          "label": "Check repair skills"
         },
         {
-          "href": "/regions/ashlands",
-          "label": "The Ashlands"
+          "href": "/regions/deadlands",
+          "label": "Plan the Deadlands route"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/skeleton-race",
+          "label": "Skeleton",
+          "note": "Food, oil loss and weather immunity."
+        },
+        {
+          "url": "https://kenshi.wiki/robotics",
+          "label": "Robotics",
+          "note": "Using repair kits for robotic damage."
+        },
+        {
+          "url": "https://kenshi.wiki/damage",
+          "label": "Damage",
+          "note": "Wear and condition bars."
+        },
+        {
+          "url": "https://kenshi.wiki/skeleton-repair-bed",
+          "label": "Skeleton Repair Bed",
+          "note": "Power requirements, wear repair and listed prices by location."
+        },
+        {
+          "url": "https://kenshi.wiki/black-desert-city",
+          "label": "Black Desert City",
+          "note": "Repair beds upstairs at the bar."
+        },
+        {
+          "url": "https://kenshi.wiki/skeleton",
+          "label": "Skeleton travel",
+          "note": "Black Desert City repair cost example."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. Budget assumes one paid use per traveller at the listed prices. Check your game for changes.",
+      "tagline": "Give repair supplies to more than one Skeleton. If the only character with a kit goes down, the rest of the squad should still have a way to start repairs."
     },
     {
       "id": "solo-run",
@@ -2632,48 +2670,76 @@
       "buildStatus": "Unmodded Kenshi on PC. Example standings for Grey’s standard alliance only. Other recruitment paths and prior actions can change the result."
     },
     {
-      "id": "cannibal-hunter-run",
-      "category": "advanced",
-      "difficulty": "Advanced",
       "title": "Cannibal Hunter Run",
-      "tagline": "Hunt the things that hunt people. The Cannibal Plains will train you or bury you.",
-      "summary": "Base near the Cannibal Plains and wage war on the hordes — brutal Toughness training and a steady bounty income.",
+      "difficulty": "Advanced",
+      "category": "advanced",
+      "id": "cannibal-hunter-run",
+      "headline": "Cannibal Hunter Run",
+      "seo": {
+        "title": "Cannibal Hunter Run | Kenshi Wiki",
+        "description": "Escape the Cannibal Hunters start, regroup both recruits and decide whether to turn back for a captive in the Cannibal Plains."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "If you are taking an existing squad into the Cannibal Plains instead, plan the trip in the northwest. Set a fallback point on the Hidden Forest side before looking for patrols.",
       "sections": [
         {
-          "h": "The Concept",
-          "body": "<p>A cannibal hunter run makes war on the Cannibal hordes of the eastern plains — clearing their patrols, raiding their camps, and hunting their leaders.</p>"
+          "h": "Find the slower runner",
+          "body": "<p>Check the equipment and movement of each character. If a piece of armour is slowing one of them down, weigh the protection against the chance to escape. Give both characters a destination beyond the attackers and watch where the slower one actually goes.</p>"
         },
         {
-          "h": "Why It Works As Training",
-          "body": "<p>Cannibals are individually weak but endless. Fought from a chokepoint, they are a near-infinite supply of combat and Toughness XP for a developing squad.</p>"
+          "h": "If the pair gets separated",
+          "body": "<p>Suppose the first character reaches open ground while the other falls. Look for a Cannibal carrying the fallen recruit. An unconscious organic captive may be taken to a camp or village. Keep sight of the carrier if you can. Running straight back to the original fight can cost you the second hunter too.</p>"
         },
         {
-          "h": "The Danger",
-          "body": "<p>Cannibals swarm and eat the downed. Always fight from a wall or chokepoint where only a few engage at once — never get surrounded in the open.</p>"
+          "h": "Regroup before hunting",
+          "body": "<p>Once both characters are clear, check injuries and supplies before you turn back. Cannibal Hunter patrols may help wounded strangers, but you cannot count on finding one in time. Keep your own first aid available.</p>"
         },
         {
-          "h": "Rewards",
-          "body": "<p>Bounties on Cannibal leaders provide income, and clearing the plains opens routes toward the eastern endgame regions.</p>"
+          "h": "Set a goal for the next patrol",
+          "body": "<p>Try following one group from a distance and marking the place where you would break off. If a second group blocks that route, withdraw. Getting knocked out here can turn a training fight into a rescue attempt.</p>"
         }
       ],
+      "fieldNote": "Keep track of the slower hunter during the first escape. Reaching open ground with one character only solves half the problem.",
       "related": [
         {
-          "href": "/factions/cannibals",
-          "label": "The Cannibals"
+          "href": "/regions/cannibal-plains",
+          "label": "Find the Hidden Forest border posts"
         },
         {
-          "href": "/regions/cannibal-plains",
-          "label": "Cannibal Plains"
+          "href": "/factions/cannibals",
+          "label": "Check what happens after capture"
         },
         {
           "href": "/guides/toughness-training",
-          "label": "Toughness Training"
+          "label": "Decide when standing up is worth the risk"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/game-starts",
+          "label": "The Cannibal Hunters start",
+          "note": "Two characters, village location, immediate attack and escape advice."
+        },
+        {
+          "url": "https://kenshi.wiki/cannibal-plains",
+          "label": "Cannibal Plains",
+          "note": "Northwest location and Hidden Forest border."
+        },
+        {
+          "url": "https://kenshi.wiki/cannibals",
+          "label": "Cannibals",
+          "note": "Capture and transport of unconscious organic characters."
+        },
+        {
+          "url": "https://kenshi.wiki/cannibal-hunters",
+          "label": "Cannibal Hunters",
+          "note": "Patrols and possible aid to strangers."
+        }
+      ],
+      "lastUpdated": "2026-12-24",
+      "buildStatus": "Unmodded Kenshi on PC. The opening applies to the named start. The patrol plan is an optional challenge.",
+      "tagline": "The Cannibal Hunters start puts two characters in a Cannibal Village under immediate attack. Pause and check both escape routes before you pick a fight."
     },
     {
       "id": "ironman-challenge",
