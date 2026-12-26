@@ -1022,7 +1022,7 @@
       "href": "/creatures/leviathans"
     },
     {
-      "title": "Bonedogs",
+      "title": "Feeding Bonedogs and avoiding wild packs",
       "sub": "Creature",
       "href": "/creatures/bonedogs"
     },

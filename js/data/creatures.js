@@ -229,66 +229,96 @@
       "buildStatus": "Unmodded Kenshi on PC. Squad and firing positions are examples. No fixed bolt count or guaranteed escape."
     },
     {
-      "id": "bonedogs",
       "name": "Bonedogs",
-      "danger": "Low",
-      "summary": "Loyal, hardy wasteland dogs — manageable as a threat and excellent as squad members.",
-      "intro": "Wild Bonedogs are a minor danger. A tamed Bonedog is one of the best decisions a young squad ever makes.",
-      "sections": [
-        {
-          "h": "Danger Level",
-          "body": "<p>Wild Bonedog packs can trouble a fresh, weak squad but are a low threat to any developed group. They are far more notable as recruits than as enemies.</p>"
-        },
-        {
-          "h": "As Squad Members",
-          "body": "<p>Bonedogs can be bought as puppies and raised into capable combat animals — fast, durable, and loyal additions to a squad.</p>"
-        },
-        {
-          "h": "Loot",
-          "body": "<p>Wild Bonedogs yield meat and skins, useful for early food and trade income.</p>"
-        },
-        {
-          "h": "Weaknesses & Counters",
-          "body": "<p>As enemies, wild Bonedogs fall easily to a formed-up squad. As allies, raise them young and let them train through your squad's fights.</p>"
-        }
-      ],
-      "tip": "Buy a Bonedog puppy early. Raised through your squad's fights, it grows into a strong, loyal combatant.",
+      "id": "bonedogs",
+      "headline": "Feeding Bonedogs and avoiding wild packs",
+      "seo": {
+        "title": "Feeding Bonedogs and avoiding wild packs | Kenshi Wiki",
+        "description": "Feed a Bonedog on the road or at an outpost, spot a pup distracted by a limb and decide when to leave a battlefield to the wild pack."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "A Bonedog that runs back to a battlefield may be chasing a toy. Check its action before sending someone else into the pack.",
+      "summary": "Buy a companion from a Nomad animal trader. If a wild pack turns up while you are looting, check your way out first. Bonedogs defend their territory and seek out corpses.",
       "infobox": [
         [
-          "Danger",
-          "Low"
+          "Wild packs",
+          "Territorial scavengers"
         ],
         [
-          "Role",
-          "Recruitable animal"
+          "Companion",
+          "Close combat"
         ],
         [
-          "Drops",
-          "Meat, skins"
+          "Travel food",
+          "Squad backpack"
         ],
         [
-          "Best use",
-          "Squad member"
+          "Home food",
+          "Animal Feeder"
         ]
       ],
+      "sections": [
+        {
+          "h": "Why the pack came back",
+          "body": "<p>A dead body can draw wild Bonedogs to a fight you already finished. Bonedogs scavenge corpses. A squad member playing dead is safe from being eaten by these dogs. They can still attack a rescuer who gets close to their patrol or nest. If another route is open, circle around and watch where the dogs move before sending in your medic.</p>"
+        },
+        {
+          "h": "How to feed a pup away from home",
+          "body": "<p>Put food in a nearby squad member’s backpack. The slot on the Bonedog can be misleading because an ordinary backpack will not fit it. If the pup seems hungry and the carrier has run ahead, bring them back together. A hungry animal can also eat food dropped nearby. Use food that is not marked stolen.</p>"
+        },
+        {
+          "h": "Where did the food at home go?",
+          "body": "<p>Stock an Animal Feeder near the dog and watch who comes to eat. Other squad members can also take meals from it. If the feeder is empty when you come back, check the rest of the crew before deciding the pup needs more rations.</p>"
+        },
+        {
+          "h": "When a move order only works for a moment",
+          "body": "<p>Look for Play Limb on a dog carrying a severed limb. A move order can interrupt the game, but the dog may return once it reaches the destination. Other dogs can follow with Limb Envy. Move the group to a nearby meeting point, wait for the distraction to pass and count your animals before setting out again.</p>"
+        },
+        {
+          "h": "Should the pup travel with your runners?",
+          "body": "<p>Try a short trip with a clear route home. If the dog keeps falling behind, let it stay with the slower group. Pups are vulnerable in a fight, and even a quick bite does little to help an animal stranded behind the squad.</p>"
+        }
+      ],
+      "fieldNote": "The supply carrier and the slowest animal should reach the same stopping point. Check the dog before sending the carrier on ahead.",
       "related": [
         {
           "href": "/guides/animal-squad",
-          "label": "Animal Squad Guide"
+          "label": "Compare pack animals"
         },
         {
           "href": "/factions/nomads",
-          "label": "The Nomads"
+          "label": "Find the Nomads"
         },
         {
           "href": "/guides/best-squad-roles",
-          "label": "Best Squad Roles"
+          "label": "Choose a backup medic"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/bonedog",
+          "label": "Bonedog",
+          "note": "Territorial behavior, scavenging, traders, puppy vulnerability, the backpack slot and limb play."
+        },
+        {
+          "url": "https://kenshi.wiki/guide-to-animals",
+          "label": "Guide to Animals",
+          "note": "Corpse scavengers, Nomad stock and feeding from packs or the ground."
+        },
+        {
+          "url": "https://kenshi.wiki/backpacks",
+          "label": "Backpacks",
+          "note": "Sharing backpack food within a squad."
+        },
+        {
+          "url": "https://kenshi.wiki/animal-feeder",
+          "label": "Animal Feeder",
+          "note": "Nearby animals and other party members can use the same feeder."
+        }
+      ],
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "Unmodded Kenshi on PC. Wild pack behavior and care for a player-owned Bonedog."
     },
     {
       "id": "blood-spiders",

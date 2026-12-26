@@ -2103,48 +2103,98 @@
       "tagline": "Before you add a workshop, check which jobs would stop if everyone at the gate left their usual posts. Then open the Factions window and read the upcoming visits."
     },
     {
-      "id": "best-squad-roles",
-      "category": "squad",
-      "difficulty": "Intermediate",
       "title": "Best Squad Roles",
-      "tagline": "A great squad is not six great fighters. It is six characters who each do one job well.",
-      "summary": "Build a squad around clear roles — tank, damage, ranged, medic, builder, scout — rather than identical generalists.",
+      "difficulty": "Intermediate",
+      "category": "squad",
+      "id": "best-squad-roles",
+      "headline": "Best Squad Roles",
+      "seo": {
+        "title": "Best Squad Roles | Kenshi Wiki",
+        "description": "Build a three-person Kenshi travel squad with backup treatment, check Medic and Robotics jobs and decide which role your next recruit should cover."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "For a small traveling squad I would train two people to treat wounds before hiring another specialist. Give each a separate kit so losing one person still leaves someone equipped to help.",
       "sections": [
         {
-          "h": "Why Roles Matter",
-          "body": "<p>A squad of identical generalists is mediocre everywhere. A squad of specialists covers every situation — someone can always do the job the moment demands.</p>"
+          "h": "A three-person travel plan",
+          "body": "<p>Send the lightest runner ahead to check the road. Give the second traveler the bulky supplies and a first aid kit. Let the third take the lead on treatment and carry another kit. Keep that third person far enough back to see trouble before walking into it. These are assignments you choose for the trip. You can switch them as the load changes.</p>"
         },
         {
-          "h": "Combat Roles",
-          "body": "<p>Tanks in heavy armour anchor the front line; damage dealers work the flanks; crossbow shooters provide ranged fire from behind. Each is built and equipped differently.</p>"
+          "h": "If the wrong person falls",
+          "body": "<p>If the medic goes down, bring the scout back to watch the approach while the carrier treats the wound. If the carrier goes down, the medic can help without first retrieving a kit. If both kit holders fall, the scout has no kit of their own. That is a reason to equip the scout before paying for another recruit.</p>"
         },
         {
-          "h": "Support Roles",
-          "body": "<p>A medic keeps the squad alive after fights, a builder and researcher develop the base, and a fast scout watches the route ahead for predators.</p>"
+          "h": "Set up the medic before you leave",
+          "body": "<p>Select the character and use MEDIC to order treatment for the squad. Shift-click MEDIC to keep the assignment. A beginner takes longer and uses up supplies faster, so check both kits after the first fight. If the character keeps abandoning a task to treat someone, inspect the job list. Medic can take priority even at the bottom, and switching Jobs off leaves it active. Remove the entry if you want to stop it.</p>"
         },
         {
-          "h": "Building The Roster",
-          "body": "<p>Recruit and train toward gaps, not duplicates. As the squad grows, assign each new character a role the squad still lacks.</p>"
+          "h": "What changes with a Skeleton?",
+          "body": "<p>A first aid kit treats organic wounds. For cut damage to a Skeleton or a robotic limb, give a character a repair kit and check for the Robotics job. A Skeleton with a repair kit and only the Medic job can still fail to repair itself. On a mixed trip, keep both types of kit available.</p>"
+        },
+        {
+          "h": "Choose the fourth person from the last delay",
+          "body": "<p>If the scout struggled to get back, try moving cargo off the scout first. Athletics and encumbrance both affect speed. If you already get everyone home safely but construction keeps stalling, consider a builder. Engineering affects construction time, and working on buildings trains it. A regular builder can make more difference at home than another guard on the road.</p>"
         }
       ],
+      "fieldNote": "Read each character’s own job list after rearranging the squad. A repair kit and a Medic assignment alone leave a gap for robotic injuries.",
       "related": [
         {
-          "href": "/guides/tank-builds",
-          "label": "Tank Builds"
-        },
-        {
           "href": "/guides/medic-builds",
-          "label": "Medic Builds"
+          "label": "Plan a field medic"
         },
         {
           "href": "/guides/squad-formation",
-          "label": "Squad Formation Guide"
+          "label": "Compare travel formations"
+        },
+        {
+          "href": "/skills/robotics",
+          "label": "Repair robotic injuries"
+        },
+        {
+          "href": "/skills/athletics",
+          "label": "Check a scout’s pace"
+        },
+        {
+          "href": "/skills/engineering",
+          "label": "Train a builder"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/field-medic",
+          "label": "Field Medic",
+          "note": "Kits, experience, treatment speed, the MEDIC button and Shift-click."
+        },
+        {
+          "url": "https://kenshi.wiki/jobs",
+          "label": "Jobs",
+          "note": "Job order, Medic priority, the Jobs toggle and a Skeleton self-repair test on version 1.0.68."
+        },
+        {
+          "url": "https://kenshi.wiki/robotics",
+          "label": "Robotics",
+          "note": "Organic treatment and repair of Skeletons and replacement limbs."
+        },
+        {
+          "url": "https://kenshi.wiki/skeleton-repair-kit",
+          "label": "Skeleton Repair Kit",
+          "note": "Treatment of cutting damage on robotic parts."
+        },
+        {
+          "url": "https://kenshi.wiki/athletics",
+          "label": "Athletics",
+          "note": "Movement speed and encumbrance."
+        },
+        {
+          "url": "https://kenshi.wiki/engineer",
+          "label": "Engineer",
+          "note": "Construction speed and training by building."
+        }
+      ],
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "Unmodded Kenshi on PC. The three-person roster is a suggested travel plan. The self-repair example uses a documented 1.0.68 test.",
+      "tagline": "Imagine your best medic is the first one down. Who still has a first aid kit, and who can get close enough to use it?"
     },
     {
       "id": "medic-builds",
@@ -2323,48 +2373,113 @@
       ]
     },
     {
-      "id": "animal-squad",
-      "category": "squad",
-      "difficulty": "Intermediate",
       "title": "Animal Squad Guide",
-      "tagline": "Animals do not complain, do not need wages, and a war-crab hits harder than most recruits.",
-      "summary": "Recruit and raise animals — Bonedogs, garru, even crabs — as combat and pack members of your squad.",
+      "difficulty": "Intermediate",
+      "category": "squad",
+      "id": "animal-squad",
+      "headline": "Animal Squad Guide",
+      "seo": {
+        "title": "Animal Squad Guide | Kenshi Wiki",
+        "description": "Choose a Garru, bull, Bonedog or crab in Kenshi. Work out how many stacks your cargo takes, find a seller and plan for the return journey."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "For hauling, start with a Pack Beast or a bull and budget for the right backpack. For a fighting companion, compare how a Bonedog and a crab would keep up with the people they need to protect.",
       "sections": [
         {
-          "h": "Why Animals",
-          "body": "<p>Animals join your squad as combat fighters or pack haulers. They cost no recruitment fee beyond purchase, and the strong ones rival human fighters.</p>"
+          "h": "Buy the pack that fits",
+          "body": "<p>A Pack Beast is a domesticated Garru. It takes the Garru Backpack. The Bull Backpack fits a Wild Bull, Pack Bull or Domesticated Bull. Check a Nomad animal trader for livestock and try a Travel Shop or Farm Shop for the bag.</p>"
         },
         {
-          "h": "Raising Them",
-          "body": "<p>Buy young animals — Bonedog puppies, garru — and let them grow and train through the squad's travels and fights. Raised animals become durable, loyal members.</p>"
+          "h": "When the extra stacking space matters",
+          "body": "<p>Suppose you have 12 copies of a trade good that normally takes a separate space for each item. The Garru Backpack stacks six of these together, so two full stacks fit the lot. The Bull Backpack stacks five. It needs two full stacks and a third for the last two goods.</p>"
         },
         {
-          "h": "Pack Animals",
-          "body": "<p>Garru and similar beasts carry enormous loads, letting your squad haul loot and trade goods it would otherwise leave behind. A pack animal pays for itself fast.</p>"
+          "h": "When a bull makes more sense",
+          "body": "<p>With ten of the same goods either pack needs two stacks. If you plan to sneak past a patrol after dark, that tie matters. The Garru Backpack carries a lantern that hurts stealth. I would take the bull on that run. Check your loaded animal’s pace as well. Stack count tells you how much room the goods take, not how fast you can move them.</p>"
         },
         {
-          "h": "Combat Animals",
-          "body": "<p>Trained Bonedogs and, for befriended Crab Raiders, war-crabs are formidable front-line fighters — fast, tough and hard-hitting.</p>"
+          "h": "An escort for the road or the gate",
+          "body": "<p>A Bonedog from a Nomad trader attacks quickly, although a pup needs protection and a fast squad can leave it behind. A crab is a strong but slow fighter. I would try one guarding a short approach to the gate before asking it to cross a region with a caravan.</p>"
+        },
+        {
+          "h": "Can you buy a crab before joining the Raiders?",
+          "body": "<p>Yes. The Crab Shop in Crab Town can sell to a non-ally. Reaching the counter is a separate problem because Crab Raiders can attack neutral travelers. If the shop is missing, check what happened to the Crab Queen. Killing or imprisoning her removes the shop.</p>"
+        },
+        {
+          "h": "Plan for an injured animal",
+          "body": "<p>Keep food in a squad backpack for the journey. Before leaving, decide who can carry an injured animal home and who will take over that person’s other duties. A humanoid can pick up an animal and put it into a bed. If your only medic would have to do everything, shorten the first trip.</p>"
         }
       ],
+      "fieldNote": "Count identical cargo before choosing a pack. Six unrelated items cannot share a stack just because the bag has a sixfold multiplier.",
       "related": [
         {
           "href": "/creatures/bonedogs",
-          "label": "Bonedogs"
+          "label": "Feed and regroup a Bonedog"
         },
         {
           "href": "/factions/crab-raiders",
-          "label": "Crab Raiders"
+          "label": "Check Crab Raider territory"
         },
         {
           "href": "/factions/nomads",
-          "label": "The Nomads"
+          "label": "Look for an animal trader"
+        },
+        {
+          "href": "/guides/best-squad-roles",
+          "label": "Plan rescue duties"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/guide-to-animals",
+          "label": "Guide to Animals",
+          "note": "Nomad livestock, crab purchases, food and putting animals into beds."
+        },
+        {
+          "url": "https://kenshi.wiki/pack-beast",
+          "label": "Pack Beast",
+          "note": "Domesticated Garru, carrying supplies and the lantern tradeoff."
+        },
+        {
+          "url": "https://kenshi.wiki/backpacks",
+          "label": "Backpacks",
+          "note": "Animal pack vendors and multipliers for identical goods."
+        },
+        {
+          "url": "https://kenshi.wiki/garru-backpack",
+          "label": "Garru Backpack",
+          "note": "Which animal can wear it, six per ordinary trade stack and the stealth penalty."
+        },
+        {
+          "url": "https://kenshi.wiki/bull-backpack",
+          "label": "Bull Backpack",
+          "note": "Compatible bulls and five per ordinary trade stack."
+        },
+        {
+          "url": "https://kenshi.wiki/bonedog",
+          "label": "Bonedog",
+          "note": "Attack speed, pup vulnerability and keeping pace."
+        },
+        {
+          "url": "https://kenshi.wiki/crab",
+          "label": "Crab",
+          "note": "Combat strength and slow movement."
+        },
+        {
+          "url": "https://kenshi.wiki/crab-raiders",
+          "label": "Crab Raiders",
+          "note": "Hostility to neutral travelers and buying a crab without an alliance."
+        },
+        {
+          "url": "https://kenshi.wiki/crab-shop",
+          "label": "Crab Shop",
+          "note": "Location and the Crab Queen condition."
+        }
+      ],
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "Unmodded Kenshi on PC. Cargo examples assume identical trade goods that normally stack one at a time.",
+      "tagline": "Before buying an animal, look at what you left behind on the last trip. A dozen identical trade goods and a missing escort call for different recruits."
     },
     {
       "title": "Skeleton Squad Guide",
