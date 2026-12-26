@@ -670,7 +670,7 @@
       "href": "/skills/assassination"
     },
     {
-      "title": "Science",
+      "title": "Science training and the move to Research Bench II",
       "sub": "Skill",
       "href": "/skills/science"
     },

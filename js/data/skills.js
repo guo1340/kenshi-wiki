@@ -1255,69 +1255,118 @@
       ]
     },
     {
-      "id": "science",
       "name": "Science",
       "category": "Utility",
-      "governs": "Researching technologies and unlocking better crafting and base options.",
-      "intro": "Science is how a squad stops scavenging and starts manufacturing. Every tech tier you want sits behind it.",
-      "sections": [
-        {
-          "h": "What It Does",
-          "body": "<p>Science lets a character research technologies at a Research Bench, unlocking improved crafting, building and equipment options.</p>"
-        },
-        {
-          "h": "Hidden Effects",
-          "body": "<p>Higher Science speeds research, and advanced research requires Ancient Science Books and AI Cores recovered from ruins — tying the skill to exploration.</p>"
-        },
-        {
-          "h": "How XP Works",
-          "body": "<p>Science trains by performing research at a bench. The more your researcher works, the faster future research goes.</p>"
-        },
-        {
-          "h": "Best Training Methods",
-          "body": "<p>Dedicate a squad member to the Research Bench and keep them working continuously. Feed them Ancient Science Books from ruins.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Trying to research advanced tech without the Ancient Science Books it requires. Plan ruin runs around the research you want.</p>"
-        }
-      ],
+      "governs": "Research speed and prospecting.",
+      "id": "science",
+      "headline": "Science training and the move to Research Bench II",
+      "seo": {
+        "title": "Science training and the move to Research Bench II | Kenshi Wiki",
+        "description": "Train Science in Kenshi, budget the Books for Tech Level 2, find out why the Small Research Bench has no upgrade and compare prospecting results."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Science speeds up research and affects how much ground you can survey. To train it, put a character to work on a research project. For the first move up to Tech Level 2, ordinary Books are enough.",
+      "summary": "If the researcher finishes a project and the next one is unavailable, check the prerequisite and the item cost before changing workers.",
       "infobox": [
         [
-          "Type",
-          "Utility"
+          "Skill",
+          "Science"
         ],
         [
-          "Trains via",
-          "Research Bench work"
+          "First project in this example",
+          "Small House"
         ],
         [
-          "Needs",
-          "Ancient Science Books"
+          "Two projects together",
+          "8 Books"
         ],
         [
-          "Unlocks",
-          "Crafting & base tech"
+          "Research Bench II",
+          "10 Iron Plates"
         ]
       ],
+      "sections": [
+        {
+          "h": "Why six Books can leave you two short",
+          "body": "<p>Start with a Small Research Bench and six Books. If you still need Small House, that project costs two Books and unlocks the Storm House. You now have four left. Tech Level 2 requires Small House and costs another six Books, so buy two more. If you already finished Small House before the shopping trip, six Books cover the remaining research.</p>"
+        },
+        {
+          "h": "Where is the upgrade button?",
+          "body": "<p>Tech Level 2 unlocks Research Bench II. Build it separately with ten Iron Plates. A Storm House has room for it. The Small Research Bench cannot turn into Bench II, but from Bench II onward you can upgrade in place as you unlock higher tiers.</p>"
+        },
+        {
+          "h": "Train while the research queue is empty",
+          "body": "<p>Once you have Electrical Crafting, a worker at an Electrical Workbench can gain Science experience while turning copper into Electrical Components. Try this when your builders need components and the next research project is waiting for supplies.</p>"
+        },
+        {
+          "h": "Compare a survey from the same spot",
+          "body": "<p>Select a novice and use Prospect. Note Prospector Skill and Area Size, then repeat with your researcher standing at the same location. Check how far each survey extends before comparing the water and stone maps. A resource beyond the smaller survey can be easy to miss.</p>"
+        }
+      ],
+      "fieldNote": "Budget the Books for the research and the Iron Plates for construction separately. A faster researcher can still run out of supplies.",
       "related": [
         {
           "href": "/skills/engineering",
-          "label": "Engineering"
-        },
-        {
-          "href": "/skills/robotics",
-          "label": "Robotics"
+          "label": "Assign the construction crew"
         },
         {
           "href": "/base-building/automated-production",
-          "label": "Automated Production"
+          "label": "Plan a production line"
+        },
+        {
+          "href": "/base-building/water-problems",
+          "label": "Investigate a low water reading"
+        },
+        {
+          "href": "/guides/best-base-locations",
+          "label": "Compare sites for an outpost"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/science",
+          "label": "Science",
+          "note": "Research speed, training, prospecting and the early research cost table."
+        },
+        {
+          "url": "https://kenshi.wiki/small-house-tech",
+          "label": "Small House",
+          "note": "Book cost, Storm House and the prerequisite for Tech Level 2."
+        },
+        {
+          "url": "https://kenshi.wiki/tech-level-tech",
+          "label": "Tech Level",
+          "note": "Six Books for Tech Level 2 and access to Research Bench II."
+        },
+        {
+          "url": "https://kenshi.wiki/small-research-bench",
+          "label": "Small Research Bench",
+          "note": "The starting bench cannot be upgraded to Bench II."
+        },
+        {
+          "url": "https://kenshi.wiki/research-bench",
+          "label": "Research Bench",
+          "note": "Iron Plate cost and upgrades from Bench II onward."
+        },
+        {
+          "url": "https://kenshi.wiki/electrical-workbench",
+          "label": "Electrical Workbench",
+          "note": "Electrical Crafting, copper, components and Science experience."
+        },
+        {
+          "url": "https://kenshi.wiki/prospecting",
+          "label": "Prospecting",
+          "note": "Survey area, Prospector Skill and resource maps."
+        },
+        {
+          "url": "https://kenshi.wiki/book",
+          "label": "Book",
+          "note": "Research use and traders who sell Books."
+        }
+      ],
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "Unmodded Kenshi on PC. The shopping example starts with a Small Research Bench in place. It excludes building costs for the house and any unrelated projects."
     },
     {
       "id": "engineering",
