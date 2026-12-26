@@ -650,7 +650,7 @@
       "href": "/skills/athletics"
     },
     {
-      "title": "Strength",
+      "title": "Strength training, carry weight and weapon speed",
       "sub": "Skill",
       "href": "/skills/strength"
     },

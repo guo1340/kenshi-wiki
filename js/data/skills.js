@@ -935,69 +935,118 @@
       "buildStatus": "Unmodded Kenshi on PC. Carrying examples use base capacity only. Check the character panel for the equipped load."
     },
     {
-      "id": "strength",
       "name": "Strength",
       "category": "Utility",
-      "governs": "Carry capacity and the ability to use heavy weapons and armour without penalty.",
-      "intro": "Strength is the quiet prerequisite. Heavy weapons, heavy armour and hauling loot all sit behind it.",
-      "sections": [
-        {
-          "h": "What It Does",
-          "body": "<p>Strength raises carry capacity and is required to wield heavy weapons and wear heavy armour without speed and effectiveness penalties.</p>"
-        },
-        {
-          "h": "Hidden Effects",
-          "body": "<p>Strength contributes to melee damage with heavy weapons and lets a character carry more without becoming encumbered — important for both fighters and haulers.</p>"
-        },
-        {
-          "h": "How XP Works",
-          "body": "<p>Strength trains by moving while carrying heavy loads — bodies, ore, full backpacks — and by fighting with heavy gear that exceeds your comfortable load.</p>"
-        },
-        {
-          "h": "Best Training Methods",
-          "body": "<p>Carry knocked-out enemies and heavy ore over long distances, and equip slightly-too-heavy weapons and armour so the character trains against the load.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Forgetting that low Strength makes heavy weapons slow and clumsy. Build Strength before committing a character to a heavy-weapon build.</p>"
-        }
-      ],
+      "governs": "Carrying capacity, blunt damage and weapon handling.",
+      "id": "strength",
+      "headline": "Strength training, carry weight and weapon speed",
+      "seo": {
+        "title": "Strength training, carry weight and weapon speed | Kenshi Wiki",
+        "description": "Train Strength by walking in Kenshi, estimate the load of a rescue trip and check whether a weapon or an armour modifier is slowing your fighter."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "For walking practice, watch the encumbrance percentage. At 70% encumbrance, the walking bonus reaches 25% Strength XP. Carrying someone at that load raises it to 50%. Adding more ore beyond that point costs you Athletics training.",
+      "summary": "Strength sets your base carrying capacity and contributes to blunt damage. A character who can haul a weapon across town may still lack the Strength to swing it at normal speed.",
       "infobox": [
         [
-          "Type",
-          "Utility"
+          "Base capacity",
+          "Strength + 15 kg"
         ],
         [
-          "Trains via",
-          "Carrying weight, heavy gear"
+          "Carrying a person",
+          "Adds 30 kg"
         ],
         [
-          "Enables",
-          "Heavy weapons & armour"
+          "Raw Iron",
+          "9 kg each"
         ],
         [
-          "Pairs with",
-          "Athletics"
+          "Walking target",
+          "70% encumbrance"
         ]
       ],
+      "sections": [
+        {
+          "h": "Plan the return trip before picking someone up",
+          "body": "<p>Suppose your hauler has 25 Strength. That gives a base capacity of 40 kg. Three pieces of Raw Iron weigh 27 kg. Picking up a wounded companion takes the load to 57 kg, already 17 kg over base capacity before your own gear. Hand two pieces to a helper and the remaining iron plus the companion weigh 39 kg. That leaves just 1 kg for equipment within the base figure.</p>"
+        },
+        {
+          "h": "Turn the same load into a training walk",
+          "body": "<p>On a short route inside town, pick up a squadmate first, then add iron to the carrier’s inventory until the encumbrance display reaches the target. Iron in the passenger’s pockets adds nothing to the carrier’s training load. Check again as Strength rises. Unload before travelling into danger.</p>"
+        },
+        {
+          "h": "Why a light staff can still feel slow",
+          "body": "<p>Compare the weapon’s unmodified weight in kilograms with 40 times its blunt damage. The larger number is the Strength requirement. A Skeleton Smiths Mk I Staff weighs 4 kg but deals 0.80 blunt damage. Multiplying by 40 gives 32. The same hauler at 25 Strength is seven points short, which slows attacks and blocks even after unloading.</p>"
+        },
+        {
+          "h": "Still slow after reaching 32?",
+          "body": "<p>Check current Strength in case an injury lowered it. Then inspect the combat speed modifier on your armour. Even Masterwork Samurai Armour applies a 0.94× multiplier. Meeting the staff requirement leaves that equipment effect in place.</p>"
+        }
+      ],
+      "fieldNote": "For rescue duty, put the patient on the carrier’s shoulders before deciding how much loot can come home.",
       "related": [
         {
-          "href": "/skills/heavy-weapons",
-          "label": "Heavy Weapons"
-        },
-        {
           "href": "/skills/athletics",
-          "label": "Athletics"
+          "label": "Switch to a lighter running load"
         },
         {
-          "href": "/guides/tank-builds",
-          "label": "Tank Builds"
+          "href": "/skills/heavy-weapons",
+          "label": "Check weapon training after an injury"
+        },
+        {
+          "href": "/guides/armor-penalties",
+          "label": "Inspect equipment penalties"
+        },
+        {
+          "href": "/weapons/falling-sun",
+          "label": "Compare Strength across two weapon grades"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/strength",
+          "label": "Strength",
+          "note": "Walking XP limits, carrying people, blunt damage and weapon requirements."
+        },
+        {
+          "url": "https://kenshi.wiki/guide-to-training-statistics",
+          "label": "Guide to Training Statistics",
+          "note": "Walking with a passenger, the encumbrance target and the passenger’s inventory."
+        },
+        {
+          "url": "https://kenshi.wiki/athletics",
+          "label": "Athletics",
+          "note": "Effect of encumbrance on running practice."
+        },
+        {
+          "url": "https://kenshi.wiki/encumbrance",
+          "label": "Encumbrance",
+          "note": "Base capacity, equipment and the weight of a carried person."
+        },
+        {
+          "url": "https://kenshi.wiki/raw-iron",
+          "label": "Raw Iron",
+          "note": "Weight of one piece."
+        },
+        {
+          "url": "https://kenshi.wiki/combat-speed",
+          "label": "Combat Speed",
+          "note": "Weapon requirements, current Strength and armour modifiers."
+        },
+        {
+          "url": "https://kenshi.wiki/staff",
+          "label": "Staff",
+          "note": "Skeleton Smiths Mk I weight and blunt damage."
+        },
+        {
+          "url": "https://kenshi.wiki/samurai-armour",
+          "label": "Samurai Armour",
+          "note": "Masterwork combat speed multiplier."
+        }
+      ],
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "Unmodded Kenshi on PC. The rescue example uses loose iron with no weight reduction. Kilograms above base capacity do not give the encumbrance percentage directly."
     },
     {
       "id": "stealth",
