@@ -400,7 +400,7 @@
       "href": "/factions/hivers"
     },
     {
-      "title": "The Crab Raiders",
+      "title": "The Crab Raiders and what to buy in Crab Town",
       "sub": "Faction",
       "href": "/factions/crab-raiders"
     },
@@ -410,12 +410,12 @@
       "href": "/factions/skin-bandits"
     },
     {
-      "title": "The Reavers",
+      "title": "The Reavers, rescue attempts and Blooded Raids",
       "sub": "Faction",
       "href": "/factions/reavers"
     },
     {
-      "title": "The Nomads",
+      "title": "The Nomads and where to buy pack animals",
       "sub": "Faction",
       "href": "/factions/nomads"
     },

@@ -1119,74 +1119,98 @@
       }
     },
     {
-      "id": "crab-raiders",
       "name": "The Crab Raiders",
-      "disposition": "Neutral",
-      "summary": "A disciplined martial order on the Leviathan Coast who train giant crabs and respect a good fight.",
-      "intro": "The Crab Raiders raid, yes — but they will also share a fire with a wanderer who fights well. The wasteland has worse neighbours.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>The Crab Raiders are a martial faction of the Leviathan Coast, famous for domesticating the region's giant crabs. They live by a code of strength and combat skill rather than cruelty.</p>"
-        },
-        {
-          "h": "Gameplay Impact",
-          "body": "<p>They are surprisingly reasonable. The Crab Queen will recruit characters who prove themselves, and the faction can become an ally rather than an enemy — unusual for a \"raider\" group.</p>"
-        },
-        {
-          "h": "Joining & Reputation",
-          "body": "<p>Prove your combat worth and the Crab Raiders open up, granting access to the Crab Town and powerful recruits, including domesticated combat crabs.</p>"
-        },
-        {
-          "h": "Military Strength",
-          "body": "<p>Crab Raiders are strong melee fighters backed by their trained crabs — and the crabs are genuinely dangerous, armoured and hard-hitting.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Best for: recruiting a pet war-crab, a coastal base, and a martial ally that does not demand you pick a side in the religious war.</p>"
-        }
-      ],
-      "tip": "Befriending the Crab Raiders lets you recruit trained crabs — among the best animal squad members in the game.",
+      "disposition": "Conditional",
+      "id": "crab-raiders",
+      "headline": "The Crab Raiders and what to buy in Crab Town",
+      "seo": {
+        "title": "The Crab Raiders and what to buy in Crab Town | Kenshi Wiki",
+        "description": "Find a pet crab in Kenshi without joining the Crab Raiders. Learn when you need the Crab Queen’s alliance to buy armour and how to recover from a bad answer."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "You can buy a pet crab while neutral with the Crab Raiders. If you came for Crab Armour or its blueprints, you need an alliance before the smith will sell them to you.",
+      "summary": "Crab Town lies in the northeast of The Pits East. The Raiders you meet on the road can attack a neutral squad even when the people in town will trade.",
       "infobox": [
         [
-          "Type",
-          "Martial order"
+          "Capital",
+          "Crab Town"
         ],
         [
-          "Territory",
-          "Leviathan Coast"
+          "Pet seller",
+          "Crab Shop"
         ],
         [
-          "Signature",
-          "Trained giant crabs"
+          "Armour seller",
+          "Crab Smithy"
         ],
         [
-          "Politics",
-          "Neutral"
-        ],
-        [
-          "Threat tier",
-          "Moderate"
+          "Leader",
+          "Crab Queen"
         ]
       ],
+      "sections": [
+        {
+          "h": "Can I walk into town?",
+          "body": "<p>Check your alliances first. A neutral visitor can normally enter Crab Town, but alliances with the Skin Bandits or Skeleton Bandits can turn the town against you. Scout the approach before bringing in a slow caravan.</p>"
+        },
+        {
+          "h": "I only want a crab",
+          "body": "<p>Go straight to the Crab Shop. You can skip both the palace and the Crab Tournament. If the shop is missing, check what happened to the Queen. Her death or imprisonment removes the shop.</p>"
+        },
+        {
+          "h": "I want to make the armour",
+          "body": "<p>Visit the palace and tell the Crab Queen you like crabs when she asks. Accepting her alliance costs you standing with the Reavers, Skin Bandits and Skeleton Bandits. If those relationships matter, decide before committing. Once allied, check the Crab Smithy for the body armour blueprint.</p>"
+        },
+        {
+          "h": "Can I fix the wrong answer?",
+          "body": "<p>Insulting crabs or saying you enjoy eating them closes the dialogue route. Winning the Crab Tournament can still earn an alliance. If your only goal was a pet, try the shop before undertaking a tournament.</p>"
+        }
+      ],
+      "fieldNote": "When a neutral squad can buy a crab but cannot buy the blueprint, check its alliance before searching another shop.",
       "related": [
         {
-          "href": "/regions/leviathan-coast",
-          "label": "Leviathan Coast"
-        },
-        {
           "href": "/guides/animal-squad",
-          "label": "Animal Squad Guide"
+          "label": "Plan for an animal companion"
         },
         {
-          "href": "/creatures/leviathans",
-          "label": "Leviathans"
+          "href": "/guides/armor-penalties",
+          "label": "Compare armour penalties"
+        },
+        {
+          "href": "/factions/reavers",
+          "label": "Check the rival Reavers"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/crab-raiders",
+          "label": "Crab Raiders",
+          "note": "Patrol hostility, neutral purchases and the effect of an alliance on rivals."
+        },
+        {
+          "url": "https://kenshi.wiki/crab-town",
+          "label": "Crab Town",
+          "note": "Location, exceptions to neutral entry and blueprint sales."
+        },
+        {
+          "url": "https://kenshi.wiki/crab-shop",
+          "label": "Crab Shop",
+          "note": "Crab vendor and the effect of losing the Queen."
+        },
+        {
+          "url": "https://kenshi.wiki/crab-queen",
+          "label": "Crab Queen",
+          "note": "Palace dialogue, answers that close the offer and the tournament alternative."
+        },
+        {
+          "url": "https://kenshi.wiki/crab-armour",
+          "label": "Crab Armour",
+          "note": "Body armour blueprint and Crab Smithy stock."
+        }
+      ],
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "Unmodded Kenshi on PC. Shopping and alliance choices assume the original occupants of Crab Town unless a change is specified."
     },
     {
       "id": "skin-bandits",
@@ -1259,144 +1283,197 @@
       ]
     },
     {
-      "id": "reavers",
       "name": "The Reavers",
       "disposition": "Hostile",
-      "summary": "Brutal slavers and raiders of the far north and east, beyond the reach of the major powers. Strong, organised and cruel.",
-      "intro": "The United Cities at least pretends slavery is business. The Reavers do not bother pretending.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>The Reavers are a powerful raiding and slaving culture inhabiting the harsh north-eastern regions. Unconstrained by the major factions, they are organised, well-armed and aggressive.</p>"
-        },
-        {
-          "h": "Gameplay Impact",
-          "body": "<p>Reaver territory is genuine endgame country. Their patrols are strong, they enslave the defeated, and their towns sit among the deadliest regions in the game.</p>"
-        },
-        {
-          "h": "Joining & Reputation",
-          "body": "<p>No meaningful alliance. They are an obstacle and a source of bounties for endgame squads.</p>"
-        },
-        {
-          "h": "Military Strength",
-          "body": "<p>Reaver units are heavily equipped and fight in disciplined groups — far above bandit tier. They are a serious threat even to a trained squad.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Best for: endgame challenge content, high-value gear drops, and bounty income for a fully-developed squad.</p>"
-        }
-      ],
-      "warn": "Reavers are not early or mid-game content. Wandering into their lands underprepared ends runs.",
+      "id": "reavers",
+      "headline": "The Reavers, rescue attempts and Blooded Raids",
+      "seo": {
+        "title": "The Reavers, rescue attempts and Blooded Raids | Kenshi Wiki",
+        "description": "Identify captives in a Reaver patrol, plan a rescue in Kenshi and see how capturing Valamon affects Blooded Raids and control of Ark in Stobe’s Garden."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Look for the name Reaver Slave before you choose a target. Some fighters in a Reaver patrol are captives who may join your squad if they survive the battle.",
+      "summary": "Valamon leads the Reavers from Ark, just north of the centre of Stobe’s Garden. His fighters take prisoners and force them into combat. A losing fight in the southeast can cost you a squadmate to conscription.",
       "infobox": [
         [
-          "Type",
-          "Raider / slaver power"
+          "Headquarters",
+          "Ark"
         ],
         [
-          "Territory",
-          "North-eastern wastes"
+          "Leader",
+          "Valamon"
         ],
         [
-          "Game stage",
-          "Endgame"
+          "Captive",
+          "Reaver Slave"
         ],
         [
-          "Tactic",
-          "Organised raiding"
-        ],
-        [
-          "Threat tier",
-          "Extreme"
+          "Outpost threat",
+          "Blooded Raid"
         ]
       ],
+      "sections": [
+        {
+          "h": "Read the patrol before attacking",
+          "body": "<p>In The Outlands or Greenbeach you might spot a Reaver Slave travelling with Blooded or Ironclads. If you want to free the captive, direct your fighters at the captors first. Watch who is still fighting when the last guard falls. Striking a survivor can spoil a rescue.</p>"
+        },
+        {
+          "h": "What if nobody joins?",
+          "body": "<p>Freed captives can walk away. Opening a cage or removing shackles gives a prisoner a chance to join. Plan the trip home with the squad you brought. If you prefer to look for prisoners in cages, check Reaver Camps or Ark.</p>"
+        },
+        {
+          "h": "Why does my base keep getting attacked?",
+          "body": "<p>A base near a Reaver location can trigger a Blooded Raid. Moving farther from one camp may still leave you close to another. Defeating a patrol leaves Valamon in charge. Capturing or killing him stops new Blooded Raids.</p>"
+        },
+        {
+          "h": "Who moves into Ark?",
+          "body": "<p>If you take Valamon out while the Crab Queen is alive and free, the Crab Raiders can take Ark. If both leaders have been killed or taken prisoner, expect squatters instead. Scout the settlement again before using it as a stop on your next journey.</p>"
+        }
+      ],
+      "fieldNote": "For a rescue, keep track of individual captives. To prevent another Blooded Raid, check Valamon’s status.",
       "related": [
         {
-          "href": "/regions/the-great-desert",
-          "label": "The Great Desert"
+          "href": "/guides/escaping-slavery",
+          "label": "Recover a captured squadmate"
         },
         {
-          "href": "/factions/slave-traders",
-          "label": "Slave Traders"
+          "href": "/guides/defending-against-raids",
+          "label": "Prepare for an outpost raid"
         },
         {
-          "href": "/guides/ironman-challenge",
-          "label": "Ironman Challenge"
+          "href": "/factions/crab-raiders",
+          "label": "Meet the Crab Queen"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
-    },
-    {
-      "id": "nomads",
-      "name": "The Nomads",
-      "disposition": "Friendly",
-      "summary": "Wandering desert traders who travel in caravans with herds of beasts. Harmless, useful and a good source of pack animals.",
-      "intro": "The Nomads survive the desert by never stopping. Watch how they do it — there is a lesson in every caravan.",
-      "sections": [
         {
-          "h": "Overview",
-          "body": "<p>The Nomads are migratory traders crossing the central and western deserts in caravans, herding garru and bonedogs as they go. They claim no territory and pick no fights.</p>"
+          "url": "https://kenshi.wiki/reavers",
+          "label": "Reavers",
+          "note": "Forced conscription, southeast patrols and leadership."
         },
         {
-          "h": "Gameplay Impact",
-          "body": "<p>Nomad caravans are a friendly sight — they trade goods, sell pack animals, and never threaten you. Meeting one is a chance to restock and buy a garru for hauling loot.</p>"
+          "url": "https://kenshi.wiki/ark",
+          "label": "Ark",
+          "note": "Headquarters in Stobe’s Garden."
         },
         {
-          "h": "Joining & Reputation",
-          "body": "<p>They stay friendly through fair trade. Attacking a caravan is both profitable and a quick way to make a harmless faction hostile — rarely worth it.</p>"
+          "url": "https://kenshi.wiki/reaver-slave",
+          "label": "Reaver Slave",
+          "note": "Patrol escorts, prisoner locations and the chance of recruitment after rescue."
         },
         {
-          "h": "Military Strength",
-          "body": "<p>Caravan guards can defend against light bandit raids but the Nomads are not a military faction. Survival, not conquest, is their doctrine.</p>"
+          "url": "https://kenshi.wiki/blooded-raid",
+          "label": "Blooded Raid",
+          "note": "Outpost proximity and conditions that prevent a raid."
         },
         {
-          "h": "Best Uses",
-          "body": "<p>Best for: buying pack animals (especially garru), mobile restocking, and learning desert travel routes.</p>"
+          "url": "https://kenshi.wiki/valamon",
+          "label": "Valamon",
+          "note": "Control of Ark after Valamon is killed or captured."
         }
       ],
-      "tip": "Buy a garru from a Nomad caravan early — pack animals carry loot you would otherwise leave behind.",
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "Unmodded Kenshi on PC. Patrol rescue advice concerns captive NPCs. The raid outcome applies specifically to the Blooded Raid event."
+    },
+    {
+      "name": "The Nomads",
+      "disposition": "Neutral",
+      "id": "nomads",
+      "headline": "The Nomads and where to buy pack animals",
+      "seo": {
+        "title": "The Nomads and where to buy pack animals | Kenshi Wiki",
+        "description": "Find the Nomads’ animal shop in Shem or a travelling trader in Kenshi. Compare Bull and Garru Backpacks for a trade run and check the cost of carrying a lantern."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "For a planned purchase, head to Settled Nomads in Shem, south of Skinner’s Roam. The village has an animal shop where you can look for a Pack Bull or a Garru and a matching backpack.",
+      "summary": "The Nomads are neutral herders. If you meet a herd on the road, look for a Nomad Animal Trader. That is the person to approach about buying an animal.",
       "infobox": [
         [
-          "Type",
-          "Wandering traders"
+          "Village",
+          "Settled Nomads"
         ],
         [
-          "Territory",
-          "None (migratory)"
+          "Region",
+          "Shem"
         ],
         [
-          "Sells",
-          "Goods, pack animals"
+          "Pack Bull",
+          "Bull Backpack"
         ],
         [
-          "Politics",
-          "Neutral"
-        ],
-        [
-          "Threat tier",
-          "Low"
+          "Pack Beast",
+          "Garru Backpack"
         ]
       ],
+      "sections": [
+        {
+          "h": "What to buy in Shem",
+          "body": "<p>The shop sells Bonedogs and Goats as well as pack animals. For hauling, look for the name Pack Beast if you want a tame Garru. Check the animal and the bag together before paying. A Bull Backpack will not fit a Garru.</p>"
+        },
+        {
+          "h": "Will a Garru save space?",
+          "body": "<p>Imagine a delivery of 12 identical trade goods that stack to five in a Bull Backpack and six in a Garru Backpack. The bull needs three stacks of five, five and two. The Garru needs just two stacks of six. That leaves room for another stack of the same size.</p>"
+        },
+        {
+          "h": "When the bull makes sense",
+          "body": "<p>Reduce the order to ten and both bags need two stacks. If you sneak past patrols at night, the Garru Backpack’s built-in lantern is a drawback. You have to take off the bag to put out the light. For that smaller delivery I would take the bull.</p>"
+        },
+        {
+          "h": "Plan for the return trip",
+          "body": "<p>The Shem village has no walls or guards, and Beak Things roam nearby. Bring supplies for the journey home. The animal shop is the only store in the village. If the settlement has fallen to the Slave Traders, look for a travelling animal trader instead.</p>"
+        }
+      ],
+      "fieldNote": "Count stacks of identical goods separately for each product. A half-full stack of one product cannot hold a different one.",
       "related": [
         {
           "href": "/guides/trading-routes",
-          "label": "Trading Routes"
-        },
-        {
-          "href": "/regions/the-great-desert",
-          "label": "The Great Desert"
+          "label": "Plan the trade run"
         },
         {
           "href": "/guides/animal-squad",
-          "label": "Animal Squad Guide"
+          "label": "Feed your new animal"
+        },
+        {
+          "href": "/guides/avoiding-beak-things",
+          "label": "Watch for Beak Things"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/nomads",
+          "label": "Nomads",
+          "note": "Neutral herders and their settlements."
+        },
+        {
+          "url": "https://kenshi.wiki/nomad-animal-trader",
+          "label": "Nomad Animal Trader",
+          "note": "Trader in a travelling squad with animals for sale."
+        },
+        {
+          "url": "https://kenshi.wiki/settled-nomads",
+          "label": "Settled Nomads",
+          "note": "Village location, shop inventory, local threats and the Slave Traders takeover."
+        },
+        {
+          "url": "https://kenshi.wiki/pack-beast",
+          "label": "Pack Beast",
+          "note": "Tame Garru, matching bag sizes and lantern behaviour."
+        },
+        {
+          "url": "https://kenshi.wiki/bull-backpack",
+          "label": "Bull Backpack",
+          "note": "Compatible bulls and five-item trade stacks."
+        },
+        {
+          "url": "https://kenshi.wiki/garru-backpack",
+          "label": "Garru Backpack",
+          "note": "Compatible animals, six-item trade stacks and stealth penalty."
+        }
+      ],
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "Unmodded Kenshi on PC. The cargo examples assume identical goods using the stated stack limits and enough free space for each stack."
     },
     {
       "id": "shinobi-thieves",
