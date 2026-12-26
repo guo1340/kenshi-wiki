@@ -595,13 +595,13 @@
       "href": "/cities/worlds-end"
     },
     {
-      "title": "Attack",
+      "title": "Melee Attack training after the dummy cap",
       "sub": "Skill",
       "href": "/skills/attack"
     },
     {
-      "title": "Defence",
-      "sub": "Skill",
+      "title": "Melee Defence, Dodge and backpack penalties",
+      "sub": "Skill - Melee Defense",
       "href": "/skills/defense"
     },
     {
@@ -665,7 +665,7 @@
       "href": "/skills/lockpicking"
     },
     {
-      "title": "Assassination",
+      "title": "Assassination training and failed stealth knockouts",
       "sub": "Skill",
       "href": "/skills/assassination"
     },

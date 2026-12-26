@@ -73,134 +73,184 @@
   },
   "skills": [
     {
-      "id": "attack",
       "name": "Attack",
       "category": "Combat",
-      "governs": "Your chance to land a hit and break through an opponent's defence.",
-      "intro": "Attack does not make you hit harder. It makes you hit at all — and against a good blocker, that is the whole fight.",
-      "sections": [
-        {
-          "h": "What It Does",
-          "body": "<p>Attack determines how often your strikes connect rather than being blocked or missed. It is checked against the enemy's Defence in every exchange.</p>"
-        },
-        {
-          "h": "Hidden Effects",
-          "body": "<p>A large Attack–Defence gap does not just change hit chance — it changes the rhythm of combat, letting you stagger and chain an opponent who can never counter.</p>"
-        },
-        {
-          "h": "How XP Works",
-          "body": "<p>You gain Attack XP by fighting enemies near or above your level. Beating up trivially weak foes gives almost nothing; losing carefully to stronger ones gives plenty.</p>"
-        },
-        {
-          "h": "Best Training Methods",
-          "body": "<p>Fight enemies slightly stronger than you, with allies or town guards nearby to finish the job. Bounty hunting and supervised brawls outside Squin are reliable early routes.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Grinding Attack on weak bandits caps you at mediocrity. The skill only climbs against opposition that can actually challenge it.</p>"
-        }
-      ],
+      "governs": "How often an armed fighter attacks and gets past a block.",
+      "id": "attack",
+      "headline": "Melee Attack training after the dummy cap",
+      "seo": {
+        "title": "Melee Attack training after the dummy cap | Kenshi Wiki",
+        "description": "Find out why Melee Attack stalls at 15 in Kenshi. Compare two armed opponents and see why the one with higher Attack can give less practice per hit."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Once a recruit has Melee Attack 15, even a Mark III training dummy has taught them all it can. For the next level, look at the Melee Defence of the opponent they fight.",
+      "summary": "Melee Attack affects how often a fighter gets to swing and whether the opponent blocks. A higher level helps you land blows, but a hard opponent to survive can still be an easy opponent to hit.",
       "infobox": [
         [
-          "Type",
-          "Combat"
+          "Skill",
+          "Melee Attack"
         ],
         [
-          "Paired with",
-          "Defence, Dexterity"
+          "Mark I limit",
+          "5"
         ],
         [
-          "Trains vs",
-          "Equal-or-stronger foes"
+          "Mark II limit",
+          "10"
         ],
         [
-          "Soft cap feel",
-          "Slows after ~70"
+          "Mark III limit",
+          "15"
         ]
       ],
+      "sections": [
+        {
+          "h": "Read the other fighter’s second number",
+          "body": "<p>Imagine a recruit with effective Attack 20 facing two possible opponents, both carrying melee weapons. The first has Attack 35 and Defence 10. The second has Attack 15 and Defence 30. Which one gives more Attack experience for a comparable hit?</p>"
+        },
+        {
+          "h": "The harder opponent to hit",
+          "body": "<p>Against the first fighter, your Attack is ten levels above their Defence. That lowers your experience per hit. Against the second, your Attack is ten below their Defence. That raises it. The second fighter gives better practice per hit even though their own Attack is lower.</p>"
+        },
+        {
+          "h": "Why a bigger reward can still mean slower practice",
+          "body": "<p>The second opponent can also block more often. A blocked swing still gives Melee Attack experience, but less than a hit under the same conditions. Watch how many swings your recruit gets before needing help. I would stop a fight that leaves the recruit too hurt to continue, even if the skill comparison looks promising.</p>"
+        },
+        {
+          "h": "Check a stalled training order",
+          "body": "<p>If your recruit is still at the dummy, compare their level with the limits in the table. A different Mark III cannot teach level 16. For a recruit who keeps getting hit before they can swing, check their Defence as well.</p>"
+        }
+      ],
+      "fieldNote": "Compare the same recruit with the same gear. Use the opponent’s Defence when judging practice for Melee Attack.",
       "related": [
         {
           "href": "/skills/defense",
-          "label": "Defence"
+          "label": "Check incoming attacks"
         },
         {
-          "href": "/skills/dodge",
-          "label": "Dodge"
+          "href": "/guides/training-safely",
+          "label": "Choose a dummy for a recruit"
         },
         {
-          "href": "/guides/melee-combat-basics",
-          "label": "Melee Combat Basics"
+          "href": "/guides/best-squad-roles",
+          "label": "Plan who can help"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/melee-attack",
+          "label": "Melee Attack",
+          "note": "Attack frequency, blocking, dummy limits and experience against an armed opponent."
+        },
+        {
+          "url": "https://kenshi.wiki/stronger-opponent-logic",
+          "label": "Stronger Opponent Logic",
+          "note": "Modified skill comparisons and the reduced Attack experience of a blocked swing."
+        },
+        {
+          "url": "https://kenshi.wiki/training-dummy",
+          "label": "Training Dummy",
+          "note": "Maximum Melee Attack level for each model."
+        },
+        {
+          "url": "https://kenshi.wiki/melee-defense",
+          "label": "Melee Defense",
+          "note": "How the defender’s skill affects a block."
+        }
+      ],
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "Unmodded Kenshi on PC. The comparison uses two hypothetical armed opponents. It covers experience per hit, with other factors held equal."
     },
     {
-      "id": "defense",
       "name": "Defence",
       "category": "Combat",
-      "governs": "Your chance to block incoming melee attacks.",
-      "intro": "Defence is the skill that decides whether your squad survives being outnumbered. Everything else is secondary.",
-      "sections": [
-        {
-          "h": "What It Does",
-          "body": "<p>Defence sets how reliably you block melee strikes. High Defence lets a single fighter hold a chokepoint against a crowd.</p>"
-        },
-        {
-          "h": "Hidden Effects",
-          "body": "<p>Defence is checked against each attacker individually. Being surrounded splits your effective defence — three attackers are far more than three times the danger.</p>"
-        },
-        {
-          "h": "How XP Works",
-          "body": "<p>You gain Defence XP by being attacked. Blocking, and being struck by, capable enemies trains it fast.</p>"
-        },
-        {
-          "h": "Best Training Methods",
-          "body": "<p>Stand a tough, well-armoured character in front of a manageable group and let them weather it. Fighting near town guards keeps the training survivable.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Letting a low-Defence character get surrounded. Defence falls apart against multiple attackers — formation matters more than the number itself.</p>"
-        }
-      ],
+      "governs": "The chance to block an incoming melee attack.",
+      "id": "defense",
+      "headline": "Melee Defence, Dodge and backpack penalties",
+      "seo": {
+        "title": "Melee Defence, Dodge and backpack penalties | Kenshi Wiki",
+        "description": "Check why an armed fighter dodges in Kenshi, how a Large Backpack changes Melee Defence and which enemy skill matters for defensive practice."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Check the weapon first. A fighter using a melee weapon normally blocks with Melee Defence. An unarmed fighter relies on Dodge. Even an armed character can try to dodge a follow-up while stumbling.",
+      "summary": "If a reliable guard suddenly struggles after a supply run, compare the equipment used on the road with the equipment used back at base.",
       "infobox": [
         [
-          "Type",
-          "Combat"
+          "Armed",
+          "Melee Defence"
         ],
         [
-          "Paired with",
-          "Attack, Toughness"
+          "Unarmed",
+          "Dodge"
         ],
         [
-          "Trains vs",
-          "Being attacked"
+          "While stumbling",
+          "Dodge can apply"
         ],
         [
-          "Weakness",
-          "Being surrounded"
+          "Large Backpack",
+          "−10 Defence"
         ]
       ],
+      "sections": [
+        {
+          "h": "The guard who came back with supplies",
+          "body": "<p>Suppose your guard has 32 Melee Defence before equipment and the next armed opponent has 27 Melee Attack. With no other modifiers, the guard starts five levels ahead. Wearing a Large Backpack takes Defence down to 22, five behind. Those gaps are skill levels, not percentages.</p>"
+        },
+        {
+          "h": "Why emptying the bag can disappoint",
+          "body": "<p>The Large Backpack has its own combat penalty. Compare the guard’s effective Defence with the empty pack equipped and then unequipped. Keep the weapon and armour the same. If the number still looks low without the pack, check the rest of the equipment for penalties.</p>"
+        },
+        {
+          "h": "When blocking gives experience",
+          "body": "<p>Against an armed opponent, defensive practice compares your modified Melee Defence with their Melee Attack. Both a block and a hit that gets through can train the skill. A lower effective rating can increase the experience from an exchange, at the cost of making it harder to block. I would take the pack off a guard who has to keep the carrier safe.</p>"
+        },
+        {
+          "h": "If Dodge is the skill going up",
+          "body": "<p>Watch the start of the next exchange. Did the recruit enter it unarmed, or was the recruit still stumbling from an earlier hit? Either can explain Dodge practice. Check those two cases before changing your training opponent.</p>"
+        }
+      ],
+      "fieldNote": "The pack has a penalty of its own. Emptying it and taking it off are two different equipment tests.",
       "related": [
         {
+          "href": "/skills/dodge",
+          "label": "Check when Dodge applies"
+        },
+        {
           "href": "/skills/attack",
-          "label": "Attack"
+          "label": "Compare outgoing attacks"
         },
         {
-          "href": "/skills/toughness",
-          "label": "Toughness"
-        },
-        {
-          "href": "/guides/squad-formation",
-          "label": "Squad Formation Guide"
+          "href": "/guides/armor-penalties",
+          "label": "Inspect armour penalties"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/melee-defense",
+          "label": "Melee Defense",
+          "note": "Blocking, equipment penalties and defensive experience."
+        },
+        {
+          "url": "https://kenshi.wiki/dodge",
+          "label": "Dodge",
+          "note": "Unarmed combat and the stumbling exception."
+        },
+        {
+          "url": "https://kenshi.wiki/large-backpack",
+          "label": "Large Backpack",
+          "note": "The equipped pack carries a ten-point combat skill penalty."
+        },
+        {
+          "url": "https://kenshi.wiki/stronger-opponent-logic",
+          "label": "Stronger Opponent Logic",
+          "note": "The Large Backpack affects Defence. The experience check uses modified Defence against an armed opponent’s Attack."
+        }
+      ],
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "Unmodded Kenshi on PC. The worked example isolates one pack and compares skill levels. It does not predict block odds."
     },
     {
       "name": "Toughness",
@@ -1190,69 +1240,104 @@
       "buildStatus": "Unmodded Kenshi on PC. Examples use the documented chance formula before interface rounding."
     },
     {
-      "id": "assassination",
       "name": "Assassination",
       "category": "Utility",
-      "governs": "Knocking out unaware targets instantly with a stealth attack.",
-      "intro": "Assassination ends a fight before the enemy knows there was one. Used well, it empties a guarded room one body at a time.",
-      "sections": [
-        {
-          "h": "What It Does",
-          "body": "<p>Assassination lets a sneaking character knock out an unaware target. A high-skill assassin can drop guards, leaders and patrols silently.</p>"
-        },
-        {
-          "h": "Hidden Effects",
-          "body": "<p>Success depends on the target's awareness and relative strength. Assassination knocks out rather than kills, which suits prisoner-taking and bounty captures.</p>"
-        },
-        {
-          "h": "How XP Works",
-          "body": "<p>It trains through successful and attempted assassinations on enemies — meaningful targets give meaningful XP.</p>"
-        },
-        {
-          "h": "Best Training Methods",
-          "body": "<p>Sneak up on sleeping or unaware enemies and knock them out. Bounty targets are ideal — capture instead of fight.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Attempting assassinations on alert or far-stronger targets. A failed attempt wakes them and starts the fight you were trying to avoid.</p>"
-        }
-      ],
+      "governs": "Stealth knockout success and duration.",
+      "id": "assassination",
+      "headline": "Assassination training and failed stealth knockouts",
+      "seo": {
+        "title": "Assassination training and failed stealth knockouts | Kenshi Wiki",
+        "description": "Separate detection from a failed knockout in Kenshi. Compare two outfits, check which targets qualify and choose a place to train Assassination."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Did the character get spotted on the way in, or did the knockout fail after they reached the target? Check Stealth for the approach and Assassination for the knockout.",
+      "summary": "A successful attempt leaves the target unconscious for a time. Assassination affects how long that lasts. Animals are ineligible for this action, so switching equipment will never make it work on a Bonedog.",
       "infobox": [
         [
-          "Type",
-          "Utility"
+          "Approach",
+          "Stealth"
         ],
         [
-          "Effect",
-          "Knocks out unaware foes"
+          "Knockout",
+          "Assassination"
         ],
         [
-          "Needs",
-          "Stealth, unaware target"
+          "First dummy limit",
+          "10"
         ],
         [
-          "Use",
-          "Bounties, infiltration"
+          "Second dummy limit",
+          "20"
         ]
       ],
+      "sections": [
+        {
+          "h": "The approach failed",
+          "body": "<p>If the target notices your scout before an attempt, try a darker approach in sneak mode and check the scout’s load. Carrying too much can hurt Stealth. Practising at an Assassination Dummy will leave that part of the problem unresolved.</p>"
+        },
+        {
+          "h": "The knockout failed",
+          "body": "<p>A successful approach still leaves a separate check. The target’s Toughness and Assassination can make a knockout harder. A failed attempt can give Assassination experience, but getting caught can also lead to a bounty. If all you want is practice, look for a dummy first.</p>"
+        },
+        {
+          "h": "What a change of clothes buys",
+          "body": "<p>Take a scout with Assassination 40 and no other modifiers. Samurai Armour halves that to 20. Ninja Rags multiply 40 by 1.10, giving 44. That is a difference of 24 skill levels. You still need to check the target before treating the better outfit as a reason to try again.</p>"
+        },
+        {
+          "h": "Where to practise",
+          "body": "<p>Joining the Shinobi Thieves costs 10,000 Cats and gives access to training equipment in their towers. You can also research Assassin Training to build your own dummy. If your scout is at 12, the first model stops at 10. Look for the second model, which can take them to 20.</p>"
+        }
+      ],
+      "fieldNote": "If a scout reaches the target unseen and the attempt fails, check their Assassination rating in the clothes they are wearing.",
       "related": [
         {
           "href": "/skills/stealth",
-          "label": "Stealth"
+          "label": "Improve the approach"
         },
         {
           "href": "/guides/stealth-builds",
-          "label": "Stealth Builds"
+          "label": "Compare stealth builds"
         },
         {
           "href": "/skills/lockpicking",
-          "label": "Lockpicking"
+          "label": "Practise on locks"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/assassination",
+          "label": "Assassination",
+          "note": "Temporary knockout, resistance, excluded animals, attempts and equipment effects."
+        },
+        {
+          "url": "https://kenshi.wiki/stealth",
+          "label": "Stealth",
+          "note": "Detection, darkness, sneak mode and carried weight."
+        },
+        {
+          "url": "https://kenshi.wiki/samurai-armour",
+          "label": "Samurai Armour",
+          "note": "The Assassination multiplier is 0.50."
+        },
+        {
+          "url": "https://kenshi.wiki/ninja-rags",
+          "label": "Ninja Rags",
+          "note": "The Assassination multiplier is 1.10."
+        },
+        {
+          "url": "https://kenshi.wiki/assassination-dummy",
+          "label": "Assassination Dummy",
+          "note": "Research, training limits and risk of a bounty."
+        },
+        {
+          "url": "https://kenshi.wiki/shinobi-thieves",
+          "label": "Shinobi Thieves",
+          "note": "Membership fee and access to tower equipment."
+        }
+      ],
+      "lastUpdated": "2026-12-26",
+      "buildStatus": "Unmodded Kenshi on PC. The clothing example compares effective skill only. It does not estimate the chance of a knockout."
     },
     {
       "name": "Science",
