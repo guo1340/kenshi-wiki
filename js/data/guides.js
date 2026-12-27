@@ -1480,48 +1480,90 @@
       ]
     },
     {
-      "id": "ranged-combat",
-      "category": "combat",
-      "difficulty": "Intermediate",
       "title": "Ranged Combat Guide",
-      "tagline": "A crossbow line wins the fight before the enemy arrives — or shoots your own front rank if you let it.",
-      "summary": "Crossbows deal damage before melee, but demand positioning to manage reload time and friendly fire.",
+      "difficulty": "Intermediate",
+      "category": "combat",
+      "id": "ranged-combat",
+      "headline": "Ranged Combat Guide",
+      "seo": {
+        "title": "Ranged Combat Guide | Kenshi Wiki",
+        "description": "Plan two firing positions in Kenshi, stop a volley before allies cross it and pack the right number of Regulars and Longs for two different crossbows."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "Check the shooter’s Ranged button and the bolts in their pack. A Ranger needs Regulars. An Eagle’s Cross needs Longs. A shooter carrying the wrong type can be out of ammunition with a full bag.",
       "sections": [
         {
-          "h": "The Value Of Range",
-          "body": "<p>Crossbows let you damage enemies during their approach, softening raids and large creatures before melee even begins. On base walls they are invaluable.</p>"
+          "h": "Pack for the longer fight",
+          "body": "<p>Suppose you want each shooter to have 24 shots available, starting with full packs of bolts and nothing loaded. One pack of 30 Regulars leaves the Ranger six spare shots. Longs come in tens. Two packs fall four short, so the Eagle’s Cross needs three packs to have the same six shots left over.</p>"
         },
         {
-          "h": "Friendly Fire",
-          "body": "<p>Missed bolts can hit your own squad. Position shooters so their fire lines do not cross your melee, and stage melee to engage after the volley.</p>"
+          "h": "Who gets the first shot?",
+          "body": "<p>Suppose the road bends left around a rock. Leave your melee fighters on the inside of the bend. Try the outside of the bend for the shooters. Look along the path from each shooter to the approaching enemy. If the rock or a friendly fighter is in the way, move that shooter before you engage.</p>"
         },
         {
-          "h": "Reload & Positioning",
-          "body": "<p>Crossbows reload slowly and are best used from a fixed, elevated position with clear sightlines — walls, towers, ridges.</p>"
+          "h": "When a fighter crosses the shot",
+          "body": "<p>Pause and switch Ranged off for the shooter whose view is blocked. Block still allows crossbow fire when Ranged is on. Right-click the ground at the second position, then check the angle again before turning Ranged back on. If your squad is mixed in with the target, leave that shooter out of the volley.</p>"
         },
         {
-          "h": "Best Uses",
-          "body": "<p>Ranged shines in base defence and against slow, dangerous creatures like Leviathans. It is weaker in chaotic open melee.</p>"
+          "h": "Which skill needs work?",
+          "body": "<p>Crossbows affects accuracy and reload speed. Precision Shooting helps a character avoid hitting allies, and injuries can reduce that protection. Even a skilled shooter deserves a clear shot, especially with the damage an Eagle’s Cross can do to a recruit.</p>"
         }
       ],
+      "fieldNote": "Check each shooter separately after the first exchange. One may still have a clear angle while the other needs to move.",
       "related": [
         {
           "href": "/weapons/crossbows",
-          "label": "Crossbows"
+          "label": "Compare crossbow models"
         },
         {
           "href": "/guides/crossbow-guide",
-          "label": "Crossbow Guide"
+          "label": "Review crossbow equipment"
         },
         {
           "href": "/base-building/turret-meta",
-          "label": "Turret Meta"
+          "label": "Plan a fixed firing position"
+        },
+        {
+          "href": "/guides/squad-formation",
+          "label": "Position the melee guards"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/getting-started",
+          "label": "Combat Mode",
+          "note": "Ranged, Block and ammunition requirements."
+        },
+        {
+          "url": "https://kenshi.wiki/controls",
+          "label": "Controls",
+          "note": "Pause and move a selected character."
+        },
+        {
+          "url": "https://kenshi.wiki/crossbows",
+          "label": "Crossbows",
+          "note": "Compatible ammunition, full shot counts, accuracy and reload speed."
+        },
+        {
+          "url": "https://kenshi.wiki/ranger",
+          "label": "Ranger",
+          "note": "Regular bolts for the Ranger."
+        },
+        {
+          "url": "https://kenshi.wiki/eagles-cross",
+          "label": "Eagle’s Cross",
+          "note": "Ten shots per pack of Longs and the danger of hitting a friendly target."
+        },
+        {
+          "url": "https://kenshi.wiki/precision-shooting",
+          "label": "Precision Shooting",
+          "note": "Friendly fire avoidance and injury effects."
+        }
+      ],
+      "lastUpdated": "2026-12-27",
+      "buildStatus": "Unmodded Kenshi on PC. The patrol plans for shots fired, regardless of how many hit. The two positions are a suggested layout.",
+      "tagline": "Before you take the first shot, pick a second position off to one side. When your melee fighters close in, you want a clear route to that spot and a fresh angle on the target."
     },
     {
       "id": "crossbow-guide",
@@ -1656,49 +1698,89 @@
       ]
     },
     {
-      "id": "squad-formation",
-      "category": "combat",
-      "difficulty": "Intermediate",
       "title": "Squad Formation Guide",
-      "tagline": "A squad that fights as a line beats a squad that fights as a crowd, every time.",
-      "summary": "Place tanks in front, ranged and support behind, hold chokepoints, and never let the squad get surrounded.",
+      "difficulty": "Intermediate",
+      "category": "combat",
+      "id": "squad-formation",
+      "headline": "Squad Formation Guide",
+      "seo": {
+        "title": "Squad Formation Guide | Kenshi Wiki",
+        "description": "Position four squad members at a doorway in Kenshi. Use Hold, Passive and Taunt for different jobs and check why a medic stays back or a guard runs out."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "Try this with four people defending a room with one entrance. Leave the space behind the guard clear for a retreat. Place the other two people to either side of that space.",
       "sections": [
         {
-          "h": "Why Formation Wins",
-          "body": "<p>Combat is decided by who is surrounded. A loose crowd gets enveloped; a tight line presents only its front and concentrates damage.</p>"
+          "h": "Set the doorway guard",
+          "body": "<p>Press Spacebar to pause. Click the guard’s portrait, right-click the floor at the entrance and enable Hold. Once the guard reaches the door, check that they stay there when trouble starts outside. Hold lets them fight enemies within reach. Taunt can help draw attention, but an enemy may still choose someone else.</p>"
         },
         {
-          "h": "Roles In The Line",
-          "body": "<p>Heavy-armoured tanks form the front and absorb the fight. Damage dealers work the flanks of the line; ranged and medics stay behind it.</p>"
+          "h": "Keep one fighter in reserve",
+          "body": "<p>Position the second fighter inside on Hold. If an enemy slips through, move the reserve to intercept inside the room. Before sending both fighters after one opponent, look back at the doorway. Who would stop the next one?</p>"
         },
         {
-          "h": "Chokepoints",
-          "body": "<p>Fight in gates, doorways and narrow terrain so enemies can only engage a few at a time. A chokepoint multiplies a small squad's effective strength.</p>"
+          "h": "Give the other two space",
+          "body": "<p>Place the medic on the side away from the fighting and switch on Passive. They can defend themselves if attacked. Give the crossbow user the opposite side, with Ranged off until there is a clear shot past the guard. You can move them again if the fight shifts.</p>"
         },
         {
-          "h": "Avoiding Encirclement",
-          "body": "<p>Back the squad against terrain or walls so nothing can reach the rear ranks. The moment the line is flanked, the fight turns.</p>"
+          "h": "If the medic stays put",
+          "body": "<p>Select the medic alone and check Hold. It can interfere with first aid. When the route is clear, release Hold, check for a first aid kit and hold the right mouse button on the wounded ally to choose First Aid. If the ally fell outside, decide who will cover the medic before anyone leaves the room.</p>"
+        },
+        {
+          "h": "When another entrance opens",
+          "body": "<p>Move the reserve to watch the second entrance. Both melee fighters now have a post, so neither can cover a casualty without leaving a door. If that trade is too risky, regroup in a smaller room with a single approach.</p>"
         }
       ],
+      "fieldNote": "Try the positions before a fight. Select one character at a time and check the buttons for that person.",
       "related": [
         {
           "href": "/guides/melee-combat-basics",
-          "label": "Melee Combat Basics"
+          "label": "Review melee combat"
         },
         {
           "href": "/guides/best-squad-roles",
-          "label": "Best Squad Roles"
+          "label": "Choose a backup medic"
         },
         {
           "href": "/guides/tank-builds",
-          "label": "Tank Builds"
+          "label": "Equip the front guard"
+        },
+        {
+          "href": "/guides/ranged-combat",
+          "label": "Pick a second firing position"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/controls",
+          "label": "Controls",
+          "note": "Pause, portrait selection, movement and the First Aid menu."
+        },
+        {
+          "url": "https://kenshi.wiki/getting-started",
+          "label": "Combat Mode",
+          "note": "Individual Hold, Taunt, Passive and Ranged settings, including the effect of Hold on first aid."
+        },
+        {
+          "url": "https://lofigames.com/ja/2152-2/",
+          "label": "Lo-Fi Games · Hold position",
+          "note": "Original developer explanation of guarding a doorway while fighting enemies in reach."
+        },
+        {
+          "url": "https://kenshi.wiki/field-medic",
+          "label": "Field Medic",
+          "note": "Treatment and first aid kits."
+        },
+        {
+          "url": "https://kenshi.wiki/precision-shooting",
+          "label": "Precision Shooting",
+          "note": "Risk of hitting an ally with a ranged weapon."
+        }
+      ],
+      "lastUpdated": "2026-12-27",
+      "buildStatus": "Unmodded Kenshi on PC. These are suggested manual positions for four squad members protecting a room. The medic example assumes an ordinary flesh wound.",
+      "tagline": "Give the doorway to one melee fighter and keep a second just inside the room. If the first fighter falls, you can cover the doorway without sending your medic into the gap."
     },
     {
       "title": "Training Safely",
@@ -2001,49 +2083,99 @@
       "buildStatus": "Unmodded Kenshi 1.0.x on PC · 1.0.68 map data · default town control"
     },
     {
-      "id": "defending-against-raids",
-      "category": "base",
-      "difficulty": "Advanced",
       "title": "Defending Against Raids",
-      "tagline": "Your base will be attacked. The only question is whether you decided where, or the raiders did.",
-      "summary": "Combine funnelling walls, well-placed turrets and a trained squad — and keep wealth growth in step with squad strength.",
+      "difficulty": "Advanced",
+      "category": "base",
+      "id": "defending-against-raids",
+      "headline": "Defending Against Raids",
+      "seo": {
+        "title": "Defending Against Raids | Kenshi Wiki",
+        "description": "Plan a fallback for a Kenshi outpost raid. Check who can reach the wall, rehearse a gate breach and find out why the Reavers keep coming back."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "For an outpost with a workshop behind the gate, I would pick the workshop doorway. Leave the space between the two clear enough to see who gets through.",
       "sections": [
         {
-          "h": "Raids Are Inevitable",
-          "body": "<p>Every base draws raids from the region's powers and local threats. Defence is not optional infrastructure — it is the first infrastructure.</p>"
+          "h": "Read the warning",
+          "body": "<p>Open Factions and look under Events on the right. A visit timer counts down to the start of the event. A bodyguard timer counts down to the end of the contract. If the guards have four hours left and the raid starts in six, make a plan your own people can carry out.</p>"
         },
         {
-          "h": "Layered Defence",
-          "body": "<p>Walls funnel attackers to a chosen chokepoint, gates meter them in manageable numbers, turrets thin them on approach, and your melee finishes them at one controlled point.</p>"
+          "h": "Run a breach drill",
+          "body": "<p>Close the gate. Select a worker inside the walls and right-click the ground outside. Watch for a route around the gate, especially where the wall ends against a rock. A worker who stays put is an encouraging sign, but attackers can still slip through gaps.</p>"
         },
         {
-          "h": "The Squad Still Decides It",
-          "body": "<p>Walls and turrets buy time and position; they do not win the fight alone. Keep training fighters — a fortress with a weak garrison still falls.</p>"
+          "h": "Check the way down",
+          "body": "<p>A Makeshift Wall cannot take a turret. With a Defensive Wall II and a mounted crossbow, send the operator up to the post, then back down to the workshop. If that route takes them past the gate, give the doorway job to someone already inside.</p>"
         },
         {
-          "h": "Manage Raid Scaling",
-          "body": "<p>Raid strength scales with wealth, squad size and faction hostility. A base that grows rich faster than its squad grows strong invites raids it cannot survive.</p>"
+          "h": "When the gate gives way",
+          "body": "<p>Pause with Spacebar. Check the route from the wall before recalling the operator. Put a melee defender on Hold at the workshop door so they can fight within reach without running out into the yard. If an enemy has already reached the workshop, move the workers to a room you have checked first.</p>"
+        },
+        {
+          "h": "Why the Reavers return",
+          "body": "<p>More Cats in storage do not increase the size of a scheduled raid. Check the town raid size setting and the event name. For example, a Blooded Raid can come from a nearby Reaver settlement. Defending your gate leaves that threat in place. Killing or capturing Valamon prevents new Blooded Raids.</p>"
         }
       ],
+      "fieldNote": "Choose a second route for the operator if the gate and the foot of the ramp are close together.",
       "related": [
         {
           "href": "/base-building/raid-defense",
-          "label": "Raid Defense"
+          "label": "Handle a bandit demand"
         },
         {
           "href": "/base-building/wall-design",
-          "label": "Wall Design"
+          "label": "Check the wall and ramp"
         },
         {
           "href": "/base-building/turret-meta",
-          "label": "Turret Meta"
+          "label": "Compare mounted weapons"
+        },
+        {
+          "href": "/factions/reavers",
+          "label": "Check the Reavers and Valamon"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/events",
+          "label": "Events",
+          "note": "Visit and bodyguard timers, town raid size and wealth."
+        },
+        {
+          "url": "https://kenshi.wiki/controls",
+          "label": "Controls",
+          "note": "Movement orders and the pause key."
+        },
+        {
+          "url": "https://kenshi.wiki/defensive-walls",
+          "label": "Defensive Walls",
+          "note": "Closed gate path test, terrain gaps and wall tiers."
+        },
+        {
+          "url": "https://kenshi.wiki/mounted-crossbow",
+          "label": "Mounted Crossbow",
+          "note": "Operators and placement on walls."
+        },
+        {
+          "url": "https://kenshi.wiki/getting-started",
+          "label": "Combat Mode",
+          "note": "Hold and the operator’s Ranged setting."
+        },
+        {
+          "url": "https://kenshi.wiki/blooded-raid",
+          "label": "Blooded Raid",
+          "note": "Reaver proximity and the effect of removing Valamon."
+        },
+        {
+          "url": "https://kenshi.wiki/reavers",
+          "label": "Reavers",
+          "note": "Why removing the leader stops new raids."
+        }
+      ],
+      "lastUpdated": "2026-12-27",
+      "buildStatus": "Unmodded Kenshi on PC. The workshop layout and contract times are examples. The Reaver conditions apply to Blooded Raids.",
+      "tagline": "Choose where your defenders will meet raiders if the gate breaks. Then walk each defender to that spot from their usual job. The person who has to cross the gate approach to get there needs a better route."
     },
     {
       "title": "Endgame City Building",
