@@ -590,7 +590,7 @@
       "href": "/cities/catun"
     },
     {
-      "title": "World's End",
+      "title": "World's End and the Science HQ benches",
       "sub": "City",
       "href": "/cities/worlds-end"
     },
@@ -680,7 +680,7 @@
       "href": "/skills/engineering"
     },
     {
-      "title": "Robotics",
+      "title": "Robotics and the choice between a repair kit and a bed",
       "sub": "Skill",
       "href": "/skills/robotics"
     },
@@ -1042,7 +1042,7 @@
       "href": "/creatures/river-raptors"
     },
     {
-      "title": "Security Spiders",
+      "title": "Security Spiders and what to take from a ruin",
       "sub": "Creature",
       "href": "/creatures/security-spiders"
     },

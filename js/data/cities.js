@@ -1117,70 +1117,107 @@
       ]
     },
     {
-      "id": "worlds-end",
       "name": "World's End",
       "controlledBy": "Tech Hunters",
-      "summary": "A remote Tech Hunter city near the deepest ruins — the last bastion before the truly dead lands.",
-      "intro": "They named it World's End because, for most travellers, that is exactly what it is.",
-      "sections": [
-        {
-          "h": "Who Controls It",
-          "body": "<p>World's End is a major Tech Hunter city in the remote regions near the deepest Ancient ruins, a hub for the faction's most ambitious explorers.</p>"
-        },
-        {
-          "h": "Shops & Services",
-          "body": "<p>The best Tech Hunter market for Ancient tech, research and exploration gear. Recruitment leans toward hardened, capable fighters.</p>"
-        },
-        {
-          "h": "Defences & Dangers",
-          "body": "<p>Well-defended for its isolation, but ringed by deadly regions. It is a safe island in extremely dangerous country.</p>"
-        },
-        {
-          "h": "Best Reasons To Visit",
-          "body": "<p>Staging deep-ruin and endgame expeditions, selling top-tier salvage, and recruiting for the hardest content.</p>"
-        }
-      ],
-      "tip": "World's End is the best forward base for endgame ruin runs into the deep regions — sell, repair and resupply here.",
+      "id": "worlds-end",
+      "headline": "World's End and the Science HQ benches",
+      "seo": {
+        "title": "World's End and the Science HQ benches | Kenshi Wiki",
+        "description": "Find World’s End in the Arm of Okran in Kenshi. Check why a researcher gains Science without advancing a project and where to look for bolts in town."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "World’s End sits on the western mountain in the Arm of Okran. If you have a Map to World’s End, use it to reveal the town before you start climbing.",
+      "summary": "The Tech Hunters control the town. The Machinists have their university here. The statues at the southern gates can be misleading if you came expecting a Holy Nation settlement.",
       "infobox": [
         [
           "Region",
-          "Remote east"
+          "Arm of Okran"
         ],
         [
-          "Controlled by",
+          "Control",
           "Tech Hunters"
         ],
         [
-          "Guards",
-          "Strong"
+          "Science training",
+          "Science HQ"
         ],
         [
-          "Tolerates",
-          "All races"
-        ],
-        [
-          "Best for",
-          "Endgame staging"
+          "Crossbows and bolts",
+          "Ranger Shop"
         ]
       ],
+      "sections": [
+        {
+          "h": "Why is my research stuck?",
+          "body": "<p>A character working at a bench inside Science HQ can gain Science experience without advancing your research. Check the character’s Science skill and your project progress separately. If you came to train a new researcher, you can stay. If you need to finish a technology, put a researcher to work at your own bench.</p>"
+        },
+        {
+          "h": "A first bench of your own",
+          "body": "<p>A Small Research Bench fits in a small shack and costs three Building Materials. The town lists a Small Shack for sale. If you already own a suitable room and have two Building Materials, you need one more for the bench. Check the project requirements separately.</p>"
+        },
+        {
+          "h": "What to do while the researcher trains",
+          "body": "<p>For local history, speak to Iyo at Science HQ. If the squad needs spare bolts, check the Ranger Shop and match the ammunition to the crossbow before buying. If you came to mend relations with the Shek Kingdom, look for its pacifier in town.</p>"
+        },
+        {
+          "h": "Before you leave",
+          "body": "<p>If a new recruit trained at the university while everyone else shopped, check the research queue once more. You may still need the same technology when you get home.</p>"
+        }
+      ],
+      "fieldNote": "If you need both training and a new technology, check your own bench first. Working on a research project can also train Science.",
       "related": [
         {
+          "href": "/skills/science",
+          "label": "Plan Science training"
+        },
+        {
           "href": "/factions/tech-hunters",
-          "label": "Tech Hunters"
+          "label": "Meet the Tech Hunters"
         },
         {
-          "href": "/regions/ashlands",
-          "label": "The Ashlands"
+          "href": "/weapons/crossbows",
+          "label": "Match a bow to its bolts"
         },
         {
-          "href": "/lore/ancient-empire",
-          "label": "The Ancient Empire"
+          "href": "/factions/shek-kingdom",
+          "label": "Check Shek relations"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/worlds-end",
+          "label": "World’s End",
+          "note": "Town control, gate statues, Science HQ limits, Iyo, the Small Shack and the Shek pacifier."
+        },
+        {
+          "url": "https://kenshi.wiki/arm-of-okran",
+          "label": "Arm of Okran",
+          "note": "Western mountain and university."
+        },
+        {
+          "url": "https://kenshi.wiki/map-to-worlds-end",
+          "label": "Map to World’s End",
+          "note": "The location revealed by the map."
+        },
+        {
+          "url": "https://kenshi.wiki/science",
+          "label": "Science",
+          "note": "Training at a research bench."
+        },
+        {
+          "url": "https://kenshi.wiki/small-research-bench",
+          "label": "Small Research Bench",
+          "note": "Building Materials, space and early technologies."
+        },
+        {
+          "url": "https://kenshi.wiki/ranger-shop",
+          "label": "Ranger Shop",
+          "note": "Town location, crossbows and ammunition."
+        }
+      ],
+      "lastUpdated": "2026-12-27",
+      "buildStatus": "Unmodded Kenshi on PC. The town guide assumes the usual occupants. The bench calculation excludes housing and the cost of the research project."
     }
   ]
 });

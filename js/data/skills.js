@@ -1545,69 +1545,108 @@
       "lastUpdated": "2026-12-21"
     },
     {
-      "id": "robotics",
       "name": "Robotics",
       "category": "Utility",
-      "governs": "Repairing Skeletons and crafting and maintaining robotic limbs.",
-      "intro": "Robotics is medicine for the metal. In a squad with Skeletons, it is not optional — it is the medkit.",
-      "sections": [
-        {
-          "h": "What It Does",
-          "body": "<p>Robotics governs repairing Skeleton characters and working with robotic limbs — both crafting them and fitting them to organic characters who have lost limbs.</p>"
-        },
-        {
-          "h": "Hidden Effects",
-          "body": "<p>Skeletons cannot be healed with normal first aid; they need Skeleton Repair Kits applied through Robotics. A squad with Skeletons must have a robotics specialist.</p>"
-        },
-        {
-          "h": "How XP Works",
-          "body": "<p>Robotics trains by repairing Skeletons and working with robotic components.</p>"
-        },
-        {
-          "h": "Best Training Methods",
-          "body": "<p>Keep a dedicated repair specialist and let them patch up Skeleton squadmates after fights. Robotic-limb crafting also builds the skill.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Running Skeletons without a Robotics character or Repair Kits. A damaged Skeleton with no repair option is dead weight.</p>"
-        }
-      ],
+      "governs": "Repairing Skeletons and robotic limbs with a repair kit.",
+      "id": "robotics",
+      "headline": "Robotics and the choice between a repair kit and a bed",
+      "seo": {
+        "title": "Robotics and the choice between a repair kit and a bed | Kenshi Wiki",
+        "description": "Check why a robotic limb still has reduced maximum health after repairs in Kenshi. Learn when to use a Skeleton Repair Kit and how to supply a repair bed."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If a robotic leg still has a lower maximum health after you use a Skeleton Repair Kit, check for wear. You need a powered Skeleton Repair Bed to restore that missing capacity.",
+      "summary": "Robotics is the skill used to repair Skeletons and robotic limbs. A human with a replacement leg can need two different kinds of treatment after one fight.",
       "infobox": [
         [
-          "Type",
-          "Utility"
+          "Cut on a robotic part",
+          "Skeleton Repair Kit"
         ],
         [
-          "Trains via",
-          "Repairing Skeletons"
+          "Wear on a robotic part",
+          "Skeleton Repair Bed"
         ],
         [
-          "Needs",
-          "Skeleton Repair Kits"
-        ],
-        [
-          "Essential for",
-          "Skeleton squads"
+          "Cut on an organic part",
+          "First aid kit"
         ]
       ],
+      "sections": [
+        {
+          "h": "Check the damaged part",
+          "body": "<p>Suppose a human recruit has a cut on their natural arm and another on a replacement leg. Treat the arm with a first aid kit. Use a Skeleton Repair Kit on the leg. Pack both before leaving town, even if every member of the squad is human.</p>"
+        },
+        {
+          "h": "When a second kit will not help",
+          "body": "<p>Compare current health with the maximum for that limb. Wear lowers the maximum. If current health has caught up with that reduced limit, save the spare kit and look for a Skeleton Repair Bed. A character with a robotic limb can use one too.</p>"
+        },
+        {
+          "h": "If the bed refuses to work",
+          "body": "<p>Check the power supply before changing characters. A Skeleton Repair Bed draws 10 power. In the Deadlands, Black Desert City has repair beds in the Skeleton Bar. Try there if the bed you found in a ruin has no power.</p>"
+        },
+        {
+          "h": "Can you build one at home?",
+          "body": "<p>With the research complete, one bed takes two Copper, five Electrical Components and four Iron Plates. A full haul from one Security Spider supplies four components and six plates. Bring two Copper and one more set of Electrical Components from storage. You will have two plates left over.</p>"
+        },
+        {
+          "h": "How to train a second repairer",
+          "body": "<p>Repairing a damaged Skeleton earns Robotics experience. After the next fight, let the backup repairer handle a squadmate’s cuts while the usual specialist is available to help.</p>"
+        }
+      ],
+      "fieldNote": "Decide which job you have before buying supplies. A spare kit can treat another cut on the road. A worn limb calls for a stop at a repair bed.",
       "related": [
         {
+          "href": "/creatures/security-spiders",
+          "label": "Count salvage from one spider"
+        },
+        {
           "href": "/races/skeletons",
-          "label": "Skeletons (Race)"
+          "label": "Plan for a Skeleton recruit"
         },
         {
           "href": "/armor/robotic-limbs",
-          "label": "Robotic Limbs"
+          "label": "Compare replacement limbs"
         },
         {
-          "href": "/guides/skeleton-squad",
-          "label": "Skeleton Squad Guide"
+          "href": "/regions/deadlands",
+          "label": "Plan a trip to Black Desert City"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/robotics",
+          "label": "Robotics",
+          "note": "Skill used for repairs and the distinction from Field Medic."
+        },
+        {
+          "url": "https://kenshi.wiki/skeleton",
+          "label": "Skeleton",
+          "note": "Robotics experience from repairing Skeletons."
+        },
+        {
+          "url": "https://kenshi.wiki/skeleton-repair-kit",
+          "label": "Skeleton Repair Kit",
+          "note": "Field treatment for cuts on robotic parts."
+        },
+        {
+          "url": "https://kenshi.wiki/robot-limbs",
+          "label": "Robot Limbs",
+          "note": "Wear and maximum health on replacement limbs."
+        },
+        {
+          "url": "https://kenshi.wiki/skeleton-repair-bed",
+          "label": "Skeleton Repair Bed",
+          "note": "Wear repair, power demand, Black Desert City location and construction materials."
+        },
+        {
+          "url": "https://kenshi.wiki/security-spider",
+          "label": "Security Spider",
+          "note": "Electrical Components and Iron Plates from one intact inventory."
+        }
+      ],
+      "lastUpdated": "2026-12-27",
+      "buildStatus": "Unmodded Kenshi on PC. The shopping list covers one repair bed in an existing powered building after research."
     }
   ]
 });

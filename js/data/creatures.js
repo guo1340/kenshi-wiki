@@ -571,65 +571,96 @@
       "buildStatus": "Unmodded Kenshi on PC. The danger label assumes a fight over a field."
     },
     {
-      "id": "security-spiders",
       "name": "Security Spiders",
-      "danger": "High",
-      "summary": "Ancient robotic guardians that still patrol ruins, executing security protocols for an empire long gone.",
-      "intro": "The Security Spiders never got the order to stand down. They are still defending doors no one has knocked on for centuries.",
-      "sections": [
-        {
-          "h": "Danger Level",
-          "body": "<p>Security Spiders are dangerous robotic creatures guarding Ancient ruins. As mechanical foes they can be a hard fight for squads expecting ordinary wildlife.</p>"
-        },
-        {
-          "h": "Behaviour",
-          "body": "<p>They patrol and defend ruin sites, attacking intruders as part of long-defunct Ancient security systems.</p>"
-        },
-        {
-          "h": "Loot",
-          "body": "<p>Security Spiders drop robotics components and Ancient salvage, valuable to Tech Hunters and for research.</p>"
-        },
-        {
-          "h": "Weaknesses & Counters",
-          "body": "<p>As mechanical enemies they resist some damage types and favour blunt counters, similar to Skeletons. Bring blunt or heavy weapons to ruin runs where they patrol.</p>"
-        }
-      ],
+      "id": "security-spiders",
+      "headline": "Security Spiders and what to take from a ruin",
+      "seo": {
+        "title": "Security Spiders and what to take from a ruin | Kenshi Wiki",
+        "description": "Check Security Spider loot in Kenshi, plan a rescue in an Ancient Lab and work out which parts to bring back for a Robotics Bench."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If you need Robotics Components, take the Skeleton Muscle from a Security Spider first. Add one set of Electrical Components and one Iron Plate if your workshop has no spare Motor.",
+      "summary": "A Security Spider carries the materials to make one unit of Robotics Components. You still have to assemble it at a Robotics Bench.",
       "infobox": [
         [
-          "Danger",
-          "High"
+          "Look in",
+          "Ancient Labs and Lost Armouries"
         ],
         [
-          "Type",
-          "Ancient robot"
+          "Electrical Components",
+          "4"
         ],
         [
-          "Found in",
-          "Ruins"
+          "Iron Plates",
+          "6"
         ],
         [
-          "Drops",
-          "Robotics salvage"
+          "Skeleton Muscle",
+          "1"
         ]
       ],
-      "related": [
+      "sections": [
         {
-          "href": "/lore/ancient-empire",
-          "label": "The Ancient Empire"
+          "h": "Before you send in a rescuer",
+          "body": "<p>Look past the first spider. Security Spiders often guard small rooms in groups, and a single attack can hit two people standing close together. Keep a second squad member outside the room until you can see a way in and out.</p>"
         },
         {
+          "h": "If your scout goes down",
+          "body": "<p>The spiders will not eat a fallen character, but they often stay nearby. Check the doorway again before you try to get the scout back on their feet. If several spiders are still in the room, try drawing them away with another character before moving the scout.</p>"
+        },
+        {
+          "h": "Check the loot window",
+          "body": "<p>A Security Spider carries four Electrical Components, six Iron Plates and one Skeleton Muscle. Removing a death item kills a spider that is still alive. Check the name of the robot before counting on this haul. An Iron Spider is a different creature.</p>"
+        },
+        {
+          "h": "Turn one haul into a component",
+          "body": "<p>At a working Robotics Bench, use one set of Electrical Components and one Iron Plate to make a Motor. Combine that Motor with the Skeleton Muscle. You now have one unit of Robotics Components, three Electrical Components and five Iron Plates.</p>"
+        },
+        {
+          "h": "Should you make another Motor?",
+          "body": "<p>You have the materials for three more Motors, but no more muscles from this spider. Check storage for another Skeleton Muscle before you spend the remaining plates.</p>"
+        }
+      ],
+      "fieldNote": "If storage already holds a Motor, you can finish the component with just the muscle from the spider.",
+      "related": [
+        {
           "href": "/skills/robotics",
-          "label": "Robotics"
+          "label": "Check which repairs need a kit"
         },
         {
           "href": "/guides/robotics-economy",
-          "label": "Robotics Economy"
+          "label": "Budget for repair kits"
+        },
+        {
+          "href": "/guides/squad-formation",
+          "label": "Position a doorway guard"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/security-spider",
+          "label": "Security Spider",
+          "note": "Locations, group attacks, behaviour around fallen characters and exact death items."
+        },
+        {
+          "url": "https://kenshi.wiki/motor",
+          "label": "Motor",
+          "note": "One Electrical Components item and one Iron Plate at the Robotics Bench."
+        },
+        {
+          "url": "https://kenshi.wiki/robotics-components",
+          "label": "Robotics Components",
+          "note": "One Motor and one Skeleton Muscle per unit."
+        },
+        {
+          "url": "https://kenshi.wiki/skeleton-muscle",
+          "label": "Skeleton Muscle",
+          "note": "Salvage from robotic animals and workshop uses."
+        }
+      ],
+      "lastUpdated": "2026-12-27",
+      "buildStatus": "Unmodded Kenshi on PC. The workshop example assumes a complete loot inventory, an existing bench and access to both recipes."
     },
     {
       "id": "fogmen",
