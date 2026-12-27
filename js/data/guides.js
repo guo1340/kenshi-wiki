@@ -1296,48 +1296,95 @@
       ]
     },
     {
-      "id": "robotics-economy",
-      "category": "economy",
-      "difficulty": "Advanced",
       "title": "Robotics Economy",
-      "tagline": "The dead lands are full of money. It is just guarded by the things that killed everyone else.",
-      "summary": "Salvage robotics components from Skeletons and ruins, then sell or craft them into high-value goods for serious income.",
+      "difficulty": "Advanced",
+      "category": "economy",
+      "id": "robotics-economy",
+      "headline": "Robotics Economy",
+      "seo": {
+        "title": "Robotics Economy | Kenshi Wiki",
+        "description": "Work out when to sell loose robot parts in Kenshi, when to assemble Robotics Components and how much steel to reserve for two Skeleton Repair Kits."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "Research Robotics and build a Robotics Bench to make these parts. If you already have a bench, start by checking which parts are sitting in storage.",
       "sections": [
         {
-          "h": "The Source",
-          "body": "<p>Skeleton enemies and Ancient ruins drop robotics components, Skeleton Repair Kits and Ancient salvage. The Deadlands and ruin regions are rich in it.</p>"
+          "h": "If you have a Motor and a Skeleton Muscle",
+          "body": "<p>One of each makes one unit of Robotics Components. Before assembling them for sale, write down what the local trader would pay for each loose part. Add the two offers. That is how much the finished component needs to fetch just to break even on materials.</p>"
         },
         {
-          "h": "Selling Salvage",
-          "body": "<p>Tech Hunters pay well for robotics components and Ancient tech. Towns like Black Scratch and World's End are natural markets.</p>"
+          "h": "If you have a Press instead of the muscle",
+          "body": "<p>Making one Skeleton Muscle uses one Press and two Steel Bars. Replace the muscle price in your sum with the offer for the Press and both bars. Count the Motor once. Counting the muscle as well would charge the same production step twice.</p>"
         },
         {
-          "h": "Crafting With It",
-          "body": "<p>With Robotics skill you can craft robotic limbs and components, turning raw salvage into high-value finished goods for an even better margin.</p>"
+          "h": "How to check a local offer",
+          "body": "<p>Trade prices can vary by town. Compare what a trader will pay for the finished component with the total you could get for the parts you would actually consume. If you have to buy a missing input, use its purchase price instead. An equal total leaves nothing for the time spent at the bench.</p>"
         },
         {
-          "h": "The Catch",
-          "body": "<p>The robotics economy means fighting Skeletons and braving deadly regions. It is a strong mid-to-late game income, not an early one.</p>"
+          "h": "When the squad needs repair kits",
+          "body": "<p>A Skeleton Repair Kit treats cutting damage on robotic parts. Each kit takes one Steel Bar and half a unit of Robotics Components. A pair uses two bars and one whole component. Suppose you bring a Press, a Motor and three Steel Bars to the bench. After making the muscle you have one bar left. You need two bars to finish the pair, so find one more before you leave town.</p>"
+        },
+        {
+          "h": "What to take home from a ruin",
+          "body": "<p>You can find both Presses and Skeleton Muscles in Ancient Labs. If your pack is short on space and the next job is two repair kits, take the muscle first. With a Motor waiting at home you can skip the Press and save two bars.</p>"
         }
       ],
+      "fieldNote": "Write down the offers for your loose parts while you still have them. Once you turn a Press into a muscle, it is easy to miss how much the Press could have earned.",
       "related": [
         {
           "href": "/skills/robotics",
-          "label": "Robotics"
+          "label": "Check what Robotics repairs"
         },
         {
-          "href": "/factions/skeleton-bandits",
-          "label": "Skeleton Bandits"
+          "href": "/guides/trading-routes",
+          "label": "Compare towns before a sale"
         },
         {
-          "href": "/regions/deadlands",
-          "label": "The Deadlands"
+          "href": "/base-building/automated-production",
+          "label": "Plan workshop supply jobs"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/robotics-bench",
+          "label": "Robotics Bench",
+          "note": "Research requirement and available products."
+        },
+        {
+          "url": "https://kenshi.wiki/robotics-components",
+          "label": "Robotics Components",
+          "note": "Inputs and repair kit use."
+        },
+        {
+          "url": "https://kenshi.wiki/motor",
+          "label": "Motor",
+          "note": "Production at the Robotics Bench."
+        },
+        {
+          "url": "https://kenshi.wiki/skeleton-muscle",
+          "label": "Skeleton Muscle",
+          "note": "Press and Steel Bar recipe and Ancient Lab salvage."
+        },
+        {
+          "url": "https://kenshi.wiki/press",
+          "label": "Press",
+          "note": "Ancient Lab salvage."
+        },
+        {
+          "url": "https://kenshi.wiki/trade-goods",
+          "label": "Trade Goods",
+          "note": "Local price variation."
+        },
+        {
+          "url": "https://kenshi.wiki/skeleton-repair-kit",
+          "label": "Skeleton Repair Kit",
+          "note": "Cutting damage on robotic parts and materials per kit."
+        }
+      ],
+      "lastUpdated": "2026-12-27",
+      "buildStatus": "Unmodded Kenshi on PC. The comparison uses local offers for unstolen goods and assumes an existing bench. It excludes time, travel and setup costs.",
+      "tagline": "Before selling parts, decide how many Skeleton Repair Kits the squad needs. A Motor and a Skeleton Muscle put you two Steel Bars away from a pair of kits. If you have a Press instead of the muscle, you need four bars."
     },
     {
       "id": "best-money-making-methods",
@@ -1566,48 +1613,85 @@
       "tagline": "Before you take the first shot, pick a second position off to one side. When your melee fighters close in, you want a clear route to that spot and a fresh angle on the target."
     },
     {
-      "id": "crossbow-guide",
-      "category": "combat",
-      "difficulty": "Intermediate",
       "title": "Crossbow Guide",
-      "tagline": "The crossbow is the only weapon that can win a fight and lose you a squadmate in the same volley.",
-      "summary": "Choose the right crossbow tier, train Crossbows and Precision Shooting, keep bolts stocked, and manage firing lines.",
+      "difficulty": "Intermediate",
+      "category": "combat",
+      "id": "crossbow-guide",
+      "headline": "Crossbow Guide",
+      "seo": {
+        "title": "Crossbow Guide | Kenshi Wiki",
+        "description": "Choose between a Ranger and an Oldworld Bow MkI in Kenshi. Compare Standard grade range and weight, then check what to change when a shooter misses."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "Imagine a scout watching a road from a ridge. The scout expects targets about 75 metres away and can carry either bow. Here is how I would choose before leaving town.",
       "sections": [
         {
-          "h": "Crossbow Tiers",
-          "body": "<p>Crossbows range from light models with fast reloads to heavy ones with huge damage and slow reloads. Match the tier to the shooter and the role.</p>"
+          "h": "Check the grade on both weapons",
+          "body": "<p>At Standard grade, the Ranger lists 68 metres of range and weighs 3.5 kg. The Standard Oldworld Bow MkI lists 92 metres and weighs 6.5 kg. The switch buys 24 metres of listed range for 3 kg of extra weapon weight.</p>"
         },
         {
-          "h": "Skills That Matter",
-          "body": "<p>The Crossbows skill governs damage and effectiveness; Precision Shooting reduces the chance of hitting allies. Both climb with practice and matter a great deal.</p>"
+          "h": "Will the scout have to move?",
+          "body": "<p>At 75 metres, the road is seven metres beyond the Ranger’s listed range. The MkI has 17 metres to spare. I would take the MkI if I wanted to keep that ridge position. If I could watch the same road from 60 metres, both would cover the distance and I would take the lighter Ranger.</p>"
         },
         {
-          "h": "Bolts & Supply",
-          "body": "<p>Crossbows consume bolts, which vary in quality. Keep shooters supplied — an unsupplied crossbow rank is just expensive dead weight.</p>"
+          "h": "What changes when you buy a better bow?",
+          "body": "<p>Check the grade before you pay. Even within one model, quality changes damage, spread, reload time and range. A Shoddy Ranger lists 64 metres, so a scout replacing a Standard Ranger with that one gives up four metres of reach despite using the same ammunition.</p>"
         },
         {
-          "h": "Managing Friendly Fire",
-          "body": "<p>Early, low-skill shooters hit allies often. Position them with clear lanes, keep melee out of the line, and let skill reduce the risk over time.</p>"
+          "h": "If shots keep missing",
+          "body": "<p>Range alone cannot promise a hit. The Crossbows skill helps accuracy and reloading. Perception also affects accuracy, and Dexterity helps with reloading. A small target like a spider is harder to hit than a large animal. Check the target and the shooter before spending more money on the weapon.</p>"
+        },
+        {
+          "h": "If bolts are hitting friends",
+          "body": "<p>Check Precision Shooting on the character holding the bow. It helps the shooter avoid hitting allies. If the target is tangled up with your squad, switch off Ranged for that character until you have a clearer shot.</p>"
         }
       ],
+      "fieldNote": "Before selling your old bow, compare the grades and the weight of each weapon. Keeping your stock of Regulars makes this particular swap easier.",
       "related": [
         {
           "href": "/weapons/crossbows",
-          "label": "Crossbows"
+          "label": "Match any model to its bolts"
         },
         {
           "href": "/guides/ranged-combat",
-          "label": "Ranged Combat Guide"
+          "label": "Move a shooter out of a blocked lane"
         },
         {
-          "href": "/base-building/raid-defense",
-          "label": "Raid Defense"
+          "href": "/guides/squad-formation",
+          "label": "Place a guard and a shooter"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/ranger",
+          "label": "Ranger",
+          "note": "Weight, Regulars and listed range for Shoddy and Standard grades."
+        },
+        {
+          "url": "https://kenshi.wiki/oldworld-bow-mki",
+          "label": "Oldworld Bow MkI",
+          "note": "Standard range, weight and compatible ammunition."
+        },
+        {
+          "url": "https://kenshi.wiki/crossbows",
+          "label": "Crossbows",
+          "note": "Weapon quality, target size, Crossbows, Perception and Dexterity."
+        },
+        {
+          "url": "https://kenshi.wiki/precision-shooting",
+          "label": "Precision Shooting",
+          "note": "Avoiding friendly fire."
+        },
+        {
+          "url": "https://kenshi.wiki/getting-started",
+          "label": "Combat Mode",
+          "note": "Individual Ranged setting."
+        }
+      ],
+      "lastUpdated": "2026-12-27",
+      "buildStatus": "Unmodded Kenshi on PC. The ridge distances are examples. The comparison uses listed weapon ranges on an open line of sight and counts only weapon weight.",
+      "tagline": "If you already carry Regulars, keep the Ranger for a light load or take the Oldworld Bow MkI for a longer shot. Both use the bolts you have."
     },
     {
       "id": "martial-arts-guide",

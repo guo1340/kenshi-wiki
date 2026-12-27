@@ -530,75 +530,110 @@
       "buildStatus": "Unmodded Kenshi on PC. The 100-point example isolates target modifiers and excludes armour."
     },
     {
-      "id": "crossbows",
       "name": "Crossbows",
       "kind": "Class",
       "cat": "Crossbow",
       "weaponType": "Ranged",
       "bestFor": "Match the bow to its ammunition",
-      "intro": "A crossbow line softens the enemy before they ever reach your wall. It also shoots your own people in the back if you let it.",
-      "sections": [
-        {
-          "h": "Class Overview",
-          "body": "<p>Crossbows are Kenshi's ranged weapons, letting characters deal damage before melee begins. A crossbow rank is invaluable on base walls and in set-piece defences.</p>"
-        },
-        {
-          "h": "Damage & Friendly Fire",
-          "body": "<p>Crossbows hit hard but suffer friendly fire — bolts that miss can strike your own squad. Positioning and the Crossbows skill both reduce this risk.</p>"
-        },
-        {
-          "h": "Speed, Weight & Indoors",
-          "body": "<p>Crossbows are slow to reload and best used from a fixed position. They want range and clear lines of fire, not melee scrums.</p>"
-        },
-        {
-          "h": "Best & Worst Situations",
-          "body": "<p>Best on walls, in raid defence, and softening approaching enemies. Worst in a chaotic melee where friendly fire turns them on your own front line.</p>"
-        },
-        {
-          "h": "Quality & Bolts",
-          "body": "<p>Crossbows come in tiers from light to heavy, trading reload speed for damage. Bolt quality matters too — keep your shooters supplied.</p>"
-        }
-      ],
+      "id": "crossbows",
+      "headline": "Crossbows and bolt types",
+      "seo": {
+        "title": "Crossbows and bolt types | Kenshi Wiki",
+        "description": "Match all seven Kenshi crossbows to their ammunition. Check shots per full pack, inventory dimensions and which bows can share spare bolts."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Have a pack of Regulars? Give it to a Ranger or either Oldworld Bow. A Spring Bat needs Heavies even if the shooter has a bag full of Regulars.",
+      "summary": "Read the ammunition name on the bow before splitting supplies. The numbers below are shots in a full pack. A partly used pack has fewer left.",
       "infobox": [
         [
-          "Type",
-          "Ranged"
+          "Toothpicks",
+          "40 shots"
         ],
         [
-          "Damage",
-          "High"
+          "Regulars",
+          "30 shots"
         ],
         [
-          "Risk",
-          "Friendly fire"
+          "Heavies",
+          "20 shots"
         ],
         [
-          "Reload",
-          "Slow"
-        ],
-        [
-          "Best for",
-          "Wall defence"
+          "Longs",
+          "10 shots"
         ]
       ],
+      "sections": [
+        {
+          "h": "Junkbow and Tooth Pick",
+          "body": "<p>Both use Toothpicks. A full 1 × 3 pack gives 40 shots. You can hand a spare pack from the Junkbow user to the Tooth Pick user without changing weapons.</p>"
+        },
+        {
+          "h": "Ranger and Oldworld Bow MkI or MkII",
+          "body": "<p>All three use Regulars. A full 1 × 4 pack gives 30 shots. If your squad uses only these three models, one kind of spare ammunition covers everyone.</p>"
+        },
+        {
+          "h": "Spring Bat and Eagle’s Cross",
+          "body": "<p>The Spring Bat uses Heavies, with 20 shots in a 2 × 3 pack. The Eagle’s Cross uses Longs, with ten shots in a 1 × 5 pack. Keep separate spares for these two shooters.</p>"
+        },
+        {
+          "h": "Will the last pack fit?",
+          "body": "<p>Suppose the only gap in your inventory is a three-by-three square. A pack of Heavies fits and leaves three cells free. A pack of Longs needs only five cells, but it needs all five in a straight line. Even with nine cells free in that square, you will have to rearrange the bag to carry Longs.</p>"
+        },
+        {
+          "h": "The bolts fit but the shooter waits",
+          "body": "<p>Check the ammunition in that character’s inventory and make sure the bow is equipped. Then check Ranged on that shooter. If you switched it off during a fight, handing over another pack will not get them firing again.</p>"
+        }
+      ],
+      "fieldNote": "When a squad changes bows, sort its spare packs by type before you leave the shop. The archer who most needs a refill may be unable to use the only spare.",
       "related": [
         {
           "href": "/guides/crossbow-guide",
-          "label": "Crossbow Guide"
+          "label": "Compare the Ranger and Oldworld Bow MkI"
+        },
+        {
+          "href": "/weapons/eagles-cross",
+          "label": "Check the Eagle’s Cross"
         },
         {
           "href": "/guides/ranged-combat",
-          "label": "Ranged Combat Guide"
-        },
-        {
-          "href": "/base-building/turret-meta",
-          "label": "Turret Meta"
+          "label": "Plan ammunition for a patrol"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/crossbows",
+          "label": "Crossbows",
+          "note": "All seven models, ammunition and firing requirements."
+        },
+        {
+          "url": "https://kenshi.wiki/bolts-toothpicks",
+          "label": "Toothpicks",
+          "note": "Compatible bows, shots and pack dimensions."
+        },
+        {
+          "url": "https://kenshi.wiki/bolts-regulars",
+          "label": "Regulars",
+          "note": "Compatible bows, shots and pack dimensions."
+        },
+        {
+          "url": "https://kenshi.wiki/bolts-heavies",
+          "label": "Heavies",
+          "note": "Spring Bat ammunition, shots and pack dimensions."
+        },
+        {
+          "url": "https://kenshi.wiki/bolts-longs",
+          "label": "Longs",
+          "note": "Eagle’s Cross ammunition, shots and pack dimensions."
+        },
+        {
+          "url": "https://kenshi.wiki/getting-started",
+          "label": "Combat Mode",
+          "note": "Ranged control for individual characters."
+        }
+      ],
+      "lastUpdated": "2026-12-27",
+      "buildStatus": "Unmodded Kenshi on PC. The packing example assumes an empty space in the ordinary inventory with no existing stack to add to."
     },
     {
       "name": "Sidearms",

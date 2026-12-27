@@ -710,7 +710,7 @@
       "href": "/weapons/hackers"
     },
     {
-      "title": "Crossbows",
+      "title": "Crossbows and bolt types",
       "sub": "Weapon",
       "href": "/weapons/crossbows"
     },
