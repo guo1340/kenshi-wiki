@@ -137,75 +137,102 @@
   },
   "factions": [
     {
-      "id": "holy-nation",
       "name": "The Holy Nation",
       "disposition": "Conditional",
-      "summary": "A vast theocracy that worships Okran and the sun. Safe if you are a Greenlander male — lethal to almost everyone else.",
-      "intro": "The Holy Nation does not hate you personally. It hates what you are, and in the wasteland that is the same thing.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>The Holy Nation is the largest single power on the continent, a sun-worshipping theocracy ruled from Okran's Pride. Its faith is built on purity: Okran the sun god is good, Narko the moon is evil, and anything the priesthood decides is \"unclean\" is treated as an enemy of the light.</p><p>This makes the Holy Nation the most context-dependent faction in the game. To one character it is a sprawling safe zone of green farmland and patrolling Paladins. To another it is a death sentence enforced at every gate.</p>"
-        },
-        {
-          "h": "Gameplay Impact",
-          "body": "<p>Holy Nation territory is some of the safest early-game land on the map — if they tolerate you. Towns are well-guarded, food is cheap, and bandits are thin. Greenlander characters can train, trade and recruit here in relative peace.</p><p>Shek, Hivers, Skeletons and women of any race are treated with suspicion or outright hostility. Hivers and Skeletons are attacked on sight in core towns. Women cannot own property and are barred from many roles.</p>"
-        },
-        {
-          "h": "Joining & Reputation",
-          "body": "<p>You gain Holy Nation reputation by killing their enemies — Shek, the Anti-Slavers' rivals, Skin Bandits — and by completing their shrine objectives. You lose it fast by being seen with \"unclean\" squadmates, freeing slaves they own, or defending Hivers.</p><p>High reputation unlocks recruitment of Holy Nation soldiers and safer passage. It will, however, quietly poison your standing with the Shek Kingdom and the Flotsam Ninjas.</p>"
-        },
-        {
-          "h": "Military Strength",
-          "body": "<p>Holy Nation forces favour heavy armour, Holy Sabres and the iconic Paladin's Cross. Individually their soldiers are mid-tier, but they travel in large, well-equipped patrols and their Paladins and High Paladins are genuinely dangerous.</p><p>Their weakness is numbers spread thin and a reliance on morale — break a patrol and the rest often rout.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Best for: a safe Greenlander start, cheap early training, and farming reputation by clearing their enemies. Their cities (Bad Teeth, Stack, Blister Hill) make excellent low-risk early bases for the right character.</p>"
-        }
-      ],
-      "warn": "New players pick a Hiver or Shek \"because they look cool\", walk into Holy Nation land, and get beaten down at the first gate. Check your race against the region before you travel.",
+      "id": "holy-nation",
+      "headline": "The Holy Nation",
+      "seo": {
+        "title": "The Holy Nation | Kenshi Wiki",
+        "description": "Check a mixed squad before visiting Blister Hill in Kenshi. Learn how robotic limbs affect travel and who can answer the priest on Prayer Day."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "For a first trip to Blister Hill, send a human without robotic limbs. Check your faction standing before leaving and arrange a meeting point outside Holy Nation territory for companions who stay behind.",
+      "summary": "The Phoenix rules the Holy Nation from Blister Hill in northern Okran’s Pride. Its followers worship Okran. A guard encounter on the road and a priest visiting your outpost call for different preparations.",
       "infobox": [
         [
-          "Type",
-          "Theocracy"
-        ],
-        [
           "Capital",
-          "Okran's Pride"
+          "Blister Hill"
         ],
         [
-          "Hostile to",
-          "Shek, Hivers, Skeletons"
+          "Ruler",
+          "Holy Lord Phoenix"
         ],
         [
-          "Safe for",
-          "Greenlander males"
+          "Outpost visit",
+          "Prayer Day"
         ],
         [
-          "Threat tier",
-          "High (as enemy)"
+          "Book",
+          "The Holy Flame"
         ]
       ],
+      "sections": [
+        {
+          "h": "Check people and equipment separately",
+          "body": "<p>The Holy Nation expects Shek and Hivers in its territory to have a human escort. A human companion can help with that demand. Robotic limbs create a separate danger. At neutral standing a person wearing one can be treated as a Skeleton and attacked.</p>"
+        },
+        {
+          "h": "A three-person supply run",
+          "body": "<p>Suppose your group includes a human with a replacement arm, a Shek and a human without prosthetics. If the only job is buying supplies, send the last person alone. If the Shek needs to travel too, keep the unmodified human with them. That escort does nothing to resolve the replacement arm on the first traveller.</p>"
+        },
+        {
+          "h": "When the priest arrives",
+          "body": "<p>At an eligible outpost, check the Events panel for Prayer Day. The event calls for a human speaker, a male in the squad and a copy of The Holy Flame. A human man carrying the book can cover all three requirements. If he usually runs supplies, leave him at the base for the visit.</p>"
+        },
+        {
+          "h": "If your copy of the book is missing",
+          "body": "<p>The priest can supply a free copy the first time you lack one. That allowance applies once per game. Changing speakers does not renew it. Keep the book with the person who handles the next visit. Ignoring the priest or failing the encounter can bring a Holy Nation assault.</p>"
+        }
+      ],
+      "fieldNote": "Before sending a caravan away, check who will be at home to answer the priest and who is carrying The Holy Flame.",
       "related": [
         {
-          "href": "/factions/shek-kingdom",
-          "label": "Shek Kingdom"
+          "href": "/cities/blister-hill",
+          "label": "Visit Blister Hill"
         },
         {
           "href": "/regions/holy-nation-territory",
-          "label": "Holy Nation Territory"
+          "label": "Check the travel route"
         },
         {
-          "href": "/lore/holy-nation-lore",
-          "label": "Holy Nation Lore"
+          "href": "/armor/robotic-limbs",
+          "label": "Check replacement limbs"
+        },
+        {
+          "href": "/factions/flotsam-ninjas",
+          "label": "Compare Moll’s alliance choices"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamStore",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/the-holy-nation",
+          "label": "The Holy Nation",
+          "note": "Phoenix, Okranite beliefs, human escorts and attitudes to robotics."
+        },
+        {
+          "url": "https://kenshi.wiki/blister-hill",
+          "label": "Blister Hill",
+          "note": "Capital, region and ruler in the starting world."
+        },
+        {
+          "url": "https://kenshi.wiki/robot-limbs",
+          "label": "Robot Limbs",
+          "note": "Danger of wearing a robotic limb around the Holy Nation at neutral relations."
+        },
+        {
+          "url": "https://kenshi.wiki/prayer-day",
+          "label": "Prayer Day",
+          "note": "Eligible outposts, human speaker, squad condition, one free copy per game and failed visits."
+        },
+        {
+          "url": "https://kenshi.wiki/the-holy-flame",
+          "label": "The Holy Flame",
+          "note": "Book used in Prayer Day dialogue."
+        }
+      ],
+      "lastUpdated": "2026-12-28",
+      "buildStatus": "Unmodded Kenshi on PC. Assumes neutral relations and the original rulers. Patrol encounters can vary. An escort offers no guarantee of passage."
     },
     {
       "id": "united-cities",
@@ -294,73 +321,86 @@
     {
       "id": "shek-kingdom",
       "name": "The Shek Kingdom",
-      "disposition": "Friendly",
-      "summary": "A warrior culture of horned humanoids who respect strength and nothing else. One of the best early-game neighbours.",
-      "intro": "The Shek do not care what you look like. They care whether you can fight, and whether you ran.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>The Shek Kingdom is a martial society of the Shek race, ruled from Admag by the Queen, Esata the Stone Golem. Their entire culture is organised around honourable combat — a Shek's worth is measured in scars earned and enemies faced.</p><p>This makes them refreshingly simple to deal with. They are not racist, not slavers, and not interested in your faith.</p>"
-        },
-        {
-          "h": "Gameplay Impact",
-          "body": "<p>Shek towns are some of the friendliest early-game hubs for almost any character. Squin in particular is a beloved beginner base — close to the Hub, defended by tough Shek guards, and tolerant of all races.</p><p>The downside is that Shek territory borders dangerous neighbours, and the Shek are perpetually at war with the Holy Nation. Living among them slowly colours your reputation.</p>"
-        },
-        {
-          "h": "Joining & Reputation",
-          "body": "<p>The Shek warm to you when you fight their enemies and survive. They lose respect when you flee battles near them. Reputation is gained through Holy Nation kills and bounties.</p><p>Allied status grants recruitable Shek warriors — among the strongest melee bodies you can hire early.</p>"
-        },
-        {
-          "h": "Military Strength",
-          "body": "<p>Shek are physically powerful, with high strength and toughness, and their warriors favour heavy weapons and brutal cleaving sabres. A Shek patrol can shred bandit groups that would overwhelm a human squad.</p><p>Their flaw is doctrine: pride makes them attack rather than retreat, and they take heavy casualties against disciplined, ranged-supported foes.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Best for: a safe all-race start (Squin), recruiting tough melee fighters, and easy access to the Hub and copper trade. An ideal first foothold for new players.</p>"
-        }
-      ],
-      "tip": "Squin is the single most recommended beginner base in the game. If you are lost, go there.",
+      "disposition": "Conditional",
+      "headline": "The Shek Kingdom",
+      "seo": {
+        "title": "The Shek Kingdom | Kenshi Wiki",
+        "description": "Find Bayan when the Shek headquarters moves, check rival alliances and distinguish a friendly greeting from a change in faction relations."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Before you carry the Bugmaster across the desert, send a scout to find Bayan and check which factions already count you as an ally.",
+      "summary": "Esata the Stone Golem rules the Shek Kingdom. Her adviser Bayan normally lives at the Faction HQ in Admag, the capital in the Stenn Desert.",
       "infobox": [
         [
-          "Type",
-          "Warrior kingdom"
-        ],
-        [
-          "Capital",
-          "Admag"
-        ],
-        [
-          "Ruler",
+          "Leader",
           "Esata the Stone Golem"
         ],
         [
-          "Tolerates",
-          "All races"
+          "Alliance contact",
+          "Bayan"
         ],
         [
-          "Threat tier",
-          "Low (as ally)"
+          "Usual headquarters",
+          "Admag"
+        ],
+        [
+          "Alliance threshold",
+          "50 relations"
         ]
       ],
-      "related": [
+      "sections": [
         {
-          "href": "/races/shek",
-          "label": "Shek (Race)"
+          "h": "Why is the headquarters empty?",
+          "body": "<p>Look at who controls Stack and Bad Teeth. If the Shek have taken either town, their headquarters can move there. Check the occupied towns before assuming Bayan is gone. Finding the building first saves a second trip with a captive.</p>"
         },
         {
-          "href": "/cities/squin",
-          "label": "Squin"
+          "h": "Which allies can block the deal?",
+          "body": "<p>Check your standing with the Holy Nation, United Cities, Traders Guild and Slave Traders. An alliance with any of the four can block the Shek agreement. A squad on good terms with the United Cities should check that relationship even if it has never helped a Holy Nation patrol.</p>"
+        },
+        {
+          "h": "Bayan called me an ally. Did anything change?",
+          "body": "<p>Being an enemy of the Holy Nation can earn friendly words from Bayan without changing your standing. Read the Shek Kingdom entry after the conversation. For example, a score of 45 leaves a gap of five points to the alliance threshold. A greeting that leaves you at 45 still leaves that same gap.</p>"
+        },
+        {
+          "h": "Which handover should I plan?",
+          "body": "<p>If your existing ties allow the alliance, the Bugmaster or Holy Lord Phoenix gives you a route through a bounty handover. Talk to Bayan about the captive. If you already killed the target, ask him about the alliance directly. Check your standing again before planning the next fight around Shek support.</p>"
+        }
+      ],
+      "fieldNote": "Record the Shek score before speaking to Bayan. You can then distinguish a change in dialogue from a change in standing.",
+      "related": [
+        {
+          "href": "/cities/admag",
+          "label": "Find the capital"
         },
         {
           "href": "/factions/holy-nation",
-          "label": "Holy Nation"
+          "label": "Check the Holy Nation"
+        },
+        {
+          "href": "/factions/united-cities",
+          "label": "Weigh ties to the United Cities"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/shek-kingdom",
+          "label": "Shek Kingdom",
+          "note": "Alliance threshold, handovers and the common-enemy greeting."
+        },
+        {
+          "url": "https://kenshi.wiki/bayan",
+          "label": "Bayan",
+          "note": "Rival alliances, requests and bounties he accepts."
+        },
+        {
+          "url": "https://kenshi.wiki/admag",
+          "label": "Admag",
+          "note": "Faction HQ occupants and possible relocation after a takeover."
+        }
+      ],
+      "lastUpdated": "2026-12-28",
+      "buildStatus": "Unmodded Kenshi on PC. Assumes Esata and Bayan are still present. The example score is hypothetical."
     },
     {
       "id": "anti-slavers",
@@ -530,73 +570,98 @@
       "buildStatus": "Unmodded Kenshi on PC. Check your current town and faction state before travelling."
     },
     {
-      "id": "flotsam-ninjas",
       "name": "The Flotsam Ninjas",
-      "disposition": "Friendly",
-      "summary": "Refugees and exiles fighting the Holy Nation from the swamp's edge. Enemies of the theocracy, friends of the outcast.",
-      "intro": "The Flotsam Ninjas took in the people the Holy Nation threw away. That tells you everything about who they fight.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>Led by the swordmaster Sankuro, the Flotsam Ninjas are a rebel faction operating from Mud Town and the swamp borderlands. They shelter Holy Nation refugees — particularly Hivers and exiled women — and wage a quiet war against the theocracy.</p>"
-        },
-        {
-          "h": "Gameplay Impact",
-          "body": "<p>They are natural allies for anti-Holy-Nation characters and for races the Holy Nation persecutes. Their territory borders the dangerous swamp, so their towns are useful but not safe by default.</p>"
-        },
-        {
-          "h": "Joining & Reputation",
-          "body": "<p>Kill Holy Nation forces to gain reputation; this naturally aligns you with the Shek and against the theocracy. Friendly status grants skilled recruits.</p>"
-        },
-        {
-          "h": "Military Strength",
-          "body": "<p>The Flotsam Ninjas favour speed and skill over heavy armour — light gear, fast katanas and ambush tactics. Sankuro himself is a formidable unique recruit.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Best for: anti-Holy-Nation playthroughs, fast skilled recruits, and a foothold near the swamp's drug economy.</p>"
-        }
-      ],
+      "disposition": "Conditional",
+      "id": "flotsam-ninjas",
+      "headline": "The Flotsam Ninjas",
+      "seo": {
+        "title": "The Flotsam Ninjas | Kenshi Wiki",
+        "description": "Find Moll in the Hidden Forest, recruit Pia and compare the effects of pledging to the Flotsam Ninjas or the Holy Nation in Kenshi."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Find Moll in Flotsam Village, in the Hidden Forest north of Rebirth and west of World’s End. If you came for a recruit, look for Pia before you discuss an alliance.",
+      "summary": "Moll leads a rebel faction that shelters people who fled the Holy Nation. Many of the residents still worship Okran. You can meet a believer here who opposes the Phoenix.",
       "infobox": [
         [
-          "Type",
-          "Rebel faction"
-        ],
-        [
           "Leader",
-          "Sankuro"
+          "Moll"
         ],
         [
           "Base",
-          "Mud Town"
+          "Flotsam Village"
         ],
         [
-          "Enemy",
-          "Holy Nation"
+          "Region",
+          "Hidden Forest"
         ],
         [
-          "Threat tier",
-          "Low"
+          "Recruit to look for",
+          "Pia"
         ]
       ],
+      "sections": [
+        {
+          "h": "Getting through the first conversation",
+          "body": "<p>Expect to explain why you are in Flotsam territory. A human man can face more questions than other visitors. If you have several people available, try a woman as your first speaker. Reaching the village and pledging to the rebels are separate decisions.</p>"
+        },
+        {
+          "h": "Hiring someone for the road",
+          "body": "<p>Moll declines a request to join your squad. Pia is a recruit in the village who can warn you about Holy Paladins. Her fee is 3,000 Cats. If you arrive with 4,000 Cats and want to keep 1,500 for supplies, you are 500 short of paying her and keeping that reserve.</p>"
+        },
+        {
+          "h": "What the oath changes",
+          "body": "<p>When Moll asks where your allegiance lies, siding with the Flotsam Ninjas adds 75 relations with them and subtracts 75 with the Holy Nation. Declaring for the Phoenix instead adds 50 with the Holy Nation and subtracts 75 with the Flotsam Ninjas. These are changes to your existing standings.</p>"
+        },
+        {
+          "h": "Should you pledge now?",
+          "body": "<p>Suppose your next stop is Blister Hill and you intend to trade there. Finish that errand before asking to join the rebels. If you have already committed to fighting the Holy Nation, consider whether you have a return route that avoids its towns before you leave the village.</p>"
+        }
+      ],
+      "fieldNote": "Write down both faction standings before speaking to Moll. A recruitment budget and an alliance decision solve different problems.",
       "related": [
         {
+          "href": "/cities/worlds-end",
+          "label": "Locate World’s End"
+        },
+        {
           "href": "/factions/holy-nation",
-          "label": "Holy Nation"
+          "label": "Plan Holy Nation travel"
         },
         {
-          "href": "/regions/the-swamp",
-          "label": "The Swamp"
-        },
-        {
-          "href": "/factions/shek-kingdom",
-          "label": "Shek Kingdom"
+          "href": "/cities/blister-hill",
+          "label": "Check the capital"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/flotsam-village",
+          "label": "Flotsam Village",
+          "note": "Hidden Forest location, landmarks, residents and recruits."
+        },
+        {
+          "url": "https://kenshi.wiki/flotsam-ninjas",
+          "label": "Flotsam Ninjas",
+          "note": "Refugees, religious views, first encounter and opposing faction choices."
+        },
+        {
+          "url": "https://kenshi.wiki/moll",
+          "label": "Moll",
+          "note": "Leadership, refusal to join and the two allegiance outcomes."
+        },
+        {
+          "url": "https://kenshi.wiki/pia",
+          "label": "Pia",
+          "note": "Recruitment cost, location and Paladin warnings."
+        },
+        {
+          "url": "https://kenshi.wiki/blister-hill",
+          "label": "Blister Hill",
+          "note": "Holy Nation capital in the starting world."
+        }
+      ],
+      "lastUpdated": "2026-12-28",
+      "buildStatus": "Unmodded Kenshi on PC. Assumes Moll is present and the village is accessible. The shopping budget is an example."
     },
     {
       "id": "skeleton-bandits",
@@ -966,74 +1031,103 @@
       "buildStatus": "Unmodded Kenshi on PC. Capture scenario and rescue suggestions. Patrols vary."
     },
     {
-      "id": "fogmen",
       "name": "The Fogmen",
       "disposition": "Hostile",
-      "summary": "Degenerated Hivers in the Fog Islands who swarm anything that enters their fog. They eat the living and the dead.",
-      "intro": "The fog is not weather. The fog is them, and they are always hungry.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>The Fogmen are Hivers whose minds have collapsed into a feral, ritualistic state. They infest the Fog Islands, worshipping the Fog Prince and dragging victims back to be devoured.</p>"
-        },
-        {
-          "h": "Gameplay Impact",
-          "body": "<p>The Fog Islands are one of the deadliest regions for an unprepared squad. Fogmen attack in endless waves, and a downed character is eaten alive — limbs first.</p>"
-        },
-        {
-          "h": "Joining & Reputation",
-          "body": "<p>No alliance is possible. Hiver characters are not spared. Killing the Fog Prince is a major mid-game achievement.</p>"
-        },
-        {
-          "h": "Military Strength",
-          "body": "<p>Fogmen are individually weak but attack with no fear and no end. Their crude weapons still kill a squad that gets surrounded and exhausted.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Best for: dangerous Toughness training, Fog Prince bounty, and access to Fog Island ruins. For experienced squads only.</p>"
-        }
-      ],
-      "warn": "Fogmen will eat your downed characters. Unlike bandits, they do not leave a recoverable body. A loss in the Fog Islands is usually permanent.",
+      "id": "fogmen",
+      "headline": "The Fogmen",
+      "seo": {
+        "title": "The Fogmen | Kenshi Wiki",
+        "description": "Follow a Fogman carrying a downed squadmate, recognize a Deathyard and decide when to give up a Fog Prince trophy for a rescue near Mongrel."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If a Fogman picks up your squadmate, watch the carrier. It can run back to a camp while the rest of the group keeps fighting you.",
+      "summary": "The Fogmen, also called the Deadhive, are hostile Hivers in the Fog Islands. Their patrols threaten travellers all the way to Mongrel’s gates.",
       "infobox": [
         [
-          "Type",
-          "Feral Hivers"
-        ],
-        [
-          "Territory",
+          "Region",
           "Fog Islands"
         ],
         [
-          "Worship",
-          "The Fog Prince"
+          "Starting relations",
+          "−100"
         ],
         [
-          "Threat",
-          "Devour the downed"
+          "Captive destination",
+          "Fog Deathyard"
         ],
         [
-          "Threat tier",
-          "Extreme"
+          "Camp landmark",
+          "Prisoner Poles"
         ]
       ],
+      "sections": [
+        {
+          "h": "When the group splits",
+          "body": "<p>Fogmen try to carry off incapacitated non-Skeletons. Suppose your scout falls and a Fogman runs away carrying them. Assign a mobile fighter to follow the carrier while someone else watches the remaining injured. Fighting every last attacker at the original spot can cost you the trail.</p>"
+        },
+        {
+          "h": "Read the camp before going in",
+          "body": "<p>Look for torches, decorated stakes and Prisoner Poles. Captives can be locked to a pole and eaten alive. A rescue is still possible, but there is no dependable countdown. Fog Princes feed on prisoners and Fog Heavies can take their place. Check the poles even if you see no Prince.</p>"
+        },
+        {
+          "h": "Getting clear of the Deathyard",
+          "body": "<p>Prioritize freeing and treating the prisoner. Check their legs before expecting them to run. More Fogmen can arrive after the first group falls, so plan for a squadmate to carry the injured person out. If you head for Mongrel, check the gate for another fight before stopping to recover.</p>"
+        },
+        {
+          "h": "What to do with a Fog Prince Head",
+          "body": "<p>A Prince carries a head that you can sell to a merchant with enough cash. Removing it kills the Prince. One head weighs 4 kg and takes a four by four inventory space. Two weigh 8 kg. If a rescuer has only one clear four by four space and you want to keep the rest of their gear, leave the second trophy for someone else.</p>"
+        }
+      ],
+      "fieldNote": "If two squadmates are missing, check for two carriers. Finding one prisoner tells you nothing about the other’s destination.",
       "related": [
         {
           "href": "/regions/fog-islands",
-          "label": "Fog Islands"
+          "label": "Plan a Fog Islands crossing"
+        },
+        {
+          "href": "/cities/mongrel",
+          "label": "Approach Mongrel"
         },
         {
           "href": "/creatures/fogmen",
-          "label": "Fogmen (Creature)"
-        },
-        {
-          "href": "/races/hivers",
-          "label": "Hivers (Race)"
+          "label": "Recognize a Fogman"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/fogmen",
+          "label": "Fogmen",
+          "note": "Deadhive identity, opening relations, capture targets, carrier movement, rescue and reinforcement risk."
+        },
+        {
+          "url": "https://kenshi.wiki/fog-deathyard",
+          "label": "Fog Deathyard",
+          "note": "Camp landmarks and feeding behavior."
+        },
+        {
+          "url": "https://kenshi.wiki/prisoner-pole",
+          "label": "Prisoner Pole",
+          "note": "Captive state, variable escape window and wound treatment."
+        },
+        {
+          "url": "https://kenshi.wiki/fog-prince",
+          "label": "Fog Prince",
+          "note": "Groups of Fogmen near Mongrel and the inventory trophy."
+        },
+        {
+          "url": "https://kenshi.wiki/fog-prince-head",
+          "label": "Fog Prince Head",
+          "note": "Inventory size, mass, removal and sale to vendors."
+        },
+        {
+          "url": "https://kenshi.wiki/mongrel",
+          "label": "Mongrel",
+          "note": "Gate guards and pressure from patrols."
+        }
+      ],
+      "lastUpdated": "2026-12-28",
+      "buildStatus": "Unmodded Kenshi on PC. Travel and rescue priorities in the Fog Islands. The packing example assumes loose items and no stack bonuses."
     },
     {
       "id": "hivers",
@@ -1215,72 +1309,91 @@
     {
       "id": "skin-bandits",
       "name": "The Skin Bandits",
-      "disposition": "Hostile",
-      "summary": "Skeletons disguising themselves in stitched human skin to pass among the living. Quietly one of the game's most unsettling factions.",
-      "intro": "You will meet the Skin Bandits before you know it. That is the entire point of them.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>The Skin Bandits are Skeletons who wear stitched-together human skin to disguise themselves and infiltrate. They appear as ordinary travellers until they attack.</p>"
-        },
-        {
-          "h": "Gameplay Impact",
-          "body": "<p>They turn a routine traveller encounter into an ambush. Because they pass as human until combat, careless squads can be caught off-guard on the road.</p>"
-        },
-        {
-          "h": "Joining & Reputation",
-          "body": "<p>No alliance possible. They are hostile, and revealed Skin Bandits are killed on sight by most factions.</p>"
-        },
-        {
-          "h": "Military Strength",
-          "body": "<p>As Skeletons under the skin, they resist cutting damage and are vulnerable to blunt weapons. Their advantage is surprise, not raw power.</p>"
-        },
-        {
-          "h": "Best Uses",
-          "body": "<p>Best for: Skeleton-component salvage and the lore reveal of the wasteland's deeper rot.</p>"
-        }
-      ],
-      "warn": "A lone \"traveller\" approaching your squad in the wrong region is not always a traveller. Keep formation.",
+      "disposition": "Conditional",
+      "headline": "The Skin Bandits",
+      "seo": {
+        "title": "The Skin Bandits | Kenshi Wiki",
+        "description": "Choose a speaker at Skinhouse HQ, avoid a dangerous stop for repairs and weigh the cost of an alliance for your next trip to Crab Town."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Send a Skeleton to speak to Savant if you want an alliance. A Shek or Hiver can talk to him, but neither can close the deal.",
+      "summary": "The Skin Bandits are Skeletons who hunt humans in Sonorous Dark. Their leader Savant is human. At Skinhouse HQ the difference between a visitor and a recruit matters.",
       "infobox": [
         [
-          "Type",
-          "Infiltrator bandits"
+          "Leader",
+          "Savant"
         ],
         [
-          "Composition",
-          "Disguised Skeletons"
+          "Headquarters",
+          "Skinhouse HQ"
         ],
         [
-          "Tactic",
-          "Ambush"
+          "Region",
+          "Sonorous Dark"
         ],
         [
-          "Weakness",
-          "Blunt damage"
-        ],
-        [
-          "Threat tier",
-          "Moderate"
+          "Alliance speaker",
+          "Skeleton"
         ]
       ],
+      "sections": [
+        {
+          "h": "Who waits outside?",
+          "body": "<p>For a party with a human medic, a Shek fighter and a Skeleton scout, leave the medic well away from the patrol route. Send the scout to the headquarters. A quiet approach by the scout tells you little about what will happen if the human follows.</p>"
+        },
+        {
+          "h": "Why did a neutral patrol turn on me?",
+          "body": "<p>Skin Bandits normally leave Skeletons, Shek and Hivers alone, but a fight with a rival can draw in neutral bystanders. If a skirmish starts, take the long way around. At headquarters, even a Shek or Hiver who could start a conversation risks being carried to a Peeler Machine if knocked out or caught using a repair bed.</p>"
+        },
+        {
+          "h": "Will Crab Town still let me in?",
+          "body": "<p>Accepting the deal adds 75 relations with the Skin Bandits and subtracts 75 each from the Crab Raiders, Reavers and Skeleton Bandits. These are separate scores. If all four began at zero, you would see one at +75 and three at −75.</p>"
+        },
+        {
+          "h": "A supply stop before the decision",
+          "body": "<p>An alliance with the Skin Bandits can turn Crab Town hostile. If a neutral squad only wants to buy a crab, visit the shop first and consider skipping the agreement altogether. Buying a crab and buying the armour blueprints have different requirements. The blueprints require a Crab Raider alliance.</p>"
+        }
+      ],
+      "fieldNote": "Check the faction name twice. The Skeleton Bandits are one of the groups that lose standing when you join the Skin Bandits.",
       "related": [
         {
+          "href": "/regions/sonorous-dark",
+          "label": "Scout Sonorous Dark"
+        },
+        {
+          "href": "/factions/crab-raiders",
+          "label": "Compare Crab Town purchases"
+        },
+        {
           "href": "/factions/skeleton-bandits",
-          "label": "Skeleton Bandits"
-        },
-        {
-          "href": "/regions/skinners-roam",
-          "label": "Skinner's Roam"
-        },
-        {
-          "href": "/lore/skeleton-history",
-          "label": "Skeleton History"
+          "label": "Identify the other bandits"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/skin-bandits",
+          "label": "Skin Bandits",
+          "note": "Targets, neutral bystanders and the four changes in standing."
+        },
+        {
+          "url": "https://kenshi.wiki/skinhouse-hq",
+          "label": "Skinhouse HQ",
+          "note": "Who can speak, who can join and when the beds are dangerous."
+        },
+        {
+          "url": "https://kenshi.wiki/savant",
+          "label": "Savant",
+          "note": "Leader identity, location and recruitment restriction."
+        },
+        {
+          "url": "https://kenshi.wiki/crab-town",
+          "label": "Crab Town",
+          "note": "Entry restrictions and the difference between pet and blueprint sales."
+        }
+      ],
+      "lastUpdated": "2026-12-28",
+      "buildStatus": "Unmodded Kenshi on PC. Assumes Savant still controls the headquarters. The four starting scores are hypothetical."
     },
     {
       "name": "The Reavers",
