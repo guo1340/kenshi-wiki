@@ -615,7 +615,7 @@
       "href": "/skills/martial-arts"
     },
     {
-      "title": "Dodge",
+      "title": "Dodge training and the cost of a heavy pack",
       "sub": "Skill",
       "href": "/skills/dodge"
     },
@@ -655,7 +655,7 @@
       "href": "/skills/strength"
     },
     {
-      "title": "Stealth",
+      "title": "Stealth training and the eye colours",
       "sub": "Skill",
       "href": "/skills/stealth"
     },

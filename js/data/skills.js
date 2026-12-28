@@ -390,69 +390,103 @@
       ]
     },
     {
-      "id": "dodge",
       "name": "Dodge",
       "category": "Combat",
-      "governs": "Your chance to evade attacks entirely instead of blocking them.",
-      "intro": "Dodge is the defence that does not depend on a weapon. For light, fast builds it is the only thing standing between you and the sand.",
-      "sections": [
-        {
-          "h": "What It Does",
-          "body": "<p>Dodge gives a chance to avoid incoming attacks outright. It is especially important for unarmed and lightly-equipped characters who lack strong weapon-based blocking.</p>"
-        },
-        {
-          "h": "Hidden Effects",
-          "body": "<p>Dodge favours low encumbrance — heavy loads and heavy armour reduce its effectiveness. It pairs naturally with Martial Arts and Athletics.</p>"
-        },
-        {
-          "h": "How XP Works",
-          "body": "<p>You train Dodge by being attacked while not blocking — it climbs through combat exposure like the other defensive skills.</p>"
-        },
-        {
-          "h": "Best Training Methods",
-          "body": "<p>Fight lightly-armoured against manageable groups with backup nearby. Martial artist training naturally builds Dodge alongside it.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Expecting Dodge to carry a heavily-armoured tank. It is a light-build skill — load the character down and it stops mattering.</p>"
-        }
-      ],
+      "governs": "Evasion while unarmed or recovering from a stagger.",
+      "id": "dodge",
+      "headline": "Dodge training and the cost of a heavy pack",
+      "seo": {
+        "title": "Dodge training and the cost of a heavy pack | Kenshi Wiki",
+        "description": "Learn when armed Kenshi fighters can dodge, how to choose a practice partner and why a Large Backpack can hurt even when empty."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "For regular Dodge practice, fight unarmed and travel light. A sword user normally blocks with Melee Defence. If the next swing arrives while the fighter is still stumbling, even a swordsman can try to dodge.",
+      "summary": "Watch the second blow in a fight. If your recruit takes a hit, reels and then evades a follow-up, the Dodge gain makes sense. For a recruit who spends most of the fight blocking, check Melee Defence for progress instead.",
       "infobox": [
         [
-          "Type",
-          "Combat"
+          "Unarmed defence",
+          "Dodge"
         ],
         [
-          "Wants",
-          "Low encumbrance"
+          "Armed defence",
+          "Usually a block"
         ],
         [
-          "Pairs with",
-          "Martial Arts, Athletics"
+          "During a stumble",
+          "Dodge can apply"
         ],
         [
-          "Weak with",
-          "Heavy armour"
+          "Large Backpack",
+          "×0.25 Dodge"
         ]
       ],
+      "sections": [
+        {
+          "h": "Check the bag even when it is empty",
+          "body": "<p>Unloading a Large Backpack removes the cargo weight. The bag itself still has a ×0.25 Dodge modifier while worn. A Small Thieves Backpack has a ×1.00 modifier. Compare the two on the same character before heading out.</p>"
+        },
+        {
+          "h": "What a pack swap buys you",
+          "body": "<p>Take a fighter with 40 Dodge and isolate the pack multiplier. The large bag leaves 40 × 0.25 = 10 points. The small thieves bag leaves 40 × 1.00 = 40. That 30-point gap is a difference in skill, so you cannot read it as 30 extra dodges per hundred swings. Other equipment and the weight you carry can change the result.</p>"
+        },
+        {
+          "h": "Choose an opponent for practice",
+          "body": "<p>For Dodge experience, compare your modified Dodge with the attacker’s Melee Attack if they carry a weapon or Martial Arts if they fight barehanded. A stronger opponent can improve experience gain but may end the session early. Start with a single opponent and keep a rescuer nearby.</p>"
+        },
+        {
+          "h": "If the skill barely moves",
+          "body": "<p>First confirm that the trainee is fighting barehanded and can move freely. Check the bag and cargo separately. Then compare opponents. A hit during a stumble can give Dodge experience too, so counting only the visible evasions misses part of the practice.</p>"
+        }
+      ],
+      "fieldNote": "Try handing the bag to a companion before the fight. Emptying it and taking it off change different things.",
       "related": [
         {
           "href": "/skills/martial-arts",
-          "label": "Martial Arts"
+          "label": "Train unarmed attacks"
+        },
+        {
+          "href": "/skills/defense",
+          "label": "Check armed blocks"
         },
         {
           "href": "/skills/athletics",
-          "label": "Athletics"
+          "label": "Travel with a pack"
         },
         {
           "href": "/guides/stealth-builds",
-          "label": "Stealth Builds"
+          "label": "Plan a light scouting kit"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/dodge",
+          "label": "Dodge",
+          "note": "Unarmed evasion, the stumble exception, encumbrance and training."
+        },
+        {
+          "url": "https://kenshi.wiki/melee-defense",
+          "label": "Melee Defense",
+          "note": "When a weapon user blocks and when a dodge is possible."
+        },
+        {
+          "url": "https://kenshi.wiki/stronger-opponent-logic",
+          "label": "Stronger Opponent Logic",
+          "note": "Modified skills and the opposing attack skill used for Dodge experience."
+        },
+        {
+          "url": "https://kenshi.wiki/large-backpack",
+          "label": "Large Backpack",
+          "note": "The equipped bag’s Dodge multiplier is 0.25."
+        },
+        {
+          "url": "https://kenshi.wiki/small-thieves-backpack",
+          "label": "Small Thieves Backpack",
+          "note": "The equipped bag’s Dodge multiplier is 1.00."
+        }
+      ],
+      "lastUpdated": "2026-12-28",
+      "buildStatus": "Unmodded Kenshi on PC. Humanoid melee combat. The pack comparison isolates one equipment effect."
     },
     {
       "id": "heavy-weapons",
@@ -1099,69 +1133,93 @@
       "buildStatus": "Unmodded Kenshi on PC. The rescue example uses loose iron with no weight reduction. Kilograms above base capacity do not give the encumbrance percentage directly."
     },
     {
-      "id": "stealth",
       "name": "Stealth",
       "category": "Utility",
-      "governs": "How well you move and act unseen.",
-      "intro": "Stealth is the skill that lets you win fights by never having them.",
-      "sections": [
-        {
-          "h": "What It Does",
-          "body": "<p>Stealth governs sneaking — moving past enemies, slipping into towns, and setting up theft or assassination without being detected.</p>"
-        },
-        {
-          "h": "Hidden Effects",
-          "body": "<p>Stealth is influenced by lighting, distance, encumbrance and whether enemies are alert. Darkness and light loads make a stealthy character nearly invisible.</p>"
-        },
-        {
-          "h": "How XP Works",
-          "body": "<p>Stealth trains while you are actually sneaking near enemies — crouched movement around alert NPCs builds it steadily.</p>"
-        },
-        {
-          "h": "Best Training Methods",
-          "body": "<p>Sneak through patrolled towns at night, especially around guards, while crouched. It pairs naturally with Lockpicking, Assassination and Thievery training.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Trying to stealth in heavy armour and full encumbrance. Stealth builds want light gear and light loads.</p>"
-        }
-      ],
+      "governs": "Avoiding detection while sneaking.",
+      "id": "stealth",
+      "headline": "Stealth training and the eye colours",
+      "seo": {
+        "title": "Stealth training and the eye colours | Kenshi Wiki",
+        "description": "Read the eye, arrow and sun while sneaking in Kenshi. Compare town and hostile practice, avoid a lit doorway and check the effect of Ninja Rags."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "When the eye turns yellow, check the arrow before taking another step. It points toward someone who has a line of sight to your scout. You still have a chance to slip behind cover. A red eye means someone has already spotted you.",
+      "summary": "The sun icon shows how much light falls on the scout. A lamp can light up a doorway at night. A blue eye means you are unseen at that moment, even if the next few steps take you into the light.",
       "infobox": [
         [
-          "Type",
-          "Utility"
+          "Blue eye",
+          "Unseen"
         ],
         [
-          "Trains via",
-          "Sneaking near enemies"
+          "Yellow eye",
+          "At risk of detection"
         ],
         [
-          "Helped by",
-          "Darkness, low weight"
+          "Red eye",
+          "Spotted"
         ],
         [
-          "Pairs with",
-          "Lockpicking, Assassination"
+          "Sun icon",
+          "Light on the scout"
         ]
       ],
-      "related": [
+      "sections": [
         {
-          "href": "/skills/lockpicking",
-          "label": "Lockpicking"
+          "h": "Crossing a lit doorway",
+          "body": "<p>Suppose the eye goes yellow at a doorway and the arrow points right along the street. Step back behind the wall. Watch for blue, then look for a darker crossing farther from the observer. Interior walls can block sight while footsteps still give you away. If the eye turns red, abandon the approach and find cover before trying again.</p>"
         },
         {
+          "h": "Practice without starting a fight",
+          "body": "<p>Switch on stealth mode and walk a short route near neutral townspeople. This earns a little experience and lets you learn where the eye changes colour. Sneaking near hostiles gives more experience. Pick a way out first and turn back on yellow while learning the route.</p>"
+        },
+        {
+          "h": "What Ninja Rags change",
+          "body": "<p>The listed Stealth multiplier on Ninja Rags is ×1.30. Applied alone to a hypothetical skill of 40, that gives 52, a gain of 12 skill points. This calculation tells you nothing about the odds of crossing that doorway unseen. Wounds and heavy loads can still hinder a scout.</p>"
+        },
+        {
+          "h": "If the approach worked but the knockout failed",
+          "body": "<p>Check the eye just before the attempt. If you reached the target unseen and the knockout itself failed, check Assassination next. That skill governs the success of the attempt and how long the target stays down.</p>"
+        }
+      ],
+      "fieldNote": "Use the same street corner as a landmark on each practice run. Compare where the first warning appears and which way the arrow points.",
+      "related": [
+        {
           "href": "/skills/assassination",
-          "label": "Assassination"
+          "label": "Diagnose a failed knockout"
+        },
+        {
+          "href": "/skills/lockpicking",
+          "label": "Check a lock"
         },
         {
           "href": "/factions/shinobi-thieves",
-          "label": "Shinobi Thieves"
+          "label": "Find the Shinobi Thieves"
+        },
+        {
+          "href": "/guides/stealth-builds",
+          "label": "Plan a scouting build"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/stealth",
+          "label": "Stealth",
+          "note": "Eye colours, arrow direction, light, noise, wounds, weight and practice near neutral or hostile characters."
+        },
+        {
+          "url": "https://kenshi.wiki/ninja-rags",
+          "label": "Ninja Rags",
+          "note": "The armour’s Stealth effect is ×1.30."
+        },
+        {
+          "url": "https://kenshi.wiki/assassination",
+          "label": "Assassination",
+          "note": "Knockout success and duration after sneaking up behind a target."
+        }
+      ],
+      "lastUpdated": "2026-12-28",
+      "buildStatus": "Unmodded Kenshi on PC. Sneaking on foot. The clothing example isolates the listed Stealth effect."
     },
     {
       "name": "Lockpicking",
