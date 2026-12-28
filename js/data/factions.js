@@ -380,6 +380,10 @@
         {
           "href": "/factions/united-cities",
           "label": "Weigh ties to the United Cities"
+        },
+        {
+          "href": "/regions/skinners-roam",
+          "label": "Explore the frontier at Skinner’s Roam"
         }
       ],
       "sources": [
@@ -397,6 +401,11 @@
           "url": "https://kenshi.wiki/admag",
           "label": "Admag",
           "note": "Faction HQ occupants and possible relocation after a takeover."
+        },
+        {
+          "url": "https://kenshi.wiki/skinners-roam",
+          "label": "Skinner’s Roam",
+          "note": "Frontier between the Shek Kingdom and the Holy Nation."
         }
       ],
       "lastUpdated": "2026-12-28",
