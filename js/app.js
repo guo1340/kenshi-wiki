@@ -260,6 +260,13 @@
 
   /* -------------------- right nav -------------------- */
   function renderRightNav(route) {
+    if (route === '/privacy-policy') {
+      rightNav.innerHTML = `<h3>Privacy questions</h3>
+        <p class="qd"><a href="/contact/">Contact the operator</a> about site data. Leave sensitive details out of your email.</p>
+        <h3>Saved filters</h3>
+        <ul><li><a href="/skills/">Skills and stats</a></li><li><a href="/weapons/">Weapons</a></li></ul>`;
+      return;
+    }
     let extra = '';
     if (route.startsWith('/factions')) {
       extra = `<h3>Related</h3><ul>
@@ -933,15 +940,15 @@
         title: 'Privacy Policy',
         crumb: 'Privacy Policy',
         body: `
-          <p><strong>Effective date:</strong> December 18, 2026</p>
+          <p><strong>Effective date:</strong> December 18, 2026. Contact, storage and analytics details updated December 28, 2026.</p>
           <p>This Privacy Policy explains how Kenshi Wiki handles information when you visit this website.</p>
           <h3>Information we collect</h3>
-          <p>Reading guides requires no account. If you email us, we receive your address and the information you include so we can respond. Please leave out sensitive details.</p>
+          <p>Reading guides requires no account. If you email us, the contact address forwards your message and email address to a private QQ Mail inbox so the site operator can respond. Only the operator currently has access to the inbox. The operator has no routine deletion schedule. Messages may remain indefinitely, subject to the provider’s retention practices. Please leave out sensitive details.</p>
           <p>Basic technical information may be processed automatically by hosting, security, analytics and advertising providers. This can include IP address, browser type, device type, pages visited, referring pages, approximate location and timestamps.</p>
           <h3>Cookies and local storage</h3>
-          <p>The site may use browser storage such as <code>localStorage</code> to remember interface preferences, such as table filters. Third-party services such as analytics or advertising providers may use cookies or similar technologies according to their own policies.</p>
+          <p>The <a href="/skills/">Skills</a> and <a href="/weapons/">Weapons</a> directories use <code>localStorage</code> when available to remember your filter selections and filter text in this browser. On a shared browser, clear the text and choose All before leaving the directory to reset those filters. Third-party services such as analytics or advertising providers may use cookies or similar technologies according to their own policies.</p>
           <h3>Analytics</h3>
-          <p>We may use analytics tools to understand site traffic, popular pages, search behaviour and technical issues.</p>
+          <p>GameWikiHub uses Cloudflare’s default services and Google AdSense. We have no separate visitor tracking tool. The search box at the top of the page matches text in your browser. Following a result requests the selected page. This site also requests styles from Google Fonts, which tailors the stylesheet to your browser.</p>
           <h3>Advertising</h3>
           <p>Pages on this network load Google AdSense code. Google and other vendors use advertising cookies where permitted. These let Google and its partners show ads based on previous visits to this site or other websites. They may also process IP addresses and device identifiers to measure ads and detect fraud.</p><p>You can turn off personalized ads in <a href="https://www.google.com/settings/ads">Google Ads Settings</a>. This does not turn off all ads. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses site data</a> and <a href="https://optout.aboutads.info/">choices for participating third parties</a>.</p><p>See the <a href="https://gamewikihub.com/privacy-policy">GameWikiHub privacy policy</a> for network-wide data practices and privacy choices.</p><p>You can block cookies or clear site data in your browser. Clearing data may remove saved preferences and consent choices for that site.</p>
           <h3>Third-party links</h3>
