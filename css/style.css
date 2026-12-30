@@ -2059,6 +2059,12 @@ table.data .row-link {
   color: #d6bd84;
 }
 
+/* Keep pending and filled slots intact. Remove the wrapper and label only
+   when AdSense has explicitly reported that this slot is empty. */
+.ad-slot:has(> ins.adsbygoogle[data-ad-status="unfilled"]:only-of-type) {
+  display: none;
+}
+
 footer.site {
   background: #070605;
   border-top: 3px solid var(--rust);
