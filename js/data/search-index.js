@@ -635,7 +635,7 @@
       "href": "/skills/sabres"
     },
     {
-      "title": "Polearms training and opponent choice",
+      "title": "Polearms XP from hits and blocks",
       "sub": "Skill",
       "href": "/skills/polearms"
     },
@@ -695,7 +695,7 @@
       "href": "/weapons/heavy-weapons"
     },
     {
-      "title": "Polearms for hunting and indoor fights",
+      "title": "Polearms compared indoors and outdoors",
       "sub": "Weapon",
       "href": "/weapons/polearms"
     },

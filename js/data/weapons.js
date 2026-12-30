@@ -263,15 +263,15 @@
       "cat": "Polearm",
       "weaponType": "Melee",
       "bestFor": "Compare reach and animal bonuses",
-      "headline": "Polearms for hunting and indoor fights",
+      "headline": "Polearms compared indoors and outdoors",
       "seo": {
-        "title": "Polearms for hunting and indoor fights | Kenshi Wiki",
-        "description": "Compare the Polearm, Heavy Polearm and Naginata by reach, animal damage, armour penetration and the attack and defence changes inside buildings."
+        "title": "Polearms compared indoors and outdoors | Kenshi Wiki",
+        "description": "Compare the Polearm, Heavy Polearm and Naginata on a hunt and inside a building. Check reach, armour penetration and a worked defence threshold."
       },
       "omitHero": true,
       "articleReferences": true,
-      "intro": "For an outdoor hunt, the standard Polearm pairs a 50% animal damage bonus with 30% armour penetration. The Heavy Polearm gives up some reach and animal damage for a smaller indoor penalty.",
-      "summary": "If you can carry only one, choose for the part of the route where your squad most needs help. Compare weapons of similar quality that your fighter can handle.",
+      "intro": "Take the standard Polearm on an outdoor hunt if you want both long reach and armour penetration. For the toughest room in a building, the Heavy Polearm costs you fewer defence points.",
+      "summary": "Compare weapons of similar quality that your fighter can handle. Decide where the fight you most need to win will take place.",
       "infobox": [
         [
           "Polearm",
@@ -288,27 +288,27 @@
       ],
       "sections": [
         {
-          "h": "On the road",
-          "body": "<p>The Naginata matches the Polearm’s reach and animal bonus. Each also gives +6 attack outdoors. If armour is the deciding factor, the Polearm has +30% penetration while the Naginata has zero. The Heavy Polearm keeps that +30% penetration.</p>"
+          "h": "What do you give up on the road?",
+          "body": "<p>The Polearm and Naginata both have 28 reach, +6 attack and +50% damage against animals. The Heavy Polearm has 26 reach, +4 attack and +25% against animals. All three have zero outdoor defence adjustment.</p>"
         },
         {
-          "h": "At the door",
-          "body": "<p>The indoor modifier affects both attack and defence. For the Polearm and Naginata, combine +6 attack with −8 indoors. Each ends up at −2 attack and −8 defence relative to the fighter’s stats without these weapon modifiers.</p>"
+          "h": "Does the Naginata need replacing?",
+          "body": "<p>If you own a Naginata, replacing it with a standard Polearm buys no extra reach or animal bonus. Check armour penetration before spending. The Naginata has 0%, while both the regular and Heavy Polearm have +30%. That difference alone cannot tell you how much damage a particular strike will deal.</p>"
         },
         {
-          "h": "If the fight moves inside",
-          "body": "<p>The Heavy Polearm starts at +4 attack with a −4 indoor modifier. That leaves zero net attack adjustment and −4 defence. In a building it comes out 2 attack and 4 defence points ahead of the other two, even though its outdoor attack bonus is smaller.</p>"
+          "h": "What changes when you go inside?",
+          "body": "<p>Start with a fighter at 30 Melee Attack and 24 Melee Defence before weapon modifiers. Each pair below shows attack first and defence second. Keep all other factors fixed.</p><table aria-label=\"Example attack and defence by weapon and location\" style=\"width:100%;border-collapse:collapse;text-align:left;font-size:0.94em\"><thead><tr><th scope=\"col\" style=\"padding:5px 3px;border-bottom:1px solid currentColor\">Weapon</th><th scope=\"col\" style=\"padding:5px 3px;border-bottom:1px solid currentColor\">Outside</th><th scope=\"col\" style=\"padding:5px 3px;border-bottom:1px solid currentColor\">Inside</th></tr></thead><tbody><tr><th scope=\"row\" style=\"padding:5px 3px\">Polearm</th><td style=\"padding:5px 3px\">36 / 24</td><td style=\"padding:5px 3px\">28 / 16</td></tr><tr><th scope=\"row\" style=\"padding:5px 3px\">Naginata</th><td style=\"padding:5px 3px\">36 / 24</td><td style=\"padding:5px 3px\">28 / 16</td></tr><tr><th scope=\"row\" style=\"padding:5px 3px\">Heavy Polearm</th><td style=\"padding:5px 3px\">34 / 24</td><td style=\"padding:5px 3px\">30 / 20</td></tr></tbody></table><p>Apply the indoor modifier to both numbers. A Polearm or Naginata loses 8 from each, so 36 becomes 28 and 24 becomes 16. The Heavy Polearm loses 4 from each, so 34 becomes 30 and 24 becomes 20.</p>"
         },
         {
-          "h": "Before buying a replacement",
-          "body": "<p>For a hunt ending at an outdoor camp, I would keep the regular Polearm. For a trip ending in a difficult building fight, I would take the Heavy Polearm. These differences describe modifiers. The actual damage of the individual weapons still matters.</p>"
+          "h": "Choose for the last room",
+          "body": "<p>Suppose you want to keep at least 20 defence for a building fight. With the example fighter, only the Heavy Polearm meets your target. If you start with 28 defence instead, the other two also reach 20 indoors. You could keep the Naginata and spend your money elsewhere.</p><p>The target of 20 is a personal planning choice. It guarantees neither a block nor a win.</p>"
         }
       ],
-      "fieldNote": "Moving indoors reverses the attack advantage between the Polearm and Heavy Polearm.",
+      "fieldNote": "Subtract the indoor penalty from defence as well as attack when comparing two weapons.",
       "related": [
         {
           "href": "/skills/polearms",
-          "label": "Train the Polearms skill"
+          "label": "Troubleshoot Polearms XP"
         },
         {
           "href": "/creatures/beak-things",
@@ -341,8 +341,8 @@
           "note": "How indoor modifiers apply to attack and defence."
         }
       ],
-      "lastUpdated": "2026-12-24",
-      "buildStatus": "Unmodded Kenshi on PC. The comparison isolates weapon modifiers at the same fighter stats."
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. The table uses a hypothetical fighter. The modifiers come from the weapon class table."
     },
     {
       "id": "sabres",

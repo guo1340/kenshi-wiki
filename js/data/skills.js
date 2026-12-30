@@ -789,15 +789,15 @@
       "name": "Polearms",
       "category": "Weapon",
       "governs": "Effectiveness with long-reach polearm weapons.",
-      "headline": "Polearms training and opponent choice",
+      "headline": "Polearms XP from hits and blocks",
       "seo": {
-        "title": "Polearms training and opponent choice | Kenshi Wiki",
-        "description": "Find out why a Naginata Katana trains Polearms, how opponent defence changes practice and why Melee Attack can progress at a different pace."
+        "title": "Polearms XP from hits and blocks | Kenshi Wiki",
+        "description": "See why a Naginata Katana trains Polearms, compare an armed opponent with an unarmed one and estimate how five strikes affect two different skills."
       },
       "omitHero": true,
       "articleReferences": true,
-      "intro": "You can put down a Staff and pick up a Naginata Katana without starting a new weapon skill. Both train Polearms in combat.",
-      "summary": "Use the weapon’s class to decide which damage skill to watch. Then look at the opponent to understand why that skill and Melee Attack can advance at different rates.",
+      "intro": "Watch Polearms when you attack with a Staff, Heavy Polearm or Naginata Katana. If the enemy blocks your swing, you still earn 40% of the weapon XP a hit would have given you.",
+      "summary": "Melee Attack earns half its own hit XP on that same block. To work out why your two skill bars move differently, check the weapon class, the opponent and the result of each swing.",
       "infobox": [
         [
           "Track",
@@ -814,27 +814,27 @@
       ],
       "sections": [
         {
-          "h": "Which skill follows the switch?",
-          "body": "<p>A recruit who has fought with a Staff already has a head start with a Heavy Polearm. Both belong to the same family. A recruit coming from a regular Katana should check Polearms before taking a Naginata Katana into a hard fight. The familiar word at the end of the name can hide a change of class.</p>"
+          "h": "Did you switch skills?",
+          "body": "<p>Switching from a Staff to a Naginata Katana keeps your training in Polearms. Switching from a regular Katana to a Naginata Katana moves it from Katanas to Polearms. Check the class before comparing the two fights.</p>"
         },
         {
-          "h": "Compare two gaps in one fight",
-          "body": "<p>Suppose the fighter’s current Polearms level is 10 and Melee Attack is 28. An armed opponent has 20 Melee Defence. That opponent is 10 levels above the weapon skill and 8 below the attack skill. The opponent comparison favours Polearms practice here. Each skill uses its own level for this check.</p>"
+          "h": "Why the same opponent can be harder for one skill",
+          "body": "<p>Use the modified levels in effect during the fight. Suppose you have 10 Polearms and 28 Melee Attack. An armed opponent with 20 Melee Defence is 10 levels above your weapon skill but 8 below your attack skill. The matchup favours Polearms practice.</p><p>Now suppose the opponent puts the sword away and has 6 Martial Arts. Use that 6 in place of 20. Your Polearms skill is now 4 levels above the comparison stat. A rematch against the same person can give very different practice.</p>"
         },
         {
-          "h": "When the opponent puts the sword away",
-          "body": "<p>If the same opponent fights unarmed, compare against Martial Arts instead. A strong sword defender may have very little unarmed training. Recheck the matchup before using a second bout to judge the weapon.</p>"
+          "h": "Compare five swings that made contact",
+          "body": "<p>Give a landed hit a value of 1 in each skill’s own column. For a swing the enemy blocks, count 0.4 under Polearms and 0.5 under Melee Attack. Hold levels and equipment fixed for this example.</p><table aria-label=\"XP expressed in equivalent hits per skill\" style=\"width:100%;border-collapse:collapse;text-align:left;font-size:0.94em\"><thead><tr><th scope=\"col\" style=\"padding:5px 3px;border-bottom:1px solid currentColor\">Hits / blocks</th><th scope=\"col\" style=\"padding:5px 3px;border-bottom:1px solid currentColor\">Polearms</th><th scope=\"col\" style=\"padding:5px 3px;border-bottom:1px solid currentColor\">Melee Attack</th></tr></thead><tbody><tr><th scope=\"row\" style=\"padding:5px 3px\">5 / 0</th><td style=\"padding:5px 3px\">5</td><td style=\"padding:5px 3px\">5</td></tr><tr><th scope=\"row\" style=\"padding:5px 3px\">3 / 2</th><td style=\"padding:5px 3px\">3.8</td><td style=\"padding:5px 3px\">4</td></tr><tr><th scope=\"row\" style=\"padding:5px 3px\">1 / 4</th><td style=\"padding:5px 3px\">2.6</td><td style=\"padding:5px 3px\">3</td></tr><tr><th scope=\"row\" style=\"padding:5px 3px\">0 / 5</th><td style=\"padding:5px 3px\">2</td><td style=\"padding:5px 3px\">2.5</td></tr></tbody></table><p>For the second row, three hits and two blocks give 3 + 2 × 0.4 = 3.8 hits’ worth of Polearms XP. In the attack column the same swings give 3 + 2 × 0.5 = 4. Each column has its own baseline. These figures do not predict skill levels or percentages of a progress bar.</p>"
         },
         {
-          "h": "Keep one practice note",
-          "body": "<p>Record the modified levels before the fight and mark which strikes landed and which were blocked. A blocked strike earns less weapon experience than a hit. If progress changes after a swap, repeat the comparison against a similar opponent before you blame the new weapon.</p>"
+          "h": "What to log on the next outing",
+          "body": "<p>Mark H for a landed swing and B when the enemy blocks it. Leave out misses and swings you defended against. If two outings have similar contact counts but one has many more Bs, check that difference before changing your weapon again.</p>"
         }
       ],
-      "fieldNote": "Look up Naginata Katana under Polearms when checking a recruit’s experience.",
+      "fieldNote": "Five swings blocked by the enemy count for two landed hits of weapon XP if the matchup stays fixed.",
       "related": [
         {
           "href": "/weapons/polearms",
-          "label": "Choose a polearm for the route"
+          "label": "Compare three polearms indoors and outside"
         },
         {
           "href": "/skills/attack",
@@ -864,11 +864,11 @@
         {
           "url": "https://kenshi.wiki/stronger-opponent-logic",
           "label": "Stronger Opponent Logic",
-          "note": "Modified levels, armed and unarmed opponents, and XP for blocked strikes."
+          "note": "Weapon Skills and Attack explain the separate opponent checks and the 40% and 50% credit for blocked strikes."
         }
       ],
-      "lastUpdated": "2026-12-24",
-      "buildStatus": "Unmodded Kenshi on PC. The levels are an example of the opponent comparison."
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. The examples isolate opponent levels and XP from outgoing strikes. They are hypothetical."
     },
     {
       "id": "hackers",
