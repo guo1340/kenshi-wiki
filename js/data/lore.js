@@ -59,64 +59,115 @@
   },
   "lore": [
     {
-      "id": "ancient-empire",
       "name": "The Ancient Empire",
-      "summary": "The lost high civilisation whose ruins, technology and machines still litter the wasteland.",
-      "intro": "Everything advanced in Kenshi is a remnant. The Ancient Empire built it all, then vanished and left the wasteland to scavenge the wreckage.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>The Ancient Empire — sometimes the First Empire — was a technologically advanced civilisation that once spanned the world. Its collapse is the central mystery of Kenshi's setting.</p>"
-        },
-        {
-          "h": "What Remains",
-          "body": "<p>The Empire left ruins, AI Cores, Skeletons, robotics, advanced weapons and Ancient Science Books. Modern factions cannot reproduce this technology — only recover it.</p>"
-        },
-        {
-          "h": "Theories",
-          "body": "<p>Kenshi never hands you a tidy history. Environmental storytelling, ruined sites and scattered books suggest war, the rise of the Skeletons and a catastrophe that broke the world.</p>"
-        },
-        {
-          "h": "Why It Matters",
-          "body": "<p>The Empire's fall explains the wasteland — why technology is scavenged, why the Deadlands are dead, and why Skeletons remember a world no one else can.</p>"
-        }
-      ],
+      "id": "ancient-empire",
+      "headline": "The Ancient Empire",
+      "seo": {
+        "title": "The Ancient Empire | Kenshi Wiki",
+        "description": "Does an Old Empire Watchtower belong to the First Empire? Compare a Leviathan Coast ruin, an Ancient Science Book and the researchers at World’s End."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Finding an Old Empire Watchtower on the Leviathan Coast can send you to the wrong chapter of Kenshi history. The location carries the Second Empire faction label.",
+      "summary": "This guide uses Ancient Empire for the First Empire, the civilisation that fell before the Skeletons founded the Second Empire. The words Old Empire turn up in the names of sites associated with the later civilisation too. Here is how I would sort a few finds from a trip north.",
       "infobox": [
         [
-          "Era",
-          "Pre-collapse"
+          "Earlier civilisation",
+          "First Empire"
         ],
         [
-          "Legacy",
-          "Ruins, AI Cores, Skeletons"
+          "Example ruin",
+          "Old Empire Watchtower"
         ],
         [
-          "Status",
-          "Vanished"
+          "Region",
+          "Leviathan Coast"
         ],
         [
-          "Theme",
-          "Lost high civilisation"
+          "Research centre",
+          "World’s End"
         ]
       ],
+      "sections": [
+        {
+          "h": "A tower with a misleading name",
+          "body": "<p>Suppose you want to mark every First Empire ruin on your map. For the watchtower, write down the name and the faction separately. You have evidence of a Second Empire connection. The original builder is still an open question. You can try the same check with an Old Empire Supply Outpost in Stobe’s Gamble. Its faction entry also says Second Empire.</p>"
+        },
+        {
+          "h": "A book can outlive the people who wrote it",
+          "body": "<p>Lost libraries and armouries are among the remains associated with the earlier civilisation. An Ancient Science Book describes technology that people have since lost. The Second Empire studied earlier discoveries, and the Machinists study the remains of both empires. Finding a book at a site leaves open who carried it there.</p>"
+        },
+        {
+          "h": "Take the question to World’s End",
+          "body": "<p>Visit the Machinists at World’s End and ask Finch about local history. He directs you to his assistant Iyo. Try speaking to Iyo with a Skeleton. His response suggests he intends to keep something from becoming public. Listen for what he actually admits before deciding what you think he is hiding.</p>"
+        },
+        {
+          "h": "What brought the First Empire down?",
+          "body": "<p>The cause remains uncertain. Theories about weapons and Skeletons exist, but a tower label tells you nothing about the last days of its builders. Even Iyo’s promise to keep a secret leaves the content of that secret open.</p>"
+        }
+      ],
+      "fieldNote": "One practical reason to identify an Ancient Science Book before the trip home is that the Holy Nation treats it as contraband.",
       "related": [
         {
-          "href": "/lore/the-collapse",
-          "label": "The Collapse"
+          "href": "/regions/leviathan-coast",
+          "label": "Explore the watchtower region"
+        },
+        {
+          "href": "/cities/worlds-end",
+          "label": "Find the Machinists"
         },
         {
           "href": "/lore/skeleton-history",
-          "label": "Skeleton History"
+          "label": "Trace Skeleton history"
         },
         {
           "href": "/lore/ai-core-history",
-          "label": "AI Core History"
+          "label": "Examine another artifact"
+        },
+        {
+          "href": "/lore/the-collapse",
+          "label": "Compare the two falls"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamStore"
-      ]
+        {
+          "url": "https://kenshi.wiki/old-empire",
+          "label": "Old Empire",
+          "note": "First Empire ruins, ambiguous place names and theories about its fall."
+        },
+        {
+          "url": "https://kenshi.wiki/old-empire-watchtower",
+          "label": "Old Empire Watchtower",
+          "note": "Leviathan Coast and faction label."
+        },
+        {
+          "url": "https://kenshi.wiki/old-empire-supply-outpost",
+          "label": "Old Empire Supply Outpost",
+          "note": "Stobe’s Gamble and faction label."
+        },
+        {
+          "url": "https://kenshi.wiki/ancient-science-book",
+          "label": "Ancient Science Book",
+          "note": "Lost technology, later researchers and Holy Nation restrictions."
+        },
+        {
+          "url": "https://kenshi.wiki/finch",
+          "label": "Finch",
+          "note": "The Machinists and the history question."
+        },
+        {
+          "url": "https://kenshi.wiki/iyo",
+          "label": "Iyo",
+          "note": "His role at World’s End and his answer to a Skeleton."
+        },
+        {
+          "url": "https://kenshi.wiki/second-empire",
+          "label": "Second Empire",
+          "note": "Skeleton founders and order of the two empires."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. Ruins and dialogue spoilers. Faction labels are clues to association. The original builders remain uncertain."
     },
     {
       "id": "skeleton-history",
@@ -284,184 +335,323 @@
       "buildStatus": "Unmodded Kenshi on PC. The interpretation of the two accounts is a reading of the lore."
     },
     {
-      "id": "second-empire",
       "name": "The Second Empire",
-      "summary": "The empire that rose after the Ancients and fell in turn — the wasteland's most recent lost order.",
-      "intro": "The Second Empire is the wreck you can almost still see the shape of. It failed more recently, and the scars are fresher.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>The Second Empire rose in the long shadow of the Ancient civilisation and was, in its time, the dominant power — associated with Cat-Lon and a Skeleton-influenced order.</p>"
-        },
-        {
-          "h": "Rise And Fall",
-          "body": "<p>Like the Empire before it, the Second Empire collapsed, leaving ruins, technology and political fragments that modern factions grew out of.</p>"
-        },
-        {
-          "h": "Legacy",
-          "body": "<p>Many of the wasteland's ruins, items and faction grievances trace back to the Second Empire. Its fall is more recent and more legible than the Ancients'.</p>"
-        },
-        {
-          "h": "Why It Matters",
-          "body": "<p>Understanding the Second Empire connects Cat-Lon, the Skeletons and today's factions into a single, tragic chain of collapse.</p>"
-        }
-      ],
+      "id": "second-empire",
+      "headline": "The Second Empire",
+      "seo": {
+        "title": "The Second Empire | Kenshi Wiki",
+        "description": "Match the four Ashland Domes to their occupants. Read what the officials’ CPUs reveal about the Second Empire before meeting Cat-Lon in exile."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Looking for Cat-Lon? His seat in exile is separate from Ashland Domes I through IV. Those four sites tell the story of the people who served him.",
+      "summary": "Skeletons founded the Second Empire in what is now the Ashlands after the earlier empire fell. Cat-Lon was a founder and its last ruler. To hear another side of his story, start with the records of his officials. Use the dome numbers as map labels. The events may have happened in a different order.",
       "infobox": [
         [
-          "Era",
-          "Post-Ancient"
+          "Region",
+          "Ashlands"
         ],
         [
-          "Tied to",
-          "Cat-Lon, Skeletons"
+          "Dome I",
+          "Head of Agriculture"
         ],
         [
-          "Status",
-          "Fallen"
+          "Dome II",
+          "Rhinobot"
         ],
         [
-          "Theme",
-          "Recent lost order"
+          "Dome III",
+          "General Jang"
+        ],
+        [
+          "Dome IV",
+          "General Hat-12"
         ]
       ],
+      "sections": [
+        {
+          "h": "Dome I and the food supply",
+          "body": "<p>The Head of Agriculture blamed himself for a famine and the empire’s eventual fall. His CPU describes him facing events he could never have predicted. If you want to know what went wrong with the food supply, that is where the trail goes cold.</p>"
+        },
+        {
+          "h": "Dome II and the cost of obedience",
+          "body": "<p>Rhinobot’s record mentions his prisons for children. It describes someone willing to help with any task and unable to judge the harm it might do. Read the record before deciding what to make of his good intentions. Removing his CPU kills him.</p>"
+        },
+        {
+          "h": "Domes III and IV tell different stories",
+          "body": "<p>General Jang led the Hydraulic Knights against pirates and cannibals. His CPU describes the expanding use of the word pirate until the Knights were killing their own people. General Hat-12 ran the police. His record describes a crackdown on a growing cult that made the conflict worse. If you remember a story about persecution, the target tells you which general to look up.</p>"
+        },
+        {
+          "h": "What to listen for at Cat-Lon’s Exile",
+          "body": "<p>Cat-Lon led the Exiles after the empire fell. Listen to how he describes those who sided with humans. Then consider who counted as a pirate under Jang. What would a citizen have had to do to be called a traitor?</p>"
+        }
+      ],
+      "fieldNote": "To follow the story without taking a CPU, open the item records below. They include the descriptions for each official.",
       "related": [
         {
           "href": "/lore/cat-lon",
-          "label": "Cat-Lon"
-        },
-        {
-          "href": "/lore/the-collapse",
-          "label": "The Collapse"
-        },
-        {
-          "href": "/lore/ancient-empire",
-          "label": "The Ancient Empire"
-        }
-      ],
-      "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
-    },
-    {
-      "id": "holy-nation-lore",
-      "name": "Holy Nation Lore",
-      "summary": "The faith of Okran and Narko — how a sun-worshipping theocracy came to rule the wasteland's green heart.",
-      "intro": "The Holy Nation believes the wasteland is a punishment, and that purity will end it. Belief like that builds empires — and graves.",
-      "sections": [
-        {
-          "h": "The Faith",
-          "body": "<p>The Holy Nation worships Okran, the sun god of light and order, and condemns Narko, the moon associated with darkness and corruption. Its theology divides the world cleanly into pure and unclean.</p>"
-        },
-        {
-          "h": "Doctrine And Persecution",
-          "body": "<p>That binary doctrine drives the Nation's persecution of Shek, Hivers, Skeletons and women — anything the priesthood decides is unclean becomes an enemy of the light.</p>"
-        },
-        {
-          "h": "Phoenix And Power",
-          "body": "<p>The Holy Nation is led by the Holy Lord Phoenix and a priesthood, blending religious authority with military and political power across its green territory.</p>"
-        },
-        {
-          "h": "Why It Matters",
-          "body": "<p>The Holy Nation's beliefs shape a huge portion of the map's safety and danger, and its conflict with the Shek is one of Kenshi's central tensions.</p>"
-        }
-      ],
-      "infobox": [
-        [
-          "Worships",
-          "Okran (sun)"
-        ],
-        [
-          "Condemns",
-          "Narko (moon)"
-        ],
-        [
-          "Leader",
-          "Holy Lord Phoenix"
-        ],
-        [
-          "Theme",
-          "Purity & persecution"
-        ]
-      ],
-      "related": [
-        {
-          "href": "/factions/holy-nation",
-          "label": "Holy Nation"
-        },
-        {
-          "href": "/factions/shek-kingdom",
-          "label": "Shek Kingdom"
-        },
-        {
-          "href": "/guides/holy-nation-playthrough",
-          "label": "Holy Nation Playthrough"
-        }
-      ],
-      "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
-    },
-    {
-      "id": "the-collapse",
-      "name": "The Collapse",
-      "summary": "The catastrophe that ended the old world and turned a living planet into the wasteland.",
-      "intro": "The Collapse is the wound at the centre of Kenshi. Everything you see is what grew over it, or never healed.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>The Collapse refers to the catastrophe — or chain of catastrophes — that destroyed the advanced civilisations and reduced the world to the harsh wasteland of the present.</p>"
-        },
-        {
-          "h": "The Evidence",
-          "body": "<p>The Deadlands, Black Desert and Ashlands are the Collapse made geography — irradiated, acid-bound, lifeless regions where the disaster's force was greatest.</p>"
-        },
-        {
-          "h": "Causes",
-          "body": "<p>Kenshi withholds a clean answer. Ruins, books and the Skeletons' fragmented accounts point to war, technological catastrophe and the breakdown of the old order.</p>"
-        },
-        {
-          "h": "Why It Matters",
-          "body": "<p>The Collapse explains the wasteland's fundamental condition — why the world is scavenged, poisoned and politically shattered.</p>"
-        }
-      ],
-      "infobox": [
-        [
-          "Event",
-          "World catastrophe"
-        ],
-        [
-          "Scars",
-          "Deadlands, Ashlands"
-        ],
-        [
-          "Cause",
-          "Ambiguous"
-        ],
-        [
-          "Theme",
-          "The end of the old world"
-        ]
-      ],
-      "related": [
-        {
-          "href": "/lore/ancient-empire",
-          "label": "The Ancient Empire"
-        },
-        {
-          "href": "/regions/deadlands",
-          "label": "The Deadlands"
+          "label": "Find Cat-Lon’s Exile"
         },
         {
           "href": "/regions/ashlands",
-          "label": "The Ashlands"
+          "label": "Prepare for the Ashlands"
+        },
+        {
+          "href": "/lore/the-collapse",
+          "label": "Investigate the famine"
+        },
+        {
+          "href": "/lore/ancient-empire",
+          "label": "Identify the earlier empire"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/second-empire",
+          "label": "Second Empire",
+          "note": "Founding, four dome occupants and the Exiles."
+        },
+        {
+          "url": "https://kenshi.wiki/cpu-of-the-head-of-agriculture",
+          "label": "Head of Agriculture’s CPU",
+          "note": "Dome I and the famine."
+        },
+        {
+          "url": "https://kenshi.wiki/cpu-of-rhinobot",
+          "label": "Rhinobot’s CPU",
+          "note": "Dome II, the prisons and the consequence of removal."
+        },
+        {
+          "url": "https://kenshi.wiki/cpu-of-general-jang",
+          "label": "General Jang’s CPU",
+          "note": "The Hydraulic Knights and the changing meaning of pirate."
+        },
+        {
+          "url": "https://kenshi.wiki/cpu-of-general-hat-12",
+          "label": "General Hat-12’s CPU",
+          "note": "Police action against the cultists."
+        },
+        {
+          "url": "https://kenshi.wiki/mad-cat-lon",
+          "label": "Mad Cat-Lon",
+          "note": "Last ruler and his account of disloyalty."
+        },
+        {
+          "url": "https://kenshi.wiki/ashlands",
+          "label": "Ashlands",
+          "note": "Separate locations for the Exile and numbered domes."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. Ashlands spoilers. Character accounts and CPU descriptions reflect different perspectives."
+    },
+    {
+      "name": "Holy Nation Lore",
+      "id": "holy-nation-lore",
+      "headline": "Holy Nation Lore",
+      "seo": {
+        "title": "Holy Nation Lore | Kenshi Wiki",
+        "description": "Read three Kenshi scriptures side by side. Find the Phoenix’s claim to power, trace two accounts of Narko and look for a forbidden book in Flotsam Village."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Why does the Holy Nation obey the Phoenix? Its people believe their ruler is the first Phoenix reborn. One of his predecessors went further. He claimed that only the Phoenix could receive divine instructions.",
+      "summary": "If you want to investigate that claim, start in Blister Hill. The Holy Lord Phoenix has his throne there. Look for Birth Of The Phoenix in his residence, or try the Great Library. Both are possible places to find a copy.",
+      "infobox": [
+        [
+          "Faith",
+          "Okranism"
+        ],
+        [
+          "Ruler",
+          "Holy Lord Phoenix"
+        ],
+        [
+          "Throne",
+          "Blister Hill"
+        ],
+        [
+          "Other account",
+          "Book Of Sacrifice"
+        ]
+      ],
+      "sections": [
+        {
+          "h": "Who wrote the ruler’s credentials?",
+          "body": "<p>Check the attribution on Birth Of The Phoenix. The verses come from Phoenix IV, writing about the sacred status of his own office. He presents the Phoenix as part of the divine and beyond corruption. That makes the book especially useful for understanding how the ruler justifies his authority.</p>"
+        },
+        {
+          "h": "How does that reach ordinary people?",
+          "body": "<p>Read the passage attributed to Phoenix I in the first volume of the Scripture of Radiance. It associates men with Okran and women with Narko, then uses that division to justify controlling women. A claim about the gods becomes an instruction about who should have power at home.</p>"
+        },
+        {
+          "h": "Why look in Flotsam Village?",
+          "body": "<p>A copy of the forbidden Book Of Sacrifice can be found there. Its anonymous author tells a different origin story. A god called Chitrin saves the world at such a cost that he splits in two. Okran brings warmth and renewal. Narko brings cold and destruction. In this account the world needs the balance between them.</p>"
+        },
+        {
+          "h": "Compare the two endings",
+          "body": "<p>Ask what a victory for Okran would look like in each story. In the Holy Nation’s account, Narko is banished underground and the Phoenix comes to humanity’s aid. In the forbidden account, removing either half would upset the balance. That difference helps explain why a reader might question the Phoenix’s authority. Neither text settles what actually happened.</p>"
+        }
+      ],
+      "fieldNote": "Check the author before trusting a scripture. Phoenix IV had a personal stake in how people saw the office he held.",
+      "related": [
+        {
+          "href": "/factions/holy-nation",
+          "label": "Check the faction’s rules"
+        },
+        {
+          "href": "/guides/holy-nation-playthrough",
+          "label": "Plan a Holy Nation run"
+        },
+        {
+          "href": "/factions/flotsam-ninjas",
+          "label": "Learn about the Flotsam Ninjas"
+        },
+        {
+          "href": "/factions/shek-kingdom",
+          "label": "Meet the Shek Kingdom"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://kenshi.wiki/the-holy-nation",
+          "label": "The Holy Nation",
+          "note": "Reincarnation belief, Okranism and conflicting creation accounts."
+        },
+        {
+          "url": "https://kenshi.wiki/holy-lord-phoenix",
+          "label": "Holy Lord Phoenix",
+          "note": "The throne room in Blister Hill."
+        },
+        {
+          "url": "https://kenshi.wiki/birth-of-the-phoenix",
+          "label": "Birth Of The Phoenix",
+          "note": "Verses attributed to Phoenix IV and possible places to find a copy."
+        },
+        {
+          "url": "https://kenshi.wiki/okran",
+          "label": "Okran",
+          "note": "The opening passage from the Scripture of Radiance, attributed to Phoenix I."
+        },
+        {
+          "url": "https://kenshi.wiki/book-of-sacrifice",
+          "label": "Book Of Sacrifice",
+          "note": "The forbidden text, the story of Chitrin and the Flotsam Village copy."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. Religious lore spoilers. The accounts are beliefs held or recorded within Kenshi. The reading questions are interpretations."
+    },
+    {
+      "name": "The Collapse",
+      "id": "the-collapse",
+      "headline": "The Collapse",
+      "seo": {
+        "title": "The Collapse | Kenshi Wiki",
+        "description": "Which empire fell after the famine? Compare the Head of Agriculture’s CPU with an unused Cat-Lon description and the landscape near the Grid."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "The famine belongs to the story of the Second Empire. If you are investigating what destroyed the earlier civilisation, put the Head of Agriculture’s account aside for now.",
+      "summary": "Two empires fell. The Skeletons founded the Second Empire after the Old Empire had already fallen. One explanation for the later disaster starts with an explosion in the Grid. You can check how far that story holds up by following the descriptions of two items.",
+      "infobox": [
+        [
+          "Earlier fall",
+          "Cause uncertain"
+        ],
+        [
+          "Later crisis",
+          "Famine"
+        ],
+        [
+          "First clue",
+          "Ashland Dome I"
+        ],
+        [
+          "Disputed cause",
+          "Explosion in the Grid"
+        ]
+      ],
+      "sections": [
+        {
+          "h": "Start with the Head of Agriculture",
+          "body": "<p>Look up the CPU carried by the Head of Agriculture in Ashland Dome I. Its description puts the famine before the fall of the empire and says he held himself responsible. It also describes the events as beyond his foresight. His guilt tells you how he understood the disaster. The description leaves out what started it.</p>"
+        },
+        {
+          "h": "Why the Grid keeps coming up",
+          "body": "<p>An older description of Cat-Lon’s CPU draws a direct line from an explosion in the Grid to famine. The item history warns that two records share the same name. The passage about the explosion appears in the unused version. Check the History section if you find the sentence repeated at the top of an item page.</p>"
+        },
+        {
+          "h": "Look southwest from the Grid",
+          "body": "<p>The Crater lies southwest of the Grid. Standing near a great depression makes an explosion easy to picture. Even if you could prove an explosion made that depression, you would still need evidence that it ruined the food supply. That missing step is why I would mark the Grid connection as a theory.</p>"
+        },
+        {
+          "h": "Which fall does a new clue belong to?",
+          "body": "<p>Try the same test with the acid rain in the Deadlands. The rain tells you what your squad faces there today. It supplies no date for either fall. A named official gives you a better starting point because you can check which government they served.</p>"
+        }
+      ],
+      "fieldNote": "For the short version, keep the famine in your Second Empire notes. Leave a question mark beside its cause.",
+      "related": [
+        {
+          "href": "/lore/ancient-empire",
+          "label": "Check a First Empire clue"
+        },
+        {
+          "href": "/lore/second-empire",
+          "label": "Match the officials to the domes"
+        },
+        {
+          "href": "/lore/cat-lon",
+          "label": "Hear Cat-Lon’s account"
+        },
+        {
+          "href": "/regions/deadlands",
+          "label": "Plan for acid rain"
+        },
+        {
+          "href": "/regions/ashlands",
+          "label": "Locate the Ashland Domes"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://kenshi.wiki/old-empire",
+          "label": "Old Empire",
+          "note": "Uncertain cause of the earlier fall."
+        },
+        {
+          "url": "https://kenshi.wiki/second-empire",
+          "label": "Second Empire",
+          "note": "Sequence of empires and the Head of Agriculture’s affiliation."
+        },
+        {
+          "url": "https://kenshi.wiki/cpu-of-the-head-of-agriculture",
+          "label": "Head of Agriculture’s CPU",
+          "note": "Famine, self-blame and the subsequent fall."
+        },
+        {
+          "url": "https://kenshi.wiki/cpu-of-cat-lon",
+          "label": "Cat-Lon’s CPU · History",
+          "note": "Two records with the same name and the text marked unused."
+        },
+        {
+          "url": "https://kenshi.wiki/the-grid",
+          "label": "The Grid",
+          "note": "Position relative to the Crater and the status of the famine theory."
+        },
+        {
+          "url": "https://kenshi.wiki/the-crater",
+          "label": "The Crater",
+          "note": "The explosion hypothesis relies on a replaced description."
+        },
+        {
+          "url": "https://kenshi.wiki/deadlands",
+          "label": "Deadlands",
+          "note": "Current acid rain hazard."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. Historical spoilers. The older item text is discussed as a source of the theory, with no confirmed cause assigned to either disaster."
     },
     {
       "name": "Behemoths",

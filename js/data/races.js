@@ -287,65 +287,110 @@
       "buildStatus": "Unmodded Kenshi on PC. Hunger example compares identical conditions. The 80 units are a hypothetical trip log."
     },
     {
-      "id": "hivers",
       "name": "Hivers",
-      "summary": "Insectoid people of caste and colony — fast, cheap to feed, but socially shut out of the Holy Nation.",
-      "intro": "A Hiver does not fit the wasteland's idea of \"people\". That costs them everything in some regions and nothing at all in others.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>Hivers are insectoid humanoids divided into castes — Prince, Worker, Soldier Drone — each with distinct stat profiles. They originate from the Hive colonies.</p>"
-        },
-        {
-          "h": "Strengths",
-          "body": "<p>Hivers are fast, eat little (lower hunger drain), and certain castes have notable resilience. Soldier Drones make capable fighters and the Hive welcomes Hiver characters.</p>"
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The Holy Nation attacks Hivers on sight in core towns, and Hivers cannot wear standard footwear, limiting some boot options. They are socially the most restricted race.</p>"
-        },
-        {
-          "h": "Best Playstyles",
-          "body": "<p>Fast skirmishers, low-upkeep squads, and eastern Hive-aligned play. Avoid Holy Nation territory entirely.</p>"
-        }
-      ],
-      "warn": "Hivers are attacked on sight in core Holy Nation towns. Keep Hiver characters to Shek, Hive and United Cities country.",
+      "id": "hivers",
+      "headline": "Hivers",
+      "seo": {
+        "title": "Hivers | Kenshi Wiki",
+        "description": "Choose a Hiver for farming, research or melee in Kenshi. Compare Drone and Prince health, check which slots take armour and plan a second trading stop."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Pick a Hive Worker Drone if you need a farmer, a Hive Prince for a research bench or a Hive Soldier Drone for melee training. Before spending Cats on armour, check the recruit’s headgear slot.",
+      "summary": "Lo-Fi Games describes three roles in a colony serving a queen. Once you recruit a Hiver, you can assign a different job. The useful distinction is how quickly each one learns the work and which equipment fits.",
       "infobox": [
         [
-          "Type",
-          "Insectoid"
+          "Worker Drone",
+          "125 head HP, 75 chest HP"
         ],
         [
-          "Castes",
-          "Prince, Worker, Soldier"
+          "Prince",
+          "80 head HP, 80 chest HP"
         ],
         [
-          "Strengths",
-          "Speed, low hunger"
+          "Soldier Drone",
+          "200 head HP, 100 chest HP"
         ],
         [
-          "Holy Nation",
-          "Attacked on sight"
+          "Footwear",
+          "Unavailable to all three"
         ]
       ],
+      "sections": [
+        {
+          "h": "Who gets the research bench?",
+          "body": "<p>Suppose a Prince and a Worker arrive with equal Science and Farming skills. Put the Prince on research and the Worker in the fields. The Prince gains Science experience faster than normal, while the Worker gains it more slowly. The Worker learns Farming and Labouring faster than normal. These rates affect training. Compare current skills first if the harvest is urgent.</p>"
+        },
+        {
+          "h": "Which head can you protect?",
+          "body": "<p>The Soldier learns Melee Attack quickly and has 200 head HP, but cannot wear headgear. A Worker has 75 fewer head HP and can wear some headgear. A Prince also has a restricted choice. If a helmet is the reason you are buying a set, check that exact piece on the intended recruit.</p>"
+        },
+        {
+          "h": "Read the chest line separately",
+          "body": "<p>A Worker has 45 more head HP than a Prince but five fewer chest HP. The Worker’s arms and legs also have just 75 HP each. A big head health bar can be misleading when you are deciding who should keep fighting. Check each injured part before sending someone back.</p>"
+        },
+        {
+          "h": "Where will you buy supplies?",
+          "body": "<p>Some Western Hive traders turn away squads that include a Hiver. Keep enough supplies to reach another shop. Going through Holy Nation land creates a different problem. Its patrols can detain unescorted Hivers. I would take a human escort or choose a route outside that territory.</p>"
+        }
+      ],
+      "fieldNote": "A spare helmet is useful only if the wearer can equip it. Check the slot before buying a matching set for the squad.",
       "related": [
         {
           "href": "/factions/hivers",
-          "label": "The Hive"
+          "label": "Plan a Western Hive trade stop"
         },
         {
-          "href": "/factions/fogmen",
-          "label": "The Fogmen"
+          "href": "/factions/holy-nation",
+          "label": "Check Holy Nation travel risks"
+        },
+        {
+          "href": "/skills/science",
+          "label": "Train a researcher"
         },
         {
           "href": "/skills/athletics",
-          "label": "Athletics"
+          "label": "Plan a courier’s training"
+        },
+        {
+          "href": "/factions/fogmen",
+          "label": "Read about the Fogmen"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://lofigames.com/lore-of-kenshi-2-the-hive-people/",
+          "label": "Lo-Fi Games · The Hive People",
+          "note": "Developer account of Workers, Soldiers and Princes in the Hive."
+        },
+        {
+          "url": "https://kenshi.wiki/hive-worker-drone",
+          "label": "Hive Worker Drone",
+          "note": "Farming, Labouring and Science experience rates, health and equipment."
+        },
+        {
+          "url": "https://kenshi.wiki/hive-prince",
+          "label": "Hive Prince",
+          "note": "Science experience, health and equipment slots."
+        },
+        {
+          "url": "https://kenshi.wiki/hive-soldier-drone",
+          "label": "Hive Soldier Drone",
+          "note": "Melee Attack training, head health and helmet restriction."
+        },
+        {
+          "url": "https://kenshi.wiki/western-hive",
+          "label": "Western Hive",
+          "note": "Trading refusals affecting some squads with Hivers."
+        },
+        {
+          "url": "https://kenshi.wiki/the-holy-nation",
+          "label": "The Holy Nation",
+          "note": "Escort requirement for nonhuman visitors."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. Standard Hive Worker Drone, Hive Prince and Hive Soldier Drone with natural limbs. The staffing example assumes equal starting skills."
     },
     {
       "name": "Skeletons",

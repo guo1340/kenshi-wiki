@@ -201,74 +201,92 @@
       "buildStatus": "Kenshi on PC. Mod author descriptions only. Readability depends on the display. No current compatibility claim."
     },
     {
-      "id": "graphics-mods",
       "name": "Graphics Mods",
-      "summary": "Visual mods that sharpen Kenshi's sand-worn world — at a performance cost worth measuring.",
-      "intro": "Kenshi's art holds up, but graphics mods can make the wasteland genuinely striking. Just watch your frame rate.",
-      "sections": [
-        {
-          "h": "What This Covers",
-          "body": "<p>Graphics mods improve textures, lighting, weather and environmental detail, sharpening Kenshi's desolate atmosphere.</p>"
-        },
-        {
-          "h": "Performance Impact",
-          "body": "<p>Higher-resolution textures and richer effects raise memory and GPU load. Kenshi is already heavy in large battles — test graphics mods before committing a long run.</p>"
-        },
-        {
-          "h": "Compatibility & Order",
-          "body": "<p>Visual mods rarely conflict with gameplay overhauls but can conflict with each other. Pick one texture overhaul, not three.</p>"
-        }
-      ],
-      "modList": [
-        {
-          "name": "Kenshi HD textures packs",
-          "why": "Higher-resolution environment and character textures."
-        },
-        {
-          "name": "Reactive World (visual side)",
-          "why": "Visibly changes towns as the world state shifts."
-        },
-        {
-          "name": "Weather and lighting tweaks",
-          "why": "Richer dust storms, skies and ambient lighting."
-        }
-      ],
+      "id": "graphics-mods",
+      "headline": "Graphics Mods",
+      "seo": {
+        "title": "Graphics Mods | Kenshi Wiki",
+        "description": "Compare three Darker Nights settings in Kenshi and decide when to brighten lamps instead. Use a town gate and an unlit road to check visibility."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "Before you darken a Kenshi night, choose two things you still want to see. I use the bend in an unlit road and the doorway of a lit building. They help separate two different lighting problems.",
+      "summary": "If the road looks washed out, try a darker night setting. If the road already looks right but you can barely pick out the doorway, keep the night setting fixed and try changing the lights.",
       "infobox": [
         [
-          "Category",
-          "Visual"
+          "Night setting",
+          "Darker Nights + to +++"
         ],
         [
-          "Risk",
-          "Low (gameplay)"
+          "Local lights",
+          "Lights for Dark Nights"
         ],
         [
-          "Cost",
-          "Performance"
-        ],
-        [
-          "Beginner",
-          "Optional"
+          "Comparison time",
+          "Midnight"
         ]
       ],
-      "related": [
+      "sections": [
         {
-          "href": "/mods/performance-mods",
-          "label": "Performance Mods"
+          "h": "Choose one Darker Nights file",
+          "body": "<p>AntiCheatBot offers three alternatives that adjust the same value. The author lists 0.35 as the default, 0.50 for Darker Nights +, 0.80 for ++ and 1.10 for +++. Start with + for the smallest change. Those numbers describe a setting. They do not tell you what percentage of the road will still be visible.</p>"
         },
         {
-          "href": "/mods/reactive-world",
-          "label": "Reactive World"
+          "h": "Make the road easy to compare",
+          "body": "<p>Keep a separate midnight save by a town gate with a view down the road. Take a screenshot at your usual zoom. Return to that view after enabling one variant. Can you trace the road past the first bend and pick out the gateposts without moving the camera? If you can only find the bend by zooming in, I would step back to the previous setting.</p>"
+        },
+        {
+          "h": "Check the light by the door",
+          "body": "<p>If the road passes your test, move to the lit doorway. CloudsInTheSky’s Lights for Dark Nights brightens lights. The author advises putting it last when another mod changes global light values. Take a second shot of the doorway before and after the change. Look for detail on the door as well as the patch of light on the ground.</p>"
+        },
+        {
+          "h": "Decide which change to keep",
+          "body": "<p>Suppose the new lights make the doorway clear but the road still disappears as soon as you leave town. Try a milder night variant before making the lamps brighter again. If you like the road but the doorway now looks featureless in the glare, compare the same night setting with the light mod off.</p>"
+        }
+      ],
+      "fieldNote": "Compare the same scene at the same hour. A noon view of the gate will tell you little about the road home at midnight.",
+      "related": [
+        {
+          "href": "/guides/night-travel",
+          "label": "Plan a journey after dark"
+        },
+        {
+          "href": "/mods/performance-mods",
+          "label": "Measure pauses on a route"
         },
         {
           "href": "/mods/essential-mods",
-          "label": "Essential Mods"
+          "label": "Choose a smaller mod list"
+        },
+        {
+          "href": "/mods/reactive-world",
+          "label": "Explore changes to the world itself"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1669854129",
+          "label": "Darker Nights +",
+          "note": "AntiCheatBot lists the three settings and the original value."
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1670367029",
+          "label": "Darker Nights ++",
+          "note": "The middle option in the same series."
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1670368376",
+          "label": "Darker Nights +++",
+          "note": "The third alternative for the night setting."
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1342903737",
+          "label": "Lights for Dark Nights",
+          "note": "CloudsInTheSky describes the brighter lights and conditional load order."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Kenshi on PC. Mod author descriptions only. Proposed visual comparison. No brightness, performance or gameplay measurements."
     },
     {
       "name": "Combat Mods",
@@ -507,144 +525,164 @@
       "buildStatus": "Kenshi on PC. Mod author descriptions only. Workshop description only. The route is a proposed test. Check the listing for current availability."
     },
     {
-      "id": "performance-mods",
       "name": "Performance Mods",
-      "summary": "Mods that fight Kenshi's stutter — texture compression, optimisation tweaks and memory fixes.",
-      "intro": "Kenshi can struggle in big battles and busy towns. Performance mods are how you keep it smooth.",
-      "sections": [
-        {
-          "h": "What This Covers",
-          "body": "<p>Performance mods reduce stutter and crashes through texture compression, optimisation tweaks and memory-handling fixes.</p>"
-        },
-        {
-          "h": "Why You Need Them",
-          "body": "<p>Large battles, populated cities and long sessions strain Kenshi's engine. Performance mods are among the highest-value installs for many players.</p>"
-        },
-        {
-          "h": "Compatibility",
-          "body": "<p>Performance mods are generally safe and compatible. Texture-compression mods pair well with graphics mods to offset their cost.</p>"
-        }
-      ],
-      "modList": [
-        {
-          "name": "Compressed Textures Project",
-          "why": "Major memory reduction with minimal visual loss."
-        },
-        {
-          "name": "Optimisation / clutter-reduction mods",
-          "why": "Reduce world clutter and draw load for steadier frame rates."
-        },
-        {
-          "name": "Memory and stability tweaks",
-          "why": "Reduce crashes in long sessions and large fights."
-        }
-      ],
+      "id": "performance-mods",
+      "headline": "Performance Mods",
+      "seo": {
+        "title": "Performance Mods | Kenshi Wiki",
+        "description": "Compare Compressed Textures Project with Less Foliage and Rocks x2 in Kenshi. Time loading pauses and check resource locations before keeping either mod."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If travel keeps stalling, I would try Compressed Textures Project first on a route that passes a resource your base relies on. The alternative, Less Foliage and Rocks x2, can change where you find some resources.",
+      "summary": "Before you change anything, copy the save and pick a short route you know well. Mark the start and finish, take a picture of the resource and write down your current mod order.",
       "infobox": [
         [
-          "Category",
-          "Performance"
+          "Texture option",
+          "Compressed Textures Project"
         ],
         [
-          "Risk",
-          "Very low"
+          "Density option",
+          "Less Foliage and Rocks x2"
         ],
         [
-          "Helps",
-          "Stutter, crashes"
-        ],
-        [
-          "Beginner",
-          "Recommended"
+          "Check before keeping",
+          "Resource location"
         ]
       ],
-      "related": [
+      "sections": [
         {
-          "href": "/mods/essential-mods",
-          "label": "Essential Mods"
+          "h": "What the texture mod changes",
+          "body": "<p>FG’s Compressed Textures Project uses DXT5 compression and reduces the resolution of selected textures. The author gives a landscape example of 2,048 down to 1,024. Inspect the ground at your normal camera distance before deciding whether the loss of detail matters. FG says no import is needed and recommends placing this mod above the others.</p>"
         },
         {
+          "h": "What the density mod changes",
+          "body": "<p>Bookhorse’s Less Foliage and Rocks x2 halves the density of foliage, rocks and some other scenery. The author explicitly leaves grass alone and warns that resources tied to rusted junk can shift or occasionally disappear. Try this option separately. Walk to the spot in your picture and check that your worker can still use the resource.</p>"
+        },
+        {
+          "h": "Measure pauses on the same trip",
+          "body": "<p>Keep the squad, travel speed and camera view the same. Record three trips with the original setup and three with one change. Count the total seconds spent stalled on each trip. Sort each group of three and compare the middle values. Keep the first load of the save separate from these travel times.</p>"
+        },
+        {
+          "h": "When a better time is a bad trade",
+          "body": "<p>Suppose your original trips lose 4, 6 and 11 seconds to pauses. The changed setup loses 3, 4 and 9. The middle result improves from 6 seconds to 4, saving 2 seconds on that measure. If a worker can no longer reach a resource, I would keep the old setup despite the shorter pause time.</p>"
+        }
+      ],
+      "fieldNote": "Use the same starting save for each comparison. A shorter pause on one stretch says little about a battle in another region.",
+      "related": [
+        {
           "href": "/mods/graphics-mods",
-          "label": "Graphics Mods"
+          "label": "Check detail and visibility"
+        },
+        {
+          "href": "/mods/essential-mods",
+          "label": "Review your mod list"
+        },
+        {
+          "href": "/guides/base-economy",
+          "label": "Assess the cost of losing a resource"
         },
         {
           "href": "/guides/hardcore-settings",
-          "label": "Hardcore Survival Settings"
+          "label": "Review campaign settings"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1649794243",
+          "label": "Compressed Textures Project",
+          "note": "FG describes the texture changes, import advice and suggested load order."
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2384808457",
+          "label": "Less Foliage and Rocks x2",
+          "note": "Bookhorse lists the density change, grass exception and possible effects on resources."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Kenshi on PC. Mod author descriptions only. Illustrative timings only. No installed mod, frame rate or stability tests."
     },
     {
-      "id": "difficulty-mods",
       "name": "Difficulty Mods",
-      "summary": "Mods for players who found vanilla Kenshi too soft — harsher economies, deadlier enemies, scarcer resources.",
-      "intro": "Some players finish Kenshi and want it to hurt more. Difficulty mods oblige them, thoroughly.",
-      "sections": [
-        {
-          "h": "What This Covers",
-          "body": "<p>Difficulty mods raise the challenge — stronger enemies, harsher economies, scarcer food and water, and reduced player advantages.</p>"
-        },
-        {
-          "h": "Compatibility",
-          "body": "<p>Difficulty mods often overlap with overhauls and combat mods. Stacking several can produce a brutally unbalanced game — add them one at a time.</p>"
-        },
-        {
-          "h": "Beginner Friendliness",
-          "body": "<p>Strictly for experienced players. Vanilla Kenshi is already punishing; difficulty mods are a second-playthrough choice, not a first.</p>"
-        }
-      ],
-      "modList": [
-        {
-          "name": "Harder enemies / scaling mods",
-          "why": "Strengthens bandits, raiders and creatures."
-        },
-        {
-          "name": "Harsher survival mods",
-          "why": "Tightens food, water and environmental pressure."
-        },
-        {
-          "name": "Reduced player advantage mods",
-          "why": "Cuts XP rates and economic margins for a slower grind."
-        }
-      ],
+      "id": "difficulty-mods",
+      "headline": "Difficulty Mods",
+      "seo": {
+        "title": "Difficulty Mods | Kenshi Wiki",
+        "description": "Compare two Kenshi difficulty mods with one shopping trip. See how higher book prices and lower loot offers change the number of trips you need."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If you can afford every book you want after a single fight, decide which part of the trip feels too easy. Mandalf has separate mods for what you spend on books and what a trader pays for loot.",
+      "summary": "I would change book prices first if I wanted research purchases to take longer. I would change loot prices first if I wanted to reconsider which spoils were worth hauling home.",
       "infobox": [
         [
-          "Category",
-          "Difficulty"
+          "Book price",
+          "300 to 600 Cats"
         ],
         [
-          "Risk",
-          "High (balance)"
+          "Loot offer",
+          "Half for affected loot"
         ],
         [
-          "Audience",
-          "Veterans"
-        ],
-        [
-          "Beginner",
-          "Not recommended"
+          "Example goal",
+          "Four books"
         ]
       ],
+      "sections": [
+        {
+          "h": "Set a target before changing prices",
+          "body": "<p>Imagine a trader has four ordinary Books in stock. You start with no cash and bring in a haul that sells for 1,200 Cats. Assume every trip earns the same amount and you spend nothing along the way. At the listed starting price of 300 Cats each, one trip pays for all four.</p>"
+        },
+        {
+          "h": "Raise the cost of the shopping list",
+          "body": "<p>Book prices 100% higher sets the listed price to 600 Cats. Four books now cost 2,400. Your first haul covers two books. A second haul covers the other two. If you already had money saved, you would see the change as soon as you tried to spend it.</p>"
+        },
+        {
+          "h": "Cut the return on a haul",
+          "body": "<p>For a separate trial, restore the original book price and try Loot prices 50% lower. Suppose every item in your haul receives the full cut. You now earn 600 Cats per trip. Four books still cost 1,200, so you need two trips again. This time you also have less money coming in for other purchases.</p>"
+        },
+        {
+          "h": "Check both numbers at the counter",
+          "body": "<p>If you see both a 600 Cat book and a 600 Cat offer for the whole haul, each trip buys just one book. That makes four trips. Before committing to that pace, check the actual offers for the items you sell most. Mandalf’s notes distinguish loot categories, so applying one discount to everything in your inventory can give the wrong budget.</p>"
+        }
+      ],
+      "fieldNote": "Write down the shop’s offer for the same item before and after a change. A price on an item and the money you take home can differ.",
       "related": [
         {
+          "href": "/guides/base-economy",
+          "label": "Budget for a trader with limited cash"
+        },
+        {
+          "href": "/mods/combat-mods",
+          "label": "Change pressure in a fight"
+        },
+        {
           "href": "/mods/overhaul-mods",
-          "label": "Overhaul Mods"
+          "label": "Compare larger changes"
         },
         {
           "href": "/guides/hardcore-settings",
-          "label": "Hardcore Survival Settings"
+          "label": "Adjust the challenge without mods"
         },
         {
           "href": "/guides/ironman-challenge",
-          "label": "Ironman Challenge"
+          "label": "Set your own save rules"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3207126832",
+          "label": "Book prices 100% higher",
+          "note": "Mandalf lists the original and adjusted book prices."
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3207144771",
+          "label": "Loot prices 50% lower",
+          "note": "Mandalf describes the sale multipliers and discusses item categories in the comments."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Kenshi on PC. Mod author descriptions only. Illustrative shop offers. Check prices in your game. No combined mod setup was tested."
     },
     {
       "name": "Reactive World",
@@ -874,64 +912,104 @@
       "buildStatus": "Kenshi on PC. Mod author descriptions only. The encounter is a planning example. No measured probabilities or compatibility claims."
     },
     {
-      "id": "universal-wasteland-expansion",
       "name": "Universal Wasteland Expansion",
-      "summary": "UWE — an overhaul that sharpens Kenshi's survival edge with deeper systems and a harsher economy.",
-      "intro": "Universal Wasteland Expansion leans into the part of Kenshi that hurts, and makes the survival real.",
-      "sections": [
-        {
-          "h": "What It Changes",
-          "body": "<p>UWE deepens survival systems, reworks the economy toward scarcity, and adds content and challenge while keeping Kenshi's harsh, grounded tone.</p>"
-        },
-        {
-          "h": "Compatibility",
-          "body": "<p>UWE is a substantial overhaul and should be run as the dominant mod, low in the order, without competing overhauls.</p>"
-        },
-        {
-          "h": "Performance",
-          "body": "<p>Additional systems and content raise load; pair with performance mods for a stable experience.</p>"
-        },
-        {
-          "h": "Beginner Friendliness",
-          "body": "<p>UWE is harsher than vanilla and aimed at players who already know the base game well.</p>"
-        }
-      ],
+      "id": "universal-wasteland-expansion",
+      "headline": "Universal Wasteland Expansion",
+      "seo": {
+        "title": "Universal Wasteland Expansion | Kenshi Wiki",
+        "description": "Decide whether to start fresh with UWE in Kenshi. Check shop stealth, town ownership and the separate patches for Reactive World and More Combat Animation."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If your first trader attacks you in Universal Wasteland Expansion, check whether you entered the shop sneaking. TreadLightly77 lists a hostile response from shopkeepers and guards as one of the overhaul’s changes.",
+      "summary": "For a first run, I would try UWE on its own in a new game. That gives you a reference for what changes before another mod touches the same town or character.",
       "infobox": [
         [
-          "Type",
-          "Major overhaul"
+          "Author",
+          "TreadLightly77"
         ],
         [
-          "Focus",
-          "Survival depth, scarcity"
+          "First trial",
+          "New game"
         ],
         [
-          "Load order",
-          "Low / dominant"
+          "Town patch",
+          "Reactive World"
         ],
         [
-          "Beginner",
-          "Not recommended"
+          "Animation patch",
+          "More Combat Animation"
         ]
       ],
+      "sections": [
+        {
+          "h": "Try a purchase before a theft",
+          "body": "<p>Enter a shop normally, buy something and leave. On a separate save you can try approaching the same counter while sneaking. Compare when the guards react. If they turn hostile before you touch the stock, you have a reason to investigate the approach itself.</p>"
+        },
+        {
+          "h": "Why did a different town change hands?",
+          "body": "<p>The author describes linked changes to town ownership after the death or kidnapping of a leader. Before going after a target, write down who holds the nearby towns. When you return, compare those names with your notes. The town where you found the leader may be only part of the story.</p>"
+        },
+        {
+          "h": "Pick a patch by what it changes",
+          "body": "<p>Suppose you use UWE and Reactive World. The author’s patch for that pair addresses town overrides. If your concern is a missing move on a race added by UWE, check whether you also use More Combat Animation. That pairing has a separate patch to extend animations to the relevant races.</p>"
+        },
+        {
+          "h": "Check the required items",
+          "body": "<p>Open the Workshop listing for the patch you chose. Each of these two patches lists UWE and its partner as required items. If you only use UWE, neither pairing applies. A town patch cannot stand in for the animation mod.</p>"
+        },
+        {
+          "h": "Moving an existing squad",
+          "body": "<p>The author recommends starting fresh and placing UWE at the bottom of the load order. For an existing game, keep a backup before trying the import option. When adding a patch, read its own instructions and check the required files before loading a copy of the save.</p>"
+        }
+      ],
+      "fieldNote": "Record the town owners before targeting a leader. That gives you something concrete to compare when you come back.",
       "related": [
         {
+          "href": "/mods/reactive-world",
+          "label": "Read about Reactive World"
+        },
+        {
+          "href": "/mods/combat-mods",
+          "label": "Diagnose a missing combat move"
+        },
+        {
           "href": "/mods/overhaul-mods",
-          "label": "Overhaul Mods"
+          "label": "Compare other overhauls"
         },
         {
           "href": "/mods/difficulty-mods",
-          "label": "Difficulty Mods"
+          "label": "Change one difficulty setting"
         },
         {
           "href": "/guides/hardcore-settings",
-          "label": "Hardcore Survival Settings"
+          "label": "Review survival settings"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2142406806",
+          "label": "Universal Wasteland Expansion",
+          "note": "TreadLightly77 describes shop reactions, linked changes to towns, starting fresh, import precautions and base load order."
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2321174222",
+          "label": "UWE Compatibility Patches",
+          "note": "The author’s collection groups patches by their partner mod."
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2294351886",
+          "label": "UWE and Reactive World",
+          "note": "Required items and town overrides."
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2284894273",
+          "label": "UWE and More Combat Animations",
+          "note": "Required items and animation support for UWE races."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Kenshi on PC. Mod author descriptions only. The shop visits are proposed checks. No mod combination or import was tested."
     },
     {
       "name": "Dark UI",
