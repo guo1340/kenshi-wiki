@@ -325,69 +325,89 @@
       "buildStatus": "Unmodded Kenshi on PC. Examples isolate one injury and one damage type. Other wounds can change the outcome."
     },
     {
-      "id": "martial-arts",
       "name": "Martial Arts",
       "category": "Combat",
-      "governs": "Unarmed combat effectiveness — strikes, throws and damage with no weapon equipped.",
-      "intro": "An empty hand never jams, never breaks and never gets confiscated by slavers. Martial Arts is the build that cannot be disarmed.",
-      "sections": [
-        {
-          "h": "What It Does",
-          "body": "<p>Martial Arts governs how effective you are fighting unarmed. At high levels a martial artist throws and pummels enemies with surprising force.</p>"
-        },
-        {
-          "h": "Hidden Effects",
-          "body": "<p>Martial Arts performs best with little or no armour on the hands and light overall encumbrance — heavy gear penalises it. It also keeps working when you are imprisoned and stripped of weapons.</p>"
-        },
-        {
-          "h": "How XP Works",
-          "body": "<p>You train it by fighting unarmed against capable enemies, the same as any combat skill.</p>"
-        },
-        {
-          "h": "Best Training Methods",
-          "body": "<p>Fight bandits unarmed near guards, and lean on the slavery loop — enslaved characters keep no weapon, so captivity is natural Martial Arts training.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Wearing heavy armour on a martial artist. Encumbrance and armour penalties gut the build. Keep them light and fast.</p>"
-        }
-      ],
+      "governs": "Unarmed techniques and striking effectiveness.",
+      "id": "martial-arts",
+      "headline": "Martial Arts moves and encumbrance limits",
+      "seo": {
+        "title": "Martial Arts moves and encumbrance limits | Kenshi Wiki",
+        "description": "Check the level and load limits for Jump Kick, Mega Kick and Jump Knee Strike in Kenshi. Learn why a new technique may still be missing in combat."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If your fighter has learned a kick but never seems to use it, check the load they are carrying. The move list has separate requirements for Martial Arts and encumbrance.",
+      "summary": "Start with the weakest attack you still see. A low kick enters the move list at 5 Martial Arts, a straight palm strike at 15 and Double Strike at 25. Double Strike uses both arms. The move with a similar name, Double Punch High, is disabled.",
       "infobox": [
         [
-          "Type",
-          "Combat"
+          "Skill",
+          "Martial Arts"
         ],
         [
-          "Weapon",
-          "None (unarmed)"
+          "Jump Kick",
+          "30 or higher"
         ],
         [
-          "Wants",
-          "Light armour, low weight"
+          "Mega Kick",
+          "45 or higher"
         ],
         [
-          "Strength",
-          "Cannot be disarmed"
+          "Jump Knee Strike",
+          "55 or higher"
         ]
       ],
+      "sections": [
+        {
+          "h": "Read both limits",
+          "body": "<p>Jump Kick requires at least 30 Martial Arts and lists a maximum encumbrance of 50%. Mega Kick starts at 45 with a 40% maximum. Jump Knee Strike starts at 55 and lists zero encumbrance. These are eligibility checks. The next swing can still be a different move.</p>"
+        },
+        {
+          "h": "Why one kick disappears first",
+          "body": "<p>Suppose a fighter has 48 effective Martial Arts and 45% encumbrance. Jump Kick meets both limits. Mega Kick clears the skill check by 3 points but exceeds the load limit by 5 percentage points. Hand a pack to a companion and check both readings again. At 35% encumbrance and a skill of at least 45, both kicks meet these two requirements.</p>"
+        },
+        {
+          "h": "What to train next",
+          "body": "<p>Fight unarmed to improve Martial Arts. If the technique is available but your blows feel weak, check Strength and Toughness as well. Both contribute to unarmed damage. If the problem is getting hit between attacks, check Dodge. The training guide covers how to protect the trainee’s hands.</p>"
+        }
+      ],
+      "fieldNote": "Compare the loaded and unloaded skill readings. Carrying weight can lower Martial Arts as well as exclude a particular move.",
       "related": [
         {
           "href": "/guides/martial-arts-guide",
-          "label": "Martial Arts Guide"
+          "label": "Protect a trainee’s hands"
+        },
+        {
+          "href": "/skills/strength",
+          "label": "Check Strength"
+        },
+        {
+          "href": "/skills/toughness",
+          "label": "Check Toughness"
         },
         {
           "href": "/skills/dodge",
-          "label": "Dodge"
-        },
-        {
-          "href": "/armor/light-armor",
-          "label": "Light Armor"
+          "label": "Train unarmed defence"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/martial-arts",
+          "label": "Martial Arts",
+          "note": "Enabled techniques, minimum levels, encumbrance limits, training and damage attributes."
+        },
+        {
+          "url": "https://kenshi.wiki/encumbrance",
+          "label": "Encumbrance",
+          "note": "Carried load can reduce Martial Arts."
+        },
+        {
+          "url": "https://kenshi.wiki/dodge",
+          "label": "Dodge",
+          "note": "Unarmed evasion."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. Unarmed humanoid combat. Skill readings are effective values. Examples check level and load only."
     },
     {
       "name": "Dodge",

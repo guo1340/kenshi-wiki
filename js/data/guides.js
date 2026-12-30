@@ -2509,92 +2509,151 @@
       "tagline": "Imagine your best medic is the first one down. Who still has a first aid kit, and who can get close enough to use it?"
     },
     {
-      "id": "medic-builds",
-      "category": "squad",
-      "difficulty": "Intermediate",
       "title": "Medic Builds",
-      "tagline": "The medic never lands a hit and still decides who lives. Respect the role.",
-      "summary": "Build a Field Medic with high medical skill, protect them in the back rank, and keep them stocked with supplies.",
+      "difficulty": "Intermediate",
+      "category": "squad",
+      "id": "medic-builds",
+      "headline": "Medic Builds",
+      "seo": {
+        "title": "Medic Builds | Kenshi Wiki",
+        "description": "Assign a field medic in Kenshi, plan a backup and compare Basic and Standard First Aid Kits by charges, weight and inventory space."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "For a one-time sweep, select the medic and press Medic. Shift-click Medic to make treatment a permanent job. I would assign that job to the regular medic and keep a second recruit ready to step in manually.",
       "sections": [
         {
-          "h": "The Medic Role",
-          "body": "<p>A dedicated medic patches wounds during and after fights, dramatically improving how much punishment a squad can take before losing anyone.</p>"
+          "h": "Pack for the injured limb",
+          "body": "<p>A First Aid Kit treats cutting damage on organic body parts. A robotic limb needs a Skeleton Repair Kit for that damage. Check the injured part before you send a second character across a fight with more bandages.</p>"
         },
         {
-          "h": "Building One",
-          "body": "<p>Train Field Medic by treating the squad's wounds. A high-skill medic heals faster and more effectively — it is worth dedicating a character to it.</p>"
+          "h": "One standard kit or two basic kits?",
+          "body": "<p>A full Basic First Aid Kit weighs 1 kg, occupies a 1 by 2 space and carries 150 charges. A Standard First Aid Kit weighs 2 kg, occupies a 2 by 2 space and carries 400. Two basic kits match the weight and total inventory area of one standard kit, but carry only 300 charges.</p>"
         },
         {
-          "h": "Keeping Them Safe",
-          "body": "<p>Medics are not front-line fighters. Keep them behind the line, give them enough armour and Toughness to survive a stray hit, and protect them in formation.</p>"
+          "h": "Who carries what?",
+          "body": "<p>With only 2 kg to spare across two recruits, I would split the basic kits for a trip where the squad might separate. If a backup already has supplies, put the standard kit on the main medic for the extra 100 charges. A charge count alone cannot tell you how many casualties you can treat.</p>"
         },
         {
-          "h": "Supplies",
-          "body": "<p>Medics need bandages and, for Skeleton squadmates, Repair Kits. Keep them stocked — a medic out of supplies is just an unarmed character in the back.</p>"
+          "h": "Practice between trips",
+          "body": "<p>Field Medic improves through first aid and work at a Medical Workbench. Give a novice the crafting work when the squad is home. In the field, beginners work more slowly and use up supplies faster. Check what is left before the next departure.</p>"
         }
       ],
+      "fieldNote": "Look in the backup medic’s own inventory before splitting the squad. A full kit on the other side of town is a long walk for a rescuer.",
       "related": [
         {
           "href": "/guides/injury-recovery",
-          "label": "Injury Recovery Guide"
+          "label": "Plan recovery"
         },
         {
           "href": "/guides/best-squad-roles",
-          "label": "Best Squad Roles"
+          "label": "Choose a backup"
         },
         {
           "href": "/skills/robotics",
-          "label": "Robotics"
+          "label": "Check robotic repairs"
+        },
+        {
+          "href": "/guides/skeleton-squad",
+          "label": "Supply a Skeleton squad"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
-    },
-    {
-      "id": "tank-builds",
-      "category": "squad",
-      "difficulty": "Intermediate",
-      "title": "Tank Builds",
-      "tagline": "A tank's job is to be boring — to stand at the chokepoint and let the whole raid break on them.",
-      "summary": "Build a tank around high Defence, Toughness and Strength, full heavy armour, and a place at the front of the line.",
-      "sections": [
         {
-          "h": "The Tank Role",
-          "body": "<p>A tank absorbs the enemy's attention and damage so the rest of the squad can fight safely. They hold the chokepoint and rarely need to deal much damage themselves.</p>"
+          "url": "https://kenshi.wiki/field-medic",
+          "label": "Field Medic",
+          "note": "Medic orders, skill training and the cost of inexperienced treatment."
         },
         {
-          "h": "Core Stats",
-          "body": "<p>Tanks live on Defence to block, Toughness to survive what gets through, and Strength to carry heavy armour and a heavy weapon without penalty.</p>"
+          "url": "https://kenshi.wiki/basic-first-aid-kit",
+          "label": "Basic First Aid Kit",
+          "note": "Organic cuts, 150 charges, 1 kg and 1 by 2 size."
         },
         {
-          "h": "Gear",
-          "body": "<p>Full heavy armour and a good helmet. The speed and stealth penalties do not matter for a character whose job is to stand still and block.</p>"
+          "url": "https://kenshi.wiki/standard-first-aid-kit",
+          "label": "Standard First Aid Kit",
+          "note": "Organic cuts, 400 charges, 2 kg and 2 by 2 size."
         },
         {
-          "h": "Using A Tank",
-          "body": "<p>Place the tank at the front, at a chokepoint, and let enemies pile onto them while damage dealers and ranged finish the fight from safety.</p>"
+          "url": "https://kenshi.wiki/skeleton-repair-kit",
+          "label": "Skeleton Repair Kit",
+          "note": "Cutting damage on robotic parts."
         }
       ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. Full kits and listed item weights. The 2 kg allowance is a packing example.",
+      "tagline": "Give two squad members access to first aid before you leave town. If the only medic falls, the person coming to help needs a kit of their own."
+    },
+    {
+      "title": "Tank Builds",
+      "difficulty": "Intermediate",
+      "category": "squad",
+      "id": "tank-builds",
+      "headline": "Tank Builds",
+      "seo": {
+        "title": "Tank Builds | Kenshi Wiki",
+        "description": "Build a Kenshi frontliner around Taunt and a Foreign Sabre. Compare two blade grades and decide when to stop attacking to cover a rescue."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "Give the frontliner a specific job. For a rescue, I want someone who can keep fighting near the casualty until a second recruit arrives. I would keep the rescuer out of the fight until I see which opponent the tank has actually drawn.",
+      "sections": [
+        {
+          "h": "Choose a blade for the job",
+          "body": "<p>Check the model name on a Foreign Sabre. The Rusted Junk version gives 7 points of Melee Defence and costs 5 points of Melee Attack. The Rusting Blade version gives 8 Defence and costs 4 Attack.</p>"
+        },
+        {
+          "h": "Compare two offers at the shop",
+          "body": "<p>Start with 25 Melee Attack and 30 Melee Defence before weapon modifiers. Rusted Junk leaves 20 Attack and 37 Defence. Rusting Blade leaves 21 and 38. If the price difference matters, the upgrade buys just one more point in each of those skills. Compare damage separately.</p>"
+        },
+        {
+          "h": "When to stop swinging",
+          "body": "<p>If the swordsman is facing the attacker and needs to survive a few more blows, use Block. It stops normal sword attacks and adds 20 Defence. In the Rusting Blade example, that takes 38 to 58. Turn it off to let the tank attack again.</p>"
+        },
+        {
+          "h": "When the enemy changes targets",
+          "body": "<p>Move the rescuer away if an attacker breaks through. Check the tank’s position and Taunt before committing the medic again. More Defence on the tank helps the tank block. It does nothing for the medic’s own defence.</p>"
+        }
+      ],
+      "fieldNote": "Try the same rescue with the tank closer to the threatened recruit. Watch who the enemy actually attacks before sending help.",
       "related": [
         {
           "href": "/skills/defense",
-          "label": "Defence"
+          "label": "Read Melee Defence"
         },
         {
-          "href": "/armor/heavy-armor",
-          "label": "Heavy Armor"
+          "href": "/weapons/sabres",
+          "label": "Compare sabres"
+        },
+        {
+          "href": "/guides/armor-penalties",
+          "label": "Read armour penalties"
         },
         {
           "href": "/races/shek",
-          "label": "Shek (Race)"
+          "label": "Consider a Shek recruit"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/getting-started",
+          "label": "Getting Started",
+          "note": "Per-character orders, Taunt, Block and the defence bonus."
+        },
+        {
+          "url": "https://kenshi.wiki/foreign-sabre",
+          "label": "Foreign Sabre",
+          "note": "Attack and defence modifiers by model, including Rusted Junk and Rusting Blade."
+        },
+        {
+          "url": "https://kenshi.wiki/melee-defense",
+          "label": "Melee Defense",
+          "note": "Armed blocking and the role of defence."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. Able-bodied sword user. Examples isolate blade and Block modifiers, with other effects held constant.",
+      "tagline": "If a bandit runs past your tank to attack the medic, check Taunt first. It raises the selected fighter’s threat. It cannot guarantee that every enemy will turn around."
     },
     {
       "id": "stealth-builds",

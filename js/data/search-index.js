@@ -610,7 +610,7 @@
       "href": "/skills/toughness"
     },
     {
-      "title": "Martial Arts",
+      "title": "Martial Arts moves and encumbrance limits",
       "sub": "Skill",
       "href": "/skills/martial-arts"
     },
