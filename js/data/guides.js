@@ -1483,48 +1483,80 @@
       "buildStatus": "Unmodded Kenshi on PC · 1.0.68 reference · Legal trade, manual sales and ordinary police bounties. Example costs are hypothetical"
     },
     {
-      "id": "melee-combat-basics",
-      "category": "combat",
-      "difficulty": "Beginner",
       "title": "Melee Combat Basics",
-      "tagline": "Kenshi combat is not about reflexes. It is about who is standing where, and who outnumbers whom.",
-      "summary": "Combat is resolved by stats and positioning — manage Attack, Defence, formation and numbers rather than twitch skill.",
+      "difficulty": "Beginner",
+      "category": "combat",
+      "id": "melee-combat-basics",
+      "headline": "Melee Combat Basics",
+      "seo": {
+        "title": "Melee Combat Basics | Kenshi Wiki",
+        "description": "Diagnose a fighter who will not swing, separate Block from Hold and Passive, and place two sword users around a long weapon without crowding a doorway."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "Combat orders apply to individual squad members. Check the person who is struggling, even if the companion beside them attacks normally.",
       "sections": [
         {
-          "h": "How Combat Works",
-          "body": "<p>Melee combat is resolved automatically through stats — Attack versus Defence, modified by weapons, armour and fatigue. You direct positioning and targets, not individual swings.</p>"
+          "h": "Standing still, waiting or defending?",
+          "body": "<p>Block makes an able-bodied swordsman focus on defence and stop swinging. Hold keeps a recruit from running out to join a nearby fight. Passive lets the recruit defend themselves if attacked but stops them from starting the fight. Check all three before replacing the weapon.</p>"
         },
         {
-          "h": "Positioning & Numbers",
-          "body": "<p>Being surrounded splits your Defence across attackers and is the main cause of defeat. Fight at chokepoints and concentrate your numbers on isolated enemies.</p>"
+          "h": "Buy time for a second fighter",
+          "body": "<p>Suppose the first swordsman has 15 Melee Defence. Block adds 20, bringing that to 35 while active. I would use it to buy time for a companion to approach, then switch it off when I want both swordsmen to attack. The extra points do not guarantee a block.</p>"
         },
         {
-          "h": "Weapon Choice",
-          "body": "<p>Match the weapon to the fight: katanas for unarmoured foes, heavy weapons and hackers for armour, polearms for reach, sidearms for indoors.</p>"
+          "h": "Give the second fighter room",
+          "body": "<p>A long weapon can hit several opponents in one swing. Imagine two recruits at a doorway against a polearm. Keep one back while the first draws the fight into open space. Bring the second around from the side if there is room. Watch for a swing that catches both and widen the gap if needed.</p>"
         },
         {
-          "h": "Fatigue & Hunger",
-          "body": "<p>Tired and hungry characters fight badly. Keep the squad fed and rested before a fight you intend to win.</p>"
+          "h": "When both recruits are swinging",
+          "body": "<p>Check Melee Attack on a recruit whose blows keep failing to connect. Check Melee Defence when the trouble is blocking incoming swings. A fighter without a weapon uses Dodge instead. Even an armed fighter may dodge a follow-up while stumbling.</p>"
         }
       ],
+      "fieldNote": "Before the next fight, look at the orders on the recruit who bought time. Block can explain a quiet sword.",
       "related": [
         {
           "href": "/skills/attack",
-          "label": "Attack"
+          "label": "Check Melee Attack"
         },
         {
           "href": "/skills/defense",
-          "label": "Defence"
+          "label": "Check Melee Defence"
         },
         {
           "href": "/guides/squad-formation",
-          "label": "Squad Formation Guide"
+          "label": "Place the rest of the squad"
+        },
+        {
+          "href": "/guides/martial-arts-guide",
+          "label": "Fight without a weapon"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/getting-started",
+          "label": "Getting Started",
+          "note": "Individual orders, Block bonus, Hold, Passive and exceptions for ranged weapons and crippled fighters."
+        },
+        {
+          "url": "https://kenshi.wiki/guide-to-equipment",
+          "label": "Guide to Equipment",
+          "note": "Weapon reach, polearms and swings that hit several targets."
+        },
+        {
+          "url": "https://kenshi.wiki/melee-attack",
+          "label": "Melee Attack",
+          "note": "Landing weapon attacks."
+        },
+        {
+          "url": "https://kenshi.wiki/melee-defense",
+          "label": "Melee Defense",
+          "note": "Armed blocks, unarmed evasion and the stumble exception."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. Able-bodied sword users in melee. The doorway manoeuvre is a suggestion for a two-person squad.",
+      "tagline": "If your swordsman faces an enemy but never swings, select that fighter and check Block first."
     },
     {
       "title": "Ranged Combat Guide",
@@ -1694,92 +1726,156 @@
       "tagline": "If you already carry Regulars, keep the Ranger for a light load or take the Oldworld Bow MkI for a longer shot. Both use the bolts you have."
     },
     {
-      "id": "martial-arts-guide",
-      "category": "combat",
-      "difficulty": "Advanced",
       "title": "Martial Arts Guide",
-      "tagline": "A martial artist carries no weapon, so the wasteland can never take one. That is the whole appeal.",
-      "summary": "Build Martial Arts with Dodge and Toughness, keep armour and encumbrance light, and use captivity as natural training.",
+      "difficulty": "Advanced",
+      "category": "combat",
+      "id": "martial-arts-guide",
+      "headline": "Martial Arts Guide",
+      "seo": {
+        "title": "Martial Arts Guide | Kenshi Wiki",
+        "description": "Learn why a barehanded recruit gets hurt while attacking, how to choose fist protection and when moving a fight indoors can change training."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "For a first session, pick a healthy recruit with natural limbs. Leave their weapons with a companion, unload spare cargo and keep someone nearby to help if the trainee falls.",
       "sections": [
         {
-          "h": "The Core Build",
-          "body": "<p>A martial artist relies on Martial Arts for offence and Dodge plus Toughness for survival. They avoid hits rather than block them, so the defensive skills are not optional.</p>"
+          "h": "Separate two kinds of injury",
+          "body": "<p>Dodge helps the recruit evade incoming attacks. Recoil comes from striking the target. What you hit matters, including the material covering the body part you strike. Toughness and Martial Arts also affect recoil. If injuries mount while your recruit is landing blows, check fist protection before blaming Dodge.</p>"
         },
         {
-          "h": "Gear Rules",
-          "body": "<p>Martial Arts is penalised by armour on the hands and by encumbrance. Keep the build light — light armour, low carried weight — or the damage collapses.</p>"
+          "h": "Choose what goes on the hands",
+          "body": "<p>Martial Artist Bindings add 4 Martial Arts points and list a fist injury multiplier of 0.30. They leave some risk of recoil. Assassin’s Rags offer 100% fist protection, but only the right arm gets full armour coverage. Check the other body parts before taking a harder fight.</p>"
         },
         {
-          "h": "Training It",
-          "body": "<p>Fight unarmed against capable enemies near guards. Captivity is ideal training — an enslaved character keeps no weapon, so a slave camp doubles as a dojo.</p>"
+          "h": "Take the same lesson indoors",
+          "body": "<p>Imagine the recruit has 12 Martial Arts outdoors with no equipment bonuses. Wearing the bindings alone brings that to 16. Moving indoors adds another 8 for an effective 24, assuming nothing else changes. Step outside again and the indoor bonus goes away.</p>"
         },
         {
-          "h": "Strengths & Weaknesses",
-          "body": "<p>Martial artists can never be disarmed and excel against unarmoured foes, but struggle against heavy armour and are fragile while the build is still developing.</p>"
+          "h": "Pick an opponent for the next session",
+          "body": "<p>For experience, compare your effective Martial Arts with an armed opponent’s Melee Defence or an unarmed opponent’s Martial Arts. A higher opposing skill improves the experience rate. The indoor bonus can make a bout easier while shrinking that training advantage. If you can barely stay up long enough to attack, take the easier bout first.</p>"
         }
       ],
+      "fieldNote": "Watch whether the injury follows your own punch or an incoming blow. The answer changes which piece of gear to try next.",
       "related": [
         {
           "href": "/skills/martial-arts",
-          "label": "Martial Arts"
+          "label": "Read the Martial Arts skill entry"
         },
         {
           "href": "/skills/dodge",
-          "label": "Dodge"
+          "label": "Check unarmed defence"
         },
         {
           "href": "/armor/light-armor",
-          "label": "Light Armor"
+          "label": "Compare light armour"
+        },
+        {
+          "href": "/guides/armor-penalties",
+          "label": "Read armour penalties"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
-    },
-    {
-      "id": "armor-penalties",
-      "category": "combat",
-      "difficulty": "Intermediate",
-      "title": "Armor Penalties Explained",
-      "tagline": "Armour is a trade. Understand what it costs before you decide it is worth paying.",
-      "summary": "Heavy armour protects but slows you and cripples stealth, Dodge and Martial Arts — match armour weight to the build.",
-      "sections": [
         {
-          "h": "What Armour Costs",
-          "body": "<p>Heavier armour reduces combat movement speed, hurts stealth, and penalises Athletics, Dodge and Martial Arts. It also adds encumbrance.</p>"
+          "url": "https://kenshi.wiki/martial-arts",
+          "label": "Martial Arts",
+          "note": "Recoil, Toughness, striking surfaces and the indoor bonus."
         },
         {
-          "h": "When The Cost Is Worth It",
-          "body": "<p>On a front-line tank whose job is to stand and block, the speed loss barely matters and the protection is decisive. Heavy armour is correct there.</p>"
+          "url": "https://kenshi.wiki/martial-artist-bindings",
+          "label": "Martial Artist Bindings",
+          "note": "Fist injury factor and bonus to Martial Arts."
         },
         {
-          "h": "When It Is Not",
-          "body": "<p>On assassins, martial artists, ranged shooters and high-Dodge skirmishers, armour penalties gut the build. These characters want light gear.</p>"
+          "url": "https://kenshi.wiki/assassins-rags",
+          "label": "Assassin’s Rags",
+          "note": "Fist protection and asymmetric armour coverage."
         },
         {
-          "h": "The Rule",
-          "body": "<p>Match armour weight to role. Tanks wear heavy, specialists wear light, and most of the squad sits comfortably on medium.</p>"
+          "url": "https://kenshi.wiki/dodge",
+          "label": "Dodge",
+          "note": "Unarmed defence and encumbrance."
+        },
+        {
+          "url": "https://kenshi.wiki/stronger-opponent-logic",
+          "label": "Stronger Opponent Logic",
+          "note": "Opponent comparison for experience and effects of indoor skill bonuses."
         }
       ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. Organic humanoid with natural limbs. The training example assumes no encumbrance or injuries.",
+      "tagline": "Check your trainee’s limbs after a punch lands. An unarmed fighter can get hurt even when the enemy never swings back."
+    },
+    {
+      "title": "Armor Penalties Explained",
+      "difficulty": "Intermediate",
+      "category": "combat",
+      "id": "armor-penalties",
+      "headline": "Armor Penalties Explained",
+      "seo": {
+        "title": "Armor Penalties Explained | Kenshi Wiki",
+        "description": "Compare Samurai Armour at Standard and Masterwork grades. See which combat penalties improve and how to read coverage, flat skill losses and multipliers."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "Check the name on the shop listing first. These numbers belong to the regular body piece. Empire Samurai Armour, the ancient version and the legplates have separate item sheets.",
+      "sections": [
+        {
+          "h": "Read the sign beside the number",
+          "body": "<p>Start with a hypothetical fighter who has 30 Melee Attack, 30 Martial Arts and 30 Dodge. Examine the coat alone. The flat penalties subtract 8 from Melee Attack and 10 from Martial Arts, leaving 22 and 20. Dodge uses a multiplier of 0.60, leaving 18.</p>"
+        },
+        {
+          "h": "Why one recruit feels the penalty more",
+          "body": "<p>Try the same coat on a second fighter with 60 in each skill. Melee Attack falls to 52 and Martial Arts to 50. Dodge falls to 36, a loss of 24 points compared with 12 for the first fighter. These are skill readings. They cannot tell you how many swings will land.</p>"
+        },
+        {
+          "h": "What a better grade buys",
+          "body": "<p>The Standard piece lists a combat speed multiplier of 0.88 and 40% cut resistance. Masterwork lists 0.94 and 81.25% respectively. Either grade covers the chest 100% of the time and each arm 85% of the time. An arm hit can still slip through the gap in a Masterwork coat.</p>"
+        },
+        {
+          "h": "Buy the upgrade or change the coat?",
+          "body": "<p>For a sword user who needs better chest protection, I would consider the higher grade. For a recruit who needs more Dodge, try a different coat first. Take off other gear for the comparison and check carried weight before judging the result.</p>"
+        }
+      ],
+      "fieldNote": "Compare one slot at a time. Changing the legplates too makes it harder to see what you bought.",
       "related": [
         {
           "href": "/armor/heavy-armor",
-          "label": "Heavy Armor"
+          "label": "Compare heavy armour"
         },
         {
           "href": "/armor/light-armor",
-          "label": "Light Armor"
+          "label": "Compare light armour"
         },
         {
           "href": "/guides/best-squad-roles",
-          "label": "Best Squad Roles"
+          "label": "Choose a role"
+        },
+        {
+          "href": "/skills/dodge",
+          "label": "Check the backpack too"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/samurai-armour",
+          "label": "Samurai Armour",
+          "note": "Skill modifiers, grade columns, cut resistance and body coverage for the regular piece."
+        },
+        {
+          "url": "https://kenshi.wiki/guide-to-equipment",
+          "label": "Guide to Equipment",
+          "note": "How coverage works and what combat speed changes."
+        },
+        {
+          "url": "https://kenshi.wiki/dodge",
+          "label": "Dodge",
+          "note": "Carried load and the role of evasion."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. Regular Samurai Armour only. The examples isolate item modifiers and exclude other effects.",
+      "tagline": "Upgrading Samurai Armour can speed up your attacks and blocks. It leaves the same penalties to Melee Attack, Martial Arts and Dodge."
     },
     {
       "title": "Squad Formation Guide",
