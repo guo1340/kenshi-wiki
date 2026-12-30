@@ -2656,92 +2656,170 @@
       "tagline": "If a bandit runs past your tank to attack the medic, check Taunt first. It raises the selected fighter’s threat. It cannot guarantee that every enemy will turn around."
     },
     {
-      "id": "stealth-builds",
-      "category": "squad",
-      "difficulty": "Advanced",
       "title": "Stealth Builds",
-      "tagline": "A stealth build does not win fights. It makes sure the fight never gets a vote.",
-      "summary": "Build around Stealth, Assassination, Lockpicking and light gear — for theft, infiltration and silent takedowns.",
+      "difficulty": "Advanced",
+      "category": "squad",
+      "id": "stealth-builds",
+      "headline": "Stealth Builds",
+      "seo": {
+        "title": "Stealth Builds | Kenshi Wiki",
+        "description": "Equip a Kenshi scout or lockpicker. Compare two Thieves Backpacks, read the eye and sun icons and work out which skill to train after a failed attempt."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "For a scout, try Ninja Rags and a Small Thieves Backpack. For a longer haul, keep the same armour and change only the bag. Both packs leave Stealth alone. What changes is the room inside and the cost of getting caught in a fight.",
       "sections": [
         {
-          "h": "The Stealth Playstyle",
-          "body": "<p>A stealth character avoids open combat entirely — sneaking past enemies, stealing, picking locks, and knocking out targets before they raise an alarm.</p>"
+          "h": "Scout with a short packing list",
+          "body": "<p>Ninja Rags give a 1.30× Stealth modifier. The small bag weighs 1 kg, has an 8 by 8 grid and carries no combat skill penalty. Before buying a bigger pack, lay out the kit you plan to carry. If it fits in those 64 cells, keep the smaller bag for scouting.</p>"
         },
         {
-          "h": "Core Skills",
-          "body": "<p>Stealth to move unseen, Assassination to knock out targets, Lockpicking and Thievery for access and loot. These skills train each other through play.</p>"
+          "h": "Bring back a larger haul",
+          "body": "<p>The regular Thieves Backpack weighs 2 kg. Its 10 by 14 grid gives you 140 cells, an extra 76, at a cost of 2 points each in attack and defense. Both bags reduce the weight of their contents by 60%. Switch for an item that needs the extra room, especially if its shape rules out the smaller grid.</p>"
         },
         {
-          "h": "Gear & Loadout",
-          "body": "<p>Light armour and low encumbrance are mandatory — stealth collapses under weight. Smuggler's gear with hidden pockets helps for theft and contraband.</p>"
+          "h": "Seen before reaching the door?",
+          "body": "<p>Use the eye above your scout in stealth mode. Blue means unseen. Yellow means someone has a line of sight but has yet to spot you. Use the arrow to identify the risky direction and back away. Red means you have been spotted. Check the sun icon on the next approach. A lamp can light you up even at night.</p>"
         },
         {
-          "h": "Joining The Shinobi",
-          "body": "<p>Joining the Shinobi Thieves grants safe houses and fences for stolen goods. It is the natural faction home for a stealth build.</p>"
+          "h": "Reached the door but stuck outside?",
+          "body": "<p>Look for the padlock cursor and hold right-click to choose Lockpick. If the character reports too little skill, work on Lockpicking or try another entrance. When a progress bar does run, each completed cycle is an attempt that can fail.</p>"
+        },
+        {
+          "h": "Trouble getting past a guard?",
+          "body": "<p>Assassination governs stealth knockouts and how long the target stays down. If a guard blocks the way, wait for a gap before risking a knockout. Against an animal, plan a detour because the stealth knockout option does not work on animals.</p>"
         }
       ],
+      "fieldNote": "Test a new route without stopping for loot. If you can reach the door and get back unseen, change one thing on the next trip and check where the trouble starts.",
       "related": [
         {
           "href": "/skills/stealth",
-          "label": "Stealth"
+          "label": "Practise sneaking"
         },
         {
           "href": "/skills/assassination",
-          "label": "Assassination"
+          "label": "Check knockout chances"
         },
         {
           "href": "/factions/shinobi-thieves",
-          "label": "Shinobi Thieves"
+          "label": "Find the Shinobi Thieves"
+        },
+        {
+          "href": "/skills/lockpicking",
+          "label": "Train Lockpicking"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
-    },
-    {
-      "id": "solo-vs-squad",
-      "category": "squad",
-      "difficulty": "Intermediate",
-      "title": "Solo Play vs Squad Play",
-      "tagline": "A squad is safety in numbers. A solo character is mastery without a safety net.",
-      "summary": "Squad play is safer and more flexible; solo play is harder, more personal, and unforgiving of a single mistake.",
-      "sections": [
         {
-          "h": "Squad Play",
-          "body": "<p>A squad spreads risk — a downed character can be rescued, roles can be specialised, and a base can be properly staffed. It is the standard, safer way to play.</p>"
+          "url": "https://kenshi.wiki/ninja-rags",
+          "label": "Ninja Rags",
+          "note": "Body armour slot and Stealth modifier."
         },
         {
-          "h": "Solo Play",
-          "body": "<p>A solo character has no rescue. One bad fight ends the run. Solo play demands mastery of stealth, retreat and patient stat-building, and is a far harder game.</p>"
+          "url": "https://kenshi.wiki/small-thieves-backpack",
+          "label": "Small Thieves Backpack",
+          "note": "Grid, weight, weight reduction and neutral combat and Stealth modifiers."
         },
         {
-          "h": "Choosing",
-          "body": "<p>New players should play a squad. Solo runs are a challenge mode for veterans who already understand the game's systems deeply.</p>"
+          "url": "https://kenshi.wiki/thieves-backpack",
+          "label": "Thieves Backpack",
+          "note": "Grid, weight, weight reduction, attack and defense penalties and neutral Stealth modifier."
         },
         {
-          "h": "Hybrid Approaches",
-          "body": "<p>Some players run a tiny squad — two or three characters — for a middle path: more flexible than solo, more intimate than a full roster.</p>"
+          "url": "https://kenshi.wiki/stealth",
+          "label": "Stealth",
+          "note": "Eye colours, warning arrow and exposure to light."
+        },
+        {
+          "url": "https://kenshi.wiki/lockpicking",
+          "label": "Lockpicking",
+          "note": "Padlock cursor, interaction and skill checks."
+        },
+        {
+          "url": "https://kenshi.wiki/assassination",
+          "label": "Assassination",
+          "note": "Stealth knockout success, duration and animal restriction."
         }
       ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. Pack sizes use equipped storage grids. The armour modifier refers to Ninja Rags alone.",
+      "tagline": "Start with the job that went wrong. A scout spotted in a doorway needs a different adjustment from one who reached the lock unseen and could not open it."
+    },
+    {
+      "title": "Solo Play vs Squad Play",
+      "difficulty": "Intermediate",
+      "category": "squad",
+      "id": "solo-vs-squad",
+      "headline": "Solo Play vs Squad Play",
+      "seo": {
+        "title": "Solo Play vs Squad Play | Kenshi Wiki",
+        "description": "Compare one, two and three travellers in Kenshi with a fixed food supply. Decide who can retrieve a wounded scout before you recruit another fighter."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "For a first expedition, I would try two travellers. Send one ahead and leave the second close enough to reach them after a patrol passes. If you keep sending both into every fight, you have two fighters but nobody in reserve.",
+      "sections": [
+        {
+          "h": "Run the same rescue three ways",
+          "body": "<p>Imagine a scout collapses on the road. Alone, you have no squadmate to send. With two, the partner can treat the scout and carry them away. With three, you can leave someone watching the route back while the second retrieves the first. Choose the smallest group that can cover the jobs you actually want to do.</p>"
+        },
+        {
+          "h": "Compare six Foodcubes",
+          "body": "<p>Take six full Foodcubes for travellers who can eat them. At 75 nutrition units and 1 kg each, that gives you 450 units in 6 kg. One traveller has the whole supply. Divided evenly between two people, that is three cubes each, or 225 units in 3 kg. Three people get two each, or 150 units in 2 kg.</p>"
+        },
+        {
+          "h": "Price the third place in food",
+          "body": "<p>To give a trio the same three cubes each as the pair, pack nine cubes. That is another 3 kg and 225 nutrition units for the same allowance per person. Race and activity change hunger rates, so use a familiar round trip to see what each traveller actually consumes.</p>"
+        },
+        {
+          "h": "Do a separation drill",
+          "body": "<p>Squad members can share food from a backpack. Before splitting up, give each traveller some food to carry and check who has first aid supplies. Leave one person behind, select the other and locate the Medic button. Repeat with their roles reversed. That is the person you will control if the first goes down.</p>"
+        }
+      ],
+      "fieldNote": "Try a two-person trip before hiring a third. At the end, name one job that went undone because both travellers were busy. If nothing comes to mind, keep the pair.",
       "related": [
         {
           "href": "/guides/solo-run",
-          "label": "Solo Kenshi Run"
+          "label": "Try the solo challenge"
         },
         {
           "href": "/guides/best-squad-roles",
-          "label": "Best Squad Roles"
+          "label": "Assign squad roles"
         },
         {
           "href": "/guides/best-beginner-starts",
-          "label": "Best Beginner Starts"
+          "label": "Choose a starting scenario"
+        },
+        {
+          "href": "/guides/medic-builds",
+          "label": "Equip a backup medic"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "label": "Kenshi on Steam",
+          "url": "https://store.steampowered.com/app/233860/Kenshi/",
+          "note": "Lo-Fi Games describes building a squad and carrying wounded companions."
+        },
+        {
+          "url": "https://kenshi.wiki/field-medic",
+          "label": "Field Medic",
+          "note": "Treating a downed ally and using the Medic command."
+        },
+        {
+          "url": "https://kenshi.wiki/foodcube",
+          "label": "Foodcube",
+          "note": "Weight and nutrition of a full cube."
+        },
+        {
+          "url": "https://kenshi.wiki/food",
+          "label": "Food",
+          "note": "Backpack sharing and how race and activity affect hunger."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. Full Foodcubes split by hand. The rescue drill and food allowance are planning examples.",
+      "tagline": "Would you rather control just the scout, send a partner to bring them back, or keep someone at camp while the rescue is underway?"
     },
     {
       "title": "Animal Squad Guide",
@@ -2935,48 +3013,94 @@
       "tagline": "Give repair supplies to more than one Skeleton. If the only character with a kit goes down, the rest of the squad should still have a way to start repairs."
     },
     {
-      "id": "solo-run",
-      "category": "advanced",
-      "difficulty": "Expert",
       "title": "Solo Kenshi Run",
-      "tagline": "One character, one life, one mistake away from the end. The purest way to play Kenshi.",
-      "summary": "A single-character run with no rescue net — survive on stealth, retreat and patient stat-building before any real fighting.",
+      "difficulty": "Expert",
+      "category": "advanced",
+      "id": "solo-run",
+      "headline": "Solo Kenshi Run",
+      "seo": {
+        "title": "Solo Kenshi Run | Kenshi Wiki",
+        "description": "Plan a solo Kenshi trip around the injuries you can treat alone. Read the knockout point, distinguish cuts from stun damage and decide when to camp."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "For this challenge, travel with one character and take no recruits. I would start with a short round trip from town. Pick a landmark you can see from the gate and a place to rest on the return leg. Turn back at the landmark even if the next stretch looks quiet.",
       "sections": [
         {
-          "h": "The Challenge",
-          "body": "<p>A solo run is one character with no squad to rescue them. A single lost fight ends the run, so survival comes before everything.</p>"
+          "h": "Pack for a night outside",
+          "body": "<p>For a traveller with organic limbs, take a Basic First Aid Kit and a Sleeping Bag. Try placing a Camp Bed outside town through the Build menu before you need it. Dismantle it and check that the bag is back in your inventory. Now you know how to set up and pack away your recovery spot.</p>"
         },
         {
-          "h": "Early Survival",
-          "body": "<p>Lean entirely on stealth and retreat at first. Avoid fights, train Athletics so you can always escape, and build Toughness through carefully survivable defeats.</p>"
+          "h": "Which wound needs attention?",
+          "body": "<p>Once clear of a fight, check for cuts first. They can bleed and worsen, so treat them while you are conscious. Stun damage can heal on its own even if you pass out. If you are still on your feet after a close call, use the rest stop instead of trying to reach one more landmark.</p>"
         },
         {
-          "h": "Building Up",
-          "body": "<p>Train combat slowly and safely — guard-assisted fights, training equipment, captivity. A solo character must be strong before they can risk a real fight.</p>"
+          "h": "Read a knockout against your own limit",
+          "body": "<p>A hit that takes your head, chest or stomach below zero can knock you out. Toughness determines your knockout point. Suppose yours is −25. A chest at −16 is 9 points above that limit. At −31 it is 6 points below. Both readings can leave you on the ground, but the second crosses the threshold for a recovery coma.</p>"
         },
         {
-          "h": "Mindset",
-          "body": "<p>Patience wins solo runs. Every avoidable risk is a threat to the whole run. Glory is irrelevant; continuing is everything.</p>"
+          "h": "Why the timer can run out",
+          "body": "<p>In a recovery coma, the head, chest and stomach must all recover above zero before you can get up. Check all three if the timer expires and you stay down. An untreated cut that keeps worsening can make recovery impossible alone. If you do wake up, check for bleeding again before moving.</p>"
+        },
+        {
+          "h": "Set a return rule",
+          "body": "<p>A Camp Bed takes one Sleeping Bag. It speeds up organic health recovery fourfold and blood recovery twofold. Check both before setting out again. For the first few trips, I would count coming home with enough supplies to repeat the route as a win.</p>"
         }
       ],
+      "fieldNote": "If your character is still conscious after a close fight, spend that time on first aid. A kit in your pack cannot take the Medic order for you.",
       "related": [
         {
           "href": "/guides/solo-vs-squad",
-          "label": "Solo Play vs Squad Play"
+          "label": "Consider a second traveller"
         },
         {
           "href": "/skills/stealth",
-          "label": "Stealth"
+          "label": "Avoid detection"
         },
         {
           "href": "/guides/toughness-training",
-          "label": "Toughness Training"
+          "label": "Understand Toughness training"
+        },
+        {
+          "href": "/guides/injury-recovery",
+          "label": "Plan longer recovery"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/damage",
+          "label": "Damage",
+          "note": "Vital body parts, recovery coma, stun damage and worsening cuts."
+        },
+        {
+          "url": "https://kenshi.wiki/toughness",
+          "label": "Toughness",
+          "note": "How the knockout point changes with Toughness."
+        },
+        {
+          "url": "https://kenshi.wiki/basic-first-aid-kit",
+          "label": "Basic First Aid Kit",
+          "note": "Treating cuts on organic body parts."
+        },
+        {
+          "url": "https://kenshi.wiki/field-medic",
+          "label": "Field Medic",
+          "note": "First aid and the Medic order."
+        },
+        {
+          "url": "https://kenshi.wiki/camp-bed",
+          "label": "Camp Bed",
+          "note": "Placement, cost and separate health and blood recovery rates."
+        },
+        {
+          "url": "https://kenshi.wiki/sleeping-bag",
+          "label": "Sleeping Bag",
+          "note": "Recovering the bag after dismantling the bed."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. Organic traveller with no robotic limbs. Knockout readings are examples. The travel rules are optional.",
+      "tagline": "On a solo run, the crucial decision often comes while you can still walk. If you stop to bandage a cut now, you may save the trip home."
     },
     {
       "id": "pacifist-run",
