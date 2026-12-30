@@ -271,74 +271,87 @@
       ]
     },
     {
-      "id": "combat-mods",
       "name": "Combat Mods",
-      "summary": "Mods that retune fighting — animations, attack slots, damage and AI — for a sharper, fairer brawl.",
-      "intro": "Vanilla Kenshi combat is good but clunky. Combat mods file down the clunk and, sometimes, raise the stakes.",
-      "sections": [
-        {
-          "h": "What This Covers",
-          "body": "<p>Combat mods adjust attack slots, animation speed, damage values, weapon balance and enemy AI to make fights flow better or hit harder.</p>"
-        },
-        {
-          "h": "Compatibility",
-          "body": "<p>Combat mods that change core values can conflict with overhauls like Genesis or Kaizo, which already retune combat. Do not stack competing combat mods.</p>"
-        },
-        {
-          "h": "Beginner Friendliness",
-          "body": "<p>QoL-style combat mods (more attack slots, smoother animations) are beginner-safe. Difficulty-raising combat mods are not — learn vanilla first.</p>"
-        }
-      ],
-      "modList": [
-        {
-          "name": "Attack Slots +",
-          "why": "Allows more attackers per target — fixes vanilla’s combat queue."
-        },
-        {
-          "name": "Combat animation overhauls",
-          "why": "Smoother, more readable attack and block animations."
-        },
-        {
-          "name": "Smarter combat AI mods",
-          "why": "Makes enemies position and target more intelligently."
-        }
-      ],
+      "id": "combat-mods",
+      "headline": "Combat Mods",
+      "seo": {
+        "title": "Combat Mods | Kenshi Wiki",
+        "description": "Compare Attack Slots x1 and x3 for solo and squad fights in Kenshi. Check weapon skill and custom race support when More Combat Animation moves are missing."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "If fighters wait their turn around a single target, look at attack slots. If your fighter attacks but never uses the move you expected, start with the animation mod and the weapon.",
+      "summary": "Keep a copy of your save and write down the enabled mods in order before changing anything. Pick one fight you can repeat. Decide whether you are counting attackers or looking for a particular move.",
       "infobox": [
         [
-          "Category",
-          "Combat"
+          "Solo play",
+          "Attack Slots x1"
         ],
         [
-          "Risk",
-          "Medium"
+          "Group pressure",
+          "Attack Slots x3"
         ],
         [
-          "Conflicts with",
-          "Combat overhauls"
-        ],
-        [
-          "Beginner",
-          "Mixed"
+          "New moves",
+          "More Combat Animation"
         ]
       ],
-      "related": [
+      "sections": [
         {
-          "href": "/mods/overhaul-mods",
-          "label": "Overhaul Mods"
+          "h": "How many fighters can attack one opponent?",
+          "body": "<p>Suppose four melee fighters surround a single opponent. At the vanilla setting of one attack slot, only one can use a slot against that target at a time. Attack Slots x3 raises the ceiling to three. With all three occupied, the fourth fighter still has to wait. Even if three fighters can attack, each still has to land a hit.</p>"
         },
         {
-          "href": "/mods/difficulty-mods",
-          "label": "Difficulty Mods"
+          "h": "When the lone fighter is yours",
+          "body": "<p>Reverse the example. A solo traveller gains no extra squadmates, but three enemies can now attack the same traveller. I would keep one slot for a solo run and try three if I wanted the size of a squad to matter more when it surrounds an opponent.</p>"
+        },
+        {
+          "h": "Which file should go last?",
+          "body": "<p>If an overhaul raised the limit and you want to keep its other changes, Shidan’s Attack Slots x1 restores the original value. For three slots, choose Hatsune Neko Gaming’s Attack Slots x3 instead. Both authors advise putting their file at the bottom of the load order. Pick one. Both files change the same setting, so their slot counts never add up to four.</p>"
+        },
+        {
+          "h": "Why is a new move missing?",
+          "body": "<p>AGO’s More Combat Animation ties moves to weapon skill. For a missing katana move, check the katana skill first. The author lists a change to the move set at skill 75. A fighter at 74 is still below that threshold. If the move works on a base game race but disappears on a race added by a mod, check for a patch for that race. AGO says added races need one.</p>"
+        }
+      ],
+      "fieldNote": "Use a group against one opponent to check slots. With only one attacker, both settings have room for everyone.",
+      "related": [
+        {
+          "href": "/guides/solo-vs-squad",
+          "label": "Choose your party size"
         },
         {
           "href": "/guides/melee-combat-basics",
-          "label": "Melee Combat Basics"
+          "label": "Review melee basics"
+        },
+        {
+          "href": "/mods/overhaul-mods",
+          "label": "Compare larger overhauls"
+        },
+        {
+          "href": "/mods/difficulty-mods",
+          "label": "Choose another difficulty change"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1257514584",
+          "label": "Attack Slots x3",
+          "note": "Hatsune Neko Gaming describes the vanilla limit, three attackers per target for either side and load order."
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2052452187",
+          "label": "Attack Slots x1",
+          "note": "Shidan explains how to restore the vanilla value while keeping a larger mod enabled."
+        },
+        {
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1691422256",
+          "label": "More Combat Animation",
+          "note": "AGO lists katana changes at skill 75, skill progression and patch requirements for added races."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Kenshi on PC. Mod author descriptions only. Illustrative fights. No installed mod combination was tested."
     },
     {
       "name": "Overhaul Mods",

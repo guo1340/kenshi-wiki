@@ -464,64 +464,91 @@
       ]
     },
     {
-      "id": "behemoths",
       "name": "Behemoths",
-      "summary": "Colossal, ancient creatures that wander the wastes — relics of a different scale of life.",
-      "intro": "A Behemoth does not notice you. To something that large and that old, your whole squad is weather.",
-      "sections": [
-        {
-          "h": "Overview",
-          "body": "<p>Behemoths are enormous, slow, ancient creatures roaming parts of the wasteland — among the largest living things in Kenshi.</p>"
-        },
-        {
-          "h": "Behaviour",
-          "body": "<p>Behemoths are generally peaceful and pay travellers little mind, plodding across the landscape on their own ancient routes.</p>"
-        },
-        {
-          "h": "Place In The World",
-          "body": "<p>They function as living scenery and atmosphere — a reminder that the wasteland holds older, stranger life than the factions warring over it.</p>"
-        },
-        {
-          "h": "Why It Matters",
-          "body": "<p>Behemoths reinforce Kenshi's sense of deep time and scale — the world is far larger and older than any one squad's story.</p>"
-        }
-      ],
+      "id": "behemoths",
+      "headline": "Behemoths",
+      "seo": {
+        "title": "Behemoths | Kenshi Wiki",
+        "description": "Find the giant machines at Obedience in Kenshi. Read the Skeleton account of the pit, compare Stobe and find out where to look for a living Leviathan."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "intro": "The Behemoths are the giant machines whose remains you can see at Obedience. Look along the northern edge of the Fog Islands for a quarry with enormous heads rising from its floor.",
+      "summary": "If you came here looking for a living giant that drops a pearl, look for the Leviathan Coast in the northwest of the world map. That animal is a Leviathan. The mystery at Obedience is how so many machines ended up in one pit.",
       "infobox": [
         [
-          "Type",
-          "Colossal creature"
+          "Site",
+          "Obedience"
         ],
         [
-          "Behaviour",
-          "Peaceful"
+          "Landmark",
+          "Quarry scaffolding"
         ],
         [
-          "Role",
-          "Atmosphere, scale"
+          "Speaker",
+          "Skeleton squad member"
         ],
         [
-          "Threat",
-          "Low (if left alone)"
+          "Nearby danger",
+          "Iron Spiders"
         ]
       ],
+      "sections": [
+        {
+          "h": "How to recognise the pit",
+          "body": "<p>Look for the old scaffolding around what appears to be a frozen lake. Trace the edge of the pale surface. You can pick out upper bodies as well as heads. Watch for Iron Spiders and Broken Skeletons while you look around. The size of the buried machines tells you little about what still moves here.</p>"
+        },
+        {
+          "h": "Why call it Obedience?",
+          "body": "<p>Bring a Skeleton and listen for the account of the war. In the speaker’s telling, the fighting ended and the humans began to fear what their creations could do. The giants followed orders even when those orders took them into the pit. The name makes sense if you imagine the same loyalty that made them useful in war leading them to their deaths.</p>"
+        },
+        {
+          "h": "Did the lake freeze them?",
+          "body": "<p>Imagine arriving after the conversation has ended. From a distance the surface looks like ice. A traveller’s remark about smooth metal gives you a reason to question that first impression. Even the account of the march stops short of explaining how the bodies became trapped. Freezing is one theory.</p>"
+        },
+        {
+          "h": "Where does Stobe fit?",
+          "body": "<p>Compare the heads in the pit with the remains in Stobe’s Garden, west of Ark. Stobe is smaller than the giants at Obedience. The Skeleton’s account never names him. Even if you think he belonged to the same group, that still leaves the question of where he was when they walked into the pit.</p>"
+        }
+      ],
+      "fieldNote": "The Skeleton’s account explains why the giants gathered there. How the surface formed around them is a separate mystery.",
       "related": [
         {
+          "href": "/lore/stobe",
+          "label": "Find Stobe and hear another account"
+        },
+        {
+          "href": "/regions/fog-islands",
+          "label": "Prepare for the Fog Islands"
+        },
+        {
           "href": "/creatures/leviathans",
-          "label": "Leviathans"
+          "label": "Identify a living Leviathan"
         },
         {
           "href": "/lore/ancient-empire",
-          "label": "The Ancient Empire"
-        },
-        {
-          "href": "/regions/the-great-desert",
-          "label": "The Great Desert"
+          "label": "Read about the Ancient Empire"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/obedience",
+          "label": "Obedience",
+          "note": "Skeleton dialogue, quarry, metal surface, local threats and competing explanations for the pit."
+        },
+        {
+          "url": "https://kenshi.wiki/stobe",
+          "label": "Stobe",
+          "note": "Location west of Ark, size comparison and uncertainty about his origin."
+        },
+        {
+          "url": "https://kenshi.wiki/leviathan",
+          "label": "Leviathan",
+          "note": "Living animals on the northwestern coast and the pearls they drop."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. Spoilers for Obedience and Stobe. Dialogue and theories are identified separately."
     },
     {
       "name": "Stobe",
