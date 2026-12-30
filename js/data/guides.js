@@ -1252,48 +1252,89 @@
       "buildStatus": "Unmodded Kenshi on PC. Check your current town and faction state before travelling."
     },
     {
-      "id": "base-economy",
-      "category": "economy",
-      "difficulty": "Advanced",
       "title": "Base Economy",
-      "tagline": "An adventuring squad earns when it works. A base earns while it sleeps.",
-      "summary": "Turn a base into a money engine with farming, mining and production chains that generate goods to sell continuously.",
+      "difficulty": "Advanced",
+      "category": "economy",
+      "id": "base-economy",
+      "headline": "Base Economy",
+      "seo": {
+        "title": "Base Economy | Kenshi Wiki",
+        "description": "Decide when a Kenshi base should sell copper or turn it into Electrical Components. Compare the buyer’s funds, carried weight and the value of a worker’s time."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "Copper gives you a useful choice because one unit becomes one component. You can compare the two offers directly. I would first set aside everything needed for construction and do the calculation only on the surplus.",
       "sections": [
         {
-          "h": "From Squad To System",
-          "body": "<p>Early income depends on your characters actively working. A base economy shifts that to systems — farms, mines and machines that produce while the squad does other things.</p>"
+          "h": "Set up one bench",
+          "body": "<p>Research Electrical Crafting. An Electrical Workbench takes 10 Iron Plates to build indoors, uses 10 power and has room for one worker. The job trains Science. If the worker keeps leaving, check the Jobs list. A task higher on the list can pull them away when work becomes available.</p>"
         },
         {
-          "h": "Choosing A Product",
-          "body": "<p>Pick a product with strong margins and a reliable buyer: armour and weapons for high value, hashish for grey-market profit, food for self-sufficiency.</p>"
+          "h": "Price an eight-piece shipment",
+          "body": "<p>Suppose a trader offers 150 Cats per copper and 210 per component. These are example offers. Eight pieces of copper would bring in 1,200 Cats. Eight components would bring in 1,680. The extra 480 is what you gain from processing before counting the cost of running the bench or taking a worker off another job.</p>"
         },
         {
-          "h": "Building The Chain",
-          "body": "<p>Link raw input to finished good with storage between every step, assign skilled workers, and power it all adequately. A smooth chain runs without supervision.</p>"
+          "h": "Check what the trader can actually buy",
+          "body": "<p>Now give that trader just 1,300 Cats and assume you make no purchases. They can buy all eight pieces of copper. At 210 each, they can buy only six components for 1,260. A seventh would take the total to 1,470. You come home with just 60 extra Cats today and two components still to sell.</p>"
         },
         {
-          "h": "Scaling Up",
-          "body": "<p>Reinvest profits into more machines, more workers and better defences. A mature base economy funds squads, expansion and the endgame.</p>"
+          "h": "Compare the loads",
+          "body": "<p>The eight copper pieces weigh 32 kg. Eight components weigh 8 kg before any bag reductions. Both items occupy a two-by-three space individually. Processing saves 24 kg on the outbound load, but each loose item still takes the same space.</p>"
+        },
+        {
+          "h": "Choose the next investment",
+          "body": "<p>If you need cash for building materials today, decide whether 60 Cats justifies the delay. If the worker is idle and the ore is slowing your courier, I would run the bench. If components keep coming back unsold, find another buyer before adding production.</p>"
         }
       ],
+      "fieldNote": "Count unsold stock separately. A shelf of components can still supply your next building project, but it cannot pay the next shopkeeper.",
       "related": [
         {
           "href": "/base-building/automated-production",
-          "label": "Automated Production"
+          "label": "Arrange worker priorities"
         },
         {
           "href": "/base-building/farming-systems",
-          "label": "Farming Systems"
+          "label": "Plan food production"
         },
         {
           "href": "/guides/best-money-making-methods",
-          "label": "Best Money Methods"
+          "label": "Compare other income sources"
+        },
+        {
+          "href": "/base-building/power-systems",
+          "label": "Budget workshop power"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "steamGuides"
-      ]
+        {
+          "url": "https://kenshi.wiki/electrical-workbench",
+          "label": "Electrical Workbench",
+          "note": "Research, materials, power, worker and one-to-one conversion."
+        },
+        {
+          "url": "https://kenshi.wiki/copper",
+          "label": "Copper",
+          "note": "Weight, dimensions and construction uses."
+        },
+        {
+          "url": "https://kenshi.wiki/electrical-components",
+          "label": "Electrical Components",
+          "note": "Output weight, dimensions, construction uses and recipe."
+        },
+        {
+          "url": "https://kenshi.wiki/jobs",
+          "label": "Jobs",
+          "note": "Priority order and switching between available tasks."
+        },
+        {
+          "url": "https://kenshi.wiki/money-making-strategies",
+          "label": "Money Making Strategies",
+          "note": "Limited shop funds and copper sales."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. Hypothetical local offers and shop funds. Figures exclude equipment weight, running costs and construction costs.",
+      "tagline": "Before building a second workshop, take one piece of copper and one Electrical Component to your buyer. Write down what the shop will pay for each and how many Cats it has left."
     },
     {
       "title": "Robotics Economy",
@@ -3103,92 +3144,179 @@
       "tagline": "On a solo run, the crucial decision often comes while you can still walk. If you stop to bandage a cut now, you may save the trip home."
     },
     {
-      "id": "pacifist-run",
-      "category": "advanced",
-      "difficulty": "Expert",
       "title": "Pacifist Run",
-      "tagline": "A pacifist run asks whether you can build a life in the wasteland without taking one.",
-      "summary": "Survive and thrive without killing — through stealth, trade, base building and outrunning every fight.",
+      "difficulty": "Expert",
+      "category": "advanced",
+      "id": "pacifist-run",
+      "headline": "Pacifist Run",
+      "seo": {
+        "title": "Pacifist Run | Kenshi Wiki",
+        "description": "Keep a Kenshi squad from striking back, read the Sneak eye and earn your first Cats with a copper run light enough to abandon."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "For a first attempt, I would take one traveller, allow first aid and ban both attacking and deliberately leading enemies into guards. Settle what counts as a failure before the first chase. Under these rules you can turn around empty-handed and still keep the run alive.",
       "sections": [
         {
-          "h": "The Premise",
-          "body": "<p>A pacifist run avoids killing. The character survives through avoidance, stealth, trade and construction rather than combat.</p>"
+          "h": "Check the person you selected",
+          "body": "<p>Turn on Passive and Block, and switch Ranged off. Passive limits who your character engages. Block stops melee swings and Ranged off keeps them from firing crossbows. Repeat the check for every recruit. You can still get hurt.</p>"
         },
         {
-          "h": "Staying Alive",
-          "body": "<p>High Athletics and Stealth let a pacifist escape or avoid every fight. Captivity and knockouts are survivable; the rule is that you never kill.</p>"
+          "h": "Pick a job with an early exit",
+          "body": "<p>Use Prospecting near town to locate copper. Walk the return route once without a load. If a patrol cuts across it, find another deposit or wait. When the route looks clear, mine a little ore, open the deposit and transfer what you want to carry. Sell it in town.</p>"
         },
         {
-          "h": "Making A Living",
-          "body": "<p>Income comes from mining, trade, farming and base production — economic systems that need no violence. A pacifist base can prosper.</p>"
+          "h": "Leave room for the walk back",
+          "body": "<p>Each piece of copper weighs 4 kg. Suppose you allow yourself 10 kg of ore on top of your kit, with no weight reduction. Two pieces add 8 kg. A third takes you to 12 kg. Leave it at the mine. The 10 kg limit is your own rule. Check encumbrance because a heavier load can cost you speed.</p>"
         },
         {
-          "h": "Why Do It",
-          "body": "<p>The pacifist run reframes Kenshi entirely, proving the wasteland can be survived through wits and work alone. It is one of the game's most respected self-imposed challenges.</p>"
+          "h": "Read the eye before you run",
+          "body": "<p>In Sneak, blue means nobody sees you yet. Yellow means someone has a line of sight and could spot you. Pause with Space, check the arrow and plan a way out of view. Red means you have been seen. If a fight is coming, leave the ore and take your exit.</p>"
+        },
+        {
+          "h": "Decide whether to repeat the trip",
+          "body": "<p>After the sale, compare the Cats you received with what you spent on food and treatment. If one injury wiped out the earnings, try a closer deposit before carrying more. A quiet second trip is a better test of this route than a narrow escape.</p>"
         }
       ],
+      "fieldNote": "If a new recruit joins you, select them and check their combat settings before sending the squad out together.",
       "related": [
         {
           "href": "/skills/athletics",
-          "label": "Athletics"
+          "label": "Check running speed and encumbrance"
         },
         {
           "href": "/guides/base-economy",
-          "label": "Base Economy"
+          "label": "Decide whether to process copper"
         },
         {
           "href": "/guides/stealth-builds",
-          "label": "Stealth Builds"
+          "label": "Choose a scouting load"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
-    },
-    {
-      "id": "holy-nation-playthrough",
-      "category": "advanced",
-      "difficulty": "Intermediate",
-      "title": "Holy Nation Playthrough",
-      "tagline": "Play the theocracy from the inside, and the wasteland's most dangerous faction becomes a homeland.",
-      "summary": "Run a Greenlander squad aligned with the Holy Nation — safe territory, soldier recruits, and war against the Shek.",
-      "sections": [
         {
-          "h": "Setting Up",
-          "body": "<p>A Holy Nation run wants a Greenlander male lead and squad — the only roster the theocracy fully tolerates. Base in their green, well-patrolled territory.</p>"
+          "url": "https://kenshi.wiki/getting-started",
+          "label": "Getting Started",
+          "note": "Individual Passive, Block and Ranged controls, prospecting and selling ore."
         },
         {
-          "h": "Building Reputation",
-          "body": "<p>Raise Holy Nation standing by killing their enemies — the Shek above all — and engaging their shrines and objectives. High reputation unlocks soldier recruitment.</p>"
+          "url": "https://kenshi.wiki/copper",
+          "label": "Copper",
+          "note": "Weight of one piece before any bag reduction."
         },
         {
-          "h": "The Costs",
-          "body": "<p>Siding with the Holy Nation makes enemies of the Shek and the Flotsam Ninjas, and means living with the faction's persecution of other races.</p>"
+          "url": "https://kenshi.wiki/athletics",
+          "label": "Athletics",
+          "note": "Encumbrance and movement speed."
         },
         {
-          "h": "The Experience",
-          "body": "<p>A Holy Nation run is one of the safer, more structured ways to play — a clear faction home, clear enemies, and the game's most secure cities.</p>"
+          "url": "https://kenshi.wiki/stealth",
+          "label": "Stealth",
+          "note": "The eye and warning arrow in Sneak."
+        },
+        {
+          "url": "https://kenshi.wiki/controls",
+          "label": "Controls",
+          "note": "Default pause key."
         }
       ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. The no-attack rule and carrying budget are optional challenge conditions. No route guarantees escape.",
+      "tagline": "Passive still lets a character fight in self-defense. If your rule is to finish a trip without attacking anyone, check Block and Ranged before leaving town."
+    },
+    {
+      "title": "Holy Nation Playthrough",
+      "difficulty": "Intermediate",
+      "category": "advanced",
+      "id": "holy-nation-playthrough",
+      "headline": "Holy Nation Playthrough",
+      "seo": {
+        "title": "Holy Nation Playthrough | Kenshi Wiki",
+        "description": "Start a Holy Nation run in Kenshi around Blister Hill. Plan who answers Prayer Day, how to deliver bounties and what choosing the Phoenix costs at Flotsam Village."
+      },
+      "omitHero": true,
+      "articleReferences": true,
+      "summary": "Use the capital as a place to buy supplies while you decide how far to take the role. You can practice living under Holy Nation rules before committing to the Phoenix in front of his enemies.",
+      "sections": [
+        {
+          "h": "Get your bearings in Okran’s Pride",
+          "body": "<p>Look toward the north of Okran’s Pride for Blister Hill. It has shops, bars and temples. Pick up The Holy Flame when you find a copy in Holy Nation territory. I would leave Skeletons and travellers with robotic limbs out of the first expedition. Holy Nation patrols can treat even a human with a robotic limb as a Skeleton.</p>"
+        },
+        {
+          "h": "Give the bounty to the right person",
+          "body": "<p>For a prisoner wanted by the Holy Nation, send a male human to speak to the authorities if your goal is to improve relations. Dropping a prisoner into a cage can get you the reward without the standing. Check your other alliances too. Ties to an enemy can interfere with a handover.</p>"
+        },
+        {
+          "h": "Keep someone home for Prayer Day",
+          "body": "<p>An outpost near a Holy Nation settlement can attract a visit from a Holy Priest. Look for Prayer Day in Events. The squad needs a male member, the speaker must be human and you need The Holy Flame in inventory. I keep the book on the person who will answer.</p>"
+        },
+        {
+          "h": "Choose who takes the supplies",
+          "body": "<p>Suppose two human settlers run the farm. The man has the only book and the woman is ready to collect supplies. I would send her and leave him to speak to the priest. If both leave, nobody can greet the visitors. Ignoring them can bring an assault. If you lack a book, the priest can supply one free copy per game. Changing speakers does not renew that offer.</p>"
+        },
+        {
+          "h": "Make the choice at Flotsam Village",
+          "body": "<p>Moll leads the Flotsam Ninjas in the Hidden Forest. Asking about joining them can open a chance to declare loyalty to the Phoenix instead. That improves Holy Nation relations and damages your standing with the Flotsam Ninjas. If you still want to work with Moll, leave that declaration alone.</p>"
+        }
+      ],
+      "fieldNote": "Before a supply trip, check the Events list and find the book. It is easy to send your only copy away in the courier’s pack.",
       "related": [
         {
           "href": "/factions/holy-nation",
-          "label": "Holy Nation"
+          "label": "Check Holy Nation relations"
         },
         {
           "href": "/lore/holy-nation-lore",
-          "label": "Holy Nation Lore"
+          "label": "Read the history of Okranism"
         },
         {
           "href": "/races/greenlanders",
-          "label": "Greenlanders"
+          "label": "Consider a Greenlander start"
+        },
+        {
+          "href": "/cities/blister-hill",
+          "label": "Find Blister Hill"
+        },
+        {
+          "href": "/factions/flotsam-ninjas",
+          "label": "Learn about Moll’s faction"
         }
       ],
       "sources": [
-        "kenshiWiki",
-        "redditCommunity"
-      ]
+        {
+          "url": "https://kenshi.wiki/blister-hill",
+          "label": "Blister Hill",
+          "note": "Location and services in the original capital."
+        },
+        {
+          "url": "https://kenshi.wiki/the-holy-nation",
+          "label": "The Holy Nation",
+          "note": "Attitudes to robotic limbs, outpost visits and the choice of allegiance in Moll’s dialogue."
+        },
+        {
+          "url": "https://kenshi.wiki/the-holy-flame",
+          "label": "The Holy Flame",
+          "note": "The book and its role in prayer."
+        },
+        {
+          "url": "https://kenshi.wiki/bounty",
+          "label": "Bounty",
+          "note": "Handover, payment, reputation and alliance restrictions."
+        },
+        {
+          "url": "https://kenshi.wiki/prayer-day",
+          "label": "Prayer Day",
+          "note": "Squad, speaker and book checks, assault risk and one-time replacement."
+        },
+        {
+          "url": "https://kenshi.wiki/moll",
+          "label": "Moll",
+          "note": "Flotsam Village location and faction choice."
+        }
+      ],
+      "lastUpdated": "2026-12-30",
+      "buildStatus": "Unmodded Kenshi on PC. Ordinary starting world with Blister Hill still under Holy Nation control. The two-settler example is a suggested roster.",
+      "tagline": "I would begin with a male human carrying The Holy Flame and make Blister Hill my first destination. That character can handle two jobs that matter later, talking to the priest and handing in bounties."
     },
     {
       "id": "anti-slaver-run",
