@@ -4,10 +4,10 @@
   root.WikiData = root.WikiData || {};
   Object.assign(root.WikiData, {
   "modGuide": {
-    "lastUpdated": "2026-12-24",
+    "lastUpdated": "2026-12-31",
     "buildStatus": "Kenshi on PC. Workshop author descriptions and suggested checks. Verify current availability and warnings before installing.",
     "fieldNote": "Record your save name, enabled mods and their order before making a comparison.",
-    "body": "<h2>What changed on screen?</h2><p>If a price looks stretched after adding Dark UI, keep the same item open for each comparison. The author suggests trying a different resolution. Check the shape of the digits before changing the rest of the mod list.</p><h2>Did a town stay the same?</h2><p>In Universal Wasteland Expansion, the author describes changes in ownership that can follow a leader’s death or capture. Record the town and leader involved. Visiting the town before that event tells you little about what happens afterwards.</p><h2>Are you bringing an old save?</h2><p>Keep a separate copy and check the author’s instructions before loading it. For example, Shidan requires an import when adding Reactive World to an existing game. Check the launcher’s Mods tab and write down which files are enabled.</p><h2>Choose a guide</h2>",
+    "body": "<h2>What changed on screen?</h2><p>If a price looks stretched after adding Dark UI, keep the same item open for each comparison. The author suggests trying a different resolution. Check the shape of the digits before changing the rest of the mod list.</p><h2>Which of two mods changed the label?</h2>\n<p>Imagine the last digit of an item price disappears after you add two interface mods. Call them A and B. Start a throwaway game for this check. Keep a backup of the campaign, and record the original list and order before changing anything.</p>\n<ol><li><strong>Neither enabled.</strong> Open the same shop screen at the same resolution. If the digit is already missing, check the display settings first.</li>\n<li><strong>A alone, then B alone.</strong> Compare the same item each time. If only one test clips the price, investigate that mod on its own before changing the order.</li>\n<li><strong>Both together.</strong> If each worked alone but the pair clips the price, save a screenshot and the exact order for the authors. You have a reproducible combination to investigate, even if the cause is still unclear.</li></ol>\n<p>Only run the separate checks if the mods work independently. Keep required dependencies enabled and follow the authors’ loading instructions. A missing dependency would change what you are testing.</p><h2>Did a town stay the same?</h2><p>In Universal Wasteland Expansion, the author describes changes in ownership that can follow a leader’s death or capture. Record the town and leader involved. Visiting the town before that event tells you little about what happens afterwards.</p><h2>Are you bringing an old save?</h2><p>Keep a separate copy and check the author’s instructions before loading it. For example, Shidan requires an import when adding Reactive World to an existing game. Check the launcher’s Mods tab and write down which files are enabled.</p><h2>Choose a guide</h2>",
     "cards": {
       "essential-mods": "Plan your first comparison with one change.",
       "qol-mods": "Decide whether to change a menu or the map.",
@@ -25,7 +25,7 @@
     },
     "sources": [
       {
-        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1200632417",
+        "url": "https://steamcommunity.com/workshop/filedetails/?id=1200632417",
         "label": "Dark UI",
         "note": "The author’s advice for stretched or illegible text."
       },
@@ -35,7 +35,7 @@
         "note": "Leader deaths, captures and changes in town ownership."
       },
       {
-        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1358096888",
+        "url": "https://steamcommunity.com/workshop/filedetails/?id=1358096888",
         "label": "Reactive World",
         "note": "Import instructions for old saves and the Dust Bandit succession."
       },

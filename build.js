@@ -131,7 +131,7 @@ function buildPage(template, route) {
   if (route === '/') {
     html = html.replace('</body>', '  <script defer src="/js/hub-news.js"></script>\n  </body>');
   }
-  if (['/about', '/privacy-policy', '/contact', '/weapons/polearms', '/armor', '/skills/engineering'].includes(route)) {
+  if (['/about', '/privacy-policy', '/contact', '/weapons/polearms', '/armor', '/skills/engineering', '/mods', '/guides', '/guides/copper-mining'].includes(route)) {
     html = html.replace(/<script\s+async\s+src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/, '');
   }
   if (route === '/skills' || route === '/weapons') {
@@ -144,6 +144,10 @@ function buildPage(template, route) {
     html = html.replace('</head>', '<link rel="stylesheet" href="/css/polearm-comparison.css" />\n    <script defer src="/js/polearm-comparison.js"></script>\n  </head>');
   }
   const r = renderRoute(route);
+  // Start each guide with its heading. Keep the separate slot at the end.
+  if (route !== '/') {
+    r.main = r.main.replace(/<div class="ad-slot ad-banner"[^>]*>[\s\S]*?<\/div>/g, '');
+  }
   const leftSidebar = PARTIALS.leftSidebar.replace('<!-- kw:leftNav -->', r.leftNav);
   const rightSidebar = PARTIALS.rightSidebar.replace('<!-- kw:rightNav -->', r.rightNav);
 
@@ -165,7 +169,7 @@ function buildPage(template, route) {
     '<!-- kw:right-sidebar -->\n      ' + rightSidebar.replace(/\n/g, '\n      ') + '\n      <!-- /kw:right-sidebar -->');
   html = html.replace(/<!-- kw:footer -->[\s\S]*?<!-- \/kw:footer -->/,
     '<!-- kw:footer -->\n    ' + PARTIALS.footer.replace(/\n/g, '\n    ') + '\n    <!-- /kw:footer -->');
-  if (['/weapons/polearms', '/armor', '/skills/engineering'].includes(route)) {
+  if (['/weapons/polearms', '/armor', '/skills/engineering', '/mods', '/guides', '/guides/copper-mining'].includes(route)) {
     html = html.replace(/<div class="ad-slot [^"]+"[^>]*>[\s\S]*?<\/div>/g, '');
   }
   return directPageLinks(html).replace(/[ \t]+$/gm, '');
