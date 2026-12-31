@@ -442,6 +442,7 @@
           <p class="hero-sub">Compare the Wanderer and the Holy Sword before you spend your first Cats at The Hub.</p>
           <div class="hero-buttons">
             <a class="btn" href="https://gamewikihub.com/news/#kenshi" data-gwh-news="kenshi">Kenshi News &rarr;</a>
+            <a class="btn" href="https://gamewikihub.com/news/feed.xml" type="application/rss+xml">All games RSS</a>
             <a class="btn" href="/getting-started">Start Here</a>
             <a class="btn" href="/guides/surviving-first-week">Beginner Guide</a>
             <a class="btn" href="/guides/best-beginner-starts">Compare Starts</a>
