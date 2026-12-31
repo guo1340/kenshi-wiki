@@ -226,10 +226,8 @@ function buildPage(template, route) {
     html = html.replace('</head>', '<link rel="stylesheet" href="/css/polearm-comparison.css" />\n    <script defer src="/js/polearm-comparison.js"></script>\n  </head>');
   }
   const r = renderRoute(route);
-  // Start each guide with its heading. Keep the separate slot at the end.
-  if (route !== '/') {
-    r.main = r.main.replace(/<div class="ad-slot ad-banner"[^>]*>[\s\S]*?<\/div>/g, '');
-  }
+  // Keep the responsive end placement and omit the fixed opening banner.
+  r.main = r.main.replace(/<div class="ad-slot ad-banner"[^>]*>[\s\S]*?<\/div>/g, '');
   const leftSidebar = PARTIALS.leftSidebar.replace('<!-- kw:leftNav -->', r.leftNav);
   const rightSidebar = PARTIALS.rightSidebar.replace('<!-- kw:rightNav -->', r.rightNav);
 
