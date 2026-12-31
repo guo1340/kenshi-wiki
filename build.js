@@ -126,6 +126,88 @@ function directPageLinks(html) {
   return html.replace(/(<a\b[^>]*?\shref=["'])(\/[\w-]+(?:\/[\w-]+)*)(?=["'?#])/gi, '$1$2/');
 }
 
+// Section links use the article's own headings, including in a script-free browser.
+// Use the site's general social card for these guides instead of a misleading scene.
+const chapterGuides = new Set([
+  "/guides/night-travel",
+  "/guides/best-money-making-methods",
+  "/factions/united-cities",
+  "/factions/skeleton-bandits",
+  "/factions/hivers",
+  "/regions/fog-islands",
+  "/cities/the-hub",
+  "/cities/heft",
+  "/cities/flats-lagoon",
+  "/armor/light-armor",
+  "/lore/skeleton-history",
+  "/guides/injury-recovery",
+  "/guides/smuggling",
+  "/cities/admag",
+  "/cities/catun",
+  "/armor/medium-armor",
+  "/armor/robotic-limbs",
+  "/base-building/power-systems",
+  "/base-building/turret-meta",
+  "/cities/mongrel",
+  "/cities/shark",
+  "/base-building/water-problems",
+  "/guides/avoiding-beak-things",
+  "/cities/blister-hill",
+  "/cities/black-scratch",
+  "/base-building/farming-systems",
+  "/base-building/wall-design",
+  "/guides/hashish-trading",
+  "/guides/heavy-armor-guide",
+  "/armor/heavy-armor",
+  "/armor/helmets",
+  "/guides/anti-bandit-strategies",
+  "/factions/tech-hunters"
+]);
+function guideMap(route, html) {
+  if (!chapterGuides.has(route)) return html;
+  const marker = /<figure class="page-hero">\s*<img src="(\/assets\/images\/[^"]+)"[^>]*>[\s\S]*?<\/figure>\s*(<p(?: [^>]*)?>[\s\S]*?<\/p>)/;
+  const hero = marker.exec(html);
+  if (!hero) throw Error('Missing lead for ' + route);
+  const accent = '#703919';
+  const ink = '#352412';
+  const panel = '#eadbbd';
+  const links = [];
+  let done = false;
+  const intro = hero[2];
+  const output = html.replace(/<main id="main">[\s\S]*?<\/main>/, main =>
+    main.replace(/<h3>([^<>]+)<\/h3>/g, (tag, title) => {
+      if (title === 'Related Pages') done = true;
+      if (done) return tag;
+      const number = links.length + 1;
+      const id = 'read-' + number;
+      links.push('<a href="' + route + '/#' + id + '" style="display:flex;align-items:center;gap:.65em;min-height:44px;padding:5px 10px;line-height:1.35;background:' + panel + ';color:' + ink + ';text-decoration:underline;text-underline-offset:3px"><b aria-hidden="true" style="color:' + accent + ';font-variant-numeric:tabular-nums">0' + number + '</b>' + title + '</a>');
+      return '<h3 id="' + id + '" tabindex="-1" style="scroll-margin-top:10rem">' + title + '</h3>';
+    }));
+  if (!done || links.length < 2) throw Error('Check section headings on ' + route);
+  const path = '<nav aria-label="In this guide" style="margin:1em 0 1.4em;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:4px;border-left:3px solid ' + accent + '">' + links.join('') + '</nav>';
+  return output.replace(marker, () => intro + '\n        ' + (guideFigure(route) || path))
+    .split(hero[1]).join('/assets/images/hero/homepage-hero.jpg');
+}
+
+function guideFigure(route) {
+  function bars(label, max, values) {
+    const rows = values.map(([name, value, text]) =>
+      '<div style="margin-top:10px">' + name + ' <strong>' + text + '</strong>' +
+      '<div aria-hidden="true" style="height:10px;background:#0002;margin-top:4px"><div style="height:100%;background:#70421f;width:' + (value / max * 100) + '%"></div></div></div>');
+    return '<figure style="margin:1em 0;padding:14px;border:1px solid #886c42"><figcaption><strong>' + label + '</strong></figcaption>' + rows.join('') + '</figure>';
+  }
+  if (route === '/armor/light-armor') return bars('Coverage by body part', 100, [
+    ['Chest · Assassin’s Rags', 25, '25%'], ['Chest · Ninja Rags', 100, '100%'],
+    ['Right arm · Assassin’s Rags', 100, '100%'], ['Right arm · Ninja Rags', 60, '60%']
+  ]);
+  if (route === '/base-building/power-systems') return bars('Example demand with 18 power generated', 22, [
+    ['Manual well', 12, '12 used · 6 spare'],
+    ['Well II', 20, '20 used · 2 short'],
+    ['Well III', 22, '22 used · 4 short']
+  ]);
+  return '';
+}
+
 function buildPage(template, route) {
   let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
   if (route === '/') {
@@ -172,7 +254,7 @@ function buildPage(template, route) {
   if (['/weapons/polearms', '/armor', '/skills/engineering', '/mods', '/guides', '/guides/copper-mining'].includes(route)) {
     html = html.replace(/<div class="ad-slot [^"]+"[^>]*>[\s\S]*?<\/div>/g, '');
   }
-  return directPageLinks(html).replace(/[ \t]+$/gm, '');
+  return directPageLinks(guideMap(route, html)).replace(/[ \t]+$/gm, '');
 }
 
 const SECTION_MAP = {
