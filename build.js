@@ -131,7 +131,7 @@ function buildPage(template, route) {
   if (route === '/') {
     html = html.replace('</body>', '  <script defer src="/js/hub-news.js"></script>\n  </body>');
   }
-  if (['/about', '/privacy-policy', '/contact', '/weapons/polearms'].includes(route)) {
+  if (['/about', '/privacy-policy', '/contact', '/weapons/polearms', '/armor', '/skills/engineering'].includes(route)) {
     html = html.replace(/<script\s+async\s+src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/, '');
   }
   if (route === '/skills' || route === '/weapons') {
@@ -165,7 +165,7 @@ function buildPage(template, route) {
     '<!-- kw:right-sidebar -->\n      ' + rightSidebar.replace(/\n/g, '\n      ') + '\n      <!-- /kw:right-sidebar -->');
   html = html.replace(/<!-- kw:footer -->[\s\S]*?<!-- \/kw:footer -->/,
     '<!-- kw:footer -->\n    ' + PARTIALS.footer.replace(/\n/g, '\n    ') + '\n    <!-- /kw:footer -->');
-  if (route === '/weapons/polearms') {
+  if (['/weapons/polearms', '/armor', '/skills/engineering'].includes(route)) {
     html = html.replace(/<div class="ad-slot [^"]+"[^>]*>[\s\S]*?<\/div>/g, '');
   }
   return directPageLinks(html).replace(/[ \t]+$/gm, '');
@@ -206,7 +206,7 @@ function writeSitemap(routes) {
   const urls = routes.map(function (r) {
     const loc = M.seoFor(r).canonical;
     const directory = { '/cities': D.cityGuide, '/base-building': D.outpostGuide, '/getting-started': D.pages['getting-started'], '/factions': D.factionGuide, '/creatures': D.creatureGuide, '/lore': D.loreGuide, '/races': D.raceGuide, '/guides': D.survivalGuide, '/mods': D.modGuide, '/regions': D.regionGuide, '/skills': D.skillGuide, '/weapons': D.weaponGuide, '/about': { lastUpdated: '2026-12-24' } }[r];
-    const lastModified = (r === '/tips' || r === '/patches') ? '2026-12-21' : directory ? directory.lastUpdated : r === '/privacy-policy' ? '2026-12-28' : (r === '/' || r === '/armor') ? '2026-12-18' : M.routeInfo(r).entity?.lastUpdated || (updated.has(r) ? '2026-12-17' : D.site.lastUpdated);
+    const lastModified = (r === '/tips' || r === '/patches') ? '2026-12-21' : directory ? directory.lastUpdated : r === '/privacy-policy' ? '2026-12-28' : r === '/armor' ? '2026-12-31' : r === '/' ? '2026-12-18' : M.routeInfo(r).entity?.lastUpdated || (updated.has(r) ? '2026-12-17' : D.site.lastUpdated);
     return '  <url>\n    <loc>' + escText(loc) + '</loc>\n    <lastmod>' + lastModified +
       '</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>' +
       priorityFor(r) + '</priority>\n  </url>';

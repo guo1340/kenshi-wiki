@@ -549,10 +549,19 @@
         <h1>${esc(LABEL[section])}</h1>
         <div class="breadcrumb">Home / ${esc(LABEL[section])}</div>
         <p>${esc(listIntro(section))}</p>${guide ? guide.body : ''}${section === 'armor' ? `
+          <h2>Why did that stomach hit get through?</h2>
+          <p>Check the body part first. Coverage is the chance that this piece protects the part that was hit. Resistance determines how much of a damage type it can stop when it covers the hit. Read the two lines separately.</p>
+          <figure style="margin:1em 0;padding:1em;border:1px solid #8b795a;border-radius:6px">
+            <figcaption>Stomach coverage · Standard grade</figcaption>
+            <div style="margin:0.7em 0"><strong>Samurai Armour · 85%</strong><div aria-hidden="true" style="background:#4b4740;height:10px;border-radius:3px;overflow:hidden"><div style="width:85%;background:#d3a861;height:100%"></div></div></div><div style="margin:0.7em 0"><strong>Crab Armour · 100%</strong><div aria-hidden="true" style="background:#4b4740;height:10px;border-radius:3px;overflow:hidden"><div style="width:100%;background:#d3a861;height:100%"></div></div></div>
+            <p>Both cover the chest at 100%. Switching to Crab Armour adds 15 percentage points of stomach coverage and zero points of chest coverage.</p>
+          </figure>
+          <p>Imagine 20 hits have already landed on the stomach. At 85% coverage, expect this Samurai piece to protect against about 17 of them on average. The other three can pass that layer. The actual count varies, and another layer may still protect you.</p>
+          <p>Now look at a hit the armour covers. Standard Samurai Armour lists 26% blunt resistance and Standard Crab Armour lists 28%. Even with complete stomach coverage, the Crab piece can still let damage through. If chest hits are your problem, compare those resistance lines before paying for extra stomach coverage.</p>
+          <p>For unmodded PC play, see the <a href="https://kenshi.wiki/damage">damage rules</a> and the tables for <a href="https://kenshi.wiki/samurai-armour">Samurai Armour</a> and <a href="https://kenshi.wiki/crab-armour">Crab Armour</a>.</p>
           <h2>Which comparison helps?</h2>
           <ul>
-            <li><strong>Stomach injuries.</strong> Two Standard heavy pieces can both cover the chest at 100%. Check the next line. Samurai Armour covers the stomach at 85% and Crab Armour at 100%.</li>
-            <li><strong>Lower Crossbows skill.</strong> Start with Medium Armor if you changed jackets. If you also changed headgear, put the old helmet back on for the comparison so only one item changes.</li>
+              <li><strong>Lower Crossbows skill.</strong> Start with Medium Armor if you changed jackets. If you also changed headgear, put the old helmet back on for the comparison so only one item changes.</li>
             <li><strong>Right arm injuries.</strong> Open Light Armor to compare the coverage of Ninja Rags and Assassin’s Rags. Check what you give up at the chest before switching.</li>
           </ul>
           <p>The armour comparisons use Standard grade. The replacement leg example uses Masterwork. Each guide links to its equipment tables.</p>

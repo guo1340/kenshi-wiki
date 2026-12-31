@@ -1540,7 +1540,7 @@
       "sections": [
         {
           "h": "Why is my engineer still mining?",
-          "body": "<p>Look at the jobs above Engineer. A worker with an available mining job first can stay at the mine while the building waits. For a construction shift, put Engineer above mining. When there is no building work the character can do, the next available job gives them something else to work on.</p>"
+          "body": "<p>Look at the jobs above Engineer. A worker with an available mining job first can stay at the mine while the building waits. For a construction shift, put Engineer above mining. When there is no building work the character can do, the next available job gives them something else to work on.</p>\n<figure style=\"margin:1em 0\"><figcaption><strong>One worker, two available jobs</strong> · Read from the top down.</figcaption>\n<div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13em),1fr));gap:0.8em;margin-top:0.8em\">\n<div style=\"border:1px solid #927d55;padding:0.8em\"><b>Keep ore moving</b><ol><li><strong>Mine first</strong></li><li>Engineer</li></ol><p>The worker can stay at the mine even with a wall waiting.</p></div>\n<div style=\"border:1px solid #927d55;padding:0.8em\"><b>Finish the wall</b><ol><li><strong>Engineer first</strong></li><li>Mine</li></ol><p>The worker can return to the mine when construction has to wait.</p></div>\n</div></figure>\n<p>For a quick check, change the order for one worker and leave the others alone. Select the wall and watch its progress. If the worker leaves the mine but the wall still stalls, check what has been delivered before changing any more jobs.</p>"
         },
         {
           "h": "Separate a supply problem from a job problem",
@@ -1607,11 +1607,6 @@
           "label": "Kenshi Wiki · Training statistics",
           "url": "https://kenshi.wiki/guide-to-training-statistics",
           "note": "Assigning builders to practice on a project."
-        },
-        {
-          "label": "Kenshi Objective Guide on Steam",
-          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1721071917&l=english",
-          "note": "Community walkthrough of the Engineer assignment and storage pickup."
         }
       ],
       "seo": {
@@ -1620,7 +1615,8 @@
       },
       "fieldNote": "Try a single stocked project before changing the whole crew's job order.",
       "buildStatus": "Unmodded Kenshi on PC with default mouse controls. Community references. No timed speed comparison.",
-      "lastUpdated": "2026-12-21"
+      "lastUpdated": "2026-12-31",
+      "omitHero": true
     },
     {
       "name": "Robotics",
