@@ -231,3 +231,145 @@ function run() {
 }
 
 run();
+
+// Include hand-picked next steps in the static article, even without JavaScript.
+function addFurtherReading() {
+  const links = {
+    "base-building/best-base-locations/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/guides/holy-nation-playthrough/",
+        "Prepare for a Holy Nation start"
+      ]
+    ],
+    "cities/blister-hill/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/regions/holy-nation-territory/",
+        "Prepare for patrols and Prayer Day"
+      ]
+    ],
+    "cities/heft/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/cities/catun/",
+        "Locate Catun in the Bonefields"
+      ]
+    ],
+    "factions/holy-nation/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/lore/holy-nation-lore/",
+        "Read the history of the Holy Nation"
+      ]
+    ],
+    "factions/nomads/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/creatures/bonedogs/",
+        "Feed Bonedogs and avoid wild packs"
+      ]
+    ],
+    "guides/armor-penalties/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/guides/heavy-armor-guide/",
+        "Separate worn armor penalties from carried weight"
+      ]
+    ],
+    "guides/base-economy/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/base-building/multi-base-strategy/",
+        "Decide whether to staff a second outpost"
+      ]
+    ],
+    "guides/escaping-slavery/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/guides/anti-slaver-run/",
+        "Plan an Anti-Slaver run"
+      ]
+    ],
+    "guides/smuggling/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/guides/hashish-trading/",
+        "Compare a Shark purchase with a Flats Lagoon sale"
+      ]
+    ],
+    "guides/why-running-away-matters/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/guides/pacifist-run/",
+        "Try a pacifist run"
+      ]
+    ],
+    "mods/essential-mods/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/mods/dark-ui/",
+        "Troubleshoot stretched text in Dark UI"
+      ],
+      [
+        "https://kenshi.gamewikihub.com/mods/graphics-mods/",
+        "Compare graphics mods"
+      ]
+    ],
+    "mods/qol-mods/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/mods/performance-mods/",
+        "Check performance mods"
+      ]
+    ],
+    "mods/reactive-world/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/guides/reactive-world-mod/",
+        "Plan a Reactive World playthrough"
+      ],
+      [
+        "https://kenshi.gamewikihub.com/mods/universal-wasteland-expansion/",
+        "Review Universal Wasteland Expansion"
+      ]
+    ],
+    "patches/index.html": [
+      [
+        "https://gamewikihub.com/news/kenshi-community-three-million/",
+        "Kenshi’s three million copies milestone"
+      ]
+    ],
+    "regions/cannibal-plains/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/guides/cannibal-hunter-run/",
+        "Plan a Cannibal Hunter run"
+      ]
+    ],
+    "regions/fog-islands/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/creatures/fogmen/",
+        "Recognize and escape Fogmen"
+      ]
+    ],
+    "regions/sonorous-dark/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/factions/skin-bandits/",
+        "Identify the Skin Bandits"
+      ]
+    ],
+    "regions/vain/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/races/hivers/",
+        "Compare Hiver roles and armor slots"
+      ]
+    ],
+    "skills/hackers/index.html": [
+      [
+        "https://kenshi.gamewikihub.com/weapons/paladins-cross/",
+        "Compare the Paladin’s Cross against robots and humans"
+      ]
+    ]
+  };
+  const escapeText = text => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  for (const [name, items] of Object.entries(links)) {
+    const file = require('path').join(__dirname, name);
+    const doc = fs.readFileSync(file, 'utf8');
+    if (doc.split('</main>').length !== 2 || doc.includes('aria-label="Further reading"')) {
+      throw new Error('Unexpected article layout in ' + name);
+    }
+    const anchors = items.map(([url, label]) =>
+      '<a style="display:block;min-width:0;padding:.5rem 0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.22em;color:inherit;font-size:1rem" href="' + url + '">' + escapeText(label) + '</a>'
+    ).join('');
+    const nav = '<nav aria-label="Further reading" style="display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;margin:2.25rem 0 1.25rem;padding:1rem;border:1px solid currentColor;border-radius:.45rem;text-align:left;line-height:1.45"><strong style="font-size:.9rem">Further reading</strong>' + anchors + '</nav>';
+    fs.writeFileSync(file, doc.replace('</main>', () => nav + '\n</main>'));
+  }
+}
+addFurtherReading();
