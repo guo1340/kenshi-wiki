@@ -131,7 +131,7 @@ function buildPage(template, route) {
   if (route === '/') {
     html = html.replace('</body>', '  <script defer src="/js/hub-news.js"></script>\n  </body>');
   }
-  if (['/about', '/privacy-policy', '/contact'].includes(route)) {
+  if (['/about', '/privacy-policy', '/contact', '/weapons/polearms'].includes(route)) {
     html = html.replace(/<script\s+async\s+src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/, '');
   }
   if (route === '/skills' || route === '/weapons') {
@@ -139,6 +139,9 @@ function buildPage(template, route) {
   }
   if (route === '/base-building/automated-production') {
     html = html.replace('</head>', '<link rel="stylesheet" href="/css/plate-planner.css" />\n    <script defer src="/js/plate-planner.js"></script>\n  </head>');
+  }
+  if (route === '/weapons/polearms') {
+    html = html.replace('</head>', '<link rel="stylesheet" href="/css/polearm-comparison.css" />\n    <script defer src="/js/polearm-comparison.js"></script>\n  </head>');
   }
   const r = renderRoute(route);
   const leftSidebar = PARTIALS.leftSidebar.replace('<!-- kw:leftNav -->', r.leftNav);
@@ -162,6 +165,9 @@ function buildPage(template, route) {
     '<!-- kw:right-sidebar -->\n      ' + rightSidebar.replace(/\n/g, '\n      ') + '\n      <!-- /kw:right-sidebar -->');
   html = html.replace(/<!-- kw:footer -->[\s\S]*?<!-- \/kw:footer -->/,
     '<!-- kw:footer -->\n    ' + PARTIALS.footer.replace(/\n/g, '\n    ') + '\n    <!-- /kw:footer -->');
+  if (route === '/weapons/polearms') {
+    html = html.replace(/<div class="ad-slot [^"]+"[^>]*>[\s\S]*?<\/div>/g, '');
+  }
   return directPageLinks(html).replace(/[ \t]+$/gm, '');
 }
 

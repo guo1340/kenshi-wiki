@@ -263,15 +263,15 @@
       "cat": "Polearm",
       "weaponType": "Melee",
       "bestFor": "Compare reach and animal bonuses",
-      "headline": "Polearms compared indoors and outdoors",
+      "headline": "Polearms calculator for indoor and outdoor fights",
       "seo": {
-        "title": "Polearms compared indoors and outdoors | Kenshi Wiki",
-        "description": "Compare the Polearm, Heavy Polearm and Naginata on a hunt and inside a building. Check reach, armour penetration and a worked defence threshold."
+        "title": "Polearms calculator for indoor and outdoor fights | Kenshi Wiki",
+        "description": "Enter Melee Attack and Defence to compare five Kenshi polearms. See which ones meet your defence goal indoors, then compare reach and armour penetration."
       },
       "omitHero": true,
       "articleReferences": true,
-      "intro": "Take the standard Polearm on an outdoor hunt if you want both long reach and armour penetration. For the toughest room in a building, the Heavy Polearm costs you fewer defence points.",
-      "summary": "Compare weapons of similar quality that your fighter can handle. Decide where the fight you most need to win will take place.",
+      "intro": "For an outdoor hunt, the standard Polearm combines 28 reach with +30% armour penetration. In a building, switching to a Heavy Polearm gives back four defence points and adds two attack points.",
+      "summary": "Compare weapons of similar quality that your fighter can handle. Enter whole numbers before weapon and indoor modifiers. Keep all other effects fixed.",
       "infobox": [
         [
           "Polearm",
@@ -288,8 +288,12 @@
       ],
       "sections": [
         {
+          "h": "Which weapons meet your defence goal?",
+          "body": "<div id=\"polearm-controls\"><p>The calculator compares attack among qualifying weapons. The smaller line shows the net change to each stat. Reach, armour penetration and animal damage bonuses help you break ties. The scores do not predict damage or the chance of winning.</p><div id=\"polearm-panel\" hidden><div class=\"pc-fields\"><label>Location<select><option value=\"inside\">Indoors</option><option value=\"outside\">Outdoors</option></select></label><label>Melee Attack<input type=\"number\" value=\"30\" step=\"1\" min=\"-100\" max=\"200\" required></label><label>Melee Defence<input type=\"number\" value=\"24\" step=\"1\" min=\"-100\" max=\"200\" required></label><label>Defence goal<input type=\"number\" value=\"20\" step=\"1\" min=\"0\" max=\"200\" required></label></div><p role=\"status\" aria-atomic=\"true\"></p><ul class=\"pc-list\"><li data-bonus=\"6\" data-penalty=\"8\"><strong>Polearm</strong><div class=\"pc-stats\"><span>Attack <b class=\"pc-atk\"></b></span><span>Defence <b class=\"pc-def\"></b></span><span class=\"pc-margin\"></span></div><small>Reach 28 · Penetration +30% · vs animals +50%</small><span class=\"pc-offset\"></span></li><li data-bonus=\"6\" data-penalty=\"8\"><strong>Naginata</strong><div class=\"pc-stats\"><span>Attack <b class=\"pc-atk\"></b></span><span>Defence <b class=\"pc-def\"></b></span><span class=\"pc-margin\"></span></div><small>Reach 28 · Penetration 0% · vs animals +50%</small><span class=\"pc-offset\"></span></li><li data-bonus=\"4\" data-penalty=\"4\"><strong>Heavy Polearm</strong><div class=\"pc-stats\"><span>Attack <b class=\"pc-atk\"></b></span><span>Defence <b class=\"pc-def\"></b></span><span class=\"pc-margin\"></span></div><small>Reach 26 · Penetration +30% · vs animals +25%</small><span class=\"pc-offset\"></span></li><li data-bonus=\"4\" data-penalty=\"4\"><strong>Naginata Katana</strong><div class=\"pc-stats\"><span>Attack <b class=\"pc-atk\"></b></span><span>Defence <b class=\"pc-def\"></b></span><span class=\"pc-margin\"></span></div><small>Reach 26 · Penetration −15% · vs animals +25%</small><span class=\"pc-offset\"></span></li><li data-bonus=\"8\" data-penalty=\"6\"><strong>Staff</strong><div class=\"pc-stats\"><span>Attack <b class=\"pc-atk\"></b></span><span>Defence <b class=\"pc-def\"></b></span><span class=\"pc-margin\"></span></div><small>Reach 23 · Penetration 0% · vs animals 0%</small><span class=\"pc-offset\"></span></li></ul><button type=\"button\">Restore example</button></div><noscript><p>To compare by hand, use the worked example below. For a Staff add 8 attack outside and subtract 6 from both stats when going inside. A Naginata Katana uses the Heavy Polearm’s attack and defence adjustments.</p></noscript></div>"
+        },
+        {
           "h": "What do you give up on the road?",
-          "body": "<p>The Polearm and Naginata both have 28 reach, +6 attack and +50% damage against animals. The Heavy Polearm has 26 reach, +4 attack and +25% against animals. All three have zero outdoor defence adjustment.</p>"
+          "body": "<p>The Polearm and Naginata both have 28 reach, +6 attack and +50% damage against animals. The Heavy Polearm has 26 reach, +4 attack and +25% against animals. The Staff gives +8 attack outside but only 23 reach and no animal bonus. None of the five changes outdoor defence.</p>"
         },
         {
           "h": "Does the Naginata need replacing?",
@@ -301,7 +305,7 @@
         },
         {
           "h": "Choose for the last room",
-          "body": "<p>Suppose you want to keep at least 20 defence for a building fight. With the example fighter, only the Heavy Polearm meets your target. If you start with 28 defence instead, the other two also reach 20 indoors. You could keep the Naginata and spend your money elsewhere.</p><p>The target of 20 is a personal planning choice. It guarantees neither a block nor a win.</p>"
+          "body": "<p>Set a goal of 20 defence and try the example fighter indoors. The Heavy Polearm and Naginata Katana tie at 30 attack and 20 defence. The Heavy Polearm has +30% armour penetration while the Naginata Katana has −15%. The latter has its own +25% damage bonus against humans, so check the enemy as well.</p><p>Raise your starting defence from 24 to 26. The Staff now reaches 20 defence with 32 attack, two more than either previous pick. At 28 starting defence the regular Polearm and Naginata qualify too. If you already own one, you might save your cats for something else.</p><p>For any indoor comparison, add the listed attack bonus first, then subtract the indoor penalty from both stats. To find the minimum starting defence, add the penalty to your goal. A goal of 20 takes 24, 26 or 28 starting defence for penalties of 4, 6 or 8. Your goal is a personal choice and guarantees neither a block nor a win.</p>"
         }
       ],
       "fieldNote": "Subtract the indoor penalty from defence as well as attack when comparing two weapons.",
@@ -339,10 +343,20 @@
           "url": "https://kenshi.wiki/heavy-weapons",
           "label": "Heavy Weapons, footnote 2",
           "note": "How indoor modifiers apply to attack and defence."
+        },
+        {
+          "url": "https://kenshi.wiki/staff",
+          "label": "Staff",
+          "note": "Attack, reach, indoor penalty and lack of an animal bonus."
+        },
+        {
+          "url": "https://kenshi.wiki/naginata-katana",
+          "label": "Naginata Katana",
+          "note": "Combat modifiers, armour penetration and damage against humans and animals."
         }
       ],
-      "lastUpdated": "2026-12-30",
-      "buildStatus": "Unmodded Kenshi on PC. The table uses a hypothetical fighter. The modifiers come from the weapon class table."
+      "lastUpdated": "2026-12-31",
+      "buildStatus": "Unmodded Kenshi on PC. Class modifiers from the Polearms table. The example fighter and defence goal are hypothetical."
     },
     {
       "id": "sabres",

@@ -695,7 +695,7 @@
       "href": "/weapons/heavy-weapons"
     },
     {
-      "title": "Polearms compared indoors and outdoors",
+      "title": "Polearms calculator for indoor and outdoor fights",
       "sub": "Weapon",
       "href": "/weapons/polearms"
     },

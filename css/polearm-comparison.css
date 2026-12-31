@@ -1,0 +1,89 @@
+#polearm-controls { scroll-margin-top: 110px; }
+#polearm-panel[hidden], #polearm-panel [hidden] { display: none; }
+#polearm-panel {
+  --good-text: #b9d895;
+  --bad-text: #ff9984;
+  margin: 1.2rem 0 1.7rem;
+  padding: clamp(10px, 2vw, 20px);
+  border: 1px solid var(--bronze);
+  border-radius: 8px;
+  background: var(--bg-3);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+  container-type: inline-size;
+}
+#polearm-panel .pc-fields {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+#polearm-panel label {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 4px;
+  font-size: .86rem;
+  color: var(--highlight);
+}
+#polearm-panel :is(input, select, button) {
+  font: inherit;
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--bg);
+  padding: 6px 8px;
+  min-width: 0;
+  width: 100%;
+  min-height: 44px;
+  border-radius: 4px;
+  border: 1px solid var(--bronze);
+}
+#polearm-panel :is(button, select) { cursor: pointer; }
+#polearm-panel button { font-size: .9rem; margin-top: .95rem; }
+#polearm-panel button:hover { color: var(--highlight); border-color: var(--sand); }
+#polearm-panel input:invalid { border-color: var(--bad-text); }
+#polearm-panel :focus-visible { outline: 2px solid var(--highlight); outline-offset: 2px; }
+#polearm-panel [role=status] {
+  margin: 1rem 0;
+  border-left: 3px solid var(--sand);
+  padding: 10px 12px;
+  background: var(--bg-2);
+  color: var(--highlight);
+  font-weight: 600;
+}
+#polearm-panel .pc-list { margin: 0; padding: 0; list-style: none; }
+#polearm-panel .pc-list li {
+  margin: 0;
+  padding: .85rem 0;
+  border-top: 1px solid var(--border-light);
+  color: var(--text);
+}
+#polearm-panel .pc-list li:last-child { padding-bottom: 0; }
+#polearm-panel .pc-list strong { font-size: 1rem; }
+#polearm-panel .pc-offset, #polearm-panel small {
+  display: block;
+  font-size: .8rem;
+  line-height: 1.55;
+  color: var(--highlight);
+}
+#polearm-panel .pc-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .85rem;
+  align-items: center;
+  font-size: .85rem;
+}
+#polearm-panel .pc-stats b { font-size: 1.15rem; }
+#polearm-panel .pc-margin { color: var(--good-text); font-weight: 650; }
+#polearm-panel .pc-short .pc-margin { color: var(--bad-text); }
+@container (min-width: 485px) {
+  #polearm-panel .pc-list li {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0 .55rem;
+  }
+  #polearm-panel .pc-margin { text-align: right; }
+  #polearm-panel .pc-offset { text-align: right; }
+}
+@container (min-width: 540px) {
+  #polearm-panel .pc-fields { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
