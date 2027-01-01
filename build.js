@@ -212,6 +212,13 @@ function guideFigure(route) {
 function buildPage(template, route) {
   let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
   if (route === '/') {
+    // The article is prerendered. Only search and the menu require hydration.
+    html = html.replace('</head>', `  <style>
+      body.is-loading #main { opacity: 1; visibility: visible; transform: none; }
+      .page-load-buffer { display: none; }
+      body:not(.chrome-ready) header :is(.search, .menu-toggle) { visibility: hidden; }
+    </style>
+  </head>`);
     html = html.replace('</body>', '  <script defer src="/js/hub-news.js"></script>\n  </body>');
   }
   if (['/about', '/privacy-policy', '/contact', '/weapons/polearms', '/armor', '/skills/engineering', '/mods', '/guides', '/guides/copper-mining'].includes(route)) {

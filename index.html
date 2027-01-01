@@ -40,6 +40,11 @@
       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1319817671788428"
       crossorigin="anonymous"
     ></script>
+    <style>
+      body.is-loading #main { opacity: 1; visibility: visible; transform: none; }
+      .page-load-buffer { display: none; }
+      body:not(.chrome-ready) header :is(.search, .menu-toggle) { visibility: hidden; }
+    </style>
   </head>
   <body class="is-loading">
     <noscript><style>body.is-loading #main{opacity:1;visibility:visible;transform:none}.page-load-buffer{display:none}</style></noscript>
