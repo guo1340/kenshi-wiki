@@ -1211,4 +1211,5 @@
     hydrateStaticPage();
     releaseLoadingBuffer();
   }
+  if (document.documentElement?.hasAttribute?.('data-gwh-static')) document.documentElement.classList.add('gwh-bound');
 })();

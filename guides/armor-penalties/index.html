@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-gwh-static>
   <head>
     <meta charset="UTF-8" />
     <base href="/" />
@@ -39,8 +39,17 @@
       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1319817671788428"
       crossorigin="anonymous"
     ></script>
-  </head>
-  <body class="is-loading">
+  <style id="gwh-static">
+    html[data-gwh-static] .page-load-buffer { display: none !important; }
+    html[data-gwh-static] #main { min-width: 0; visibility: visible; opacity: 1; pointer-events: auto; transform: none; }
+    html[data-gwh-static]:not(.gwh-bound) :is(header .search, #menuToggle) { display: none; }
+    #main .gwh-collection { display: block; margin: 2rem 0 1rem; padding: 1rem 1.15rem; border-inline-start: .22rem solid currentColor; background: color-mix(in srgb,currentColor 5%,transparent); font: inherit; line-height: 1.55; overflow-wrap: anywhere; }
+    #main .gwh-collection a { display: inline-block; padding: .25rem 0; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
+    #main .gwh-collection a:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+    #main .gwh-collection p { margin: .3rem 0 0; color: inherit; }
+  </style>
+</head>
+  <body class="content-ready">
     <noscript><style>body.is-loading #main{opacity:1;visibility:visible;transform:none}.page-load-buffer{display:none}</style></noscript>
     <div class="scanlines" aria-hidden="true"></div>
 
@@ -190,7 +199,7 @@
       </div>
 
     <nav aria-label="Further reading" style="display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;margin:2.25rem 0 1.25rem;padding:1rem;border:1px solid currentColor;border-radius:.45rem;text-align:left;line-height:1.45"><strong style="font-size:.9rem">Further reading</strong><a style="display:block;min-width:0;padding:.5rem 0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.22em;color:inherit;font-size:1rem" href="https://kenshi.gamewikihub.com/guides/heavy-armor-guide/">Separate worn armor penalties from carried weight</a></nav>
-</main>
+<nav class="gwh-collection" aria-label="Related guide collection"><a href="https://gamewikihub.com/guide-planner#read=kenshi.weapons.polearms,kenshi.guides.armor-penalties,kenshi.weapons.sidearms">Indoor equipment in Guide Planner <span aria-hidden="true">→</span></a><p>Compare your polearm indoors and out. Check armor penalties before picking a backup weapon.</p></nav></main>
 
       <!-- kw:right-sidebar -->
       <aside class="right" id="rightNav">
@@ -253,7 +262,7 @@
 
     <script src="/js/data.js"></script>
     <script src="/js/meta.js"></script>
-    <script src="/js/app.js"></script>
+    <script src="/js/app.js?v=static-20270102"></script>
     <script>
       window.setTimeout(function () {
         if (document.body && document.body.classList.contains('is-loading')) {
